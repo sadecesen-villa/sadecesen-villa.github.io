@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "rev": 98,
+ "rev": 99,
  "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept. Rev 91: replaced 17:00–22:00 with a livelier fireside evening (no football; 15–20s scenes, quizzes, beautiful places, CSS illusions). 20:00 friendship welcome is a one-minute one-shot. 23:00 bedtime reel kept. Rev 92: mid-evening Bahçe İlhamı garden segment for the villa (Arsin/Trabzon climate).",
  "sets": [
   {
@@ -723,29 +723,28 @@
   },
   {
    "id": "h-11-29-20w",
-   "name": "Dört Dost · Four Friends",
+   "name": "Tüm Dostlarımıza · To All Our Friends",
    "from": "2026-11-29T20:00",
    "until": "2026-11-29T20:01",
    "items": [
     {
      "k": "hzwelcome",
      "d": 42,
-     "f": "m/so-kackar.jpg",
-     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo · Kaçkar Yedigöller",
+     "f": "m/so-fire.jpg",
+     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
      "lines": [
       [
-       "Dört dost",
-       7.4
+       "Tüm dostlarımıza",
+       5.6
       ],
       [
-       "bir arada",
+       "hoş geldiniz",
        6.6
       ]
      ],
-     "names": "Mami · Şerif · Heja · Serkan",
-     "tr": "Bu akşam villada: Mami, Şerif, Heja ve Serkan",
-     "en": "This evening at the villa: Mami, Şerif, Heja and Serkan",
-     "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons"
+     "tr": "Sadece Sen'in kapısı dostlara hep açık",
+     "en": "Welcome, friends. The door is always open",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     }
    ]
   },
@@ -820,8 +819,8 @@
      "d": 18,
      "f": "m/so-fire.jpg",
      "lb": "Söyle Söyle · Finish the Lyric",
-     "q": "“Gülpembe, gülpembe…” — Heja, başlat!",
-     "qe": "Finish it together — Heja, you start!",
+     "q": "“Gülpembe, gülpembe…” — isterseniz, usulca.",
+     "qe": "If you like, softly — finish it together.",
      "a": "Gülpembe — Barış Manço",
      "ae": "Gülpembe — Barış Manço",
      "sec": 9,
@@ -929,8 +928,8 @@
      "d": 18,
      "f": "m/so-galata.jpg",
      "lb": "Söyle Söyle · Finish the Lyric",
-     "q": "“Şarkı söylemek lazım…” — bu Heja’nın.",
-     "qe": "This one is for Heja.",
+     "q": "“Şarkı söylemek lazım…” — isterseniz, birlikte.",
+     "qe": "If you like, finish it together.",
      "a": "Şarkı Söylemek Lazım — Sezen Aksu",
      "ae": "Şarkı Söylemek Lazım — Sezen Aksu",
      "sec": 9,
@@ -967,8 +966,8 @@
      "k": "hzfact",
      "d": 17,
      "big": "Sofra",
-     "tr": "Sofrada her bardığa yer var: çay, şerbet — ve Mami ile Şerif için bir kadeh şarap.",
-     "en": "There is a place on the table for every glass: tea, şerbet — and a little wine for Mami and Şerif.",
+     "tr": "Sofrada her bardığa yer var: çay, şerbet — ve dilerseniz bir kadeh şarap.",
+     "en": "There is a place on the table for every glass: tea, şerbet — and a little wine, if you like.",
      "src": "Bu akşam · This evening",
      "c1": "#2c1a16",
      "c2": "#0a0605"
@@ -1070,9 +1069,9 @@
      "k": "hzfact",
      "d": 17,
      "big": "Bir kadeh",
-     "tr": "Mami ve Şerif’in kadehinde, dilerseniz, Anadolu’nun üzümü: Kalecik Karası, Öküzgözü, Narince.",
-     "en": "In Mami and Şerif’s glasses, if they like: Anatolia’s grapes — Kalecik Karası, Öküzgözü, Narince.",
-     "src": "Şarap · Wine, for two",
+     "tr": "Dilerseniz bir kadeh: Anadolu’nun üzümü — Kalecik Karası, Öküzgözü, Narince.",
+     "en": "A glass, if you like: Anatolia’s grapes — Kalecik Karası, Öküzgözü, Narince.",
+     "src": "Şarap · Wine",
      "c1": "#2c1a16",
      "c2": "#0a0605"
     },
@@ -1124,8 +1123,8 @@
      "f": "m/so-fire.jpg",
      "soft": 1,
      "lb": "Şömine · The Fire · Gerçek Fotoğraf · Real Photo",
-     "tr": "Ateşin başında. Heja, bir şarkı daha?",
-     "en": "By the fire. Heja — one more song?",
+     "tr": "Ateşin başında. Dilerseniz, bir şarkı daha.",
+     "en": "By the fire. Another song, if you like.",
      "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     {
@@ -1133,8 +1132,8 @@
      "d": 18,
      "f": "m/so-fire.jpg",
      "lb": "Söyle Söyle · Finish the Lyric",
-     "q": "“Şarkı söylemek lazım…” — Heja, bu senin.",
-     "qe": "This one is for Heja.",
+     "q": "“Şarkı söylemek lazım…” — isterseniz, birlikte.",
+     "qe": "If you like, finish it together.",
      "a": "Şarkı Söylemek Lazım — Sezen Aksu",
      "ae": "Şarkı Söylemek Lazım — Sezen Aksu",
      "sec": 9,
@@ -1372,9 +1371,9 @@
     {
      "k": "hzfact",
      "d": 16,
-     "big": "Heja",
-     "tr": "Heja, bir ninni gibi yavaş da olur. Gece uzun, ses yeter.",
-     "en": "Heja, it can be slow, like a lullaby. The night is long; the voice is enough.",
+     "big": "Gece",
+     "tr": "Bir ninni gibi yavaş da olur. Gece uzun, ses yeter.",
+     "en": "It can be slow, like a lullaby. The night is long; the voice is enough.",
      "src": "Bu gece · Tonight",
      "c1": "#121820",
      "c2": "#05070a"
@@ -2803,7 +2802,7 @@
   },
   {
    "id": "sp-11-29-ambient",
-   "name": "Bu Gece · This Night — Mami, Şerif, Heja, Serkan",
+   "name": "Bu Gece · This Night — fire, the sea, the stars",
    "from": "2026-11-29T19:09",
    "until": "2026-11-29T20:00",
    "items": [
@@ -3144,8 +3143,8 @@
      "k": "hzfact",
      "d": 28,
      "big": "Ev",
-     "tr": "Mami, Şerif, Heja, Serkan. Bu ev, bu gece yeter.",
-     "en": "Mami, Şerif, Heja, Serkan. This house, this night, is enough.",
+     "tr": "Bu ev, bu gece. Kapı dostlara açık.",
+     "en": "This house, this night. The door is open to friends.",
      "src": "Villa Sadece Sen",
      "c1": "#2a1a14",
      "c2": "#0c0806"
@@ -3334,8 +3333,8 @@
      "f": "m/ev-tea.jpg",
      "soft": 1,
      "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
-     "q": "“Gülümse…” — Heja, dilersen bir dize.",
-     "qe": "Heja, a line if you feel like it.",
+     "q": "“Gülümse…” — isterseniz, usulca.",
+     "qe": "If you like, softly — finish it together.",
      "a": "Gülümse — Sezen Aksu",
      "ae": "Gülümse — Sezen Aksu",
      "sec": 18,
@@ -3495,8 +3494,615 @@
      "k": "hzfact",
      "d": 28,
      "big": "Ev",
-     "tr": "Mami, Şerif, Heja, Serkan. Bu ev, bu gece yeter.",
-     "en": "Mami, Şerif, Heja, Serkan. This house, this night, is enough.",
+     "tr": "Bu ev, bu gece. Kapı dostlara açık.",
+     "en": "This house, this night. The door is open to friends.",
+     "src": "Villa Sadece Sen",
+     "c1": "#2a1a14",
+     "c2": "#0c0806"
+    }
+   ]
+  },
+  {
+   "id": "sp-11-29-friends",
+   "name": "Hoş Geldiniz · Welcome, friends",
+   "from": "2026-11-29T19:14",
+   "until": "2026-11-29T19:43",
+   "items": [
+    {
+     "k": "hzwelcome",
+     "d": 34,
+     "f": "m/so-fire.jpg",
+     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
+     "lines": [
+      [
+       "Hoş geldiniz",
+       7.0
+      ],
+      [
+       "dostlar",
+       6.2
+      ]
+     ],
+     "tr": "Sadece Sen'in kapısı dostlara hep açık",
+     "en": "Welcome, friends. The door is always open",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-fire.jpg",
+     "soft": 1,
+     "lb": "Şömine · The Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ateş yanıyor. Konuşun; ekran size bakar.",
+     "en": "The fire is on. Talk — the screen will wait.",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-uzunsokak.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Uzun Sokak geride. Şimdi ev, dostlar, bu gece.",
+     "en": "Uzun Sokak is behind you. Now home, friends, this night.",
+     "cr": "Foto · Photo: Alaexis · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "Sağlığınıza",
+     "tr": "İster çay, ister şerbet, ister bir kadeh. Sağlığınıza — her bardakta.",
+     "en": "Tea, şerbet, or a glass of wine. To your health — whatever is in the glass.",
+     "src": "Villa Sadece Sen",
+     "c1": "#2a1a14",
+     "c2": "#0c0806"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-sea.jpg",
+     "soft": 1,
+     "lb": "Karadeniz · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karadeniz, gece. Karanlık, derin, yakın.",
+     "en": "The Black Sea at night. Dark, deep, and close.",
+     "cr": "Foto · Photo: Alexey Komarov · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/hs-harbour.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Liman · Gerçek Fotoğraf · Real Photo",
+     "tr": "Trabzon limanı, bakır bir ışıkta.",
+     "en": "The harbour at Trabzon, in a copper light.",
+     "cr": "Foto · Photo: Bertramz · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 28,
+     "f": "m/h9-lightning.jpg",
+     "soft": 1,
+     "lb": "Gece · Night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Denizin üzerinde bir çakım. Sonra yine sessizlik.",
+     "en": "A flash over the sea. Then quiet again.",
+     "cr": "Foto · Photo: bigwavephoto · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "Derinlik",
+     "tr": "Karadeniz’in en derin yeri 2.200 metreden fazladır — Grand Canyon’dan daha derin.",
+     "en": "The Black Sea’s deepest point is more than 2,200 metres — deeper than the Grand Canyon.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#161820",
+     "c2": "#07080c"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h9-sera.jpg",
+     "soft": 1,
+     "lb": "Sera Gölü · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sera Gölü, hemen yakınızda — Akçaabat.",
+     "en": "Sera Lake, just nearby — in Akçaabat.",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-galata.jpg",
+     "soft": 1,
+     "lb": "Galata · İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Galata, İstanbul ışığında.",
+     "en": "Galata, in Istanbul’s light.",
+     "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-bosphorus.jpg",
+     "soft": 1,
+     "lb": "Boğaz · İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Boğaz’ın köprüsü, gece gibi yavaş.",
+     "en": "The Bosphorus bridge, slow as the night.",
+     "cr": "Foto · Photo: Andrey Filippov · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-bosphorus.jpg",
+     "soft": 1,
+     "lb": "Boğaz · Gerçek Fotoğraf · Real Photo",
+     "tr": "İki kıyı, bir su, bin ışık.",
+     "en": "Two shores, one water, a thousand lights.",
+     "cr": "Foto · Photo: SeablueTravelOfficial · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h9-istnight.jpg",
+     "soft": 1,
+     "lb": "İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "İstanbul, uzaydan — bir ışıltı.",
+     "en": "Istanbul, from space — a glow.",
+     "cr": "Foto · Photo: NASA / Johnson Space Center · kamu malı · public domain"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "İstanbul",
+     "tr": "Bu ışıklar, uzaydan da görünür. Bizim şehrimiz, bir kıvılcım gibi.",
+     "en": "These lights can be seen from space. Our city, like a spark.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#161820",
+     "c2": "#07080c"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h27-bosphorusbr.jpg",
+     "soft": 1,
+     "lb": "İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Cihangir’den Boğaz, günün son rengi.",
+     "en": "The Bosphorus from Cihangir, in the last colour of the day.",
+     "cr": "Foto · Photo: Mireia Saenz · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-trabzon-night.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Trabzon gecesi. Ev burası.",
+     "en": "A Trabzon night. This is home.",
+     "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzwelcome",
+     "d": 34,
+     "f": "m/so-sea.jpg",
+     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
+     "lines": [
+      [
+       "Hoş geldiniz",
+       7.0
+      ],
+      [
+       "dostlar",
+       6.2
+      ]
+     ],
+     "tr": "Sadece Sen'in kapısı dostlara hep açık",
+     "en": "Welcome, friends. The door is always open",
+     "cr": "Foto · Photo: Alexey Komarov · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-kackar.jpg",
+     "soft": 1,
+     "lb": "Kaçkar · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kaçkar, Yedigöller. Yüksek ve sessiz.",
+     "en": "The Kaçkar, Yedigöller. High, and quiet.",
+     "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "Kaçkar",
+     "tr": "Kaçkar Dağı yaklaşık 3.937 metre. Machu Picchu’dan daha yüksekte durur.",
+     "en": "Mount Kaçkar is about 3,937 metres. It stands higher than Machu Picchu.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#161820",
+     "c2": "#07080c"
+    },
+    {
+     "k": "hzguess",
+     "d": 32,
+     "f": "m/so-fire.jpg",
+     "soft": 1,
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Gülpembe, gülpembe…” — isterseniz, usulca.",
+     "qe": "If you like, softly — finish it together.",
+     "a": "Gülpembe — Barış Manço",
+     "ae": "Gülpembe — Barış Manço",
+     "sec": 18,
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-zilkale.jpg",
+     "soft": 1,
+     "lb": "Çamlıhemşin · Gerçek Fotoğraf · Real Photo",
+     "tr": "Zil Kale, Fırtına vadisine bakar.",
+     "en": "Zil Kale looks over the Fırtına valley.",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-ayder.jpg",
+     "soft": 1,
+     "lb": "Ayder · Rize · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ayder yaylası, sisin içinde.",
+     "en": "The Ayder plateau, in the mist.",
+     "cr": "Foto · Photo: Dr. Zeynel Cebeci · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-hamsikoy.jpg",
+     "soft": 1,
+     "lb": "Hamsiköy · Gerçek Fotoğraf · Real Photo",
+     "tr": "Hamsiköy. Dağ ile ev, yan yana.",
+     "en": "Hamsiköy. The mountain and the house, side by side.",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h27-campfire.jpg",
+     "soft": 1,
+     "lb": "Ateş · Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kıvılcımlar. Gece uzun, söz yeter.",
+     "en": "Sparks. The night is long; talk is enough.",
+     "cr": "Foto · Photo: kallerna · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 28,
+     "f": "m/ev-tea.jpg",
+     "soft": 1,
+     "lb": "Çay · Tea · Gerçek Fotoğraf · Real Photo",
+     "tr": "İnce belli bir çay. Yanında sohbet.",
+     "en": "A thin-waisted glass of tea. Conversation beside it.",
+     "cr": "Foto · Photo: Cemallamec · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-rain.jpg",
+     "soft": 1,
+     "lb": "Yağmur · Rain · Gerçek Fotoğraf · Real Photo",
+     "tr": "Camda yağmur. İçerisi sıcak.",
+     "en": "Rain on the glass. Inside, it is warm.",
+     "cr": "Foto · Photo: Tomascastelazo · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-moon.jpg",
+     "soft": 1,
+     "lb": "Ay · The Moon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ay, denizin üstünde.",
+     "en": "The moon, over the sea.",
+     "cr": "Foto · Photo: Alfredo J G A Borba · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-stars.jpg",
+     "soft": 1,
+     "lb": "Yıldızlar · Stars · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tavanımız, bu.",
+     "en": "This is our ceiling.",
+     "cr": "Foto · Photo: Thomas Bresson · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h15-starlake.jpg",
+     "soft": 1,
+     "lb": "Gece · Night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yıldızlar, bir gölün üstünde.",
+     "en": "Stars, over a lake.",
+     "cr": "Foto · Photo: Jacob W. Frank, National Park Service · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h14-fjordstars.jpg",
+     "soft": 1,
+     "lb": "Yıldızlar · Stars · Gerçek Fotoğraf · Real Photo",
+     "tr": "Samanyolu, suyun kıyısında.",
+     "en": "The Milky Way, at the water’s edge.",
+     "cr": "Foto · Photo: W.carter · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h14-aurora.jpg",
+     "soft": 1,
+     "lb": "Aurora · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kuzeyin ışığı, bir kez daha.",
+     "en": "The light of the north, once more.",
+     "cr": "Foto · Photo: Carsten · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "Dünya",
+     "tr": "Dönen gökyüzü değil, biziz: Dünya her saatte 15 derece döner.",
+     "en": "It is not the sky that turns — it is us. The Earth turns 15 degrees every hour.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#121820",
+     "c2": "#05070a"
+    },
+    {
+     "k": "hzwelcome",
+     "d": 34,
+     "f": "m/ev-trabzon-night.jpg",
+     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
+     "lines": [
+      [
+       "Hoş geldiniz",
+       7.0
+      ],
+      [
+       "dostlar",
+       6.2
+      ]
+     ],
+     "tr": "Sadece Sen'in kapısı dostlara hep açık",
+     "en": "Welcome, friends. The door is always open",
+     "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h14-milkyway2.jpg",
+     "soft": 1,
+     "lb": "Yıldızlar · Stars · Gerçek Fotoğraf · Real Photo",
+     "tr": "Biri bakıyor; gökyüzü cevap veriyor.",
+     "en": "Someone is looking; the sky answers.",
+     "cr": "Foto · Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h9-pillars.jpg",
+     "soft": 1,
+     "lb": "Uzay · Space · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yaratılış Sütunları — Hubble’ın gözünden.",
+     "en": "The Pillars of Creation — through Hubble’s eye.",
+     "cr": "Foto · Photo: NASA, ESA, and the Hubble Heritage Team · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h9-paleblue.jpg",
+     "soft": 1,
+     "lb": "Uzay · Space · Gerçek Fotoğraf · Real Photo",
+     "tr": "6 milyar kilometreden: bizim noktamız.",
+     "en": "From 6 billion kilometres: our speck.",
+     "cr": "Foto · Photo: NASA/JPL-Caltech · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "Ev",
+     "tr": "Bu ev, bu gece. Kapı dostlara açık.",
+     "en": "This house, this night. The door is open to friends.",
+     "src": "Villa Sadece Sen",
+     "c1": "#2a1a14",
+     "c2": "#0c0806"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/hs-harbour.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Liman · Gerçek Fotoğraf · Real Photo",
+     "tr": "Trabzon limanı, bakır bir ışıkta.",
+     "en": "The harbour at Trabzon, in a copper light.",
+     "cr": "Foto · Photo: Bertramz · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-moon.jpg",
+     "soft": 1,
+     "lb": "Ay · The Moon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ay, denizin üstünde.",
+     "en": "The moon, over the sea.",
+     "cr": "Foto · Photo: Alfredo J G A Borba · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-stars.jpg",
+     "soft": 1,
+     "lb": "Yıldızlar · Stars · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tavanımız, bu.",
+     "en": "This is our ceiling.",
+     "cr": "Foto · Photo: Thomas Bresson · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-bosphorus.jpg",
+     "soft": 1,
+     "lb": "Boğaz · İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Boğaz’ın köprüsü, gece gibi yavaş.",
+     "en": "The Bosphorus bridge, slow as the night.",
+     "cr": "Foto · Photo: Andrey Filippov · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-galata.jpg",
+     "soft": 1,
+     "lb": "Galata · İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Galata, İstanbul ışığında.",
+     "en": "Galata, in Istanbul’s light.",
+     "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h9-istnight.jpg",
+     "soft": 1,
+     "lb": "İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "İstanbul, uzaydan — bir ışıltı.",
+     "en": "Istanbul, from space — a glow.",
+     "cr": "Foto · Photo: NASA / Johnson Space Center · kamu malı · public domain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-sea.jpg",
+     "soft": 1,
+     "lb": "Karadeniz · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karadeniz, gece. Karanlık, derin, yakın.",
+     "en": "The Black Sea at night. Dark, deep, and close.",
+     "cr": "Foto · Photo: Alexey Komarov · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-fire.jpg",
+     "soft": 1,
+     "lb": "Şömine · The Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ateş yanıyor. Konuşun; ekran size bakar.",
+     "en": "The fire is on. Talk — the screen will wait.",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/hs-harbour.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Liman · Gerçek Fotoğraf · Real Photo",
+     "tr": "Trabzon limanı, bakır bir ışıkta.",
+     "en": "The harbour at Trabzon, in a copper light.",
+     "cr": "Foto · Photo: Bertramz · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-moon.jpg",
+     "soft": 1,
+     "lb": "Ay · The Moon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ay, denizin üstünde.",
+     "en": "The moon, over the sea.",
+     "cr": "Foto · Photo: Alfredo J G A Borba · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzwelcome",
+     "d": 34,
+     "f": "m/h27-campfire.jpg",
+     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
+     "lines": [
+      [
+       "Hoş geldiniz",
+       7.0
+      ],
+      [
+       "dostlar",
+       6.2
+      ]
+     ],
+     "tr": "Sadece Sen'in kapısı dostlara hep açık",
+     "en": "Welcome, friends. The door is always open",
+     "cr": "Foto · Photo: kallerna · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-stars.jpg",
+     "soft": 1,
+     "lb": "Yıldızlar · Stars · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tavanımız, bu.",
+     "en": "This is our ceiling.",
+     "cr": "Foto · Photo: Thomas Bresson · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-bosphorus.jpg",
+     "soft": 1,
+     "lb": "Boğaz · İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Boğaz’ın köprüsü, gece gibi yavaş.",
+     "en": "The Bosphorus bridge, slow as the night.",
+     "cr": "Foto · Photo: Andrey Filippov · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-galata.jpg",
+     "soft": 1,
+     "lb": "Galata · İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Galata, İstanbul ışığında.",
+     "en": "Galata, in Istanbul’s light.",
+     "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h9-istnight.jpg",
+     "soft": 1,
+     "lb": "İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "İstanbul, uzaydan — bir ışıltı.",
+     "en": "Istanbul, from space — a glow.",
+     "cr": "Foto · Photo: NASA / Johnson Space Center · kamu malı · public domain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-sea.jpg",
+     "soft": 1,
+     "lb": "Karadeniz · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karadeniz, gece. Karanlık, derin, yakın.",
+     "en": "The Black Sea at night. Dark, deep, and close.",
+     "cr": "Foto · Photo: Alexey Komarov · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-fire.jpg",
+     "soft": 1,
+     "lb": "Şömine · The Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ateş yanıyor. Konuşun; ekran size bakar.",
+     "en": "The fire is on. Talk — the screen will wait.",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/hs-harbour.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Liman · Gerçek Fotoğraf · Real Photo",
+     "tr": "Trabzon limanı, bakır bir ışıkta.",
+     "en": "The harbour at Trabzon, in a copper light.",
+     "cr": "Foto · Photo: Bertramz · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 46,
+     "big": "Kapı",
+     "tr": "Sadece Sen’in kapısı dostlara hep açık.",
+     "en": "The door at Sadece Sen is always open to friends.",
      "src": "Villa Sadece Sen",
      "c1": "#2a1a14",
      "c2": "#0c0806"
