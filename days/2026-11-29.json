@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "rev": 93,
+ "rev": 94,
  "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept. Rev 91: replaced 17:00–22:00 with a livelier fireside evening (no football; 15–20s scenes, quizzes, beautiful places, CSS illusions). 20:00 friendship welcome is a one-minute one-shot. 23:00 bedtime reel kept. Rev 92: mid-evening Bahçe İlhamı garden segment for the villa (Arsin/Trabzon climate).",
  "sets": [
   {
@@ -1674,6 +1674,15 @@
     },
     {
      "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-serif-honour.jpg",
+     "lb": "Şerif Bey’e özel · Especially for Şerif",
+     "tr": "Şerif Bey itiraz etti: “Osman’ı gösterdin, beni unuttun!” — Asla!",
+     "en": "Şerif Bey objected: “You showed Osman, and forgot me!” — Never!",
+     "cr": "Onur beratı · Honour card · hayal ürünü / imagined graphic — Villa Sadece Sen"
+    },
+    {
+     "k": "hzphoto",
      "d": 19,
      "f": "m/h29-olive.jpg",
      "soft": 1,
@@ -1793,6 +1802,15 @@
      "src": "Osman’a not · Note for Osman",
      "c1": "#2a1f14",
      "c2": "#0c0806"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-serif-honour.jpg",
+     "lb": "Şerif Bey’e özel · Especially for Şerif",
+     "tr": "Şerif Bey itiraz etti: “Osman’ı gösterdin, beni unuttun!” — Asla!",
+     "en": "Şerif Bey objected: “You showed Osman, and forgot me!” — Never!",
+     "cr": "Onur beratı · Honour card · hayal ürünü / imagined graphic — Villa Sadece Sen"
     },
     {
      "k": "hzphoto",
