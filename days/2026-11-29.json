@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "rev": 96,
+ "rev": 97,
  "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept. Rev 91: replaced 17:00–22:00 with a livelier fireside evening (no football; 15–20s scenes, quizzes, beautiful places, CSS illusions). 20:00 friendship welcome is a one-minute one-shot. 23:00 bedtime reel kept. Rev 92: mid-evening Bahçe İlhamı garden segment for the villa (Arsin/Trabzon climate).",
  "sets": [
   {
@@ -760,8 +760,8 @@
      "d": 17,
      "f": "m/h15-elevitmist.jpg",
      "lb": "Gerçek Fotoğraf · Real Photo · Elevit Yaylası",
-     "tr": "Sis dağda duruyor. Bir yudum daha.",
-     "en": "The mist is holding on the mountain. Another sip.",
+     "tr": "Sis dağda duruyor. Bir nefes daha.",
+     "en": "The mist is holding on the mountain. Another breath.",
      "cr": "Foto · Photo: Merve ÇELİK · CC BY-SA 4.0 · Wikimedia Commons"
     },
     {
@@ -814,6 +814,18 @@
      "tr": "Sakin bir göl, bir kış dağı",
      "en": "A still lake, a winter mountain",
      "cr": "Foto · Photo: Suicasmo · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/so-fire.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric",
+     "q": "“Gülpembe, gülpembe…” — Heja, başlat!",
+     "qe": "Finish it together — Heja, you start!",
+     "a": "Gülpembe — Barış Manço",
+     "ae": "Gülpembe — Barış Manço",
+     "sec": 9,
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     {
      "k": "hzphoto",
@@ -873,13 +885,25 @@
      "cr": "Foto · Photo: Xiquinho Silva · CC BY 2.0 · Wikimedia Commons"
     },
     {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/ev-tea.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric",
+     "q": "“Gülümse…” — hep birlikte.",
+     "qe": "Finish it — everyone together.",
+     "a": "Gülümse — Sezen Aksu",
+     "ae": "Gülümse — Sezen Aksu",
+     "sec": 9,
+     "cr": "Foto · Photo: Cemallamec · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
      "k": "hzphoto",
      "d": 16,
-     "f": "m/h10-lavender.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Drôme",
-     "tr": "Mor bir deniz, rüzgârla dalgalanır",
-     "en": "A purple sea, rippling in the wind",
-     "cr": "Foto · Photo: John Samuel · CC BY-SA 4.0 · Wikimedia Commons"
+     "f": "m/so-galata.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Galata, İstanbul",
+     "tr": "Ve eve yakın: Galata, İstanbul ışığında.",
+     "en": "And closer to home: Galata, in Istanbul’s light.",
+     "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons"
     },
     {
      "k": "hzphoto",
@@ -901,6 +925,18 @@
      "src": "Bizim deniz · Our own sea"
     },
     {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/so-galata.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric",
+     "q": "“Şarkı söylemek lazım…” — bu Heja’nın.",
+     "qe": "This one is for Heja.",
+     "a": "Şarkı Söylemek Lazım — Sezen Aksu",
+     "ae": "Şarkı Söylemek Lazım — Sezen Aksu",
+     "sec": 9,
+     "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
      "k": "hzphoto",
      "d": 17,
      "f": "m/h9-sera.jpg",
@@ -913,7 +949,7 @@
   },
   {
    "id": "h-11-29-21",
-   "name": "Şarap, Peynir, Şerefe · Wine, Cheese, Cheers",
+   "name": "Sofra, Çay, Sağlığınıza · The Table, Tea, To Your Health",
    "from": "2026-11-29T21:00",
    "until": "2026-11-29T22:00",
    "items": [
@@ -921,31 +957,124 @@
      "k": "hzphoto",
      "d": 17,
      "f": "m/ev-uzunsokak.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Trabzon, Uzun Sokak",
-     "tr": "Uzun Sokak akşamı. Şimdi ev, şarap, ateş.",
-     "en": "An evening on Uzun Sokak. Now home, wine, the fire.",
-     "cr": "Foto · Photo: Alaexis · CC BY-SA 3.0 · Wikimedia Commons",
-     "fit": "contain"
+     "soft": 1,
+     "lb": "Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Uzun Sokak akşamı. Şimdi ev, ateş, dostlar.",
+     "en": "An evening on Uzun Sokak. Now home, the fire, and friends.",
+     "cr": "Foto · Photo: Alaexis · CC BY-SA 3.0 · Wikimedia Commons"
     },
     {
      "k": "hzfact",
      "d": 17,
-     "big": "Anadolu",
-     "tr": "Anadolu, dünyanın en eski bağ bölgelerinden biridir. Kadeh, uzun bir hikâyenin ucu.",
-     "en": "Anatolia is one of the world’s oldest wine regions. The glass in your hand is the end of a long story.",
+     "big": "Sofra",
+     "tr": "Sofrada her bardığa yer var: çay, şerbet — ve Mami ile Şerif için bir kadeh şarap.",
+     "en": "There is a place on the table for every glass: tea, şerbet — and a little wine for Mami and Şerif.",
+     "src": "Bu akşam · This evening",
      "c1": "#2c1a16",
-     "c2": "#0a0605",
-     "src": "Şarap · Wine"
+     "c2": "#0a0605"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/ev-tea.jpg",
+     "soft": 1,
+     "lb": "Çay · Tea · Gerçek Fotoğraf · Real Photo",
+     "tr": "İnce belli bardakta Türk çayı. Karadeniz’in ikramı.",
+     "en": "Turkish tea in a thin-waisted glass. The Black Sea’s welcome.",
+     "cr": "Foto · Photo: Cemallamec · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/ev-tea2.jpg",
+     "soft": 1,
+     "lb": "Çay · Tea · Gerçek Fotoğraf · Real Photo",
+     "tr": "Demli, sıcak, yanında sohbet. Çay bitmez.",
+     "en": "Strong, warm, with conversation. The tea doesn’t run out.",
+     "cr": "Foto · Photo: Nevit Dilmen · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzriddle",
+     "d": 19,
+     "q": "Yılı bilin.<br>Çay Kurumu hangi yıl kanunla kuruldu?",
+     "qe": "Guess the year: in which year was the Tea Authority founded by law?",
+     "a": "1971. Rize’de 1973’te işe başladı; 1983’te adı ÇAYKUR oldu.",
+     "ae": "1971. It began work in Rize in 1973; in 1983 it took the name ÇAYKUR.",
+     "sec": 11,
+     "c1": "#2c1a16",
+     "c2": "#0a0605"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-kuymak.jpg",
+     "soft": 1,
+     "lb": "Kuymak · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kuymak (muhlama): mısır unu, peynir, tereyağı. Karadeniz’in sıcacık tabağı.",
+     "en": "Kuymak (muhlama): cornmeal, cheese, butter. The Black Sea’s warm plate.",
+     "cr": "Foto · Photo: tomislav medak · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h29-hazelnuts.jpg",
+     "soft": 1,
+     "lb": "Fındık · Hazelnuts · Gerçek Fotoğraf · Real Photo",
+     "tr": "Fındık — bu dağların hediyesi. Bir avuç, bir hikâye.",
+     "en": "Hazelnuts — a gift of these mountains. A handful, a story.",
+     "cr": "Foto · Photo: Fir0002 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h29-misir.jpg",
+     "soft": 1,
+     "lb": "Mısır ekmeği · Corn bread · Gerçek Fotoğraf · Real Photo",
+     "tr": "Mısır ekmeği, tereyağı. Basit, doyuran, ev gibi.",
+     "en": "Corn bread, and butter. Simple, filling, like home.",
+     "cr": "Foto · Photo: E4024 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/ev-hamsi.jpg",
+     "soft": 1,
+     "lb": "Hamsi · Gerçek Fotoğraf · Real Photo",
+     "tr": "Hamsi tava, roka, limon. Karadeniz sofrasının klasiği.",
+     "en": "Fried hamsi, rocket, lemon. A Black Sea classic.",
+     "cr": "Foto · Photo: E4024 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/ev-hamsi.jpg",
+     "lb": "Bil Bakalım · Can You Guess? — Gerçek Fotoğraf · Real Photo",
+     "q": "Hamsi hangi denizin balığıdır?",
+     "qe": "Which sea does hamsi belong to?",
+     "a": "Karadeniz’in. Küçük, gümüş, sevilir.",
+     "ae": "The Black Sea’s. Small, silver, and loved.",
+     "sec": 9,
+     "cr": "Foto · Photo: E4024 · CC BY-SA 4.0 · Wikimedia Commons"
     },
     {
      "k": "hzfact",
      "d": 16,
-     "big": "Kalecik",
-     "tr": "Kalecik Karası: Ankara’nın Kalecik ilçesine özgü, canlı bir kırmızı üzüm.",
-     "en": "Kalecik Karası: a bright red grape native to Kalecik, in the Ankara region.",
+     "big": "Şerbet",
+     "tr": "Şerbet veya limonata da bir kadeh kadar ağırlanır. Şarkısız kalmayan bir masa.",
+     "en": "Şerbet or lemonade is welcomed as warmly as any other glass. A table that doesn’t go without a song.",
+     "src": "İkram · A welcome drink",
      "c1": "#2c1a16",
-     "c2": "#0a0605",
-     "src": "Kalecik Karası"
+     "c2": "#0a0605"
+    },
+    {
+     "k": "hzfact",
+     "d": 17,
+     "big": "Bir kadeh",
+     "tr": "Mami ve Şerif’in kadehinde, dilerseniz, Anadolu’nun üzümü: Kalecik Karası, Öküzgözü, Narince.",
+     "en": "In Mami and Şerif’s glasses, if they like: Anatolia’s grapes — Kalecik Karası, Öküzgözü, Narince.",
+     "src": "Şarap · Wine, for two",
+     "c1": "#2c1a16",
+     "c2": "#0a0605"
     },
     {
      "k": "hzriddle",
@@ -954,99 +1083,93 @@
      "qe": "True or false? Kalecik Karası is a red grape native to the Ankara region.",
      "a": "Doğru.",
      "ae": "True.",
+     "sec": 9,
+     "c1": "#2c1a16",
+     "c2": "#0a0605"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "Peynir",
+     "tr": "Kars gravyeri, Ezine, Erzincan tulumu — Anadolu peynirleri, her tabağın yanında.",
+     "en": "Kars gravyer, Ezine, Erzincan tulum — Anatolian cheeses, beside every plate.",
+     "src": "Peynir · Cheese",
+     "c1": "#2c1a16",
+     "c2": "#0a0605"
+    },
+    {
+     "k": "hzriddle",
+     "d": 18,
+     "q": "Doğru mu, yanlış mı?<br>Ezine peyniri, Kars yaylalarının gravyeridir.",
+     "qe": "True or false? Ezine is the gravyer of the Kars highlands.",
+     "a": "Yanlış. Ezine Çanakkale’dendir. Gravyer ise Kars’ındır.",
+     "ae": "False. Ezine is from Çanakkale. Gravyer belongs to Kars.",
      "sec": 10,
      "c1": "#2c1a16",
      "c2": "#0a0605"
     },
     {
      "k": "hzfact",
-     "d": 18,
-     "big": "Öküzgözü",
-     "tr": "Öküzgözü Elazığ’dan, Boğazkere ise Doğu Anadolu’nun sert, tannikli üzümü. Çoğu şişede ikisi kucaklaşır.",
-     "en": "Öküzgözü comes from Elazığ; Boğazkere is the firm, tannic grape of eastern Anatolia. In many bottles the two meet.",
-     "c1": "#2c1a16",
-     "c2": "#0a0605",
-     "src": "İki üzüm · Two grapes"
-    },
-    {
-     "k": "hzfact",
-     "d": 16,
-     "big": "Narince",
-     "tr": "Narince, Tokat’ın beyaz üzümü: narenciye ve çiçek, taze bir kadeh.",
-     "en": "Narince is Tokat’s white grape: citrus and flowers, in a fresh glass.",
-     "c1": "#2c1a16",
-     "c2": "#0a0605",
-     "src": "Narince · Tokat"
-    },
-    {
-     "k": "hzriddle",
-     "d": 20,
-     "q": "Yılı bilin.<br>Çay Kurumu hangi yıl kanunla kuruldu?",
-     "qe": "Guess the year. In which year was the Tea Institution founded by law?",
-     "a": "1971. Rize’de 1973’te işe başladı; 1983’te adı ÇAYKUR oldu.",
-     "ae": "1971. It began work in Rize in 1973; the name ÇAYKUR dates from 1983.",
-     "sec": 12,
-     "c1": "#2c1a16",
-     "c2": "#0a0605",
-     "hint": "Yetmişlerin başı · The early seventies"
-    },
-    {
-     "k": "hzfact",
      "d": 17,
-     "big": "Kars",
-     "tr": "Kars gravyeri, Ezine, Erzincan tulumu — Anadolu peynirleri, kadehinin yanı başında.",
-     "en": "Kars gravyer, Ezine, Erzincan tulum — Anatolian cheeses, beside your glass.",
-     "c1": "#2c1a16",
-     "c2": "#0a0605",
-     "src": "Peynir · Cheese"
-    },
-    {
-     "k": "hzriddle",
-     "d": 19,
-     "q": "Doğru mu, yanlış mı?<br>Ezine peyniri, Kars yaylalarının gravyeridir.",
-     "qe": "True or false? Ezine is the gravyer of the Kars highlands.",
-     "a": "Yanlış. Ezine Çanakkale’dendir. Gravyer ise Kars’ındır.",
-     "ae": "False. Ezine is from Çanakkale. Gravyer belongs to Kars.",
-     "sec": 12,
+     "big": "Sağlığınıza",
+     "tr": "İster çay, ister şerbet, ister bir kadeh şarap. Sağlığınıza — her bardakta.",
+     "en": "Tea, şerbet, or a glass of wine. To your health — whatever is in the glass.",
+     "src": "Bu akşam · This evening",
      "c1": "#2c1a16",
      "c2": "#0a0605"
     },
     {
      "k": "hzphoto",
-     "d": 17,
-     "f": "m/ev-meydan.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Trabzon",
-     "tr": "Şehrin ışıkları geride. Şerefe — üç dost.",
-     "en": "The lights of the city are behind you. Cheers — three friends.",
-     "cr": "Foto · Photo: Robot8A · CC BY-SA 4.0 · Wikimedia Commons"
+     "d": 16,
+     "f": "m/so-fire.jpg",
+     "soft": 1,
+     "lb": "Şömine · The Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ateşin başında. Heja, bir şarkı daha?",
+     "en": "By the fire. Heja — one more song?",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     {
-     "k": "hzfact",
-     "d": 16,
-     "big": "Şerefe",
-     "tr": "İyi şarap, iyi peynir, iyi sohbet. Gerisi gelir.",
-     "en": "Good wine, good cheese, good talk. The rest will come.",
-     "c1": "#2c1a16",
-     "c2": "#0a0605",
-     "src": "Bu akşam · This evening"
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/so-fire.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric",
+     "q": "“Şarkı söylemek lazım…” — Heja, bu senin.",
+     "qe": "This one is for Heja.",
+     "a": "Şarkı Söylemek Lazım — Sezen Aksu",
+     "ae": "Şarkı Söylemek Lazım — Sezen Aksu",
+     "sec": 9,
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/ev-tea.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric",
+     "q": "“Gülümse…” — hep birlikte.",
+     "qe": "Finish it — everyone together.",
+     "a": "Gülümse — Sezen Aksu",
+     "ae": "Gülümse — Sezen Aksu",
+     "sec": 9,
+     "cr": "Foto · Photo: Cemallamec · CC BY-SA 4.0 · Wikimedia Commons"
     },
     {
      "k": "hzphoto",
      "d": 16,
      "f": "m/h14-kemence.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo",
-     "tr": "Bir kemençe daha: ateşin yanında, sessiz bir yay",
-     "en": "A kemençe again: beside the fire, a quiet bow",
+     "soft": 1,
+     "lb": "Kemençe · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir kemençe: ateşin yanında, sessiz bir yay. Horon da isterse gelir.",
+     "en": "A kemençe: beside the fire, a quiet bow. A horon can join if you like.",
      "cr": "Foto · Photo: Metininan61 · CC0 · kamu malı · public domain · Wikimedia Commons"
     },
     {
      "k": "hzriddle",
-     "d": 19,
+     "d": 18,
      "q": "Üç telim var, dizde dururum,<br>yayla konuşurum. Neyim?",
      "qe": "I have three strings, I rest on the knee, I speak with a bow. What am I?",
      "a": "Karadeniz kemençesi.",
      "ae": "The Black Sea kemençe.",
-     "sec": 12,
+     "sec": 10,
      "c1": "#2c1a16",
      "c2": "#0a0605",
      "hint": "Horonun yanında durur · It stands beside the horon"
@@ -1055,20 +1178,21 @@
      "k": "hzphoto",
      "d": 16,
      "f": "m/hs-harbour.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Trabzon",
-     "tr": "Liman bekler. Biz burada, kadehteyiz.",
-     "en": "The harbour can wait. We are here, in the glass.",
+     "soft": 1,
+     "lb": "Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Liman bekler. Biz burada, sofradayız.",
+     "en": "The harbour can wait. We are here, at the table.",
      "cr": "Foto · Photo: Bertramz · CC BY-SA 3.0 · Wikimedia Commons"
     },
     {
      "k": "hzfact",
      "d": 16,
-     "big": "Bir yudum",
-     "tr": "Şarabı acele etmeyin. Karadeniz gibi: derin, sabırlı.",
-     "en": "Don’t hurry the wine. Like the Black Sea: deep, and patient.",
+     "big": "Sohbet",
+     "tr": "İyi çay, iyi sohbet, iyi dostlar. Gerisi gelir.",
+     "en": "Good tea, good talk, good friends. The rest will come.",
+     "src": "Şömine başı · By the fire",
      "c1": "#2c1a16",
-     "c2": "#0a0605",
-     "src": "Şömine başı · By the fire"
+     "c2": "#0a0605"
     }
    ]
   },
@@ -1106,6 +1230,18 @@
      "cr": "Foto · Photo: Image Science and Analysis Laboratory, NASA-Johnson Space Center. \"The Gateway t · kamu malı · public domain · Wikimedia Commons"
     },
     {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/h9-istnight.jpg",
+     "lb": "Bil Bakalım · Can You Guess? — Gerçek Fotoğraf · Real Photo",
+     "q": "İstanbul, uzaydan parlıyor. Bu fotoğraf hangi kurumun?",
+     "qe": "Istanbul glowing from space. Whose photograph is it?",
+     "a": "NASA — uzaydan bir bakış.",
+     "ae": "NASA — a view from space.",
+     "sec": 9,
+     "cr": "Foto · Photo: NASA / Johnson Space Center · kamu malı · public domain"
+    },
+    {
      "k": "hzphoto",
      "d": 18,
      "f": "m/h14-fjordstars.jpg",
@@ -1122,6 +1258,18 @@
      "tr": "Biri bakıyor; gökyüzü cevap veriyor",
      "en": "Someone is looking; the sky answers",
      "cr": "Foto · Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/so-stars.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric",
+     "q": "“Gülpembe, gülpembe…” — yıldızların altında.",
+     "qe": "Finish it, under the stars.",
+     "a": "Gülpembe — Barış Manço",
+     "ae": "Gülpembe — Barış Manço",
+     "sec": 9,
+     "cr": "Foto · Photo: Thomas Bresson · CC BY 3.0 · Wikimedia Commons"
     },
     {
      "k": "hzphoto",
@@ -1149,6 +1297,18 @@
      "tr": "Yıldızlar, Paranal’da dönüyor",
      "en": "The stars turning at Paranal",
      "cr": "Foto · Photo: ESO / A. Santerne · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/h9-istnight.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric",
+     "q": "“Dudu…” — Tarkan, sessizce.",
+     "qe": "Finish it — Tarkan, softly.",
+     "a": "Dudu — Tarkan",
+     "ae": "Dudu — Tarkan",
+     "sec": 9,
+     "cr": "Foto · Photo: NASA / Johnson Space Center · kamu malı · public domain"
     },
     {
      "k": "hzphoto",
@@ -1180,6 +1340,18 @@
      "cr": "Foto · Photo: Thomas Bresson · CC BY 3.0 · Wikimedia Commons"
     },
     {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/so-rain.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric",
+     "q": "“Gülümse…” — camda yağmur, içeride şarkı.",
+     "qe": "Finish it: rain on the glass, a song inside.",
+     "a": "Gülümse — Sezen Aksu",
+     "ae": "Gülümse — Sezen Aksu",
+     "sec": 9,
+     "cr": "Foto · Photo: Tomascastelazo · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
      "k": "hzphoto",
      "d": 17,
      "f": "m/so-rain.jpg",
@@ -1200,12 +1372,22 @@
     {
      "k": "hzfact",
      "d": 16,
-     "big": "Sessizlik",
-     "tr": "Birazdan deniz, usul usul. Şimdi yıldızlar yeter.",
-     "en": "Soon, the sea, quietly. For now, the stars are enough.",
+     "big": "Heja",
+     "tr": "Heja, bir ninni gibi yavaş da olur. Gece uzun, ses yeter.",
+     "en": "Heja, it can be slow, like a lullaby. The night is long; the voice is enough.",
+     "src": "Bu gece · Tonight",
      "c1": "#121820",
-     "c2": "#04060a",
-     "src": "Geceye doğru · Toward the night"
+     "c2": "#05070a"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "Yıldızlar",
+     "tr": "Birazdan deniz, usul usul. Şimdi yıldızlar — ve bir şarkı — yeter.",
+     "en": "Soon, the sea, quietly. For now, the stars — and one song — are enough.",
+     "src": "Gece · Night",
+     "c1": "#121820",
+     "c2": "#05070a"
     }
    ]
   },
@@ -2321,8 +2503,8 @@
      "f": "m/h29-serif-honour.jpg",
      "soft": 0,
      "lb": "Şerif Bey’e özel · Especially for Şerif",
-     "tr": "Şerif Bey yerinde: asıl onur konuğu. Şarap ve çayın tadımcısı da o.",
-     "en": "Şerif Bey is in his place: the true guest of honour — and taster of wine and tea.",
+     "tr": "Şerif Bey yerinde: asıl onur konuğu. Çayın da, sohbetin de ustası.",
+     "en": "Şerif Bey is in his place: the true guest of honour — master of tea, and of talk.",
      "cr": "Onur beratı · Honour card · hayal ürünü / imagined graphic — Villa Sadece Sen"
     },
     {
@@ -2351,8 +2533,8 @@
      "k": "hzfact",
      "d": 16,
      "big": "Şerefe",
-     "tr": "Kadehler dolu. Mami, Şerif, Heja ve Serkan — bu gece evdeyiz.",
-     "en": "Glasses are full. Mami, Şerif, Heja and Serkan — tonight we’re home.",
+     "tr": "Sağlığınıza — her bardakta. Mami, Şerif, Heja ve Serkan, bu gece evdeyiz.",
+     "en": "To your health — whatever is in the glass. Mami, Şerif, Heja and Serkan, tonight we’re home.",
      "src": "Villa Sadece Sen",
      "c1": "#2a1610",
      "c2": "#0a0604"
@@ -2375,8 +2557,8 @@
      "f": "m/ev-trabzon-night.jpg",
      "soft": 1,
      "lb": "Trabzon · Gerçek Fotoğraf · Real Photo",
-     "tr": "Trabzon gecesi. Şimdi evde: ateş, şarap, şarkı.",
-     "en": "A Trabzon night. Now at home: the fire, the wine, a song.",
+     "tr": "Trabzon gecesi. Şimdi evde: ateş, çay veya şarap, şarkı.",
+     "en": "A Trabzon night. Now at home: the fire, tea or wine, a song.",
      "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
     },
     {
@@ -2409,8 +2591,8 @@
      "f": "m/ev-bosphorus.jpg",
      "soft": 1,
      "lb": "İstanbul · Boğaz · Gerçek Fotoğraf · Real Photo",
-     "tr": "Boğaz’ın ışıkları. Şerefe, dostlar.",
-     "en": "The lights of the Bosphorus. Cheers, friends.",
+     "tr": "Boğaz’ın ışıkları. Sağlığınıza, dostlar.",
+     "en": "The lights of the Bosphorus. To your health, friends.",
      "cr": "Foto · Photo: Andrey Filippov · CC BY 2.0 · Wikimedia Commons"
     },
     {
