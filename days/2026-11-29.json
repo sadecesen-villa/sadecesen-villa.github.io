@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
- "rev": 88,
- "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00.",
+ "rev": 89,
+ "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept.",
  "sets": [
   {
    "id": "h-11-29-14",
@@ -9,26 +9,6 @@
    "from": "2026-11-29T14:00",
    "until": "2026-11-29T15:00",
    "items": [
-    {
-     "k": "hzwelcome",
-     "d": 44,
-     "f": "m/ev-sunset.jpg",
-     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo · Karadeniz gün batımı · Black Sea sunset",
-     "lines": [
-      [
-       "Hoş geldiniz",
-       6.8
-      ],
-      [
-       "Şerif & Osman",
-       6.2
-      ]
-     ],
-     "names": "M · Şerif · Osman",
-     "tr": "Pazar günü villada, üç dost bir arada",
-     "en": "Sunday at the villa, three friends together",
-     "cr": "Foto · Photo: Yanina Pakhomova · CC BY-SA 4.0 · Wikimedia Commons"
-    },
     {
      "k": "hzphoto",
      "d": 36,
@@ -96,26 +76,6 @@
    "from": "2026-11-29T15:00",
    "until": "2026-11-29T16:00",
    "items": [
-    {
-     "k": "hzwelcome",
-     "d": 42,
-     "f": "m/ev-sahil.jpg",
-     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo · Trabzon sahili · the Trabzon shore",
-     "lines": [
-      [
-       "Hoş geldiniz",
-       6.8
-      ],
-      [
-       "Şerif & Osman",
-       6.2
-      ]
-     ],
-     "names": "M · Şerif · Osman",
-     "tr": "Pazar günü villada, üç dost bir arada",
-     "en": "Sunday at the villa, three friends together",
-     "cr": "Foto · Photo: Sinan Şahin · CC BY 3.0 · Wikimedia Commons"
-    },
     {
      "k": "hzphoto",
      "d": 38,
@@ -202,27 +162,6 @@
    "from": "2026-11-29T16:00",
    "until": "2026-11-29T17:00",
    "items": [
-    {
-     "k": "hzwelcome",
-     "d": 42,
-     "f": "m/ev-tea.jpg",
-     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo · Türk çayı · Turkish tea",
-     "lines": [
-      [
-       "Hoş geldiniz",
-       6.8
-      ],
-      [
-       "Şerif & Osman",
-       6.2
-      ]
-     ],
-     "names": "M · Şerif · Osman",
-     "tr": "Çaylar taze, sohbet uzun — hoş geldiniz",
-     "en": "Fresh tea, a long talk — welcome",
-     "cr": "Foto · Photo: Cemallamec · CC BY-SA 4.0 · Wikimedia Commons",
-     "pos": "50% 100%"
-    },
     {
      "k": "hzphoto",
      "d": 40,

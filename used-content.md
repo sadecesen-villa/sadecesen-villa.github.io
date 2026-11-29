@@ -1,6 +1,6 @@
 ## 2026-11-29 (rev 88, originally rev 87, hourly sets 14:00–02:00, days/2026-11-29.json) · Sunday · with Şerif
 
-Rev 88 (same afternoon): added today-only “Hoş geldiniz Şerif & Osman” welcomes at 14:00 (updated), 15:00 and 16:00, and an evening line at 20:00 naming M, Şerif and Osman. Friendly mentions only.
+Rev 89: removed the Şerif & Osman welcomes from 14:00–16:00 so they no longer loop. 20:00 friendship line kept. Rev 88 (same afternoon): added today-only “Hoş geldiniz Şerif & Osman” welcomes at 14:00 (updated), 15:00 and 16:00, and an evening line at 20:00 naming M, Şerif and Osman. Friendly mentions only.
 
 No pending requests in requests.md (verified ~13:20). Built ~13:20–14:00 by build_2026-11-29.py for M’s Sunday at the villa with Şerif Uzun (Turkish-first captions, Black Sea / Trabzon / Karadeniz culture, food, Trabzonspor, illusions, riddles, Mevlânâ, calmer evening, bedtime night reel). No new hz templates. Reused generators (none used in the previous 7 days): hzchecker, hzjastrow, hzcafe, hzscint, hzstroop, hzhalve, hzbirthday, hzyayla, hztren. New CC/PD photos m/h29-* (11); reused credited older local photos not shown in the last 7 days. Quotes: Dünle beraber gitti cancağızım (14, Mevlânâ), Dostlar birbirinin aynasıdır (21, Mevlânâ), Gel, ne olursan ol yine gel (21 & 23, Mevlânâ). No Uzungöl, no YouTube, no stadium construction photos. Archived unused h26-* and days/2026-11-26.json.
 
