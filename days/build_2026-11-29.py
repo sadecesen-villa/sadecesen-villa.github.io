@@ -5,7 +5,7 @@
 # 23–02 calm Black Sea night reel (stills + quiet generators, no video).
 # New photos m/h29-*; some credited older local photos reused (not used in last 7 days).
 import json,os
-DATE='2026-11-29'; REV=87; NEXT='2026-11-30'
+DATE='2026-11-29'; REV=88; NEXT='2026-11-30'
 HERE=os.path.dirname(os.path.abspath(__file__))
 C=json.load(open(os.path.join(HERE,'credits-2026-11-29.json')))
 def artist(k):
@@ -67,9 +67,9 @@ def S(h1,h2,name,items,pre='h'):
 CT='Zekice Düşünce · Clever Thinking'; SJ='Ölçek Yolculuğu · Scale Journey'
 
 sets=[
-S(14,15,'Hoş Geldin Şerif · Welcome, Şerif — Pazar günü villada · Sunday at the villa',[
+S(14,15,'Hoş Geldiniz Şerif & Osman · Welcome Şerif & Osman — Pazar günü villada · Sunday at the villa',[
   card('sunset','Hoş Geldiniz · Welcome — '+REAL+' · Karadeniz gün batımı · Black Sea sunset',
-       [['Hoş geldin',7.2],['Şerif',8.8]],'Pazar günü, villada, iyi bir sohbet için','Sunday at the villa, for a good conversation',d=44,names='M · Şerif'),
+       [['Hoş geldiniz',6.8],['Şerif & Osman',6.2]],'Pazar günü villada, üç dost bir arada','Sunday at the villa, three friends together',d=44,names='M · Şerif · Osman'),
   photo('tea','Türk çayı · Turkish tea','Orman kenarında, ince belli bir bardakta çay','Tea in a tulip glass, at the edge of the woods',d=36,pos='50% 100%'),
   q('Dünle beraber gitti cancağızım;|ne kadar söz varsa düne ait.|Şimdi yeni şeyler söylemek lazım.','Yesterday is gone, my dear — whatever words belonged to yesterday. Now it is time to say new things.','sea',d=44),
   photo('boat','Espiye, Giresun','Karadeniz’de bir balıkçı teknesi, akşam ışığında','A fishing boat on the Black Sea, in the evening light',d=36),

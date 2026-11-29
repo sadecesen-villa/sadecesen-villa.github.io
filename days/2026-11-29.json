@@ -1,11 +1,11 @@
 {
  "date": "2026-11-29",
- "rev": 87,
- "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md",
+ "rev": 88,
+ "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00.",
  "sets": [
   {
    "id": "h-11-29-14",
-   "name": "Hoş Geldin Şerif · Welcome, Şerif — Pazar günü villada · Sunday at the villa",
+   "name": "Hoş Geldiniz Şerif & Osman · Welcome Şerif & Osman — Pazar günü villada · Sunday at the villa",
    "from": "2026-11-29T14:00",
    "until": "2026-11-29T15:00",
    "items": [
@@ -16,18 +16,18 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo · Karadeniz gün batımı · Black Sea sunset",
      "lines": [
       [
-       "Hoş geldin",
-       7.2
+       "Hoş geldiniz",
+       6.8
       ],
       [
-       "Şerif",
-       8.8
+       "Şerif & Osman",
+       6.2
       ]
      ],
-     "tr": "Pazar günü, villada, iyi bir sohbet için",
-     "en": "Sunday at the villa, for a good conversation",
-     "cr": "Foto · Photo: Yanina Pakhomova · CC BY-SA 4.0 · Wikimedia Commons",
-     "names": "M · Şerif"
+     "names": "M · Şerif · Osman",
+     "tr": "Pazar günü villada, üç dost bir arada",
+     "en": "Sunday at the villa, three friends together",
+     "cr": "Foto · Photo: Yanina Pakhomova · CC BY-SA 4.0 · Wikimedia Commons"
     },
     {
      "k": "hzphoto",
@@ -96,6 +96,26 @@
    "from": "2026-11-29T15:00",
    "until": "2026-11-29T16:00",
    "items": [
+    {
+     "k": "hzwelcome",
+     "d": 42,
+     "f": "m/ev-sahil.jpg",
+     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo · Trabzon sahili · the Trabzon shore",
+     "lines": [
+      [
+       "Hoş geldiniz",
+       6.8
+      ],
+      [
+       "Şerif & Osman",
+       6.2
+      ]
+     ],
+     "names": "M · Şerif · Osman",
+     "tr": "Pazar günü villada, üç dost bir arada",
+     "en": "Sunday at the villa, three friends together",
+     "cr": "Foto · Photo: Sinan Şahin · CC BY 3.0 · Wikimedia Commons"
+    },
     {
      "k": "hzphoto",
      "d": 38,
@@ -182,6 +202,27 @@
    "from": "2026-11-29T16:00",
    "until": "2026-11-29T17:00",
    "items": [
+    {
+     "k": "hzwelcome",
+     "d": 42,
+     "f": "m/ev-tea.jpg",
+     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo · Türk çayı · Turkish tea",
+     "lines": [
+      [
+       "Hoş geldiniz",
+       6.8
+      ],
+      [
+       "Şerif & Osman",
+       6.2
+      ]
+     ],
+     "names": "M · Şerif · Osman",
+     "tr": "Çaylar taze, sohbet uzun — hoş geldiniz",
+     "en": "Fresh tea, a long talk — welcome",
+     "cr": "Foto · Photo: Cemallamec · CC BY-SA 4.0 · Wikimedia Commons",
+     "pos": "50% 100%"
+    },
     {
      "k": "hzphoto",
      "d": 40,
@@ -460,6 +501,26 @@
    "from": "2026-11-29T20:00",
    "until": "2026-11-29T21:00",
    "items": [
+    {
+     "k": "hzwelcome",
+     "d": 42,
+     "f": "m/so-kackar.jpg",
+     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo · Kaçkar Yedigöller",
+     "lines": [
+      [
+       "Üç dost",
+       7.4
+      ],
+      [
+       "bir arada",
+       6.6
+      ]
+     ],
+     "names": "M · Şerif · Osman",
+     "tr": "Bu akşam villada: M, Şerif ve Osman",
+     "en": "This evening at the villa: M, Şerif and Osman",
+     "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons"
+    },
     {
      "k": "hzphoto",
      "d": 42,
