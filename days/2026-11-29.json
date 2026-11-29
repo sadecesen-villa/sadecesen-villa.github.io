@@ -1,11 +1,11 @@
 {
  "date": "2026-11-29",
- "rev": 105,
- "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept. Rev 91: replaced 17:00–22:00 with a livelier fireside evening (no football; 15–20s scenes, quizzes, beautiful places, CSS illusions). 20:00 friendship welcome is a one-minute one-shot. 23:00 bedtime reel kept. Rev 92: mid-evening Bahçe İlhamı garden segment for the villa (Arsin/Trabzon climate).",
+ "rev": 106,
+ "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026. 14:00–02:00, Turkish first, no video. Late night from 22:19: ambient Black Sea, Trabzon lights, stone, fire and stars, calm facts, live info; no names, no quizzes. 23:00 bedtime reel is overridden while guests stay, until 02:00.",
  "sets": [
   {
    "id": "h-11-29-14",
-   "name": "Hoş Geldiniz Şerif & Osman · Welcome Şerif & Osman — Pazar günü villada · Sunday at the villa",
+   "name": "Hoş Geldiniz & · Welcome & — Pazar günü villada · Sunday at the villa",
    "from": "2026-11-29T14:00",
    "until": "2026-11-29T15:00",
    "items": [
@@ -1857,9 +1857,9 @@
      "k": "hzphoto",
      "d": 18,
      "f": "m/h29-serif-honour.jpg",
-     "lb": "Şerif Bey’e özel · Especially for Şerif",
-     "tr": "Şerif Bey itiraz etti: “Osman’ı gösterdin, beni unuttun!” — Asla!",
-     "en": "Şerif Bey objected: “You showed Osman, and forgot me!” — Never!",
+     "lb": "özel · Especially for",
+     "tr": "itiraz etti: “’ı gösterdin, beni unuttun!” — Asla!",
+     "en": "objected: “You showed, and forgot me!” — Never!",
      "cr": "Onur beratı · Honour card · hayal ürünü / imagined graphic — Villa Sadece Sen"
     },
     {
@@ -1988,9 +1988,9 @@
      "k": "hzphoto",
      "d": 18,
      "f": "m/h29-serif-honour.jpg",
-     "lb": "Şerif Bey’e özel · Especially for Şerif",
-     "tr": "Şerif Bey itiraz etti: “Osman’ı gösterdin, beni unuttun!” — Asla!",
-     "en": "Şerif Bey objected: “You showed Osman, and forgot me!” — Never!",
+     "lb": "özel · Especially for",
+     "tr": "itiraz etti: “’ı gösterdin, beni unuttun!” — Asla!",
+     "en": "objected: “You showed, and forgot me!” — Never!",
      "cr": "Onur beratı · Honour card · hayal ürünü / imagined graphic — Villa Sadece Sen"
     },
     {
@@ -2169,7 +2169,7 @@
   },
   {
    "id": "sp-11-29-heja",
-   "name": "Hoş Geldiniz Heja & Serkan · Welcome Heja & Serkan — Sürpriz!",
+   "name": "Hoş Geldiniz & · Welcome & — Sürpriz!",
    "from": "2026-11-29T18:26",
    "until": "2026-11-29T18:37",
    "items": [
@@ -2178,8 +2178,8 @@
      "d": 17,
      "f": "m/h29-heja-welcome.jpg",
      "lb": "Hoş Geldiniz · Welcome — Sürpriz!",
-     "tr": "Hoş geldiniz Heja ve Serkan! Sürpriz! Mami’nin evinde, ateş yanıyor.",
-     "en": "Welcome Heja and Serkan! A surprise! The fire is on at Mami’s.",
+     "tr": "Hoş geldiniz ve ! Sürpriz! evinde, ateş yanıyor.",
+     "en": "Welcome and ! A surprise! The fire is on at .",
      "cr": "Kart · Card · hayal ürünü / imagined graphic — Villa Sadece Sen"
     },
     {
@@ -2187,8 +2187,8 @@
      "d": 17,
      "f": "m/h29-heja-star.jpg",
      "lb": "Bu Akşamın Yıldızı · Tonight’s Singer",
-     "tr": "Bu akşamın yıldızı: Heja. Serkan en ön sırada; Şerif Bey de burada.",
-     "en": "Tonight’s star: Heja. Serkan in the front row — and Şerif Bey is here too.",
+     "tr": "Bu akşamın yıldızı: . en ön sırada; de burada.",
+     "en": "Tonight’s star: . in the front row — and is here too.",
      "cr": "Kart · Card · hayal ürünü / imagined graphic — Villa Sadece Sen"
     },
     {
@@ -2196,9 +2196,9 @@
      "d": 17,
      "f": "m/h29-serif-honour.jpg",
      "soft": 0,
-     "lb": "Şerif Bey’e özel · Especially for Şerif",
-     "tr": "Şerif Bey yerinde: asıl onur konuğu. Şarap ve çayın tadımcısı da o.",
-     "en": "Şerif Bey is in his place: the true guest of honour — and taster of wine and tea.",
+     "lb": "özel · Especially for",
+     "tr": "yerinde: asıl onur konuğu. Şarap ve çayın tadımcısı da o.",
+     "en": "is in his place: the true guest of honour — and taster of wine and tea.",
      "cr": "Onur beratı · Honour card · hayal ürünü / imagined graphic — Villa Sadece Sen"
     },
     {
@@ -2253,8 +2253,8 @@
      "f": "m/so-fire.jpg",
      "soft": 1,
      "lb": "Şömine Başı · By the Fire · Gerçek Fotoğraf · Real Photo",
-     "tr": "Ateş yanıyor. Heja, bir şarkı daha?",
-     "en": "The fire is on. Heja — one more song?",
+     "tr": "Ateş yanıyor., bir şarkı daha?",
+     "en": "The fire is on. — one more song?",
      "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     {
@@ -2262,16 +2262,16 @@
      "d": 17,
      "f": "m/h29-heja-welcome.jpg",
      "lb": "Hoş Geldiniz · Welcome — Sürpriz!",
-     "tr": "Hoş geldiniz Heja ve Serkan! Sürpriz! Mami’nin evinde, ateş yanıyor.",
-     "en": "Welcome Heja and Serkan! A surprise! The fire is on at Mami’s.",
+     "tr": "Hoş geldiniz ve ! Sürpriz! evinde, ateş yanıyor.",
+     "en": "Welcome and ! A surprise! The fire is on at .",
      "cr": "Kart · Card · hayal ürünü / imagined graphic — Villa Sadece Sen"
     },
     {
      "k": "hzfact",
      "d": 16,
      "big": "Şerefe",
-     "tr": "Kadehler dolu. Mami, Şerif, Heja ve Serkan — bu gece evdeyiz.",
-     "en": "Glasses are full. Mami, Şerif, Heja and Serkan — tonight we’re home.",
+     "tr": "Kadehler dolu., ve — bu gece evdeyiz.",
+     "en": "Glasses are full., and — tonight we’re home.",
      "src": "Villa Sadece Sen",
      "c1": "#2a1610",
      "c2": "#0a0604"
@@ -2281,7 +2281,7 @@
      "d": 19,
      "f": "m/so-fire.jpg",
      "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
-     "q": "“Şarkı söylemek lazım…” — Heja, bu senin!",
+     "q": "“Şarkı söylemek lazım…” —, bu senin!",
      "qe": "Finish it — then we’ll say the song.",
      "a": "Şarkı Söylemek Lazım — Sezen Aksu",
      "ae": "Şarkı Söylemek Lazım — Sezen Aksu",
@@ -2303,8 +2303,8 @@
      "d": 17,
      "f": "m/h29-heja-star.jpg",
      "lb": "Bu Akşamın Yıldızı · Tonight’s Singer",
-     "tr": "Bu akşamın yıldızı: Heja. Serkan en ön sırada; Şerif Bey de burada.",
-     "en": "Tonight’s star: Heja. Serkan in the front row — and Şerif Bey is here too.",
+     "tr": "Bu akşamın yıldızı: . en ön sırada; de burada.",
+     "en": "Tonight’s star: . in the front row — and is here too.",
      "cr": "Kart · Card · hayal ürünü / imagined graphic — Villa Sadece Sen"
     },
     {
@@ -2324,8 +2324,8 @@
      "d": 18,
      "f": "m/h27-campfire.jpg",
      "lb": "Birlikte · Together",
-     "q": "“Şarkı Söylemek Lazım” kimin? Heja, bu sana göre.",
-     "qe": "Who sings Şarkı Söylemek Lazım? This one’s for Heja.",
+     "q": "“Şarkı Söylemek Lazım” kimin?, bu sana göre.",
+     "qe": "Who sings Şarkı Söylemek Lazım? This one’s for .",
      "a": "Sezen Aksu.",
      "ae": "Sezen Aksu.",
      "sec": 8,
@@ -2349,8 +2349,8 @@
      "f": "m/ev-raki.jpg",
      "soft": 0,
      "lb": "Sofra · The Table · Hayal ürünü · Imagined",
-     "tr": "Sofra kuruldu, şarap açık. Mami’nin evi.",
-     "en": "The table is set, the wine is open. Mami’s house.",
+     "tr": "Sofra kuruldu, şarap açık. evi.",
+     "en": "The table is set, the wine is open. house.",
      "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
     },
     {
@@ -2358,8 +2358,8 @@
      "d": 17,
      "f": "m/h29-heja-welcome.jpg",
      "lb": "Hoş Geldiniz · Welcome — Sürpriz!",
-     "tr": "Hoş geldiniz Heja ve Serkan! Sürpriz! Mami’nin evinde, ateş yanıyor.",
-     "en": "Welcome Heja and Serkan! A surprise! The fire is on at Mami’s.",
+     "tr": "Hoş geldiniz ve ! Sürpriz! evinde, ateş yanıyor.",
+     "en": "Welcome and ! A surprise! The fire is on at .",
      "cr": "Kart · Card · hayal ürünü / imagined graphic — Villa Sadece Sen"
     },
     {
@@ -2379,7 +2379,7 @@
      "d": 18,
      "f": "m/ev-bosphorus.jpg",
      "lb": "Birlikte · Together",
-     "q": "Şımarık kimin şarkısı? Heja, Sen, Şerif — birlikte!",
+     "q": "Şımarık kimin şarkısı?, Sen, — birlikte!",
      "qe": "Whose song is Şımarık? Everyone together!",
      "a": "Tarkan — ve dünya da söylemişti.",
      "ae": "Tarkan — and the world sang it too.",
@@ -2450,8 +2450,8 @@
      "f": "m/so-galata.jpg",
      "soft": 1,
      "lb": "Galata · İstanbul · Gerçek Fotoğraf · Real Photo",
-     "tr": "Galata ışıkta. Heja, bir dize daha.",
-     "en": "Galata in the lights. Heja — one more line.",
+     "tr": "Galata ışıkta., bir dize daha.",
+     "en": "Galata in the lights. — one more line.",
      "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons"
     },
     {
@@ -2484,15 +2484,15 @@
      "f": "m/so-fire.jpg",
      "soft": 1,
      "lb": "Şömine Başı · By the Fire · Gerçek Fotoğraf · Real Photo",
-     "tr": "Ateş hâlâ yanıyor. Şerefe — Mami’nin evinde.",
-     "en": "The fire is still on. Cheers — at Mami’s.",
+     "tr": "Ateş hâlâ yanıyor. Şerefe — evinde.",
+     "en": "The fire is still on. Cheers — at .",
      "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     }
    ]
   },
   {
    "id": "sp-11-29-party",
-   "name": "Şarkı Söyleyelim · Let’s Sing — Heja, Serkan, Şerif, Mami",
+   "name": "Şarkı Söyleyelim · Let’s Sing",
    "from": "2026-11-29T18:37",
    "until": "2026-11-29T19:09",
    "items": [
@@ -2501,9 +2501,9 @@
      "d": 17,
      "f": "m/h29-serif-honour.jpg",
      "soft": 0,
-     "lb": "Şerif Bey’e özel · Especially for Şerif",
-     "tr": "Şerif Bey yerinde: asıl onur konuğu. Çayın da, sohbetin de ustası.",
-     "en": "Şerif Bey is in his place: the true guest of honour — master of tea, and of talk.",
+     "lb": "özel · Especially for",
+     "tr": "yerinde: asıl onur konuğu. Çayın da, sohbetin de ustası.",
+     "en": "is in his place: the true guest of honour — master of tea, and of talk.",
      "cr": "Onur beratı · Honour card · hayal ürünü / imagined graphic — Villa Sadece Sen"
     },
     {
@@ -2512,8 +2512,8 @@
      "f": "m/so-fire.jpg",
      "soft": 1,
      "lb": "Şömine Başı · By the Fire · Gerçek Fotoğraf · Real Photo",
-     "tr": "Ateş yanıyor. Heja, bir şarkı daha?",
-     "en": "The fire is on. Heja — one more song?",
+     "tr": "Ateş yanıyor., bir şarkı daha?",
+     "en": "The fire is on. — one more song?",
      "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     {
@@ -2532,8 +2532,8 @@
      "k": "hzfact",
      "d": 16,
      "big": "Şerefe",
-     "tr": "Sağlığınıza — her bardakta. Mami, Şerif, Heja ve Serkan, bu gece evdeyiz.",
-     "en": "To your health — whatever is in the glass. Mami, Şerif, Heja and Serkan, tonight we’re home.",
+     "tr": "Sağlığınıza — her bardakta., ve, bu gece evdeyiz.",
+     "en": "To your health — whatever is in the glass., and, tonight we’re home.",
      "src": "Villa Sadece Sen",
      "c1": "#2a1610",
      "c2": "#0a0604"
@@ -2543,7 +2543,7 @@
      "d": 19,
      "f": "m/so-fire.jpg",
      "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
-     "q": "“Şarkı söylemek lazım…” — Heja, bu senin!",
+     "q": "“Şarkı söylemek lazım…” —, bu senin!",
      "qe": "Finish it — then we’ll say the song.",
      "a": "Şarkı Söylemek Lazım — Sezen Aksu",
      "ae": "Şarkı Söylemek Lazım — Sezen Aksu",
@@ -2577,7 +2577,7 @@
      "d": 18,
      "f": "m/ev-bosphorus.jpg",
      "lb": "Birlikte · Together",
-     "q": "Şımarık kimin şarkısı? Heja, Sen, Şerif — birlikte!",
+     "q": "Şımarık kimin şarkısı?, Sen, — birlikte!",
      "qe": "Whose song is Şımarık? Everyone together!",
      "a": "Tarkan — ve dünya da söylemişti.",
      "ae": "Tarkan — and the world sang it too.",
@@ -2714,8 +2714,8 @@
      "f": "m/so-moon.jpg",
      "soft": 1,
      "lb": "Gece · Night · Gerçek Fotoğraf · Real Photo",
-     "tr": "Ay çıktı. Şerif, Heja, Serkan — Mami’nin evinde bir gece.",
-     "en": "The moon is up. Şerif, Heja, Serkan — a night at Mami’s.",
+     "tr": "Ay çıktı., — evinde bir gece.",
+     "en": "The moon is up., — a night at .",
      "cr": "Foto · Photo: Alfredo J G A Borba · CC BY-SA 4.0 · Wikimedia Commons"
     },
     {
@@ -2780,8 +2780,8 @@
      "k": "hzfact",
      "d": 16,
      "big": "Birlikte",
-     "tr": "Heja söylesin, hepimiz tutalım. Serkan, Şerif, Mami — sahne sizin.",
-     "en": "Heja starts it, we all come in. Serkan, Şerif, Mami — the stage is yours.",
+     "tr": "söylesin, hepimiz tutalım., — sahne sizin.",
+     "en": "starts it, we all come in., — the stage is yours.",
      "src": "Bu gece · Tonight",
      "c1": "#2a1610",
      "c2": "#0a0604"
@@ -4111,7 +4111,7 @@
   },
   {
    "id": "sp-11-29-dostlar",
-   "name": "Hoş Geldiniz Dostlar · Mami'nin evi, sizin eviniz",
+   "name": "Hoş Geldiniz Dostlar · evi, sizin eviniz",
    "from": "2026-11-29T20:38",
    "until": "2026-11-29T20:47",
    "items": [
@@ -4130,9 +4130,9 @@
        6.0
       ]
      ],
-     "names": "Şerif · Heja · Serkan · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home",
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home",
      "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     {
@@ -4166,7 +4166,7 @@
        5.6
       ],
       [
-       "Mami",
+       "",
        7.0
       ]
      ],
@@ -4205,7 +4205,7 @@
        5.6
       ],
       [
-       "Şerif",
+       "",
        7.0
       ]
      ],
@@ -4244,7 +4244,7 @@
        5.6
       ],
       [
-       "Heja",
+       "",
        7.0
       ]
      ],
@@ -4283,7 +4283,7 @@
        5.6
       ],
       [
-       "Serkan",
+       "",
        7.0
       ]
      ],
@@ -4322,7 +4322,7 @@
        5.6
       ],
       [
-       "Mehmet",
+       "",
        7.0
       ]
      ],
@@ -4361,7 +4361,7 @@
        5.6
       ],
       [
-       "Hüseyin",
+       "",
        7.0
       ]
      ],
@@ -4404,9 +4404,9 @@
        6.0
       ]
      ],
-     "names": "Şerif · Heja · Serkan · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home",
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home",
      "cr": "Foto · Photo: Alexey Komarov · CC BY 3.0 · Wikimedia Commons"
     },
     {
@@ -4440,7 +4440,7 @@
        5.2
       ],
       [
-       "Mami",
+       "",
        7.0
       ]
      ],
@@ -4482,7 +4482,7 @@
        5.2
       ],
       [
-       "Şerif",
+       "",
        7.0
       ]
      ],
@@ -4521,7 +4521,7 @@
        5.2
       ],
       [
-       "Heja",
+       "",
        7.0
       ]
      ],
@@ -4560,7 +4560,7 @@
        5.2
       ],
       [
-       "Serkan",
+       "",
        7.0
       ]
      ],
@@ -4599,7 +4599,7 @@
        5.2
       ],
       [
-       "Mehmet",
+       "",
        7.0
       ]
      ],
@@ -4638,7 +4638,7 @@
        5.2
       ],
       [
-       "Hüseyin",
+       "",
        7.0
       ]
      ],
@@ -4671,9 +4671,9 @@
        6.0
       ]
      ],
-     "names": "Şerif · Heja · Serkan · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home",
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home",
      "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
     },
     {
@@ -4703,7 +4703,7 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
      "lines": [
       [
-       "Mami",
+       "",
        7.2
       ]
      ],
@@ -4728,7 +4728,7 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
      "lines": [
       [
-       "Şerif",
+       "",
        7.2
       ]
      ],
@@ -4753,7 +4753,7 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
      "lines": [
       [
-       "Heja",
+       "",
        7.2
       ]
      ],
@@ -4778,7 +4778,7 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
      "lines": [
       [
-       "Serkan",
+       "",
        7.2
       ]
      ],
@@ -4803,7 +4803,7 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
      "lines": [
       [
-       "Mehmet",
+       "",
        7.2
       ]
      ],
@@ -4828,7 +4828,7 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
      "lines": [
       [
-       "Hüseyin",
+       "",
        7.2
       ]
      ],
@@ -4840,7 +4840,7 @@
   },
   {
    "id": "sp-11-29-kalan",
-   "name": "Hoş Geldiniz Dostlar · Mami'nin evi, sizin eviniz",
+   "name": "Hoş Geldiniz Dostlar · evi, sizin eviniz",
    "from": "2026-11-29T20:47",
    "until": "2026-11-29T20:53",
    "items": [
@@ -4859,9 +4859,9 @@
        6.0
       ]
      ],
-     "names": "Şerif · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home",
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home",
      "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     {
@@ -4895,7 +4895,7 @@
        5.6
       ],
       [
-       "Mami",
+       "",
        7.0
       ]
      ],
@@ -4934,7 +4934,7 @@
        5.6
       ],
       [
-       "Şerif",
+       "",
        7.0
       ]
      ],
@@ -5013,7 +5013,7 @@
        5.6
       ],
       [
-       "Mehmet",
+       "",
        7.0
       ]
      ],
@@ -5052,7 +5052,7 @@
        5.6
       ],
       [
-       "Hüseyin",
+       "",
        7.0
       ]
      ],
@@ -5095,9 +5095,9 @@
        6.0
       ]
      ],
-     "names": "Şerif · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home",
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home",
      "cr": "Foto · Photo: Alexey Komarov · CC BY 3.0 · Wikimedia Commons"
     },
     {
@@ -5131,7 +5131,7 @@
        5.2
       ],
       [
-       "Mami",
+       "",
        7.0
       ]
      ],
@@ -5173,7 +5173,7 @@
        5.2
       ],
       [
-       "Şerif",
+       "",
        7.0
       ]
      ],
@@ -5252,7 +5252,7 @@
        5.2
       ],
       [
-       "Mehmet",
+       "",
        7.0
       ]
      ],
@@ -5291,7 +5291,7 @@
        5.2
       ],
       [
-       "Hüseyin",
+       "",
        7.0
       ]
      ],
@@ -5324,9 +5324,9 @@
        6.0
       ]
      ],
-     "names": "Şerif · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home",
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home",
      "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
     },
     {
@@ -5356,7 +5356,7 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
      "lines": [
       [
-       "Mami",
+       "",
        7.2
       ]
      ],
@@ -5381,7 +5381,7 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
      "lines": [
       [
-       "Şerif",
+       "",
        7.2
       ]
      ],
@@ -5426,7 +5426,7 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
      "lines": [
       [
-       "Mehmet",
+       "",
        7.2
       ]
      ],
@@ -5451,7 +5451,7 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo",
      "lines": [
       [
-       "Hüseyin",
+       "",
        7.2
       ]
      ],
@@ -5463,7 +5463,7 @@
   },
   {
    "id": "sp-11-29-photo",
-   "name": "Hoş Geldiniz Dostlar · Mami'nin evi, sizin eviniz",
+   "name": "Hoş Geldiniz Dostlar · evi, sizin eviniz",
    "from": "2026-11-29T20:53",
    "until": "2026-11-29T21:00",
    "items": [
@@ -5472,9 +5472,9 @@
      "d": 60,
      "f": "m/so-fire.jpg",
      "title": "Hoş geldiniz",
-     "names": "Şerif · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home"
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home"
     },
     {
      "k": "hzphoto",
@@ -5500,7 +5500,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-fire.jpg",
-     "name": "Mami",
+     "name": "",
      "tr": "Bu ev, senin evin de.",
      "en": "This house is your house too."
     },
@@ -5528,7 +5528,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-sea.jpg",
-     "name": "Şerif",
+     "name": "",
      "tr": "Bu ev, senin evin de.",
      "en": "This house is your house too."
     },
@@ -5596,7 +5596,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/hs-harbour.jpg",
-     "name": "Mehmet",
+     "name": "",
      "tr": "Bu ev, senin evin de.",
      "en": "This house is your house too."
     },
@@ -5624,7 +5624,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-moon.jpg",
-     "name": "Hüseyin",
+     "name": "",
      "tr": "Bu ev, senin evin de.",
      "en": "This house is your house too."
     },
@@ -5653,9 +5653,9 @@
      "d": 60,
      "f": "m/so-sea.jpg",
      "title": "Hoş geldiniz",
-     "names": "Şerif · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home"
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home"
     },
     {
      "k": "hzphoto",
@@ -5681,7 +5681,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/ev-bosphorus.jpg",
-     "name": "Mami",
+     "name": "",
      "tr": "Bu gece seninle daha güzel.",
      "en": "This night is more beautiful with you."
     },
@@ -5712,7 +5712,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-galata.jpg",
-     "name": "Şerif",
+     "name": "",
      "tr": "Bu gece seninle daha güzel.",
      "en": "This night is more beautiful with you."
     },
@@ -5780,7 +5780,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/h27-bosphorusbr.jpg",
-     "name": "Mehmet",
+     "name": "",
      "tr": "Bu gece seninle daha güzel.",
      "en": "This night is more beautiful with you."
     },
@@ -5808,7 +5808,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-stars.jpg",
-     "name": "Hüseyin",
+     "name": "",
      "tr": "Bu gece seninle daha güzel.",
      "en": "This night is more beautiful with you."
     },
@@ -5827,9 +5827,9 @@
      "d": 60,
      "f": "m/ev-trabzon-night.jpg",
      "title": "Hoş geldiniz",
-     "names": "Şerif · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home"
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home"
     },
     {
      "k": "hzphoto",
@@ -5855,7 +5855,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-fire.jpg",
-     "name": "Mami",
+     "name": "",
      "tr": "Dostların yanında, evindesin.",
      "en": "Among friends, you are at home."
     },
@@ -5873,7 +5873,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-sea.jpg",
-     "name": "Şerif",
+     "name": "",
      "tr": "Dostların yanında, evindesin.",
      "en": "Among friends, you are at home."
     },
@@ -5911,7 +5911,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/hs-harbour.jpg",
-     "name": "Mehmet",
+     "name": "",
      "tr": "Dostların yanında, evindesin.",
      "en": "Among friends, you are at home."
     },
@@ -5929,7 +5929,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-moon.jpg",
-     "name": "Hüseyin",
+     "name": "",
      "tr": "Dostların yanında, evindesin.",
      "en": "Among friends, you are at home."
     }
@@ -5937,7 +5937,7 @@
   },
   {
    "id": "sp-11-29-keepsake",
-   "name": "Hoş Geldiniz Dostlar · Mami'nin evi, sizin eviniz",
+   "name": "Hoş Geldiniz Dostlar · evi, sizin eviniz",
    "from": "2026-11-29T21:00",
    "until": "2026-11-29T21:32",
    "items": [
@@ -5946,9 +5946,9 @@
      "d": 60,
      "f": "m/so-fire.jpg",
      "title": "Hoş geldiniz",
-     "names": "Şerif · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home"
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home"
     },
     {
      "k": "hzphoto",
@@ -5994,7 +5994,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-fire.jpg",
-     "name": "Şerif",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6062,7 +6062,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-sea.jpg",
-     "name": "Mehmet",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6090,7 +6090,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/ev-trabzon-night.jpg",
-     "name": "Hüseyin",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6119,9 +6119,9 @@
      "d": 60,
      "f": "m/so-sea.jpg",
      "title": "Hoş geldiniz",
-     "names": "Şerif · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home"
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home"
     },
     {
      "k": "hzphoto",
@@ -6170,7 +6170,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/h27-campfire.jpg",
-     "name": "Şerif",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6238,7 +6238,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/hs-harbour.jpg",
-     "name": "Mehmet",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6266,7 +6266,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/ev-sunset.jpg",
-     "name": "Hüseyin",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6285,9 +6285,9 @@
      "d": 60,
      "f": "m/ev-trabzon-night.jpg",
      "title": "Hoş geldiniz",
-     "names": "Şerif · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home"
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home"
     },
     {
      "k": "hzphoto",
@@ -6323,7 +6323,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/ev-sahil.jpg",
-     "name": "Şerif",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6361,7 +6361,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-moon.jpg",
-     "name": "Mehmet",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6379,7 +6379,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-fire.jpg",
-     "name": "Hüseyin",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     }
@@ -6389,16 +6389,16 @@
    "id": "sp-11-29-liveinfo",
    "name": "Hoş Geldiniz Dostlar · canlı bilgi · live info",
    "from": "2026-11-29T21:32",
-   "until": "2026-11-30T02:00",
+   "until": "2026-11-29T22:20",
    "items": [
     {
      "k": "hzcard",
      "d": 60,
      "f": "m/so-fire.jpg",
      "title": "Hoş geldiniz",
-     "names": "Şerif · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home"
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home"
     },
     {
      "k": "hzphoto",
@@ -6444,7 +6444,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-fire.jpg",
-     "name": "Şerif",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6522,7 +6522,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-sea.jpg",
-     "name": "Mehmet",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6550,7 +6550,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/ev-trabzon-night.jpg",
-     "name": "Hüseyin",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6579,9 +6579,9 @@
      "d": 60,
      "f": "m/so-sea.jpg",
      "title": "Hoş geldiniz",
-     "names": "Şerif · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home"
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home"
     },
     {
      "k": "hzphoto",
@@ -6635,7 +6635,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/h27-campfire.jpg",
-     "name": "Şerif",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6708,7 +6708,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/hs-harbour.jpg",
-     "name": "Mehmet",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6741,7 +6741,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/ev-sunset.jpg",
-     "name": "Hüseyin",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6760,9 +6760,9 @@
      "d": 60,
      "f": "m/ev-trabzon-night.jpg",
      "title": "Hoş geldiniz",
-     "names": "Şerif · Mehmet · Hüseyin",
-     "tr": "Mami'nin evi, sizin eviniz",
-     "en": "Mami's home is your home"
+     "names": "",
+     "tr": "evi, sizin eviniz",
+     "en": "home is your home"
     },
     {
      "k": "hzphoto",
@@ -6798,7 +6798,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/ev-sahil.jpg",
-     "name": "Şerif",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6841,7 +6841,7 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-moon.jpg",
-     "name": "Mehmet",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     },
@@ -6859,9 +6859,347 @@
      "k": "hzcard",
      "d": 60,
      "f": "m/so-fire.jpg",
-     "name": "Hüseyin",
+     "name": "",
      "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
      "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
+    }
+   ]
+  },
+  {
+   "id": "sp-11-29-latenight",
+   "name": "Gece · Night — the sea, the fire, the stars",
+   "from": "2026-11-29T22:20",
+   "until": "2026-11-30T02:00",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-fire.jpg",
+     "soft": 1,
+     "lb": "Şömine · The Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ateş yanıyor. Gece uzun, söz yeter.",
+     "en": "The fire is on. The night is long; talk is enough.",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-sea.jpg",
+     "soft": 1,
+     "lb": "Karadeniz · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karadeniz, gece. Karanlık, derin, yakın.",
+     "en": "The Black Sea at night. Dark, deep, and close.",
+     "cr": "Foto · Photo: Alexey Komarov · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-trabzon-night.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Trabzon ışıkları, yağmurun ardında.",
+     "en": "Trabzon’s lights, behind the rain.",
+     "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/hs-harbour.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Liman · Gerçek Fotoğraf · Real Photo",
+     "tr": "Liman, bakır bir ışıkta.",
+     "en": "The harbour, in a copper light.",
+     "cr": "Foto · Photo: Bertramz · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "big": "Derinlik",
+     "tr": "Karadeniz’in en derin yeri 2.200 metreden fazladır — Grand Canyon’dan daha derin.",
+     "en": "The Black Sea’s deepest point is more than 2,200 metres — deeper than the Grand Canyon.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#161820",
+     "c2": "#07080c"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-zilkale.jpg",
+     "soft": 1,
+     "lb": "Çamlıhemşin · Gerçek Fotoğraf · Real Photo",
+     "tr": "Zil Kale, taş ve sis.",
+     "en": "Zil Kale — stone, and mist.",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h29-hamsilos.jpg",
+     "soft": 1,
+     "lb": "Hamsilos · Gerçek Fotoğraf · Real Photo",
+     "tr": "Hamsilos, gecenin kıyısında.",
+     "en": "Hamsilos, at the edge of the night.",
+     "cr": "Foto · Photo: Erturkercin · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-uzunsokak.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Uzun Sokak, ıslak taşlar, sarı pencereler.",
+     "en": "Uzun Sokak — wet stone, yellow windows.",
+     "cr": "Foto · Photo: Alaexis · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h27-campfire.jpg",
+     "soft": 1,
+     "lb": "Ateş · Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kıvılcımlar, yavaş yükselir.",
+     "en": "Sparks, rising slowly.",
+     "cr": "Foto · Photo: kallerna · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "big": "Kaçkar",
+     "tr": "Kaçkar Dağı yaklaşık 3.937 metre. Machu Picchu’dan daha yüksekte durur.",
+     "en": "Mount Kaçkar is about 3,937 metres. It stands higher than Machu Picchu.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#161820",
+     "c2": "#07080c"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-moon.jpg",
+     "soft": 1,
+     "lb": "Ay · The Moon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ay, denizin üstünde.",
+     "en": "The moon, over the sea.",
+     "cr": "Foto · Photo: Alfredo J G A Borba · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-stars.jpg",
+     "soft": 1,
+     "lb": "Yıldızlar · Stars · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tavanımız, bu.",
+     "en": "This is our ceiling.",
+     "cr": "Foto · Photo: Thomas Bresson · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-sahil.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Sahil · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sahil, gecenin sakin tarafı.",
+     "en": "The shore, on the quiet side of the night.",
+     "cr": "Foto · Photo: Sinan Şahin · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/ev-sunset.jpg",
+     "soft": 1,
+     "lb": "Karadeniz · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karadeniz’e son ışık.",
+     "en": "The last light on the Black Sea.",
+     "cr": "Foto · Photo: Yanina Pakhomova · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "Sera",
+     "tr": "Sera Gölü, Akçaabat’ta bir heyelanın ardından oluştu — evimizin yakınında.",
+     "en": "Sera Lake, in Akçaabat, was formed after a landslide — close to home.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#161820",
+     "c2": "#07080c"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h9-sera.jpg",
+     "soft": 1,
+     "lb": "Sera Gölü · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sera Gölü, sessiz ve koyu.",
+     "en": "Sera Lake, quiet and dark.",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-kackar.jpg",
+     "soft": 1,
+     "lb": "Kaçkar · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kaçkar, Yedigöller. Yüksek ve sakin.",
+     "en": "The Kaçkar, Yedigöller. High, and still.",
+     "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-ayder.jpg",
+     "soft": 1,
+     "lb": "Ayder · Rize · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ayder, sisin içinde.",
+     "en": "Ayder, in the mist.",
+     "cr": "Foto · Photo: Dr. Zeynel Cebeci · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-hamsikoy.jpg",
+     "soft": 1,
+     "lb": "Hamsiköy · Gerçek Fotoğraf · Real Photo",
+     "tr": "Hamsiköy. Dağ ile ev, yan yana.",
+     "en": "Hamsiköy. The mountain and the house, side by side.",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-rain.jpg",
+     "soft": 1,
+     "lb": "Yağmur · Rain · Gerçek Fotoğraf · Real Photo",
+     "tr": "Camda yağmur. İçerisi sıcak.",
+     "en": "Rain on the glass. Inside, it is warm.",
+     "cr": "Foto · Photo: Tomascastelazo · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "big": "Dünya",
+     "tr": "Dönen gökyüzü değil, biziz: Dünya her saatte 15 derece döner.",
+     "en": "It is not the sky that turns — it is us. The Earth turns 15 degrees every hour.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#121820",
+     "c2": "#05070a"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h15-starlake.jpg",
+     "soft": 1,
+     "lb": "Gece · Night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yıldızlar, bir gölün üstünde.",
+     "en": "Stars, over a lake.",
+     "cr": "Foto · Photo: Jacob W. Frank, National Park Service · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h14-fjordstars.jpg",
+     "soft": 1,
+     "lb": "Yıldızlar · Stars · Gerçek Fotoğraf · Real Photo",
+     "tr": "Samanyolu, suyun kıyısında.",
+     "en": "The Milky Way, at the water’s edge.",
+     "cr": "Foto · Photo: W.carter · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h14-aurora.jpg",
+     "soft": 1,
+     "lb": "Aurora · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kuzeyin ışığı.",
+     "en": "The light of the north.",
+     "cr": "Foto · Photo: Carsten · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h14-milkyway2.jpg",
+     "soft": 1,
+     "lb": "Yıldızlar · Stars · Gerçek Fotoğraf · Real Photo",
+     "tr": "Biri bakıyor; gökyüzü cevap veriyor.",
+     "en": "Someone is looking; the sky answers.",
+     "cr": "Foto · Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "clocks"
+    },
+    {
+     "k": "hzphoto",
+     "d": 28,
+     "f": "m/h9-lightning.jpg",
+     "soft": 1,
+     "lb": "Gece · Night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Denizin üzerinde bir çakım. Sonra yine sessizlik.",
+     "en": "A flash over the sea. Then quiet again.",
+     "cr": "Foto · Photo: bigwavephoto · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-boat.jpg",
+     "soft": 1,
+     "lb": "Karadeniz · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir kayık, karanlık suda.",
+     "en": "A boat, on dark water.",
+     "cr": "Foto · Photo: Zeynel Cebeci · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "big": "Ev",
+     "tr": "6 milyar kilometreden: bizim noktamız.",
+     "en": "From 6 billion kilometres: our speck.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#121820",
+     "c2": "#05070a"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h9-paleblue.jpg",
+     "soft": 1,
+     "lb": "Uzay · Space · Gerçek Fotoğraf · Real Photo",
+     "tr": "Soluk mavi bir nokta.",
+     "en": "A pale blue dot.",
+     "cr": "Foto · Photo: NASA/JPL-Caltech · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h9-pillars.jpg",
+     "soft": 1,
+     "lb": "Uzay · Space · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yaratılış Sütunları — Hubble’ın gözünden.",
+     "en": "The Pillars of Creation — through Hubble’s eye.",
+     "cr": "Foto · Photo: NASA, ESA, and the Hubble Heritage Team · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "fx"
     }
    ]
   }
