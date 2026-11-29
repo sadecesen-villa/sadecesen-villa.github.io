@@ -1200,3 +1200,5 @@ Night stills reused and already credited: ev-trabzon-night, ev-bosphorus, so-gal
 
 ## 2026-11-29 evening (rev 97) — inclusive table, tea, and song
 21:00 reuses already-credited stills: ev-uzunsokak, ev-tea, ev-tea2, ev-hamsi, h29-kuymak, h29-hazelnuts, h29-misir, so-fire, h14-kemence, hs-harbour. 20:01 swaps h10-lavender for so-galata (already credited). No new photo downloads.
+
+m/../f/Playfair-*.woff2 — Playfair Display (Claus Eggers Sørensen) — SIL Open Font License 1.1 — https://github.com/google/fonts/tree/main/ofl/playfairdisplay
