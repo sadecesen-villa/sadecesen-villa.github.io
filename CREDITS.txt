@@ -1138,3 +1138,17 @@ m/h27-tykky.jpg — Wintry forest on north side of Lommoltunturi in Pallas-Yllä
 m/h27-frostwindow.jpg — Ice Crystals on Window Pane.jpg — Jojoo64 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ice_Crystals_on_Window_Pane.jpg
 m/h27-reindeer.jpg — Hietaliete forest in snow with reindeer sled.jpg — Jacek Rużyczka — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hietaliete_forest_in_snow_with_reindeer_sled.jpg
 m/h27-lappcabin.jpg — Winter in Lapland (Unsplash).jpg — Vincent Guth vingtcent — CC0 — https://commons.wikimedia.org/wiki/File:Winter_in_Lapland_(Unsplash).jpg
+
+## 2026-11-29 (rev 87) — new photos m/h29-* (Wikimedia Commons)
+m/h29-zigana.jpg — Zigana 2014-1.jpg — Hamdigumus — CC0 — https://commons.wikimedia.org/wiki/File:Zigana_2014-1.jpg
+m/h29-giresun.jpg — Giresun Adasi (Amazon Island) Giresun Turkey.jpg — Dr. Zeynel Cebeci — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Giresun_Adasi_(Amazon_Island)_Giresun_Turkey.jpg
+m/h29-hamsilos.jpg — Hamsilos fiyordu.jpg — Erturkercin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hamsilos_fiyordu.jpg
+m/h29-amasra.jpg — Amasra Körfez görünümü.jpg — Kesim00 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Amasra_K%C3%B6rfez_g%C3%B6r%C3%BCn%C3%BCm%C3%BC.jpg
+m/h29-bsswirl.jpg — Turquoise Swirls in the Black Sea.jpg — Norman Kuring / NASA — Public domain — https://commons.wikimedia.org/wiki/File:Turquoise_Swirls_in_the_Black_Sea.jpg
+m/h29-palovit.jpg — Palovit Waterfall 04.jpg — BSRF — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Palovit_Waterfall_04.jpg
+m/h29-karagol.jpg — Artvin Şavşat Karagöl.jpg — Fatih Ağyar — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Artvin_%C5%9Eav%C5%9Fat_Karag%C3%B6l.jpg
+m/h29-kuymak.jpg — Çamlıhemşin -- Muhlama (5019844858).jpg — tomislav medak — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:%C3%87aml%C4%B1hem%C5%9Fin_--_Muhlama_(5019844858).jpg
+m/h29-hazelnuts.jpg — Hazelnuts.jpg — Fir0002 at English Wikipedia — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Hazelnuts.jpg
+m/h29-misir.jpg — Mısır ekmeği - tereyağı.jpg — E4024 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:M%C4%B1s%C4%B1r_ekme%C4%9Fi_-_tereya%C4%9F%C4%B1.jpg
+m/h29-ceceva.jpg — Çeçeva çay bahçesi.jpg — İmmortalance — CC0 — https://commons.wikimedia.org/wiki/File:%C3%87e%C3%A7eva_%C3%A7ay_bah%C3%A7esi.jpg
+Reused (already credited above, not shown in the previous 7 days): m/ev-sunset.jpg, m/ev-tea.jpg, m/ev-tea2.jpg, m/ev-boat.jpg, m/ev-sahil.jpg, m/ev-hamsi.jpg, m/ev-trabzon-night.jpg, m/so-kackar.jpg, m/so-pokut.jpg, m/so-zilkale.jpg, m/so-hamsikoy.jpg, m/so-sea.jpg, m/so-fire.jpg.

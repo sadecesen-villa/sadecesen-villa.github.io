@@ -1,3 +1,85 @@
+## 2026-11-29 (rev 87, hourly sets 14:00–02:00, days/2026-11-29.json) · Sunday · with Şerif
+
+No pending requests in requests.md (verified ~13:20). Built ~13:20–14:00 by build_2026-11-29.py for M’s Sunday at the villa with Şerif Uzun (Turkish-first captions, Black Sea / Trabzon / Karadeniz culture, food, Trabzonspor, illusions, riddles, Mevlânâ, calmer evening, bedtime night reel). No new hz templates. Reused generators (none used in the previous 7 days): hzchecker, hzjastrow, hzcafe, hzscint, hzstroop, hzhalve, hzbirthday, hzyayla, hztren. New CC/PD photos m/h29-* (11); reused credited older local photos not shown in the last 7 days. Quotes: Dünle beraber gitti cancağızım (14, Mevlânâ), Dostlar birbirinin aynasıdır (21, Mevlânâ), Gel, ne olursan ol yine gel (21 & 23, Mevlânâ). No Uzungöl, no YouTube, no stadium construction photos. Archived unused h26-* and days/2026-11-26.json.
+
+### 14:00–15:00 · Hoş Geldin Şerif · Welcome, Şerif — Pazar günü villada · Sunday at the villa
+- 14 | hzwelcome | Hoş geldin Şerif | m/ev-sunset.jpg
+- 14 | hzphoto | Orman kenarında, ince belli bir bardakta çay | m/ev-tea.jpg
+- 14 | hzquote | Dünle beraber gitti cancağızım; ne kadar söz varsa düne ait. Şimdi yeni şeyler söylemek lazım | —
+- 14 | hzphoto | Karadeniz’de bir balıkçı teknesi, akşam ışığında | m/ev-boat.jpg
+- 14 | hzchoose | Bugün hangi manzarada oturup çay içmek isterdiniz? | m/so-kackar.jpg / m/ev-sunset.jpg
+- 14 | hzriddle | İnce belli, kırmızı elbiseli; sohbetin baş köşesinde oturur. Nedir? | —
+
+### 15:00–16:00 · Karadeniz’in Doğası ve Tarihi · Black Sea Nature & History
+- 15 | hzphoto | Denizden Trabzon: renkli evler yamaçtan denize iner | m/ev-sahil.jpg
+- 15 | hzphoto | Fırtına Vadisi’ne bakan taş kale | m/so-zilkale.jpg
+- 15 | hzphoto | Sis, çam ormanı ve eski geçit yolu | m/h29-zigana.jpg
+- 15 | hzphoto | Karadeniz’in ortasında yeşil, küçük bir ada | m/h29-giresun.jpg
+- 15 | hzphoto | Ormanların arasında denizin içeri kıvrıldığı koy | m/h29-hamsilos.jpg
+- 15 | hzphoto | Taş iskele, sakin koy ve evler yamaca dizilmiş | m/h29-amasra.jpg
+- 15 | hzguess | Bu kale hangi derenin vadisine bakıyor? | m/so-zilkale.jpg
+
+### 16:00–17:00 · Karadeniz Sofrası · The Black Sea Table
+- 16 | hzphoto | Tavada dizilmiş hamsi, limon ve roka | m/ev-hamsi.jpg
+- 16 | hzphoto | Tereyağıyla parlayan bir tabak kuymak | m/h29-kuymak.jpg
+- 16 | hzphoto | Kabuklu fındıklar, güneşte | m/h29-hazelnuts.jpg
+- 16 | hzphoto | Sıcak mısır ekmeği ve tereyağı | m/h29-misir.jpg
+- 16 | hzphoto | Çeçeva’da sıra sıra çay bahçeleri | m/h29-ceceva.jpg
+- 16 | hzphoto | Vadinin yeşil yamaçlarına yayılmış Hamsiköy | m/so-hamsikoy.jpg
+- 16 | hzriddle | Kışı bekler, tavada dizilir, limonla güler. Nedir? | —
+
+### 17:00–18:00 · Bordo-Mavi · Trabzonspor — birlikte tahmin · guess together
+- 17 | hzfact | 2 Ağustos 1967 — Trabzonspor kuruldu; Karadeniz Fırtınası, bordo-mavi | —
+- 17 | hzfact | 1975–76 — İstanbul dışından ilk lig şampiyonu | —
+- 17 | hzriddle | 1975 ile 1984 arasında Trabzonspor kaç kez lig şampiyonu oldu? | —
+- 17 | hzfact | 1.110 dakika — Şenol Güneş’in gole kapanma serisi (1978–79) | —
+- 17 | hzfact | 2021–22 — 38 yıl sonra yedinci unvan | —
+- 17 | hzfact | ≈ 41.000 — Şenol Güneş Spor Kompleksi (Akyazı), 2016 | —
+- 17 | hzriddle | Bordo ve mavi giyerim, Karadeniz’in fırtınasıyım, 1967’de doğdum. Kimim? | —
+
+### 18:00–19:00 · Göz Oyunları: Birlikte Bakalım · Tricks of the Eye: Let’s Look Together
+- 18 | hzchecker | Adelson checker-shadow (reused generator) | —
+- 18 | hzjastrow | Jastrow illusion (reused generator) | —
+- 18 | hzcafe | Café Wall (reused generator) | —
+- 18 | hzscint | scintillating grid (reused generator) | —
+- 18 | hzstroop | Stroop colour game (reused generator) | —
+- 18 | hzfact | 200 milisaniye — bir görüntünün beyne oturması | —
+
+### 19:00–20:00 · Birlikte Çözelim · Let’s Solve It Together
+- 19 | hzphoto | Uzaydan Karadeniz: turkuaz kıvrımlar (fitoplankton, NASA) | m/h29-bsswirl.jpg
+- 19 | hzsteps | Bir çay yaprağından Karadeniz’e | —
+- 19 | hzhalve | generator (reused): 20 questions / binary search | —
+- 19 | hzbirthday | generator (reused): birthday paradox | —
+- 19 | hzriddle | Bir evde 2 anne, 2 kız, 1 büyükanne ve 1 torun var. En az kaç kişi vardır? | —
+
+### 20:00–21:00 · Kaçkarlar ve Yaylalar · The Kaçkars & the Highlands
+- 20 | hzphoto | Yüksek göller ve çıplak sırtlar, Kaçkarlar’da | m/so-kackar.jpg
+- 20 | hzphoto | Çamların üstünde, yayla evleri ve uzakta karlı zirveler | m/so-pokut.jpg
+- 20 | hzphoto | Ormanın içinden düşen Palovit Şelalesi | m/h29-palovit.jpg
+- 20 | hzphoto | Çamların arasındaki yeşil göl | m/h29-karagol.jpg
+- 20 | hzchoose | Sabah nerede uyanmak isterdiniz? | m/so-pokut.jpg / m/so-kackar.jpg
+- 20 | hzguess | Şerif’e sorsan, Karadeniz’in en güzel yaylası hangisi — ve neden? | m/h29-karagol.jpg
+
+### 21:00–22:00 · Akşam Çayı ve Sözler · Evening Tea & Words
+- 21 | hzphoto | Bir bardak daha: sohbetin ortası | m/ev-tea2.jpg
+- 21 | hzquote | Dostlar birbirinin aynasıdır | —
+- 21 | hzguess | Bu akşam bir Karadeniz yemeği yapacak olsanız, hangisini seçerdiniz? | m/so-hamsikoy.jpg
+- 21 | hzriddle | Benim evim yok ama her sofrada yerim var; beni içince dil çözülür, kalp yumuşar. Nedir? | —
+- 21 | hzquote | Gel, ne olursan ol, yine gel | —
+
+### 22:00–23:00 · Gece: Sisli Yayla · Night: Mist in the Highlands (sakin · calm)
+- 22 | hzyayla | generator (reused, imagined highland mist, calm night) | —
+- 22 | hzphoto | Tepeden Trabzon’un ışıkları ve koyu deniz | m/ev-trabzon-night.jpg
+- 22 | hzphoto | Sis çamların arasında duruyor | m/h29-zigana.jpg
+- 22 | hzphoto | Yüksek göller, şimdi yıldızların altında | m/so-kackar.jpg
+
+### 23:00–02:00 · Gece: Sakin Deniz · Night: The Quiet Sea (sakin · calm)
+- 23 | hztren | generator (reused, imagined night train, calm night) | —
+- 23 | hzphoto | Kıyı ışıkları, uçurum ve durgun deniz | m/so-sea.jpg
+- 23 | hzquote | Gel, ne olursan ol, yine gel | —
+- 23 | hzphoto | Gün kapandı; aynı deniz şimdi daha sessiz | m/ev-sunset.jpg
+- 23 | hzphoto | İyi geceler · Good night | m/so-fire.jpg
+
 ## 2026-11-27 (rev 86, hourly sets 09:00–02:00, days/2026-11-27.json) · Friday
 
 No pending requests in requests.md (verified ~08:00). Built ~08:00–10:00 by build_2026-11-27.py. New hz templates (hourly.js v86): hzslit (double slit), hzeuler (Königsberg bridges / Euler), hzbuz (calm night: frost on the window), illusions hzrubin (Rubin’s vase), hznecker (Necker cube), hzkoffka (Koffka ring). Reused generators (none used in the previous 7 days): hzpwave (waves hour), hzlorenz (lounge visual), hztimes (villa film night), hztree (Bosphorus sunset), hzaurora (Lapland night). 17:00–02:00 keeps the DJ Taş structure (Act 1 Jazz House Lounge 17–19 → Act 2 Sunset 19–22 → Act 3 Night 22–02), stills only at night, no hzvideo. Quotes: Sevdiğin şeyin güzelliği, yaptığın iş olsun (09, Mevlânâ), Fırçamı Doğu’da bırakıp yola çıkıyorum (13, Hiroshige’s death poem), Gönülden gönüle yol vardır (18, Turkish proverb), Hayat, tutunmak ile bırakmak arasında bir dengedir (21, Mevlânâ), Ayrılık yalnızca gözleriyle sevenler içindir (22, Mevlânâ). Archived h25-* (safe_archive.py), unused h27-kaymakli, and days/2026-11-25.json + credits-2026-11-25.json.

@@ -1,0 +1,686 @@
+{
+ "date": "2026-11-29",
+ "rev": 87,
+ "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md",
+ "sets": [
+  {
+   "id": "h-11-29-14",
+   "name": "Hoş Geldin Şerif · Welcome, Şerif — Pazar günü villada · Sunday at the villa",
+   "from": "2026-11-29T14:00",
+   "until": "2026-11-29T15:00",
+   "items": [
+    {
+     "k": "hzwelcome",
+     "d": 44,
+     "f": "m/ev-sunset.jpg",
+     "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo · Karadeniz gün batımı · Black Sea sunset",
+     "lines": [
+      [
+       "Hoş geldin",
+       7.2
+      ],
+      [
+       "Şerif",
+       8.8
+      ]
+     ],
+     "tr": "Pazar günü, villada, iyi bir sohbet için",
+     "en": "Sunday at the villa, for a good conversation",
+     "cr": "Foto · Photo: Yanina Pakhomova · CC BY-SA 4.0 · Wikimedia Commons",
+     "names": "M · Şerif"
+    },
+    {
+     "k": "hzphoto",
+     "d": 36,
+     "f": "m/ev-tea.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Türk çayı · Turkish tea",
+     "tr": "Orman kenarında, ince belli bir bardakta çay",
+     "en": "Tea in a tulip glass, at the edge of the woods",
+     "cr": "Foto · Photo: Cemallamec · CC BY-SA 4.0 · Wikimedia Commons",
+     "pos": "50% 100%"
+    },
+    {
+     "k": "hzquote",
+     "d": 44,
+     "tr": "Dünle beraber gitti cancağızım;|ne kadar söz varsa düne ait.|Şimdi yeni şeyler söylemek lazım.",
+     "en": "Yesterday is gone, my dear — whatever words belonged to yesterday. Now it is time to say new things.",
+     "pal": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 36,
+     "f": "m/ev-boat.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Espiye, Giresun",
+     "tr": "Karadeniz’de bir balıkçı teknesi, akşam ışığında",
+     "en": "A fishing boat on the Black Sea, in the evening light",
+     "cr": "Foto · Photo: Zeynel Cebeci · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzchoose",
+     "d": 40,
+     "q": "Bugün hangi manzarada oturup çay içmek isterdiniz?",
+     "qe": "Where would you rather sit with a glass of tea today?",
+     "a": {
+      "f": "m/so-kackar.jpg",
+      "t": "Kaçkarların göllerinde",
+      "e": "By the lakes in the Kaçkars",
+      "tag": "Kaçkar Yedigöller"
+     },
+     "b": {
+      "f": "m/ev-sunset.jpg",
+      "t": "Karadeniz’in gün batımında",
+      "e": "At sunset on the Black Sea",
+      "tag": "Karadeniz"
+     },
+     "p": "Herkes birini seçsin, sonra nedenini söylesin",
+     "pe": "Everyone picks one, then says why",
+     "cr": "Fotoğraflar · Photos: Tohnjitor · CC BY-SA 4.0; Yanina Pakhomova · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzriddle",
+     "d": 34,
+     "q": "İnce belli, kırmızı elbiseli;|sohbetin baş köşesinde oturur.|Nedir?",
+     "qe": "A slim waist and a red dress, always in the seat of honour when friends talk. What is it?",
+     "a": "Çay! (ince belli bardak)",
+     "ae": "Tea — in a tulip glass!",
+     "sec": 16,
+     "c1": "#22303a",
+     "c2": "#06090c",
+     "hint": "Karadeniz’de her sofranın baş tacı · The crown of every Black Sea table"
+    }
+   ]
+  },
+  {
+   "id": "h-11-29-15",
+   "name": "Karadeniz’in Doğası ve Tarihi · Black Sea Nature & History",
+   "from": "2026-11-29T15:00",
+   "until": "2026-11-29T16:00",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 38,
+     "f": "m/ev-sahil.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Trabzon sahili · the Trabzon shore",
+     "tr": "Denizden Trabzon: renkli evler yamaçtan denize iner",
+     "en": "Trabzon from the sea — colourful houses stepping down to the shore",
+     "cr": "Foto · Photo: Sinan Şahin · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 40,
+     "f": "m/so-zilkale.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Zil Kale, Çamlıhemşin",
+     "tr": "Fırtına Vadisi’ne bakan taş kale",
+     "en": "The stone castle looking over the Fırtına Valley",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons",
+     "fact": "14. yüzyıldan kalma bir gözetleme kalesi; vadinin ticaret yolunu korumak için kayanın üstüne kuruldu",
+     "facte": "A 14th-century watch-castle, built on the rock to guard the valley’s trade road",
+     "pos": "50% 30%"
+    },
+    {
+     "k": "hzphoto",
+     "d": 40,
+     "f": "m/h29-zigana.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Zigana Geçidi · Zigana Pass, Gümüşhane",
+     "tr": "Sis, çam ormanı ve eski geçit yolu",
+     "en": "Mist, pine forest and the old pass road",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons",
+     "fact": "Zigana, Trabzon’u iç Anadolu’ya bağlayan tarihî geçittir; eski yol yaklaşık 2.000 metre yüksekliktedir",
+     "facte": "Zigana is the historic pass linking Trabzon to the interior — the old road sits at about 2,000 metres"
+    },
+    {
+     "k": "hzphoto",
+     "d": 40,
+     "f": "m/h29-giresun.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Giresun Adası · Giresun Island",
+     "tr": "Karadeniz’in ortasında yeşil, küçük bir ada",
+     "en": "A small green island in the middle of the Black Sea",
+     "cr": "Foto · Photo: Dr. Zeynel Cebeci · CC BY-SA 3.0 · Wikimedia Commons",
+     "fact": "Antik adı Aretias; efsaneye göre Amazonların uğradığı yerdi. Giresun’un eski adı Kerasus’tan “kiraz” kelimesi gelir",
+     "facte": "Its ancient name was Aretias — legend says the Amazons came here. The word “cherry” is said to come from Kerasus, the old name of Giresun"
+    },
+    {
+     "k": "hzphoto",
+     "d": 40,
+     "f": "m/h29-hamsilos.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Hamsilos, Sinop",
+     "tr": "Ormanların arasında denizin içeri kıvrıldığı koy",
+     "en": "A cove where the sea folds inland between the woods",
+     "cr": "Foto · Photo: Erturkercin · CC BY-SA 4.0 · Wikimedia Commons",
+     "fact": "Türkiye’de sık sık “tek fiyort” diye anılır; aslında bir ria: deniz, eski bir dere yatağını doldurmuştur",
+     "facte": "Often called Turkey’s only fjord — it is really a ria: the sea filled an old river valley"
+    },
+    {
+     "k": "hzphoto",
+     "d": 40,
+     "f": "m/h29-amasra.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Amasra, Bartın",
+     "tr": "Taş iskele, sakin koy ve evler yamaca dizilmiş",
+     "en": "A stone quay, a quiet cove, and houses along the slope",
+     "cr": "Foto · Photo: Kesim00 · CC BY-SA 4.0 · Wikimedia Commons",
+     "fact": "Batı Karadeniz’in en sevilen limanlarından: antik Sesamos, sonra Amastris. Aynı denizin, başka bir köşesi",
+     "facte": "One of the western Black Sea’s best-loved harbours — once Sesamos, then Amastris. The same sea, another corner"
+    },
+    {
+     "k": "hzguess",
+     "d": 34,
+     "f": "m/so-zilkale.jpg",
+     "lb": "Bil Bakalım · Can You Guess? — Gerçek Fotoğraf · Real Photo · Zil Kale, Çamlıhemşin",
+     "q": "Bu kale hangi derenin vadisine bakıyor?",
+     "qe": "Which river valley does this castle look over?",
+     "a": "Fırtına Deresi — Çamlıhemşin’de",
+     "ae": "The Fırtına river, in Çamlıhemşin",
+     "sec": 18,
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons",
+     "hint": "Adı, yağmurdan sonra köpürmesinden gelir · Its name comes from the way it foams after rain"
+    }
+   ]
+  },
+  {
+   "id": "h-11-29-16",
+   "name": "Karadeniz Sofrası · The Black Sea Table",
+   "from": "2026-11-29T16:00",
+   "until": "2026-11-29T17:00",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 40,
+     "f": "m/ev-hamsi.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Hamsi tava",
+     "tr": "Tavada dizilmiş hamsi, limon ve roka",
+     "en": "Fried hamsi lined up in the pan, with lemon and rocket",
+     "cr": "Foto · Photo: E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+     "fact": "Karadeniz’in balığı: kışın soğuk suda yağlanır. Tava, buğulama, pilav, hatta köfte… onlarca hali vardır",
+     "facte": "The fish of the Black Sea — it fattens in the cold winter water. Fried, steamed, in rice, even as köfte: dozens of ways"
+    },
+    {
+     "k": "hzphoto",
+     "d": 40,
+     "f": "m/h29-kuymak.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Kuymak · mıhlama, Çamlıhemşin",
+     "tr": "Tereyağıyla parlayan bir tabak kuymak",
+     "en": "A plate of kuymak, shining with butter",
+     "cr": "Foto · Photo: tomislav medak · CC BY 2.0 · Wikimedia Commons",
+     "fact": "Mısır unu, kolot peyniri ve bol tereyağı: kaşık çekilince uzun iplikler uzanır. Doğu Karadeniz’in kahvaltı krallığı",
+     "facte": "Cornmeal, kolot cheese and plenty of butter — when you lift the spoon it stretches in long threads. The breakfast king of the eastern Black Sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 36,
+     "f": "m/h29-hazelnuts.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Fındık · hazelnuts",
+     "tr": "Kabuklu fındıklar, güneşte",
+     "en": "Hazelnuts in their shells, in the sun",
+     "cr": "Foto · Photo: Fir0002 · CC BY-SA 3.0 · Wikimedia Commons",
+     "fact": "Dünya fındığının yaklaşık üçte ikisi Türkiye’den gelir; çoğu Ordu, Giresun ve Trabzon bahçelerinde yetişir",
+     "facte": "About two-thirds of the world’s hazelnuts come from Turkey — most of them from gardens in Ordu, Giresun and Trabzon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 36,
+     "f": "m/h29-misir.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Mısır ekmeği · corn bread",
+     "tr": "Sıcak mısır ekmeği ve tereyağı",
+     "en": "Warm corn bread and butter",
+     "cr": "Foto · Photo: E4024 · CC BY-SA 4.0 · Wikimedia Commons",
+     "fact": "Karadeniz’de buğdaydan önce mısır vardı; ekmek, kuymak ve hatta hamsi pilavının yanı başındadır",
+     "facte": "Corn came to the Black Sea table before wheat was common here — it sits beside the bread, the kuymak, even the hamsi rice"
+    },
+    {
+     "k": "hzphoto",
+     "d": 40,
+     "f": "m/h29-ceceva.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Çeçeva, Çayeli · Rize",
+     "tr": "Çeçeva’da sıra sıra çay bahçeleri",
+     "en": "Row after row of tea gardens in Çeçeva, Çayeli",
+     "cr": "Foto · Photo: İmmortalance · CC0 · kamu malı · public domain · Wikimedia Commons",
+     "fact": "Türkiye’de çay tarımı Rize’den yayıldı; bu yamaçlar hâlâ ülkenin çayının büyük kısmını verir",
+     "facte": "Tea farming in Turkey spread out from Rize — these slopes still grow most of the country’s tea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 40,
+     "f": "m/so-hamsikoy.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Hamsiköy, Maçka",
+     "tr": "Vadinin yeşil yamaçlarına yayılmış Hamsiköy",
+     "en": "Hamsiköy, spread across the green slopes of the valley",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons",
+     "fact": "Maçka’nın bu köyü, fırın sütlacıyla ünlü: yavaş pişer, üstü fırında kızarır, Trabzonlular yol üstünde durur",
+     "facte": "This village in Maçka is famous for baked rice pudding — cooked slowly, browned in the oven, a reason Trabzon people stop on the road"
+    },
+    {
+     "k": "hzriddle",
+     "d": 34,
+     "q": "Kışı bekler, tavada dizilir,|limonla güler.|Nedir?",
+     "qe": "It waits for winter, lines up in the pan, and smiles with lemon. What is it?",
+     "a": "Hamsi!",
+     "ae": "Hamsi — Black Sea anchovy!",
+     "sec": 16,
+     "c1": "#22303a",
+     "c2": "#06090c",
+     "hint": "Karadeniz’in en sevilen balığı · The Black Sea’s favourite fish"
+    }
+   ]
+  },
+  {
+   "id": "h-11-29-17",
+   "name": "Bordo-Mavi · Trabzonspor — birlikte tahmin · guess together",
+   "from": "2026-11-29T17:00",
+   "until": "2026-11-29T18:00",
+   "items": [
+    {
+     "k": "hzfact",
+     "d": 34,
+     "big": "2 Ağustos 1967",
+     "tr": "Trabzonspor, şehrin köklü takımlarının birleşmesiyle 2 Ağustos 1967’de kuruldu. Lakabı: Karadeniz Fırtınası. Renkleri: bordo-mavi.",
+     "en": "Trabzonspor was founded on 2 August 1967, when the city’s old clubs came together. Nickname: the Black Sea Storm. Colours: claret and blue.",
+     "src": "Bordo-Mavililer · The Claret-Blues",
+     "c1": "#4a1020",
+     "c2": "#120308"
+    },
+    {
+     "k": "hzfact",
+     "d": 34,
+     "big": "1975–76",
+     "tr": "İlk şampiyonluğunu 1975–76’da kazandı: ligde İstanbul dışından şampiyon olan ilk takım oldu. O düzen bir daha eskisi gibi olmadı.",
+     "en": "Its first title came in 1975–76: the first league champion from outside Istanbul. The old order was never quite the same again.",
+     "src": "Anadolu’nun ilk şampiyonu · Anatolia’s first champion",
+     "c1": "#4a1020",
+     "c2": "#120308"
+    },
+    {
+     "k": "hzriddle",
+     "d": 40,
+     "q": "1975 ile 1984 arasında|Trabzonspor kaç kez|lig şampiyonu oldu?",
+     "qe": "Between 1975 and 1984, how many times did Trabzonspor win the league?",
+     "a": "Altı kez: 1975–76, 1976–77, 1978–79, 1979–80, 1980–81 ve 1983–84. (Arka arkaya altı değil — üç sezon da kıl payı kaçtı.)",
+     "ae": "Six times: 1975–76, 1976–77, 1978–79, 1979–80, 1980–81 and 1983–84. (Not six in a row — they missed three of those seasons by a whisker.)",
+     "sec": 20,
+     "c1": "#3a1420",
+     "c2": "#0c0306",
+     "hint": "Altı ile yedi arasında bir sayı · A number between six and seven"
+    },
+    {
+     "k": "hzfact",
+     "d": 36,
+     "big": "1.110 dakika",
+     "tr": "Şenol Güneş, 17 Eylül 1978 ile 18 Şubat 1979 arasında 1.110 dakika gol yemedi. Bu, Türkiye liglerinin en uzun gole kapanma serisidir.",
+     "en": "Between 17 September 1978 and 18 February 1979, Şenol Güneş went 1,110 minutes without conceding. It is still the longest such run in Turkey’s leagues.",
+     "src": "Efsane kaleci, sonra hoca · Legendary goalkeeper, later the coach",
+     "c1": "#1a3040",
+     "c2": "#070b10"
+    },
+    {
+     "k": "hzfact",
+     "d": 34,
+     "big": "2021–22",
+     "tr": "Altıncı şampiyonluktan sonra 38 yıl geçti. Yedinci unvan 2021–22’de geldi. Şehir, yine bordo-maviye büründü.",
+     "en": "Thirty-eight years passed after the sixth title. The seventh arrived in 2021–22, and the city turned claret and blue once more.",
+     "src": "Yedinci yıldız · The seventh star",
+     "c1": "#4a1020",
+     "c2": "#120308"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "big": "≈ 41.000",
+     "tr": "2016’da açılan Şenol Güneş Spor Kompleksi (Akyazı) yaklaşık 41.000 kişilik. Eski ev, Hüseyin Avni Aker’di.",
+     "en": "The Şenol Güneş Sports Complex at Akyazı opened in 2016 and holds about 41,000. The old home was Hüseyin Avni Aker.",
+     "src": "Yeni ev · The new home",
+     "c1": "#1a3040",
+     "c2": "#070b10"
+    },
+    {
+     "k": "hzriddle",
+     "d": 30,
+     "q": "Bordo ve mavi giyerim,|Karadeniz’in fırtınasıyım,|1967’de doğdum.|Kimim?",
+     "qe": "I wear claret and blue, I am the storm of the Black Sea, I was born in 1967. Who am I?",
+     "a": "Trabzonspor!",
+     "ae": "Trabzonspor!",
+     "sec": 14,
+     "c1": "#3a1420",
+     "c2": "#0c0306"
+    }
+   ]
+  },
+  {
+   "id": "h-11-29-18",
+   "name": "Göz Oyunları: Birlikte Bakalım · Tricks of the Eye: Let’s Look Together",
+   "from": "2026-11-29T18:00",
+   "until": "2026-11-29T19:00",
+   "items": [
+    {
+     "k": "hzchecker",
+     "d": 56
+    },
+    {
+     "k": "hzjastrow",
+     "d": 52
+    },
+    {
+     "k": "hzcafe",
+     "d": 50
+    },
+    {
+     "k": "hzscint",
+     "d": 50
+    },
+    {
+     "k": "hzstroop",
+     "d": 56
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "big": "200 milisaniye",
+     "tr": "Bir görüntünün beynine “oturması” yaklaşık beşte bir saniye sürer. Bu yüzden illüzyonlar, göz değil, beynin tahminleri yüzünden çalışır.",
+     "en": "It takes about a fifth of a second for a picture to “settle” in your brain. Illusions work because of the brain’s guesses, not because the eye is wrong.",
+     "src": "Göz ve beyin · Eye and brain",
+     "c1": "#1a2230",
+     "c2": "#05070b"
+    }
+   ]
+  },
+  {
+   "id": "h-11-29-19",
+   "name": "Birlikte Çözelim · Let’s Solve It Together",
+   "from": "2026-11-29T19:00",
+   "until": "2026-11-29T20:00",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 44,
+     "f": "m/h29-bsswirl.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Karadeniz uzaydan · the Black Sea from space (NASA)",
+     "tr": "Uzaydan Karadeniz: turkuaz kıvrımlar denizin içinde",
+     "en": "The Black Sea from space — turquoise swirls in the water",
+     "cr": "Foto · Photo: Norman Kuring / NASA · kamu malı · public domain · Wikimedia Commons",
+     "fact": "O kıvrımlar boya değil: ilkbaharda çoğalan fitoplankton, yani mikroskobik bitkiler. NASA’nın uydusu, bu denizi böyle gördü",
+     "facte": "Those swirls are not dye — they are phytoplankton, tiny plants that bloom in spring. A NASA satellite saw the sea this way",
+     "fit": "contain"
+    },
+    {
+     "k": "hzsteps",
+     "d": 62,
+     "lb": "Ölçek Yolculuğu · Scale Journey",
+     "q": "Bir çay yaprağından Karadeniz’e",
+     "e": "From a tea leaf to the Black Sea",
+     "c1": "#143044",
+     "c2": "#050a10",
+     "gap": 8,
+     "steps": [
+      [
+       "Bir çay yaprağı sadece birkaç santim",
+       "A tea leaf is only a few centimetres long",
+       "🍃"
+      ],
+      [
+       "Rize’nin bir yamacında bu yapraklardan milyonlarca var",
+       "On one hillside in Rize there are millions of them",
+       ""
+      ],
+      [
+       "Karadeniz, doğudan batıya yaklaşık 1.200 kilometre",
+       "The Black Sea is about 1,200 kilometres from east to west",
+       "🌊"
+      ],
+      [
+       "En derin yeri 2.200 metreyi geçer — iki kilometreden fazla su",
+       "At its deepest it is more than 2,200 metres — over two kilometres of water",
+       ""
+      ]
+     ],
+     "fin": "Şimdi o denizin kıyısındasınız; az önce uzaydan gördüğünüz aynı su",
+     "fine": "You are on the shore of that same sea you just saw from space"
+    },
+    {
+     "k": "hzhalve",
+     "d": 92
+    },
+    {
+     "k": "hzbirthday",
+     "d": 88
+    },
+    {
+     "k": "hzriddle",
+     "d": 42,
+     "q": "Bir evde 2 anne, 2 kız,|1 büyükanne ve 1 torun var.|En az kaç kişi vardır?",
+     "qe": "In a house there are 2 mothers, 2 daughters, 1 grandmother and 1 granddaughter. What is the smallest number of people?",
+     "a": "Üç kişi! Büyükanne, kızı ve torun — her biri iki rolü birden taşır.",
+     "ae": "Three people: a grandmother, her daughter and her granddaughter — each one holds two roles.",
+     "sec": 22,
+     "c1": "#24303a",
+     "c2": "#070a0d"
+    }
+   ]
+  },
+  {
+   "id": "h-11-29-20",
+   "name": "Kaçkarlar ve Yaylalar · The Kaçkars & the Highlands",
+   "from": "2026-11-29T20:00",
+   "until": "2026-11-29T21:00",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 42,
+     "f": "m/so-kackar.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Kaçkar Dağları, Yedigöller",
+     "tr": "Yüksek göller ve çıplak sırtlar, Kaçkarlar’da",
+     "en": "High lakes and bare ridges in the Kaçkars",
+     "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons",
+     "fact": "Kaçkar Tepesi 3.937 metre: Doğu Karadeniz’in çatısı. Yedigöller, buzul çağından kalma çanaklarda durur",
+     "facte": "Kaçkar peak is 3,937 metres — the roof of the eastern Black Sea. The Seven Lakes sit in bowls left by the ice age"
+    },
+    {
+     "k": "hzphoto",
+     "d": 42,
+     "f": "m/so-pokut.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Pokut Yaylası, Çamlıhemşin",
+     "tr": "Çamların üstünde, yayla evleri ve uzakta karlı zirveler",
+     "en": "Above the pines: yayla houses and snowy peaks far away",
+     "cr": "Foto · Photo: Kadir KARA · CC BY-SA 4.0 · Wikimedia Commons",
+     "fact": "Yayla, yazın hayvanların ve insanların çıktığı yüksek çayır demek. Pokut, Fırtına Vadisi’ne bakan en sevilenlerden",
+     "facte": "A yayla is a high meadow where people and animals go in summer. Pokut, looking over the Fırtına Valley, is one of the best loved"
+    },
+    {
+     "k": "hzphoto",
+     "d": 42,
+     "f": "m/h29-palovit.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Palovit Şelalesi, Çamlıhemşin",
+     "tr": "Ormanın içinden düşen Palovit Şelalesi",
+     "en": "Palovit waterfall, falling through the forest",
+     "cr": "Foto · Photo: BSRF · CC BY-SA 4.0 · Wikimedia Commons",
+     "fit": "contain",
+     "pos": "50% 40%"
+    },
+    {
+     "k": "hzphoto",
+     "d": 40,
+     "f": "m/h29-karagol.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Karagöl, Şavşat · Artvin",
+     "tr": "Çamların arasındaki yeşil göl",
+     "en": "A green lake among the pines",
+     "cr": "Foto · Photo: Fatih Ağyar · CC BY-SA 4.0 · Wikimedia Commons",
+     "fact": "Artvin, Şavşat’taki bu Karagöl, heyelanın bir vadiyi kapatmasıyla oluşmuş. Sakin, soğuk ve koyu yeşil",
+     "facte": "This Karagöl in Şavşat, Artvin, was made when a landslide closed a valley. Quiet, cold and deep green"
+    },
+    {
+     "k": "hzchoose",
+     "d": 40,
+     "q": "Sabah nerede uyanmak isterdiniz?",
+     "qe": "Where would you rather wake up in the morning?",
+     "a": {
+      "f": "m/so-pokut.jpg",
+      "t": "Pokut Yaylası’nda, evlerin arasında",
+      "e": "On Pokut plateau, among the houses",
+      "tag": "Pokut"
+     },
+     "b": {
+      "f": "m/so-kackar.jpg",
+      "t": "Kaçkar göllerinin kenarında",
+      "e": "At the edge of the Kaçkar lakes",
+      "tag": "Yedigöller"
+     },
+     "p": "Herkes birini seçsin, sonra nedenini söylesin",
+     "pe": "Everyone picks one, then says why",
+     "cr": "Fotoğraflar · Photos: Kadir KARA · CC BY-SA 4.0; Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 38,
+     "f": "m/h29-karagol.jpg",
+     "lb": "Sohbet Sorusu · Conversation Starter — Gerçek Fotoğraf · Real Photo · Karagöl, Şavşat",
+     "q": "Şerif’e sorsan, Karadeniz’in en güzel yaylası hangisi — ve neden?",
+     "qe": "If you asked Şerif: which is the most beautiful yayla on the Black Sea, and why?",
+     "p": "Sırayla anlatın! · Take turns!",
+     "cr": "Foto · Photo: Fatih Ağyar · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "h-11-29-21",
+   "name": "Akşam Çayı ve Sözler · Evening Tea & Words",
+   "from": "2026-11-29T21:00",
+   "until": "2026-11-29T22:00",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 38,
+     "f": "m/ev-tea2.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Türk çayı · Turkish tea",
+     "tr": "Bir bardak daha: sohbetin ortası",
+     "en": "One more glass — the middle of the conversation",
+     "cr": "Foto · Photo: Nevit Dilmen · CC BY-SA 3.0 · Wikimedia Commons",
+     "pos": "50% 60%"
+    },
+    {
+     "k": "hzquote",
+     "d": 42,
+     "tr": "Dostlar birbirinin|aynasıdır.",
+     "en": "Friends are mirrors to one another.",
+     "pal": "clay"
+    },
+    {
+     "k": "hzguess",
+     "d": 38,
+     "f": "m/so-hamsikoy.jpg",
+     "lb": "Sohbet Sorusu · Conversation Starter — Gerçek Fotoğraf · Real Photo · Hamsiköy",
+     "q": "Bu akşam bir Karadeniz yemeği yapacak olsanız, hangisini seçerdiniz?",
+     "qe": "If you cooked one Black Sea dish this evening, which would you choose?",
+     "p": "Sırayla anlatın! · Take turns!",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzriddle",
+     "d": 32,
+     "q": "Benim evim yok ama her sofrada yerim var;|beni içince dil çözülür, kalp yumuşar.|Nedir?",
+     "qe": "I have no house, yet I have a place at every table. Drink me, and tongues loosen and hearts soften. What am I?",
+     "a": "Çay.",
+     "ae": "Tea.",
+     "sec": 16,
+     "c1": "#22303a",
+     "c2": "#06090c",
+     "hint": "Kırmızı, sıcak, ince belli · Red, hot, slim-waisted"
+    },
+    {
+     "k": "hzquote",
+     "d": 40,
+     "tr": "Gel, ne olursan ol,|yine gel.",
+     "en": "Come, come again, whoever you are.",
+     "pal": "night"
+    }
+   ]
+  },
+  {
+   "id": "h-11-29-22",
+   "name": "Gece: Sisli Yayla · Night: Mist in the Highlands (sakin · calm)",
+   "from": "2026-11-29T22:00",
+   "until": "2026-11-29T23:00",
+   "items": [
+    {
+     "k": "hzyayla",
+     "d": 140
+    },
+    {
+     "k": "hzphoto",
+     "d": 48,
+     "f": "m/ev-trabzon-night.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Trabzon, gece · Trabzon at night",
+     "tr": "Tepeden Trabzon’un ışıkları ve koyu deniz",
+     "en": "Trabzon’s lights from above, and the dark sea",
+     "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons",
+     "quiet": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 46,
+     "f": "m/h29-zigana.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Zigana Geçidi · Zigana Pass",
+     "tr": "Sis çamların arasında duruyor",
+     "en": "Mist hanging among the pines",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons",
+     "quiet": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 46,
+     "f": "m/so-kackar.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Kaçkar Yedigöller",
+     "tr": "Yüksek göller, şimdi yıldızların altında",
+     "en": "The high lakes, under the stars by now",
+     "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons",
+     "quiet": 1
+    }
+   ]
+  },
+  {
+   "id": "h-11-29-23",
+   "name": "Gece: Sakin Deniz · Night: The Quiet Sea (sakin · calm)",
+   "from": "2026-11-29T23:00",
+   "until": "2026-11-30T02:00",
+   "items": [
+    {
+     "k": "hztren",
+     "d": 140
+    },
+    {
+     "k": "hzphoto",
+     "d": 48,
+     "f": "m/so-sea.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Karadeniz’de gece · night on the Black Sea",
+     "tr": "Kıyı ışıkları, uçurum ve durgun deniz",
+     "en": "Lights along the shore, a cliff, and a still sea",
+     "cr": "Foto · Photo: Alexey Komarov · CC BY 3.0 · Wikimedia Commons",
+     "quiet": 1
+    },
+    {
+     "k": "hzquote",
+     "d": 42,
+     "tr": "Gel, ne olursan ol,|yine gel.",
+     "en": "Come, come again, whoever you are.",
+     "pal": "night"
+    },
+    {
+     "k": "hzphoto",
+     "d": 46,
+     "f": "m/ev-sunset.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Karadeniz gün batımı · Black Sea sunset",
+     "tr": "Gün kapandı; aynı deniz şimdi daha sessiz",
+     "en": "The day has closed — the same sea, quieter now",
+     "cr": "Foto · Photo: Yanina Pakhomova · CC BY-SA 4.0 · Wikimedia Commons",
+     "quiet": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 50,
+     "f": "m/so-fire.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Ateş başı · by the fire",
+     "tr": "İyi geceler · Good night",
+     "en": "Good night",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
+     "quiet": 1
+    }
+   ]
+  }
+ ]
+}
