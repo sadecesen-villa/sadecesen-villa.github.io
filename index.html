@@ -240,7 +240,7 @@ var W=[
  {f:'m/w06.jpg',tz:'Asia/Kuwait',o:3,tr:'Kuveyt Şehri',en:'Kuwait City',km:'1.600 km'}],wi=Math.floor(Math.random()*6);
 function wtime(w){try{return new Date().toLocaleTimeString('en-GB',{timeZone:w.tz,hour:'2-digit',minute:'2-digit',hour12:false})}catch(e){var d=new Date(new Date().getTime()+(w.o*3600000));var h=d.getUTCHours(),m=d.getUTCMinutes();return (h<10?'0':'')+h+':'+(m<10?'0':'')+m}}
 var TD={'10-24':['1945 · Birleşmiş Milletler resmen kuruldu.','1945 · The United Nations officially came into being.'],
- '10-26':['1863 · Londra’da Futbol Federasyonu kuruldu; modern futbolun kuralları doğdu.','1863 · The Football Association was founded in London — modern football’s rules were born.'],
+ '10-26':['1825 · Erie Kanalı açıldı; Büyük Göller Atlas Okyanusu’na bağlandı.','1825 · The Erie Canal opened, linking the Great Lakes to the Atlantic.'],
  '10-27':['1904 · New York metrosu ilk yolcularını taşıdı.','1904 · The New York City Subway carried its first passengers.'],
  '10-28':['1886 · Özgürlük Heykeli New York’ta açıldı.','1886 · The Statue of Liberty was dedicated in New York.'],
  '10-29':['1923 · Türkiye Cumhuriyeti ilan edildi. Cumhuriyet Bayramınız kutlu olsun!','1923 · The Republic of Türkiye was proclaimed. Happy Republic Day!'],
@@ -429,7 +429,7 @@ var TQ=[{k:'photo',kb:1,f:'m/yayla-stars.jpg',cp:'top',tag:'Yayla · Plateau',tr
  {k:'motion',f:'m/candle-books.webp',tag:'Okuma Saati · Reading',tr:'Bir mum, bir kitap, sessizlik',en:'A candle, a book, and quiet'},
  {k:'prov',tr:'Bin dost az, bir düşman çok',en:'A thousand friends are too few; one enemy is too many',st:'Türk atasözü · Turkish proverb'},
  {k:'photo',kb:1,fit:1,f:'m/isk2.jpg',tag:'Anı · Memory',tr:'Dün akşam İskele’de · rakı ve güzel sohbet',en:'Last night at İskele · rakı and good conversation'}];
-var JX=[],PQ=[],ACT=null,AID='',AI=0;function istS(){var d=ist();function p(x){return(x<10?'0':'')+x}return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+'T'+p(d.getHours())+':'+p(d.getMinutes())}var REV=90,ALLSETS=null;function dk(o){var d=new Date(ist().getTime()+o*86400000);function p(x){return(x<10?'0':'')+x}return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())}
+var JX=[],PQ=[],ACT=null,AID='',AI=0;function istS(){var d=ist();function p(x){return(x<10?'0':'')+x}return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+'T'+p(d.getHours())+':'+p(d.getMinutes())}var REV=91,ALLSETS=null;function dk(o){var d=new Date(ist().getTime()+o*86400000);function p(x){return(x<10?'0':'')+x}return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())}
 function gj(u,cb){var x=new XMLHttpRequest();x.open('GET',u+'?t='+Date.now(),true);x.timeout=30000;x.onload=function(){var r=null;try{var sd=Date.parse(x.getResponseHeader('Date')||'');if(sd){var sk=sd-Date.now();SKEW=Math.abs(sk)>90000?sk:0;localStorage.setItem('tvskew',SKEW)}}catch(e){}if(x.status==200){try{r=JSON.parse(x.responseText)}catch(e){}}cb(r)};x.onerror=x.ontimeout=function(){cb(null)};x.send()}
 // tonight.json + days/<yesterday>.json + days/<today>.json (hourly day schedule; later sets win). Re-read every minute, so hourly sets switch on their own.
 // rev 80: a newer rev reloads with a unique ?rv= URL (a plain reload could get the cached old index.html and loop); at most one try per rev every 5 min

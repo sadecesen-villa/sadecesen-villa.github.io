@@ -1,5 +1,7 @@
+# Rev 91: 17:00–22:00 were replaced in days/2026-11-29.json (livelier fireside evening). Do not regenerate the Trabzonspor 17:00 block — football is a permanent ban.
+raise SystemExit('Stop: days/2026-11-29.json is the source of truth after rev 91. Do not rerun this builder — it would wipe the evening refresh and could bring football back.')
 # Builds days/2026-11-29.json — Sunday with Şerif, hourly sets 14:00–02:00.
-# 14 welcome · 15 Black Sea nature & history · 16 Karadeniz table · 17 Trabzonspor
+# 14 welcome · 15 Black Sea nature & history · 16 Karadeniz table · 17 fireside legends (rev 91, no football)
 # 18 illusions to look at together · 19 solve together + scale (Black Sea from space)
 # 20 Kaçkars & yaylas (calmer) · 21 evening tea & words · 22 misty highland night
 # 23–02 calm Black Sea night reel (stills + quiet generators, no video).

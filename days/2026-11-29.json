@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
- "rev": 90,
- "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept.",
+ "rev": 91,
+ "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept. Rev 91: replaced 17:00–22:00 with a livelier fireside evening (no football; 15–20s scenes, quizzes, beautiful places, CSS illusions). 20:00 friendship welcome is a one-minute one-shot. 23:00 bedtime reel kept.",
  "sets": [
   {
    "id": "h-11-29-14",
@@ -59,7 +59,7 @@
     {
      "k": "hzriddle",
      "d": 34,
-     "q": "İnce belli, kırmızı elbiseli;|sohbetin baş köşesinde oturur.|Nedir?",
+     "q": "İnce belli, kırmızı elbiseli;<br>sohbetin baş köşesinde oturur.<br>Nedir?",
      "qe": "A slim waist and a red dress, always in the seat of honour when friends talk. What is it?",
      "a": "Çay! (ince belli bardak)",
      "ae": "Tea — in a tulip glass!",
@@ -231,7 +231,7 @@
     {
      "k": "hzriddle",
      "d": 34,
-     "q": "Kışı bekler, tavada dizilir,|limonla güler.|Nedir?",
+     "q": "Kışı bekler, tavada dizilir,<br>limonla güler.<br>Nedir?",
      "qe": "It waits for winter, lines up in the pan, and smiles with lemon. What is it?",
      "a": "Hamsi!",
      "ae": "Hamsi — Black Sea anchovy!",
@@ -244,201 +244,488 @@
   },
   {
    "id": "h-11-29-17",
-   "name": "Bordo-Mavi · Trabzonspor — birlikte tahmin · guess together",
+   "name": "Şömine Başı: Efsaneler ve Horon · By the Fire: Legends & Horon",
    "from": "2026-11-29T17:00",
    "until": "2026-11-29T18:00",
    "items": [
     {
-     "k": "hzfact",
-     "d": 34,
-     "big": "2 Ağustos 1967",
-     "tr": "Trabzonspor, şehrin köklü takımlarının birleşmesiyle 2 Ağustos 1967’de kuruldu. Lakabı: Karadeniz Fırtınası. Renkleri: bordo-mavi.",
-     "en": "Trabzonspor was founded on 2 August 1967, when the city’s old clubs came together. Nickname: the Black Sea Storm. Colours: claret and blue.",
-     "src": "Bordo-Mavililer · The Claret-Blues",
-     "c1": "#4a1020",
-     "c2": "#120308"
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h9-sera.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Sera Gölü, Akçaabat",
+     "tr": "Sera Gölü: heyelanla doğmuş, hemen yakınızda — Akçaabat",
+     "en": "Sera Lake: born of a landslide, just nearby — Akçaabat",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
     },
     {
-     "k": "hzfact",
-     "d": 34,
-     "big": "1975–76",
-     "tr": "İlk şampiyonluğunu 1975–76’da kazandı: ligde İstanbul dışından şampiyon olan ilk takım oldu. O düzen bir daha eskisi gibi olmadı.",
-     "en": "Its first title came in 1975–76: the first league champion from outside Istanbul. The old order was never quite the same again.",
-     "src": "Anadolu’nun ilk şampiyonu · Anatolia’s first champion",
-     "c1": "#4a1020",
-     "c2": "#120308"
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h10-kumbet.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Kümbet, Giresun",
+     "tr": "Kümbet Yaylası, Giresun dağlarında",
+     "en": "Kümbet highland, in the mountains of Giresun",
+     "cr": "Foto · Photo: Zeynel Cebeci · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/hs-harbour.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Trabzon",
+     "tr": "Trabzon limanı, bakır bir ışıkta",
+     "en": "Trabzon harbour, in copper light",
+     "cr": "Foto · Photo: Bertramz · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/h10-kaymakli.jpg",
+     "lb": "Yeri Bilin · Guess the Place",
+     "q": "Trabzon’da, kayalığa yaslanmış bu eski manastır hangisi?",
+     "qe": "This old monastery, set against the rock in Trabzon — which one?",
+     "a": "Kaymaklı Manastırı",
+     "ae": "Kaymaklı Monastery, Trabzon",
+     "sec": 12,
+     "cr": "Foto · Photo: Dosseman · CC BY-SA 4.0 · Wikimedia Commons",
+     "hint": "Sümela değil; şehrin iç tarafında · Not Sümela; on the city side"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/h10-yason.jpg",
+     "lb": "Efsaneyi Bilin · Guess the Legend",
+     "q": "Ordu’da bu burnun adı hangi efsane kahramanından gelir?",
+     "qe": "This cape in Ordu is named after which legend?",
+     "a": "Jason — Altın Post’u arayan Argonotların kaptanı",
+     "ae": "Jason — captain of the Argonauts, in search of the Golden Fleece",
+     "sec": 12,
+     "cr": "Foto · Photo: Zeynel Cebeci · CC BY-SA 4.0 · Wikimedia Commons",
+     "hint": "Yason Burnu · Cape Jason"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h14-kemence.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo",
+     "tr": "Karadeniz’in sesi: atölyede bir kemençe doğuyor",
+     "en": "The sound of the Black Sea: a kemençe being born in the workshop",
+     "cr": "Foto · Photo: Metininan61 · CC0 · kamu malı · public domain · Wikimedia Commons"
     },
     {
      "k": "hzriddle",
-     "d": 40,
-     "q": "1975 ile 1984 arasında|Trabzonspor kaç kez|lig şampiyonu oldu?",
-     "qe": "Between 1975 and 1984, how many times did Trabzonspor win the league?",
-     "a": "Altı kez: 1975–76, 1976–77, 1978–79, 1979–80, 1980–81 ve 1983–84. (Arka arkaya altı değil — üç sezon da kıl payı kaçtı.)",
-     "ae": "Six times: 1975–76, 1976–77, 1978–79, 1979–80, 1980–81 and 1983–84. (Not six in a row — they missed three of those seasons by a whisker.)",
-     "sec": 20,
-     "c1": "#3a1420",
-     "c2": "#0c0306",
-     "hint": "Altı ile yedi arasında bir sayı · A number between six and seven"
+     "d": 19,
+     "q": "Doğru mu, yanlış mı?<br>Karadeniz kemençesinin üç teli vardır.",
+     "qe": "True or false? The Black Sea kemençe has three strings.",
+     "a": "Doğru! Üç tel, dizde tutulur, yayla çalınır.",
+     "ae": "True! Three strings, held on the knee, played with a bow.",
+     "sec": 12,
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "hint": "Sayıyı bir elin parmaklarıyla sayın · Count on the fingers of one hand"
     },
     {
      "k": "hzfact",
-     "d": 36,
-     "big": "1.110 dakika",
-     "tr": "Şenol Güneş, 17 Eylül 1978 ile 18 Şubat 1979 arasında 1.110 dakika gol yemedi. Bu, Türkiye liglerinin en uzun gole kapanma serisidir.",
-     "en": "Between 17 September 1978 and 18 February 1979, Şenol Güneş went 1,110 minutes without conceding. It is still the longest such run in Turkey’s leagues.",
-     "src": "Efsane kaleci, sonra hoca · Legendary goalkeeper, later the coach",
-     "c1": "#1a3040",
-     "c2": "#070b10"
-    },
-    {
-     "k": "hzfact",
-     "d": 34,
-     "big": "2021–22",
-     "tr": "Altıncı şampiyonluktan sonra 38 yıl geçti. Yedinci unvan 2021–22’de geldi. Şehir, yine bordo-maviye büründü.",
-     "en": "Thirty-eight years passed after the sixth title. The seventh arrived in 2021–22, and the city turned claret and blue once more.",
-     "src": "Yedinci yıldız · The seventh star",
-     "c1": "#4a1020",
-     "c2": "#120308"
-    },
-    {
-     "k": "hzfact",
-     "d": 30,
-     "big": "≈ 41.000",
-     "tr": "2016’da açılan Şenol Güneş Spor Kompleksi (Akyazı) yaklaşık 41.000 kişilik. Eski ev, Hüseyin Avni Aker’di.",
-     "en": "The Şenol Güneş Sports Complex at Akyazı opened in 2016 and holds about 41,000. The old home was Hüseyin Avni Aker.",
-     "src": "Yeni ev · The new home",
-     "c1": "#1a3040",
-     "c2": "#070b10"
+     "d": 16,
+     "big": "Horon",
+     "tr": "Karadeniz’in oyunu: el ele, çizgi ya da halka. Omuzlar ve dizler titrer; yanında kemençe.",
+     "en": "The dance of the Black Sea: hand in hand, in a line or a circle. Shoulders and knees tremble; a kemençe leads.",
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "src": "Horon · kemençe"
     },
     {
      "k": "hzriddle",
-     "d": 30,
-     "q": "Bordo ve mavi giyerim,|Karadeniz’in fırtınasıyım,|1967’de doğdum.|Kimim?",
-     "qe": "I wear claret and blue, I am the storm of the Black Sea, I was born in 1967. Who am I?",
-     "a": "Trabzonspor!",
-     "ae": "Trabzonspor!",
-     "sec": 14,
-     "c1": "#3a1420",
-     "c2": "#0c0306"
+     "d": 19,
+     "q": "Doğru mu, yanlış mı?<br>Horon yalnızca düğünlerde oynanır.",
+     "qe": "True or false? Horon is only danced at weddings.",
+     "a": "Yanlış. Yaylada, şenlikte, sofranın açıldığı her yerde oynanır.",
+     "ae": "False. It’s danced on the high pastures, at festivals, wherever the table is open.",
+     "sec": 12,
+     "c1": "#2c1a16",
+     "c2": "#0a0605"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/hs-ayasofya.jpg",
+     "lb": "Yeri Bilin · Guess the Place",
+     "q": "Denize bakan bu taş yapı, hangi şehrin Ayasofya’sı?",
+     "qe": "This stone building looking out to the sea — which city’s Hagia Sophia?",
+     "a": "Trabzon Ayasofyası — 13. yüzyıl, kıyıda.",
+     "ae": "The Hagia Sophia of Trabzon — 13th century, on the shore.",
+     "sec": 12,
+     "cr": "Foto · Photo: Balkanique · CC BY-SA 4.0 · Wikimedia Commons",
+     "hint": "İstanbul değil · Not Istanbul"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h15-kuzalan.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Kuzalan, Giresun",
+     "tr": "Kuzalan Şelalesi, Giresun ormanında",
+     "en": "Kuzalan Falls, in the forests of Giresun",
+     "cr": "Foto · Photo: Zeynel Cebeci · CC BY-SA 4.0 · Wikimedia Commons",
+     "fit": "contain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h15-elevitmist.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Elevit, Çamlıhemşin",
+     "tr": "Elevit Yaylası, sisin içinde — Çamlıhemşin",
+     "en": "Elevit highland, in the mist — Çamlıhemşin",
+     "cr": "Foto · Photo: Merve ÇELİK · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzriddle",
+     "d": 20,
+     "q": "Hangisi daha yüksek?<br>Kaçkar mı, Machu Picchu mu?",
+     "qe": "Which is higher — the Kaçkars, or Machu Picchu?",
+     "a": "Kaçkar! Zirve yaklaşık 3.937 metre. Machu Picchu yaklaşık 2.430.",
+     "ae": "The Kaçkars! The summit is about 3,937 metres. Machu Picchu is about 2,430.",
+     "sec": 12,
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "hint": "Bizim dağlarımıza güvenin · Trust our own mountains"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/ev-meydan.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Trabzon, Meydan",
+     "tr": "Akşam düştü: şimdi şömine, şarap, biraz sohbet",
+     "en": "Evening’s in: now the fire, the wine, a little talk",
+     "cr": "Foto · Photo: Robot8A · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 15,
+     "big": "3 tel",
+     "tr": "Küçük, dizde, yayla konuşur. Horonun kalbi odur.",
+     "en": "Small, on the knee, it speaks with a bow. It is the heart of the horon.",
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "src": "Karadeniz kemençesi · The Black Sea kemençe"
     }
    ]
   },
   {
    "id": "h-11-29-18",
-   "name": "Göz Oyunları: Birlikte Bakalım · Tricks of the Eye: Let’s Look Together",
+   "name": "Göz Oyunları · Tricks of the Eye",
    "from": "2026-11-29T18:00",
    "until": "2026-11-29T19:00",
    "items": [
     {
-     "k": "hzchecker",
-     "d": 56
+     "k": "hzfact",
+     "d": 14,
+     "big": "Bakın",
+     "tr": "Gözünüze güvenmeyin. Birlikte bakın — evet mi, hayır mı?",
+     "en": "Don’t trust your eyes. Look together — yes or no?",
+     "c1": "#1a2b28",
+     "c2": "#060a09",
+     "src": "Göz oyunları · Tricks of the eye"
     },
     {
-     "k": "hzjastrow",
-     "d": 52
+     "k": "hzbarber",
+     "d": 19
     },
     {
-     "k": "hzcafe",
-     "d": 50
+     "k": "hzdrift",
+     "d": 18
+    },
+    {
+     "k": "hzwaterfall",
+     "d": 20
+    },
+    {
+     "k": "hzfraser",
+     "d": 18
+    },
+    {
+     "k": "hzpinna",
+     "d": 18
+    },
+    {
+     "k": "hzouchi",
+     "d": 18
+    },
+    {
+     "k": "hzsfm",
+     "d": 19
+    },
+    {
+     "k": "hzmib",
+     "d": 18
+    },
+    {
+     "k": "hzsilence",
+     "d": 18
     },
     {
      "k": "hzscint",
-     "d": 50
+     "d": 18
+    },
+    {
+     "k": "hzcafe",
+     "d": 18
+    },
+    {
+     "k": "hzchecker",
+     "d": 18
+    },
+    {
+     "k": "hzjastrow",
+     "d": 18
+    },
+    {
+     "k": "hzmuller",
+     "d": 18
+    },
+    {
+     "k": "hzshepard",
+     "d": 18
+    },
+    {
+     "k": "hzponzo",
+     "d": 18
+    },
+    {
+     "k": "hzhering",
+     "d": 17
+    },
+    {
+     "k": "hzkaniz",
+     "d": 17
+    },
+    {
+     "k": "hztroxler",
+     "d": 19
     },
     {
      "k": "hzstroop",
-     "d": 56
+     "d": 22
     },
     {
      "k": "hzfact",
-     "d": 30,
-     "big": "200 milisaniye",
-     "tr": "Bir görüntünün beynine “oturması” yaklaşık beşte bir saniye sürer. Bu yüzden illüzyonlar, göz değil, beynin tahminleri yüzünden çalışır.",
-     "en": "It takes about a fifth of a second for a picture to “settle” in your brain. Illusions work because of the brain’s guesses, not because the eye is wrong.",
-     "src": "Göz ve beyin · Eye and brain",
-     "c1": "#1a2230",
-     "c2": "#05070b"
+     "d": 18,
+     "big": "0,1 sn",
+     "tr": "Gözden beyne giden sinyal yaklaşık onda bir saniye sürer. Beyin bazen arayı kendi tahminle doldurur — bu yüzden yanılırız.",
+     "en": "The signal from eye to brain takes about a tenth of a second. The brain sometimes fills the gap with a guess — that’s why we get it wrong.",
+     "c1": "#1a2b28",
+     "c2": "#060a09",
+     "src": "Göz ve beyin · Eye and brain"
     }
    ]
   },
   {
    "id": "h-11-29-19",
-   "name": "Birlikte Çözelim · Let’s Solve It Together",
+   "name": "Dünyanın En Güzel Yerleri · The World’s Most Beautiful Places",
    "from": "2026-11-29T19:00",
    "until": "2026-11-29T20:00",
    "items": [
     {
      "k": "hzphoto",
-     "d": 44,
-     "f": "m/h29-bsswirl.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Karadeniz uzaydan · the Black Sea from space (NASA)",
-     "tr": "Uzaydan Karadeniz: turkuaz kıvrımlar denizin içinde",
-     "en": "The Black Sea from space — turquoise swirls in the water",
-     "cr": "Foto · Photo: Norman Kuring / NASA · kamu malı · public domain · Wikimedia Commons",
-     "fact": "O kıvrımlar boya değil: ilkbaharda çoğalan fitoplankton, yani mikroskobik bitkiler. NASA’nın uydusu, bu denizi böyle gördü",
-     "facte": "Those swirls are not dye — they are phytoplankton, tiny plants that bloom in spring. A NASA satellite saw the sea this way",
-     "fit": "contain"
+     "d": 17,
+     "f": "m/h12-machu.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Peru",
+     "tr": "Machu Picchu, And dağlarında",
+     "en": "Machu Picchu, in the Andes",
+     "cr": "Foto · Photo: Martin St-Amant · CC BY-SA 3.0 · Wikimedia Commons"
     },
     {
-     "k": "hzsteps",
-     "d": 62,
-     "lb": "Ölçek Yolculuğu · Scale Journey",
-     "q": "Bir çay yaprağından Karadeniz’e",
-     "e": "From a tea leaf to the Black Sea",
-     "c1": "#143044",
-     "c2": "#050a10",
-     "gap": 8,
-     "steps": [
-      [
-       "Bir çay yaprağı sadece birkaç santim",
-       "A tea leaf is only a few centimetres long",
-       "🍃"
-      ],
-      [
-       "Rize’nin bir yamacında bu yapraklardan milyonlarca var",
-       "On one hillside in Rize there are millions of them",
-       ""
-      ],
-      [
-       "Karadeniz, doğudan batıya yaklaşık 1.200 kilometre",
-       "The Black Sea is about 1,200 kilometres from east to west",
-       "🌊"
-      ],
-      [
-       "En derin yeri 2.200 metreyi geçer — iki kilometreden fazla su",
-       "At its deepest it is more than 2,200 metres — over two kilometres of water",
-       ""
-      ]
-     ],
-     "fin": "Şimdi o denizin kıyısındasınız; az önce uzaydan gördüğünüz aynı su",
-     "fine": "You are on the shore of that same sea you just saw from space"
-    },
-    {
-     "k": "hzhalve",
-     "d": 92
-    },
-    {
-     "k": "hzbirthday",
-     "d": 88
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/h12-petra.jpg",
+     "lb": "Yeri Bilin · Guess the Place",
+     "q": "Bu pembe cephe, kayaya oyulmuş. Neresi?",
+     "qe": "This pink façade, cut from the rock. Where is it?",
+     "a": "Petra, Ürdün — El Hazne, Hazinedar.",
+     "ae": "Petra, Jordan — Al-Khazneh, the Treasury.",
+     "sec": 12,
+     "cr": "Foto · Photo: twiga-swala · CC BY-SA 2.0 · Wikimedia Commons"
     },
     {
      "k": "hzriddle",
-     "d": 42,
-     "q": "Bir evde 2 anne, 2 kız,|1 büyükanne ve 1 torun var.|En az kaç kişi vardır?",
-     "qe": "In a house there are 2 mothers, 2 daughters, 1 grandmother and 1 granddaughter. What is the smallest number of people?",
-     "a": "Üç kişi! Büyükanne, kızı ve torun — her biri iki rolü birden taşır.",
-     "ae": "Three people: a grandmother, her daughter and her granddaughter — each one holds two roles.",
-     "sec": 22,
-     "c1": "#24303a",
-     "c2": "#070a0d"
+     "d": 20,
+     "q": "Hangisi daha derin?<br>Grand Canyon mı, Karadeniz mi?",
+     "qe": "Which is deeper — the Grand Canyon, or the Black Sea?",
+     "a": "Karadeniz! En derin yeri 2.200 metreyi geçer. Grand Canyon yaklaşık 1.800.",
+     "ae": "The Black Sea! At its deepest it is more than 2,200 metres. The Grand Canyon is about 1,800.",
+     "sec": 12,
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "hint": "Az önce evinizdeki denizi düşünün · Think of the sea at your door"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h14-grandcanyon.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Arizona",
+     "tr": "Grand Canyon — büyük, evet; Karadeniz daha derin",
+     "en": "The Grand Canyon — vast, yes; the Black Sea is deeper",
+     "cr": "Foto · Photo: Tuxyso · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h13-fuji.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Japonya · Japan",
+     "tr": "Fuji, Kawaguchi Gölü’nden",
+     "en": "Fuji, from Lake Kawaguchi",
+     "cr": "Foto · Photo: Suicasmo · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/h74-zhangjiajie.jpg",
+     "lb": "Yeri Bilin · Guess the Place",
+     "q": "Bu dik taş ormanı hangi ülkede?",
+     "qe": "This forest of stone pillars — in which country?",
+     "a": "Zhangjiajie, Çin. Avatar filmine ilham verdiği söylenir.",
+     "ae": "Zhangjiajie, China. It is said to have inspired the film Avatar.",
+     "sec": 12,
+     "cr": "Foto · Photo: Xiquinho Silva · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h14-manarola.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · İtalya · Italy",
+     "tr": "Manarola, Cinque Terre — kayalığa asılı bir köy",
+     "en": "Manarola, Cinque Terre — a village hung on the cliff",
+     "cr": "Foto · Photo: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/h14-moraine.jpg",
+     "lb": "Yeri Bilin · Guess the Place",
+     "q": "Bu turkuaz göl hangi ulusal parkta?",
+     "qe": "This turquoise lake is in which national park?",
+     "a": "Moraine Gölü, Banff — Kanada Kayalık Dağları.",
+     "ae": "Moraine Lake, Banff — the Canadian Rockies.",
+     "sec": 12,
+     "cr": "Foto · Photo: Tobias Alt, Tobi 87 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h14-faroe.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Faroe Adaları",
+     "tr": "Faroe Adaları, yeşil ve dik",
+     "en": "The Faroe Islands, green and steep",
+     "cr": "Foto · Photo: Eric Welch eric_welch · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/h14-dragontree.jpg",
+     "lb": "Yeri Bilin · Guess the Place",
+     "q": "Bu ejderha ağaçları hangi adada büyür?",
+     "qe": "These dragon trees grow on which island?",
+     "a": "Sokotra, Yemen açıklarında.",
+     "ae": "Socotra, off the coast of Yemen.",
+     "sec": 12,
+     "cr": "Foto · Photo: Alex38 · CC BY 4.0 · Wikimedia Commons",
+     "fit": "contain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h15-matheson.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Yeni Zelanda · New Zealand",
+     "tr": "Matheson Gölü: Cook Dağı, suyun içinde",
+     "en": "Lake Matheson: Mount Cook, inside the water",
+     "cr": "Foto · Photo: Pseudopanax at English Wikipedia · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h10-lavender.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Fransa · France",
+     "tr": "Lavanta tarlaları, Fransa’nın Drôme bölgesinde",
+     "en": "Lavender fields, in the Drôme, France",
+     "cr": "Foto · Photo: John Samuel · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/h12-celsus.jpg",
+     "lb": "Yeri Bilin · Guess the Place",
+     "q": "Bu iki katlı kütüphane, hangi antik kentte?",
+     "qe": "This two-storey library is in which ancient city?",
+     "a": "Efes — Celsus Kütüphanesi.",
+     "ae": "Ephesus — the Library of Celsus.",
+     "sec": 12,
+     "cr": "Foto · Photo: Benh LIEU SONG · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h10-reef.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Büyük Set Resifi · Great Barrier Reef",
+     "tr": "Mercan, Flynn Resifi’nde — Avustralya",
+     "en": "Coral, on Flynn Reef — Australia",
+     "cr": "Foto · Photo: Toby Hudson · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h14-prague.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Prag · Prague",
+     "tr": "Prag Kalesi, Charles Köprüsü’nden gece",
+     "en": "Prague Castle, at night from Charles Bridge",
+     "cr": "Foto · Photo: Lucas Garron · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h14-aurora.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Norveç · Norway",
+     "tr": "Kuzey ışıkları, Norveç üzerinde",
+     "en": "The northern lights, over Norway",
+     "cr": "Foto · Photo: Carsten · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/h74-taj.jpg",
+     "lb": "Yeri Bilin · Guess the Place",
+     "q": "Suya yansıyan bu beyaz türbe neresi?",
+     "qe": "This white tomb, reflected in the water — where is it?",
+     "a": "Tac Mahal, Agra. 1632’de başlandı.",
+     "ae": "The Taj Mahal, Agra. Work began in 1632.",
+     "sec": 12,
+     "cr": "Foto · Photo: Antrix3 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzriddle",
+     "d": 20,
+     "q": "Yılı bilin.<br>Tac Mahal’in yapımına hangi yıl başlandı?",
+     "qe": "Guess the year. In which year did work begin on the Taj Mahal?",
+     "a": "1632. Yaklaşık 22 yıl sürdü.",
+     "ae": "1632. It took about 22 years.",
+     "sec": 12,
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "hint": "On yedinci yüzyılın ilk yarısı · The first half of the seventeenth century"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "3.937 m",
+     "tr": "Kaçkar’ın zirvesi, Machu Picchu’dan bin beş yüz metre daha yüksek.",
+     "en": "The Kaçkar summit is some 1,500 metres higher than Machu Picchu.",
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "src": "Bizim dağlar · Our own mountains"
     }
    ]
   },
   {
-   "id": "h-11-29-20",
-   "name": "Kaçkarlar ve Yaylalar · The Kaçkars & the Highlands",
+   "id": "h-11-29-20w",
+   "name": "Üç Dost · Three Friends",
    "from": "2026-11-29T20:00",
-   "until": "2026-11-29T21:00",
+   "until": "2026-11-29T20:01",
    "items": [
     {
      "k": "hzwelcome",
@@ -459,177 +746,466 @@
      "tr": "Bu akşam villada: M, Şerif ve Osman",
      "en": "This evening at the villa: M, Şerif and Osman",
      "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons"
-    },
+    }
+   ]
+  },
+  {
+   "id": "h-11-29-20",
+   "name": "Daha Uzak, Daha Yakın · Farther, and Closer to Home",
+   "from": "2026-11-29T20:01",
+   "until": "2026-11-29T21:00",
+   "items": [
     {
      "k": "hzphoto",
-     "d": 42,
-     "f": "m/so-kackar.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Kaçkar Dağları, Yedigöller",
-     "tr": "Yüksek göller ve çıplak sırtlar, Kaçkarlar’da",
-     "en": "High lakes and bare ridges in the Kaçkars",
-     "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons",
-     "fact": "Kaçkar Tepesi 3.937 metre: Doğu Karadeniz’in çatısı. Yedigöller, buzul çağından kalma çanaklarda durur",
-     "facte": "Kaçkar peak is 3,937 metres — the roof of the eastern Black Sea. The Seven Lakes sit in bowls left by the ice age"
-    },
-    {
-     "k": "hzphoto",
-     "d": 42,
-     "f": "m/so-pokut.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Pokut Yaylası, Çamlıhemşin",
-     "tr": "Çamların üstünde, yayla evleri ve uzakta karlı zirveler",
-     "en": "Above the pines: yayla houses and snowy peaks far away",
-     "cr": "Foto · Photo: Kadir KARA · CC BY-SA 4.0 · Wikimedia Commons",
-     "fact": "Yayla, yazın hayvanların ve insanların çıktığı yüksek çayır demek. Pokut, Fırtına Vadisi’ne bakan en sevilenlerden",
-     "facte": "A yayla is a high meadow where people and animals go in summer. Pokut, looking over the Fırtına Valley, is one of the best loved"
-    },
-    {
-     "k": "hzphoto",
-     "d": 42,
-     "f": "m/h29-palovit.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Palovit Şelalesi, Çamlıhemşin",
-     "tr": "Ormanın içinden düşen Palovit Şelalesi",
-     "en": "Palovit waterfall, falling through the forest",
-     "cr": "Foto · Photo: BSRF · CC BY-SA 4.0 · Wikimedia Commons",
-     "fit": "contain",
-     "pos": "50% 40%"
-    },
-    {
-     "k": "hzphoto",
-     "d": 40,
-     "f": "m/h29-karagol.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Karagöl, Şavşat · Artvin",
-     "tr": "Çamların arasındaki yeşil göl",
-     "en": "A green lake among the pines",
-     "cr": "Foto · Photo: Fatih Ağyar · CC BY-SA 4.0 · Wikimedia Commons",
-     "fact": "Artvin, Şavşat’taki bu Karagöl, heyelanın bir vadiyi kapatmasıyla oluşmuş. Sakin, soğuk ve koyu yeşil",
-     "facte": "This Karagöl in Şavşat, Artvin, was made when a landslide closed a valley. Quiet, cold and deep green"
-    },
-    {
-     "k": "hzchoose",
-     "d": 40,
-     "q": "Sabah nerede uyanmak isterdiniz?",
-     "qe": "Where would you rather wake up in the morning?",
-     "a": {
-      "f": "m/so-pokut.jpg",
-      "t": "Pokut Yaylası’nda, evlerin arasında",
-      "e": "On Pokut plateau, among the houses",
-      "tag": "Pokut"
-     },
-     "b": {
-      "f": "m/so-kackar.jpg",
-      "t": "Kaçkar göllerinin kenarında",
-      "e": "At the edge of the Kaçkar lakes",
-      "tag": "Yedigöller"
-     },
-     "p": "Herkes birini seçsin, sonra nedenini söylesin",
-     "pe": "Everyone picks one, then says why",
-     "cr": "Fotoğraflar · Photos: Kadir KARA · CC BY-SA 4.0; Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons"
+     "d": 17,
+     "f": "m/h15-elevitmist.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Elevit Yaylası",
+     "tr": "Sis dağda duruyor. Bir yudum daha.",
+     "en": "The mist is holding on the mountain. Another sip.",
+     "cr": "Foto · Photo: Merve ÇELİK · CC BY-SA 4.0 · Wikimedia Commons"
     },
     {
      "k": "hzguess",
-     "d": 38,
-     "f": "m/h29-karagol.jpg",
-     "lb": "Sohbet Sorusu · Conversation Starter — Gerçek Fotoğraf · Real Photo · Karagöl, Şavşat",
-     "q": "Şerif’e sorsan, Karadeniz’in en güzel yaylası hangisi — ve neden?",
-     "qe": "If you asked Şerif: which is the most beautiful yayla on the Black Sea, and why?",
-     "p": "Sırayla anlatın! · Take turns!",
-     "cr": "Foto · Photo: Fatih Ağyar · CC BY-SA 4.0 · Wikimedia Commons"
+     "d": 19,
+     "f": "m/h10-kumbet.jpg",
+     "lb": "Yeri Bilin · Guess the Place",
+     "q": "Bu yeşil yayla hangi ilimizin dağlarında?",
+     "qe": "This green highland is in the mountains of which province?",
+     "a": "Giresun — Kümbet Yaylası.",
+     "ae": "Giresun — Kümbet highland.",
+     "sec": 12,
+     "cr": "Foto · Photo: Zeynel Cebeci · CC BY-SA 4.0 · Wikimedia Commons",
+     "hint": "Trabzon’un batısı · West of Trabzon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h14-manarola.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Manarola",
+     "tr": "Bir köy, denize doğru basamak basamak",
+     "en": "A village, stepping down toward the sea",
+     "cr": "Foto · Photo: This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would m · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h12-machu.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Machu Picchu",
+     "tr": "Bulutların altına kurulmuş bir kent",
+     "en": "A city built under the clouds",
+     "cr": "Foto · Photo: Martin St-Amant · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzriddle",
+     "d": 19,
+     "q": "Doğru mu, yanlış mı?<br>Machu Picchu, Kaçkar’dan daha yüksektedir.",
+     "qe": "True or false? Machu Picchu is higher than the Kaçkars.",
+     "a": "Yanlış. Kaçkar yaklaşık 3.937 m; Machu Picchu yaklaşık 2.430 m.",
+     "ae": "False. The Kaçkars are about 3,937 m; Machu Picchu about 2,430 m.",
+     "sec": 12,
+     "c1": "#2c1a16",
+     "c2": "#0a0605"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h13-fuji.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Fuji",
+     "tr": "Sakin bir göl, bir kış dağı",
+     "en": "A still lake, a winter mountain",
+     "cr": "Foto · Photo: Suicasmo · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h14-faroe.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Faroe",
+     "tr": "Koyunlar, uçurumlar, yeşil çatı",
+     "en": "Sheep, cliffs, a green roof",
+     "cr": "Foto · Photo: Eric Welch eric_welch · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/h15-matheson.jpg",
+     "lb": "Yeri Bilin · Guess the Place",
+     "q": "Bu yansıma hangi ülkenin gölünde?",
+     "qe": "This reflection is in a lake in which country?",
+     "a": "Yeni Zelanda — Matheson Gölü, Cook Dağı.",
+     "ae": "New Zealand — Lake Matheson, Mount Cook.",
+     "sec": 12,
+     "cr": "Foto · Photo: Pseudopanax at English Wikipedia · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h10-reef.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Flynn Resifi",
+     "tr": "Suyun altında bir bahçe",
+     "en": "A garden under the water",
+     "cr": "Foto · Photo: Toby Hudson · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h14-prague.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Prag",
+     "tr": "Nehir, köprü, bir kale",
+     "en": "A river, a bridge, a castle",
+     "cr": "Foto · Photo: Lucas Garron · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h14-aurora.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Kuzey ışıkları",
+     "tr": "Gökyüzü bu gece dans etseydi, böyle olurdu",
+     "en": "If the sky danced tonight, it would look like this",
+     "cr": "Foto · Photo: Carsten · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h74-zhangjiajie.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Zhangjiajie",
+     "tr": "Taştan bir orman, sisin içinde",
+     "en": "A forest of stone, inside the mist",
+     "cr": "Foto · Photo: Xiquinho Silva · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h10-lavender.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Drôme",
+     "tr": "Mor bir deniz, rüzgârla dalgalanır",
+     "en": "A purple sea, rippling in the wind",
+     "cr": "Foto · Photo: John Samuel · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h14-moraine.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Moraine Gölü",
+     "tr": "Buzul sütü: turkuazın sırrı budur",
+     "en": "Glacial milk: that is the secret of the turquoise",
+     "cr": "Foto · Photo: Tobias Alt, Tobi 87 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "2.200 m",
+     "tr": "Karadeniz’in en derin yeri, Grand Canyon’dan daha derin.",
+     "en": "The deepest point of the Black Sea is deeper than the Grand Canyon.",
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "src": "Bizim deniz · Our own sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h9-sera.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Sera Gölü",
+     "tr": "Ve evinize yakın bir göl: Sera, Akçaabat",
+     "en": "And a lake close to home: Sera, in Akçaabat",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
     }
    ]
   },
   {
    "id": "h-11-29-21",
-   "name": "Akşam Çayı ve Sözler · Evening Tea & Words",
+   "name": "Şarap, Peynir, Şerefe · Wine, Cheese, Cheers",
    "from": "2026-11-29T21:00",
    "until": "2026-11-29T22:00",
    "items": [
     {
      "k": "hzphoto",
-     "d": 38,
-     "f": "m/ev-tea2.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Türk çayı · Turkish tea",
-     "tr": "Bir bardak daha: sohbetin ortası",
-     "en": "One more glass — the middle of the conversation",
-     "cr": "Foto · Photo: Nevit Dilmen · CC BY-SA 3.0 · Wikimedia Commons",
-     "pos": "50% 60%"
+     "d": 17,
+     "f": "m/ev-uzunsokak.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Trabzon, Uzun Sokak",
+     "tr": "Uzun Sokak akşamı. Şimdi ev, şarap, ateş.",
+     "en": "An evening on Uzun Sokak. Now home, wine, the fire.",
+     "cr": "Foto · Photo: Alaexis · CC BY-SA 3.0 · Wikimedia Commons",
+     "fit": "contain"
     },
     {
-     "k": "hzquote",
-     "d": 42,
-     "tr": "Dostlar birbirinin|aynasıdır.",
-     "en": "Friends are mirrors to one another.",
-     "pal": "clay"
+     "k": "hzfact",
+     "d": 17,
+     "big": "Anadolu",
+     "tr": "Anadolu, dünyanın en eski bağ bölgelerinden biridir. Kadeh, uzun bir hikâyenin ucu.",
+     "en": "Anatolia is one of the world’s oldest wine regions. The glass in your hand is the end of a long story.",
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "src": "Şarap · Wine"
     },
     {
-     "k": "hzguess",
-     "d": 38,
-     "f": "m/so-hamsikoy.jpg",
-     "lb": "Sohbet Sorusu · Conversation Starter — Gerçek Fotoğraf · Real Photo · Hamsiköy",
-     "q": "Bu akşam bir Karadeniz yemeği yapacak olsanız, hangisini seçerdiniz?",
-     "qe": "If you cooked one Black Sea dish this evening, which would you choose?",
-     "p": "Sırayla anlatın! · Take turns!",
-     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
+     "k": "hzfact",
+     "d": 16,
+     "big": "Kalecik",
+     "tr": "Kalecik Karası: Ankara’nın Kalecik ilçesine özgü, canlı bir kırmızı üzüm.",
+     "en": "Kalecik Karası: a bright red grape native to Kalecik, in the Ankara region.",
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "src": "Kalecik Karası"
     },
     {
      "k": "hzriddle",
-     "d": 32,
-     "q": "Benim evim yok ama her sofrada yerim var;|beni içince dil çözülür, kalp yumuşar.|Nedir?",
-     "qe": "I have no house, yet I have a place at every table. Drink me, and tongues loosen and hearts soften. What am I?",
-     "a": "Çay.",
-     "ae": "Tea.",
-     "sec": 16,
-     "c1": "#22303a",
-     "c2": "#06090c",
-     "hint": "Kırmızı, sıcak, ince belli · Red, hot, slim-waisted"
+     "d": 17,
+     "q": "Doğru mu, yanlış mı?<br>Kalecik Karası, Ankara yöresine özgü bir kırmızı üzümdür.",
+     "qe": "True or false? Kalecik Karası is a red grape native to the Ankara region.",
+     "a": "Doğru.",
+     "ae": "True.",
+     "sec": 10,
+     "c1": "#2c1a16",
+     "c2": "#0a0605"
     },
     {
-     "k": "hzquote",
-     "d": 40,
-     "tr": "Gel, ne olursan ol,|yine gel.",
-     "en": "Come, come again, whoever you are.",
-     "pal": "night"
+     "k": "hzfact",
+     "d": 18,
+     "big": "Öküzgözü",
+     "tr": "Öküzgözü Elazığ’dan, Boğazkere ise Doğu Anadolu’nun sert, tannikli üzümü. Çoğu şişede ikisi kucaklaşır.",
+     "en": "Öküzgözü comes from Elazığ; Boğazkere is the firm, tannic grape of eastern Anatolia. In many bottles the two meet.",
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "src": "İki üzüm · Two grapes"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "Narince",
+     "tr": "Narince, Tokat’ın beyaz üzümü: narenciye ve çiçek, taze bir kadeh.",
+     "en": "Narince is Tokat’s white grape: citrus and flowers, in a fresh glass.",
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "src": "Narince · Tokat"
+    },
+    {
+     "k": "hzriddle",
+     "d": 20,
+     "q": "Yılı bilin.<br>Çay Kurumu hangi yıl kanunla kuruldu?",
+     "qe": "Guess the year. In which year was the Tea Institution founded by law?",
+     "a": "1971. Rize’de 1973’te işe başladı; 1983’te adı ÇAYKUR oldu.",
+     "ae": "1971. It began work in Rize in 1973; the name ÇAYKUR dates from 1983.",
+     "sec": 12,
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "hint": "Yetmişlerin başı · The early seventies"
+    },
+    {
+     "k": "hzfact",
+     "d": 17,
+     "big": "Kars",
+     "tr": "Kars gravyeri, Ezine, Erzincan tulumu — Anadolu peynirleri, kadehinin yanı başında.",
+     "en": "Kars gravyer, Ezine, Erzincan tulum — Anatolian cheeses, beside your glass.",
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "src": "Peynir · Cheese"
+    },
+    {
+     "k": "hzriddle",
+     "d": 19,
+     "q": "Doğru mu, yanlış mı?<br>Ezine peyniri, Kars yaylalarının gravyeridir.",
+     "qe": "True or false? Ezine is the gravyer of the Kars highlands.",
+     "a": "Yanlış. Ezine Çanakkale’dendir. Gravyer ise Kars’ındır.",
+     "ae": "False. Ezine is from Çanakkale. Gravyer belongs to Kars.",
+     "sec": 12,
+     "c1": "#2c1a16",
+     "c2": "#0a0605"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/ev-meydan.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Trabzon",
+     "tr": "Şehrin ışıkları geride. Şerefe — üç dost.",
+     "en": "The lights of the city are behind you. Cheers — three friends.",
+     "cr": "Foto · Photo: Robot8A · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "Şerefe",
+     "tr": "İyi şarap, iyi peynir, iyi sohbet. Gerisi gelir.",
+     "en": "Good wine, good cheese, good talk. The rest will come.",
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "src": "Bu akşam · This evening"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h14-kemence.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir kemençe daha: ateşin yanında, sessiz bir yay",
+     "en": "A kemençe again: beside the fire, a quiet bow",
+     "cr": "Foto · Photo: Metininan61 · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzriddle",
+     "d": 19,
+     "q": "Üç telim var, dizde dururum,<br>yayla konuşurum. Neyim?",
+     "qe": "I have three strings, I rest on the knee, I speak with a bow. What am I?",
+     "a": "Karadeniz kemençesi.",
+     "ae": "The Black Sea kemençe.",
+     "sec": 12,
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "hint": "Horonun yanında durur · It stands beside the horon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/hs-harbour.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Trabzon",
+     "tr": "Liman bekler. Biz burada, kadehteyiz.",
+     "en": "The harbour can wait. We are here, in the glass.",
+     "cr": "Foto · Photo: Bertramz · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "Bir yudum",
+     "tr": "Şarabı acele etmeyin. Karadeniz gibi: derin, sabırlı.",
+     "en": "Don’t hurry the wine. Like the Black Sea: deep, and patient.",
+     "c1": "#2c1a16",
+     "c2": "#0a0605",
+     "src": "Şömine başı · By the fire"
     }
    ]
   },
   {
    "id": "h-11-29-22",
-   "name": "Gece: Sisli Yayla · Night: Mist in the Highlands (sakin · calm)",
+   "name": "Yıldızlar ve Camdaki Yağmur · Stars, and Rain on the Glass",
    "from": "2026-11-29T22:00",
    "until": "2026-11-29T23:00",
    "items": [
     {
-     "k": "hzyayla",
-     "d": 140
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h9-lightning.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo",
+     "tr": "Gece, denizin üzerinde bir çakım",
+     "en": "Night, a flash over the sea",
+     "cr": "Foto · Photo: bigwavephoto · CC BY-SA 4.0 · Wikimedia Commons"
     },
     {
      "k": "hzphoto",
-     "d": 48,
-     "f": "m/ev-trabzon-night.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Trabzon, gece · Trabzon at night",
-     "tr": "Tepeden Trabzon’un ışıkları ve koyu deniz",
-     "en": "Trabzon’s lights from above, and the dark sea",
-     "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons",
-     "quiet": 1
+     "d": 18,
+     "f": "m/h9-murmur.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Sığırcık sürüsü · A murmuration",
+     "tr": "Sığırcıklar: binlerce kuş, tek bir beden",
+     "en": "Starlings: thousands of birds, one body",
+     "cr": "Foto · Photo: Skander zarrad · CC BY-SA 4.0 · Wikimedia Commons"
     },
     {
      "k": "hzphoto",
-     "d": 46,
-     "f": "m/h29-zigana.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Zigana Geçidi · Zigana Pass",
-     "tr": "Sis çamların arasında duruyor",
-     "en": "Mist hanging among the pines",
-     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons",
-     "quiet": 1
+     "d": 17,
+     "f": "m/h9-istnight.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · NASA",
+     "tr": "İstanbul, uzaydan — bir ışıltı",
+     "en": "Istanbul, from space — a glow",
+     "cr": "Foto · Photo: Image Science and Analysis Laboratory, NASA-Johnson Space Center. \"The Gateway t · kamu malı · public domain · Wikimedia Commons"
     },
     {
      "k": "hzphoto",
-     "d": 46,
-     "f": "m/so-kackar.jpg",
-     "lb": "Gerçek Fotoğraf · Real Photo · Kaçkar Yedigöller",
-     "tr": "Yüksek göller, şimdi yıldızların altında",
-     "en": "The high lakes, under the stars by now",
-     "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons",
-     "quiet": 1
+     "d": 18,
+     "f": "m/h14-fjordstars.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo",
+     "tr": "Fiyort ve Samanyolu",
+     "en": "A fjord, and the Milky Way",
+     "cr": "Foto · Photo: W.carter · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h14-milkyway2.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Perseidler · Perseids",
+     "tr": "Biri bakıyor; gökyüzü cevap veriyor",
+     "en": "Someone is looking; the sky answers",
+     "cr": "Foto · Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h15-starlake.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo",
+     "tr": "Yıldızlar, bir gölün üstünde",
+     "en": "Stars, over a lake",
+     "cr": "Foto · Photo: Jacob W. Frank, National Park Service · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h16-mb-airglow.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · NASA",
+     "tr": "Dünya’nın kızıl havası, Samanyolu’nun altında",
+     "en": "Earth’s red airglow, under the Milky Way",
+     "cr": "Foto · Photo: NASA Johnson Space Center · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h16-mb-paranal.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Şili · Chile",
+     "tr": "Yıldızlar, Paranal’da dönüyor",
+     "en": "The stars turning at Paranal",
+     "cr": "Foto · Photo: ESO / A. Santerne · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h9-pillars.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · NASA / ESA",
+     "tr": "Yaratılış Sütunları — Hubble’ın gözünden",
+     "en": "The Pillars of Creation — through Hubble’s eye",
+     "cr": "Foto · Photo: NASA, ESA, and the Hubble Heritage Team · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 20,
+     "f": "m/h9-paleblue.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Voyager 1, 1990",
+     "tr": "6 milyar kilometreden: bizim noktamız",
+     "en": "From 6 billion kilometres: our speck",
+     "cr": "Foto · Photo: NASA/JPL-Caltech · kamu malı · public domain · Wikimedia Commons",
+     "fact": "14 Şubat 1990, Voyager 1 döndü ve bizi çekti.",
+     "facte": "On 14 February 1990, Voyager 1 turned and photographed us."
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/so-stars.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo",
+     "tr": "Tavanımız, bu.",
+     "en": "This is our ceiling.",
+     "cr": "Foto · Photo: Thomas Bresson · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/so-rain.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo",
+     "tr": "Camda yağmur. İçerisi sıcak.",
+     "en": "Rain on the glass. Inside, it is warm.",
+     "cr": "Foto · Photo: Tomascastelazo · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h14-aurora.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir kez daha: kuzeyin ışığı",
+     "en": "Once more: the light of the north",
+     "cr": "Foto · Photo: Carsten · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "Sessizlik",
+     "tr": "Birazdan deniz, usul usul. Şimdi yıldızlar yeter.",
+     "en": "Soon, the sea, quietly. For now, the stars are enough.",
+     "c1": "#121820",
+     "c2": "#04060a",
+     "src": "Geceye doğru · Toward the night"
     }
    ]
   },

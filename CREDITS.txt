@@ -1159,3 +1159,7 @@ m/h29-harvest2.jpg — "Rize Tea culture harvest and transport 4522.jpg" by Doss
 m/h29-sirt.jpg — "Sırt köyü.jpg" by Karduelis, Public domain, https://commons.wikimedia.org/wiki/File:S%C4%B1rt_k%C3%B6y%C3%BC.jpg (resized)
 Reused (already credited): m/h29-ceceva.jpg, m/ev-tea.jpg, m/so-pokut.jpg.
 
+## 2026-11-29 evening (rev 91) — reused archive stills (already credited above)
+m/h10-yason.jpg, m/h10-kumbet.jpg, m/h10-kaymakli.jpg, m/h9-sera.jpg, m/h15-kuzalan.jpg, m/h15-elevitmist.jpg, m/h12-machu.jpg, m/h12-petra.jpg, m/h12-celsus.jpg, m/h74-zhangjiajie.jpg, m/h74-taj.jpg, m/h13-fuji.jpg, m/h14-dragontree.jpg, m/h14-faroe.jpg, m/h14-grandcanyon.jpg, m/h14-manarola.jpg, m/h14-moraine.jpg, m/h14-prague.jpg, m/h14-aurora.jpg, m/h15-matheson.jpg, m/h10-reef.jpg, m/h10-lavender.jpg, m/h9-murmur.jpg, m/h9-pillars.jpg, m/h9-paleblue.jpg, m/h9-istnight.jpg, m/h9-lightning.jpg, m/h14-fjordstars.jpg, m/h14-milkyway2.jpg, m/h15-starlake.jpg, m/h16-mb-airglow.jpg, m/h16-mb-paranal.jpg, m/h14-kemence.jpg
+Reused already in tree: m/ev-meydan.jpg, m/hs-harbour.jpg, m/hs-ayasofya.jpg, m/ev-uzunsokak.jpg, m/so-stars.jpg, m/so-rain.jpg.
+

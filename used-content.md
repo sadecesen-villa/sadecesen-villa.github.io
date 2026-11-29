@@ -1,5 +1,16 @@
 ## 2026-11-29 (rev 88, originally rev 87, hourly sets 14:00–02:00, days/2026-11-29.json) · Sunday · with Şerif
 
+### Evening refresh (rev 91) — no football, livelier 17:00–22:00
+Permanent rule: never football or Trabzonspor on the TV (also in requests.md Standing rules and README). Replaced the 17:00 Trabzonspor hour and 18:00–22:00 with faster 15–20s scenes, short captions, group quizzes (guess the place / true or false / guess the year / which is bigger), wow facts, world’s most beautiful places, and CSS-moving illusions. 20:00 friendship welcome for M, Şerif and Osman is now a one-minute one-shot at 20:00, then the hour continues without looping it. 23:00 bedtime reel kept. Photos reused from the archive / tree (not shown in the last 7 days); no new Commons downloads.
+
+- 17:00 Şömine Başı: Efsaneler ve Horon — Trabzon harbour & Meydan, Kaymaklı guess, Kümbet, Sera Gölü, Cape Jason legend, kemençe, horon true/false, Trabzon Aya Sofya, Kuzalan, Elevit, Kaçkar vs Machu Picchu
+- 18:00 Göz Oyunları — moving CSS/canvas illusions (barber, drift, waterfall, Fraser, Pinna, Ouchi, SfM, MIB, silence, scint, café wall, checker, Jastrow, Müller-Lyer, Shepard, Ponzo, Hering, Kanizsa, Troxler) + Stroop + 0.1s wow fact
+- 19:00 Dünyanın En Güzel Yerleri — Machu Picchu, Petra, Grand Canyon vs Black Sea, Fuji, Zhangjiajie, Manarola, Moraine, Faroe, Socotra, Matheson, lavender, Ephesus, reef, Prague, aurora, Taj Mahal year
+- 20:00 (20:00–20:01) Üç dost welcome one-shot; 20:01–21:00 farther & closer to home — more stunning stills and a true/false, ending at Sera Gölü
+- 21:00 Şarap, Peynir, Şerefe — Anatolian wine (Kalecik Karası, Öküzgözü, Boğazkere, Narince), cheeses (Kars, Ezine, tulum), quizzes, a toast
+- 22:00 Yıldızlar ve camdaki yağmur — murmuration, lightning, Istanbul from space, Milky Way, Pillars of Creation, Pale Blue Dot, rain on the glass (calmer, still 15–20s)
+- 23:00–02:00 unchanged calm sea bedtime reel
+
 ### Mid-afternoon special (rev 90) — Çeçeva / Çayeli tea gardens
 Timed ~15 min override, then back to the normal hour. New stills: m/h29-ceceva2.jpg (İmmortalance, CC0, File:Çeçeva, rize.jpg), m/h29-harvest2.jpg (Dosseman, CC BY-SA 4.0, File:Rize Tea culture harvest and transport 4522.jpg), m/h29-sirt.jpg (Karduelis, PD, File:Sırt köyü.jpg, Sırt / Çayeli). Reused: m/h29-ceceva.jpg, m/ev-tea.jpg, m/so-pokut.jpg (single Pokut coda). Topics: Çeçeva (Haremtepe) tea gardens, Rize village houses on the tea slopes, harvest flushes May–October, ÇAYKUR, route from Arsin. One Pokut slide at the end only.
 
