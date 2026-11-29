@@ -1,4 +1,4 @@
-/* hourly.js v88 — keepsake line size on hzcard. v87: hzcard (still, photo-worthy name cards; hides clock). v86: hzslit (double slit) hzeuler (Königsberg bridges) hzbuz (calm night: frost on the window) + illusions hzrubin (Rubin’s vase) hznecker (Necker cube) hzkoffka (Koffka ring). v85: hzbz (Barkley excitable-medium spirals, BZ-like) hzpiwalk (walk on π) hzschelling (Schelling model) hzburc (calm night: constellations) + illusions hztusi (Tusi couple) hzflashlag (flash-lag). v84: hzbrown hzpolya hzehren hzplak hzbulut (calm night). v82: hzvideo (muted looping YouTube embed, poster still fallback). v80 — reusable scene library for the hourly day schedules (days/YYYY-MM-DD.json). ES5 only. Requires wow.js helpers (wEl, wCv, wLoop, WOW).
+/* hourly.js v89 — v89: hzinfo live weather/sea/sun/clocks/fx (ES5 XHR). keepsake line size on hzcard. v87: hzcard (still, photo-worthy name cards; hides clock). v86: hzslit (double slit) hzeuler (Königsberg bridges) hzbuz (calm night: frost on the window) + illusions hzrubin (Rubin’s vase) hznecker (Necker cube) hzkoffka (Koffka ring). v85: hzbz (Barkley excitable-medium spirals, BZ-like) hzpiwalk (walk on π) hzschelling (Schelling model) hzburc (calm night: constellations) + illusions hztusi (Tusi couple) hzflashlag (flash-lag). v84: hzbrown hzpolya hzehren hzplak hzbulut (calm night). v82: hzvideo (muted looping YouTube embed, poster still fallback). v80 — reusable scene library for the hourly day schedules (days/YYYY-MM-DD.json). ES5 only. Requires wow.js helpers (wEl, wCv, wLoop, WOW).
    Data-driven templates: hzphoto (quiet:1 = dim ambient still, tiny caption, fade only) hzquote hzriddle hzsteps hzfact.  Living art: hzpend hzgalton hzharmono hzphyllo hzboids hzfourier hzripple hzmonte hzulam hzfirefly hzsleep.
    Illusions: hzcafe hzebb hzkaniz hzlilac hzstep hzhermann hzafter.  v56: hzpwave hzlangton hzchaos hzmaze hzkoch hzaurora + illusions hzcheck hzdrift.  v58: hzchladni hzsort hzspiro hzrose hzmoire hzkoi + illusion hzzoll.  v59: hzturing hzvoronoi hzcollatz hzsnow + illusions hzpogg hzwhite.  v60: hzdla hzsandpile hzgalaxy hzmoonsea + illusions hzhering hzponzo.  v62: hzlorenz hzlife hztree hzdragon hzrainwin + illusions hzmuller hzjastrow.  v63: group templates hzwelcome hzchoose hzguess + party game hzstroop.  v64: hzmeta hzkaleido hzyakamoz (calm night) + illusions hzmib hzcorn hzfraser.  v66: hzfern hzhilbert hzorrery hzfener + hzshepard hzbezold.  v68: hzflow hzlissa hzrule hzlantern + hzscint hzchecker.  v69: hzmandel hzbuffon hzember (calm night) + illusions hzouchi hzmach hzbarber.  v71: hztimes hzmonty hztsp hzbalikci (calm night) + illusions hzcurve hzpinna.  v73: hzrecaman hzsieve hzhalve hzyayla (calm night) + illusions hzwaterfall hztroxler.  v66: hzfern hzhilbert hzorrery hzfener (calm night) + illusions hzshepard hzbezold.  v75: hzpack hzbenford hzbirthday hztren (calm night) + illusions hzsilence hzsfm.  v76: hzclifford hzperc hzstop hzkoy (calm night) + illusions hzneon hzocclude.  v77: hzphysarum hzaxelrod hzcrowd hzstartrail (calm night) + illusions hzdelboeuf hzwagon.  v78: hzglowworm (calm imagined glowworm cave).  v79: hzdoublepend hzhanoi hzwalk hzwhale (calm night) + illusions hzbenham hzenigma.  v84: hzbrown (Brownian motion) hzpolya (Pólya urn) hzplak (imagined record, jazz lounge) hzbulut (calm night: moon and clouds) + illusion hzehren (Ehrenstein).  v80: hzpenrose (Penrose tiling) + fixes: fitEl waits until the scene is attached; stronger caption gradient on hzphoto.  See README.md "Hourly day schedule". */
 (function(){
@@ -1820,5 +1820,237 @@ W.hzbuz=function(L,it){L.style.background='#040812';var bg=wCv(L),b=bg.getContex
   var tl=t%(DUR+20);if(tl<1&&di>0){f.clearRect(0,0,1920,1080);di=0}
   f.lineCap='round';f.shadowColor='rgba(200,225,250,.6)';f.shadowBlur=8;while(di<SEG.length&&SEG[di][4]*SC<=tl){var q=SEG[di];f.strokeStyle='rgba(220,236,250,.36)';f.lineWidth=q[5];f.beginPath();f.moveTo(q[0],q[1]);f.lineTo(q[2],q[3]);f.stroke();di++}
   if(tl>DUR){fc.style.opacity=Math.max(0,1-(tl-DUR)/18).toFixed(3)}else fc.style.opacity=1});return L};
+
+
+
+/* v89: live info scenes — Open-Meteo forecast + marine (Arsin 40.95, 39.93) and open.er-api.com FX.
+   ES5 + XHR only (LG TV). If a card's data is missing, return null so the player skips it. */
+var TVWC={0:['Açık','Clear'],1:['Az bulutlu','Mostly clear'],2:['Parçalı bulutlu','Partly cloudy'],3:['Kapalı','Overcast'],45:['Sisli','Foggy'],48:['Sisli','Foggy'],51:['Çisenti','Drizzle'],53:['Çisenti','Drizzle'],55:['Çisenti','Drizzle'],61:['Yağmurlu','Rain'],63:['Yağmurlu','Rain'],65:['Sağanak','Heavy rain'],71:['Kar','Snow'],73:['Kar','Snow'],75:['Yoğun kar','Heavy snow'],80:['Sağanak','Showers'],81:['Sağanak','Showers'],82:['Sağanak','Showers'],95:['Gök gürültülü','Thunderstorm'],96:['Gök gürültülü','Thunderstorm'],99:['Gök gürültülü','Thunderstorm']};
+window.TVLIVE={wx:null,hourly:null,daily:null,sea:null,fx:null,at:0};
+
+function tvlivePad(n){n=Math.floor(n);return n<10?'0'+n:''+n}
+function tvliveNum(n,d){if(typeof n!=='number'||isNaN(n))return '—';var s=Number(n).toFixed(d||0);return s.replace('.',',')}
+function tvliveNow(){return (typeof ist==='function')?ist():new Date()}
+function tvliveLabel(code){return TVWC[code]||['','']}
+function tvliveXhr(url,cb){var x=new XMLHttpRequest();x.open('GET',url,true);x.timeout=10000;
+ x.onload=function(){if(x.status>=200&&x.status<300){try{cb(JSON.parse(x.responseText))}catch(e){cb(null)}}else cb(null)};
+ x.onerror=function(){cb(null)};x.ontimeout=function(){cb(null)};x.send()}
+function tvliveBg(code,isDay){
+  if(code>=95)return 'm/h9-lightning.jpg';
+  if(code>=71&&code<80)return 'm/so-stars.jpg';
+  if((code>=51&&code<=67)||(code>=80&&code<=82))return 'm/so-rain.jpg';
+  if(code>=45&&code<=48)return 'm/ev-trabzon-night.jpg';
+  if(code>=2)return isDay?'m/ev-sahil.jpg':'m/ev-trabzon-night.jpg';
+  return isDay?'m/ev-sunset.jpg':'m/so-moon.jpg'}
+function tvliveMoon(dt){
+  var ref=Date.UTC(2000,0,6,18,14,0), days=((dt.getTime?dt.getTime():+dt)-ref)/86400000, age=days%29.530588853;
+  if(age<0)age+=29.530588853;
+  var ill=Math.round((1-Math.cos(2*Math.PI*age/29.530588853))/2*100);
+  var tr,en;
+  if(age<1.85||age>=27.7){tr='Yeni ay';en='New moon'}
+  else if(age<5.5){tr='Hilal';en='Waxing crescent'}
+  else if(age<9.2){tr='İlk dördün';en='First quarter'}
+  else if(age<13.0){tr='Büyüyen ay';en='Waxing gibbous'}
+  else if(age<16.2){tr='Dolunay';en='Full moon'}
+  else if(age<20.0){tr='Küçülen ay';en='Waning gibbous'}
+  else if(age<23.8){tr='Son dördün';en='Last quarter'}
+  else{tr='İnce hilal';en='Waning crescent'}
+  return {age:age,ill:ill,tr:tr,en:en}}
+function tvliveHm(iso){if(!iso||iso.length<16)return '—';return iso.slice(11,16)}
+function tvliveIcon(code,isDay){
+  var c='#f6f0e6',s='width:7vw;height:7vw;display:block;margin:0 auto;overflow:visible';
+  if((code>=51&&code<=67)||(code>=80&&code<=82)){
+    return '<svg viewBox="0 0 64 64" style="'+s+'"><ellipse cx="32" cy="26" rx="18" ry="11" fill="none" stroke="'+c+'" stroke-width="2.2"/><path d="M20 36 l3 10 M32 36 l3 10 M44 36 l3 10" fill="none" stroke="'+c+'" stroke-width="2.2" stroke-linecap="round"/></svg>'}
+  if(code>=95){
+    return '<svg viewBox="0 0 64 64" style="'+s+'"><ellipse cx="32" cy="24" rx="18" ry="11" fill="none" stroke="'+c+'" stroke-width="2.2"/><path d="M30 36 L24 46 H34 L28 56" fill="none" stroke="'+c+'" stroke-width="2.2" stroke-linejoin="round"/></svg>'}
+  if(code>=45&&code<=48){
+    return '<svg viewBox="0 0 64 64" style="'+s+'"><path d="M14 28 h36 M18 36 h28 M22 44 h20" fill="none" stroke="'+c+'" stroke-width="2.2" stroke-linecap="round" opacity=".85"/></svg>'}
+  if(code>=2){
+    return '<svg viewBox="0 0 64 64" style="'+s+'"><ellipse cx="32" cy="34" rx="18" ry="11" fill="none" stroke="'+c+'" stroke-width="2.2"/></svg>'}
+  if(isDay){
+    return '<svg viewBox="0 0 64 64" style="'+s+'"><circle cx="32" cy="32" r="11" fill="none" stroke="'+c+'" stroke-width="2.2"/><g stroke="'+c+'" stroke-width="2" stroke-linecap="round"><path d="M32 10 v6 M32 48 v6 M10 32 h6 M48 32 h6 M16 16 l4 4 M44 44 l4 4 M16 48 l4-4 M44 16 l4-4"/></g></svg>'}
+  return '<svg viewBox="0 0 64 64" style="'+s+'"><path d="M40 18 a14 14 0 1 0 8 22 a11 11 0 1 1-8-22z" fill="none" stroke="'+c+'" stroke-width="2.2"/></svg>'}
+
+function tvlivePull(){
+  tvliveXhr('https://api.open-meteo.com/v1/forecast?latitude=40.95&longitude=39.93&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,precipitation_probability,precipitation,is_day&hourly=temperature_2m,precipitation_probability,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset,precipitation_probability_max,weather_code&timezone=Europe%2FIstanbul&forecast_days=2',function(j){
+    if(!j||!j.current)return;
+    try{
+      var c=j.current, lab=tvliveLabel(c.weather_code);
+      window.TVLIVE.wx={t:c.temperature_2m,feels:c.apparent_temperature,wind:c.wind_speed_10m,rain:c.precipitation_probability,prec:c.precipitation,code:c.weather_code,isDay:c.is_day?1:0,tr:lab[0],en:lab[1],time:c.time};
+      if(j.hourly&&j.hourly.time){window.TVLIVE.hourly={time:j.hourly.time,t:j.hourly.temperature_2m,rain:j.hourly.precipitation_probability,code:j.hourly.weather_code}}
+      if(j.daily&&j.daily.time){window.TVLIVE.daily={date:j.daily.time,max:j.daily.temperature_2m_max,min:j.daily.temperature_2m_min,sunrise:j.daily.sunrise,sunset:j.daily.sunset,rain:j.daily.precipitation_probability_max,code:j.daily.weather_code}}
+      window.TVLIVE.at=Date.now();
+    }catch(e){}
+  });
+  tvliveXhr('https://marine-api.open-meteo.com/v1/marine?latitude=40.95&longitude=39.93&current=sea_surface_temperature,wave_height,wave_period&timezone=Europe%2FIstanbul',function(j){
+    if(!j||!j.current)return;
+    try{
+      var c=j.current;
+      if(typeof c.sea_surface_temperature!=='number'&&typeof c.wave_height!=='number')return;
+      window.TVLIVE.sea={sst:c.sea_surface_temperature,wave:c.wave_height,period:c.wave_period,time:c.time};
+    }catch(e){}
+  });
+  tvliveXhr('https://open.er-api.com/v6/latest/USD',function(j){
+    if(!j||j.result!=='success'||!j.rates||!j.rates.TRY)return;
+    try{
+      var tryPerUsd=j.rates.TRY, eur=j.rates.EUR, kwd=j.rates.KWD;
+      if(typeof tryPerUsd!=='number'||!eur||!kwd)return;
+      window.TVLIVE.fx={usd:tryPerUsd,eur:tryPerUsd/eur,kwd:tryPerUsd/kwd,at:j.time_last_update_utc||''};
+    }catch(e){}
+  });
+}
+tvlivePull();
+setInterval(tvlivePull,600000);
+
+function tvliveShell(L,bg,pos){
+  L.style.background='#000';L.corner=false;L.tri='fade';
+  var m=wEl('img','');m.src=bg;
+  m.style.cssText='position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:'+(pos||'50% 50%')+';transform:none;animation:none';
+  L.appendChild(m);
+  L.appendChild(wEl('div','',null,'position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,rgba(0,0,0,.12) 0%,rgba(0,0,0,.42) 55%,rgba(0,0,0,.78) 100%)'));
+  L.appendChild(wEl('div','',null,'position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.15) 28%,rgba(0,0,0,.2) 58%,rgba(0,0,0,.72) 100%)'));
+}
+function tvliveMark(L,tr,en){
+  var d=wEl('div','hzcardin',null,'position:absolute;top:6vh;left:0;right:0;text-align:center;color:#f6f0e6');
+  d.appendChild(wEl('div','',tr,'font-family:Helvetica,Arial,sans-serif;font-size:1.05vw;letter-spacing:.4em;text-transform:uppercase;color:rgba(246,240,230,.75);text-shadow:0 1px 12px rgba(0,0,0,.8)'));
+  if(en)d.appendChild(wEl('div','',en,'font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:1.25vw;margin-top:.7vh;color:rgba(232,224,210,.8);text-shadow:0 .1vw 1.2vw rgba(0,0,0,.8)'));
+  L.appendChild(d);return d}
+function tvlivePair(tr,en,big){
+  return '<div style="font-family:HzSerif,Georgia,serif;font-weight:600;font-size:'+(big||'1.85vw')+';line-height:1.25;color:#f6f0e6;text-shadow:0 .1vw 1.4vw rgba(0,0,0,.85)">'+tr+'</div><div style="font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:1.15vw;margin-top:.35vh;color:rgba(232,224,210,.85);text-shadow:0 .08vw 1vw rgba(0,0,0,.8)">'+en+'</div>'}
+function tvliveClockStr(tz,fbHrs){
+  var now=new Date();
+  try{
+    if(typeof Intl!=='undefined'&&Intl.DateTimeFormat){
+      var s=new Intl.DateTimeFormat('en-GB',{timeZone:tz,hour:'2-digit',minute:'2-digit',hour12:false}).format(now);
+      s=(s||'').replace('.',':');if(s.indexOf(':')<0&&s.length>=4)s=s.slice(0,2)+':'+s.slice(-2);
+      if(/^\d{1,2}:\d{2}/.test(s)){var p=s.split(':');return tvlivePad(+p[0])+':'+p[1].slice(0,2)}
+    }
+  }catch(e){}
+  var d=new Date(now.getTime()+fbHrs*3600000);
+  return tvlivePad(d.getUTCHours())+':'+tvlivePad(d.getUTCMinutes())}
+function tvliveLondonOff(){
+  var n=new Date(), y=n.getUTCFullYear();
+  function lastSun(m){var d=new Date(Date.UTC(y,m+1,0)), day=d.getUTCDay();d.setUTCDate(d.getUTCDate()-day);d.setUTCHours(1,0,0,0);return d}
+  var start=lastSun(2), end=lastSun(9);
+  return (n>=start&&n<end)?1:0}
+
+W.hzinfo=function(L,it){
+  var kind=it.kind||it.info, live=window.TVLIVE||{}, wx=live.wx, sea=live.sea, daily=live.daily, hourly=live.hourly, fx=live.fx;
+  if(kind==='now'){
+    if(!wx)return null;
+    tvliveShell(L,tvliveBg(wx.code,wx.isDay));
+    tvliveMark(L,'Arsin · Trabzon','Şimdi · Now');
+    var box=wEl('div','hzcardin',null,'position:absolute;top:20vh;left:8vw;right:8vw;bottom:8vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#f6f0e6');
+    box.appendChild(wEl('div','',tvliveIcon(wx.code,wx.isDay)+'<div style="font-family:HzSerif,Georgia,serif;font-weight:600;font-size:11vw;line-height:.9;margin-top:1.2vh;text-shadow:0 .2vw 2.4vw rgba(0,0,0,.85)">'+tvliveNum(wx.t,0)+'°</div>',''));
+    box.appendChild(wEl('div','',wx.tr,'font-family:HzSerif,Georgia,serif;font-weight:600;font-size:2.6vw;margin-top:1.6vh;text-shadow:0 .12vw 1.6vw rgba(0,0,0,.85)'));
+    box.appendChild(wEl('div','',wx.en,'font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:1.5vw;margin-top:.5vh;color:rgba(232,224,210,.88)'));
+    var row=wEl('div','',null,'display:flex;justify-content:center;margin-top:4.5vh;width:100%;flex-wrap:wrap');
+    function cell(a,b){var c=wEl('div','',null,'min-width:16vw;margin:0 2.2vw');c.innerHTML=tvlivePair(a,b);row.appendChild(c)}
+    cell('Hissedilen '+tvliveNum(wx.feels,0)+'°','Feels like');
+    cell('Rüzgâr '+tvliveNum(wx.wind,0)+' km/saat','Wind');
+    if(typeof wx.rain==='number')cell('Yağmur %'+tvliveNum(wx.rain,0),'Chance of rain');
+    box.appendChild(row);L.appendChild(box);return L}
+
+  if(kind==='forecast'){
+    if(!hourly||!hourly.time||!daily)return null;
+    var now=tvliveNow(), y=now.getFullYear(), mo=now.getMonth()+1, da=now.getDate(), hr=now.getHours();
+    function isoOf(Y,M,D,H){return Y+'-'+tvlivePad(M)+'-'+tvlivePad(D)+'T'+tvlivePad(H)+':00'}
+    function find(iso){var i;for(i=0;i<hourly.time.length;i++){if(hourly.time[i]===iso)return i}return -1}
+    function nextDate(Y,M,D){var x=new Date(Y,M-1,D+1);return [x.getFullYear(),x.getMonth()+1,x.getDate()]}
+    var tom=nextDate(y,mo,da);
+    var tonight=[], h0=hr%2===0?hr:hr+1, h, i, iso;
+    if(h0<=23){for(h=h0;h<=23;h+=2){iso=isoOf(y,mo,da,h);i=find(iso);if(i>=0)tonight.push(i)}}
+    for(h=0;h<=6;h+=2){iso=isoOf(tom[0],tom[1],tom[2],h);i=find(iso);if(i>=0)tonight.push(i)}
+    if(tonight.length>6)tonight=tonight.slice(0,6);
+    var morrow=[], hs=[9,12,15,18,21];
+    for(h=0;h<hs.length;h++){iso=isoOf(tom[0],tom[1],tom[2],hs[h]);i=find(iso);if(i>=0)morrow.push(i)}
+    if(!tonight.length&&!morrow.length)return null;
+    var di=1;if(daily.date&&daily.date[1])di=1;else di=0;
+    tvliveShell(L,wx?tvliveBg(wx.code,0):'m/so-rain.jpg','50% 60%');
+    tvliveMark(L,'Bu gece ve yarın','Tonight and tomorrow');
+    var hi=daily.max&&daily.max.length>di?daily.max[di]:null, lo=daily.min&&daily.min.length>di?daily.min[di]:null;
+    var wrap=wEl('div','hzcardin',null,'position:absolute;top:18vh;left:5vw;right:5vw;bottom:7vh;display:flex;flex-direction:column;align-items:center;color:#f6f0e6');
+    if(typeof hi==='number'&&typeof lo==='number'){
+      wrap.appendChild(wEl('div','','Yarın  '+tvliveNum(hi,0)+'°  /  '+tvliveNum(lo,0)+'°','font-family:HzSerif,Georgia,serif;font-weight:600;font-size:2.4vw;text-shadow:0 .12vw 1.6vw rgba(0,0,0,.85)'));
+      wrap.appendChild(wEl('div','','Tomorrow’s high / low','font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:1.2vw;margin-top:.4vh;margin-bottom:3vh;color:rgba(232,224,210,.85)'));
+    }
+    function rowOf(title,idxs){
+      if(!idxs.length)return;
+      wrap.appendChild(wEl('div','',title,'font-family:Helvetica,Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;font-size:1vw;color:rgba(246,240,230,.7);margin:1.8vh 0 1.2vh'));
+      var row=wEl('div','',null,'display:flex;justify-content:center;width:100%');
+      var c,k,ix,lab,tt;
+      for(k=0;k<idxs.length;k++){
+        ix=idxs[k];tt=hourly.time[ix];
+        c=wEl('div','',null,'flex:1;max-width:14vw;text-align:center;padding:0 .8vw;margin:0 .3vw');
+        lab=tvliveLabel(hourly.code[ix]);
+        c.innerHTML='<div style="font-family:Helvetica,Arial,sans-serif;font-size:1.15vw;letter-spacing:.12em;color:rgba(246,240,230,.8)">'+tvliveHm(tt)+'</div>'+
+          '<div style="font-family:HzSerif,Georgia,serif;font-weight:600;font-size:2.7vw;margin-top:.6vh;text-shadow:0 .1vw 1.4vw rgba(0,0,0,.85)">'+tvliveNum(hourly.t[ix],0)+'°</div>'+
+          '<div style="font-family:HzSerif,Georgia,serif;font-size:1.15vw;margin-top:.5vh">'+lab[0]+'</div>'+
+          (typeof hourly.rain[ix]==='number'?'<div style="font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:1.05vw;margin-top:.3vh;color:rgba(232,224,210,.85)">%'+tvliveNum(hourly.rain[ix],0)+'</div>':'');
+        row.appendChild(c)}
+      wrap.appendChild(row)}
+    rowOf('Bu gece · Tonight',tonight);
+    rowOf('Yarın · Tomorrow',morrow);
+    L.appendChild(wrap);return L}
+
+  if(kind==='sea'){
+    if(!sea||(typeof sea.sst!=='number'&&typeof sea.wave!=='number'))return null;
+    tvliveShell(L,'m/so-sea.jpg','50% 60%');
+    tvliveMark(L,'Karadeniz şimdi','The Black Sea now');
+    var box=wEl('div','hzcardin',null,'position:absolute;top:22vh;left:8vw;right:8vw;bottom:8vh;display:flex;justify-content:center;align-items:center;text-align:center;color:#f6f0e6');
+    if(typeof sea.sst==='number'){
+      var a=wEl('div','',null,'margin:0 3.5vw');
+      a.innerHTML='<div style="font-family:HzSerif,Georgia,serif;font-weight:600;font-size:8.5vw;line-height:.95;text-shadow:0 .2vw 2vw rgba(0,0,0,.85)">'+tvliveNum(sea.sst,1)+'°</div>'+tvlivePair('Deniz suyu','Sea temperature','2vw');
+      box.appendChild(a)}
+    if(typeof sea.wave==='number'){
+      var b=wEl('div','',null,'margin:0 3.5vw');
+      b.innerHTML='<div style="font-family:HzSerif,Georgia,serif;font-weight:600;font-size:8.5vw;line-height:.95;text-shadow:0 .2vw 2vw rgba(0,0,0,.85)">'+tvliveNum(sea.wave,1)+' m</div>'+tvlivePair('Dalga yüksekliği','Wave height','2vw');
+      box.appendChild(b)}
+    L.appendChild(box);return L}
+
+  if(kind==='sunmoon'){
+    if(!daily||!daily.sunrise||daily.sunrise.length<2)return null;
+    var moon=tvliveMoon(tvliveNow());
+    tvliveShell(L,'m/so-moon.jpg','50% 40%');
+    tvliveMark(L,'Güneş ve ay','Sun and moon');
+    var box=wEl('div','hzcardin',null,'position:absolute;top:22vh;left:6vw;right:6vw;bottom:8vh;display:flex;justify-content:center;align-items:center;text-align:center;color:#f6f0e6');
+    function col(v,tr,en){var c=wEl('div','',null,'min-width:18vw;margin:0 1.6vw');c.innerHTML='<div style="font-family:HzSerif,Georgia,serif;font-weight:600;font-size:4.6vw;line-height:1;text-shadow:0 .16vw 2vw rgba(0,0,0,.85)">'+v+'</div>'+tvlivePair(tr,en,'1.7vw');box.appendChild(c)}
+    col(tvliveHm(daily.sunrise[1]),'Yarın gündoğumu','Tomorrow’s sunrise');
+    col(tvliveHm(daily.sunset[1]),'Yarın günbatımı','Tomorrow’s sunset');
+    col(moon.tr+' · %'+moon.ill,'Ay evresi','Moon phase · '+moon.en);
+    L.appendChild(box);return L}
+
+  if(kind==='clocks'){
+    tvliveShell(L,'m/ev-trabzon-night.jpg','50% 40%');
+    tvliveMark(L,"Türkiye'de şimdi",'The time now');
+    var box=wEl('div','hzcardin',null,'position:absolute;top:22vh;left:5vw;right:5vw;bottom:8vh;display:flex;justify-content:center;align-items:center;width:90%;color:#f6f0e6');
+    var cities=[['Trabzon','Europe/Istanbul',3],['İstanbul','Europe/Istanbul',3],['Kuveyt','Asia/Kuwait',3],['Londra','Europe/London',tvliveLondonOff()]];
+    var cells=[],k,c,timeEl,city;
+    for(k=0;k<cities.length;k++){
+      city=cities[k];
+      c=wEl('div','',null,'flex:1;text-align:center;padding:0 1.2vw;margin:0 .6vw');
+      timeEl=wEl('div','',tvliveClockStr(city[1],city[2]),'font-family:HzSerif,Georgia,serif;font-weight:600;font-size:5.6vw;line-height:1;text-shadow:0 .16vw 2vw rgba(0,0,0,.85)');
+      c.appendChild(timeEl);
+      c.appendChild(wEl('div','',city[0],'font-family:HzSerif,Georgia,serif;font-weight:600;font-size:1.8vw;margin-top:1.4vh'));
+      var en={Trabzon:'Trabzon',İstanbul:'Istanbul',Kuveyt:'Kuwait',Londra:'London'};
+      c.appendChild(wEl('div','',en[city[0]],'font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:1.2vw;margin-top:.4vh;color:rgba(232,224,210,.85)'));
+      box.appendChild(c);cells.push({el:timeEl,tz:city[1],off:city[2]})}
+    L.appendChild(box);
+    wLoop(L,function(){var i,st;for(i=0;i<cells.length;i++){st=tvliveClockStr(cells[i].tz,cells[i].off);if(cells[i].el.innerHTML!==st)cells[i].el.innerHTML=st}});
+    return L}
+
+  if(kind==='fx'){
+    if(!fx||typeof fx.usd!=='number')return null;
+    tvliveShell(L,'m/ev-uzunsokak.jpg','50% 50%');
+    tvliveMark(L,'Döviz','Exchange rates');
+    var box=wEl('div','hzcardin',null,'position:absolute;top:22vh;left:8vw;right:8vw;bottom:8vh;display:flex;justify-content:center;align-items:center;text-align:center;color:#f6f0e6');
+    function col(v,tr,en){var c=wEl('div','',null,'min-width:20vw;margin:0 1.8vw');c.innerHTML='<div style="font-family:HzSerif,Georgia,serif;font-weight:600;font-size:4.4vw;line-height:1;text-shadow:0 .16vw 2vw rgba(0,0,0,.85)">'+v+'</div>'+tvlivePair(tr,en,'1.6vw');box.appendChild(c)}
+    col(tvliveNum(fx.usd,2)+' ₺','1 ABD doları','1 US dollar');
+    col(tvliveNum(fx.eur,2)+' ₺','1 Euro','1 Euro');
+    col(tvliveNum(fx.kwd,2)+' ₺','1 Kuveyt dinarı','1 Kuwaiti dinar');
+    L.appendChild(box);return L}
+
+  return null};
+
 
 })();
