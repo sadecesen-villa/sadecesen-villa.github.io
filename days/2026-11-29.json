@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
- "rev": 91,
- "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept. Rev 91: replaced 17:00–22:00 with a livelier fireside evening (no football; 15–20s scenes, quizzes, beautiful places, CSS illusions). 20:00 friendship welcome is a one-minute one-shot. 23:00 bedtime reel kept.",
+ "rev": 92,
+ "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept. Rev 91: replaced 17:00–22:00 with a livelier fireside evening (no football; 15–20s scenes, quizzes, beautiful places, CSS illusions). 20:00 friendship welcome is a one-minute one-shot. 23:00 bedtime reel kept. Rev 92: mid-evening Bahçe İlhamı garden segment for the villa (Arsin/Trabzon climate).",
  "sets": [
   {
    "id": "h-11-29-14",
@@ -1450,6 +1450,209 @@
      "tr": "Daha doğuya, Çamlıhemşin’e doğru devam ederseniz, çay yerini yaylalara bırakır — Pokut gibi",
      "en": "If you continue east toward Çamlıhemşin, the tea gives way to highland pastures — places like Pokut",
      "cr": "Foto · Photo: Kadir KARA · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "sp-11-29-garden",
+   "name": "Bahçe İlhamı · Garden Inspiration — Arsin, Trabzon",
+   "from": "2026-11-29T17:47",
+   "until": "2026-11-29T18:20",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 19,
+     "f": "m/h29-olive.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Zeytin · palmiyenin yerine. Güneş ve süzek toprak; ıslak gölgede değil.",
+     "en": "Olive · in place of the palm. Sun and well-drained soil; not wet shade.",
+     "cr": "Foto · Photo: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h10-lavender.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lavanta · güneşli, kuru, süzek bir köşe ister. Yağmurda kökü boğulmasın.",
+     "en": "Lavender · wants a sunny, dry, well-drained corner. Don’t let winter wet sit on the roots.",
+     "cr": "Foto · Photo: John Samuel · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-rosemary.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Biberiye · lavanta gibi: tam güneş, süzek toprak, az nem.",
+     "en": "Rosemary · like lavender: full sun, sharp drainage, not too wet.",
+     "cr": "Foto · Photo: Steffen Bauer · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 19,
+     "f": "m/h29-hydrangea.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ortanca · Karadeniz’in klasiği. Yarı gölge, nemli, asitli toprak.",
+     "en": "Hydrangea · a Black Sea classic. Part shade, damp, acidic soil.",
+     "cr": "Foto · Photo: Acabashi · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-camellia.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kamelya · kışın çiçek açar. Yarı gölge, asitli ve nemli toprak.",
+     "en": "Camellia · it flowers in winter. Part shade, acidic, moist soil.",
+     "cr": "Foto · Photo: Acabashi · CC BY-SA 4.0 · Wikimedia Commons",
+     "pos": "50% 35%"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-rhodo.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Orman gülü · burada yerli (Rhododendron). Gölge ve asitli toprak sever.",
+     "en": "Rhododendron · native here. It loves shade and acidic soil.",
+     "cr": "Foto · Photo: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-teaplant.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Çay · bu iklimin bitkisi. Yamaçta, yarı güneş; yaprakları da bir kamelya.",
+     "en": "Tea · a plant of this climate. On a slope, in part sun; the leaves are a camellia too.",
+     "cr": "Foto · Photo: Anton Zelenov. it this with : Photo : Anton Zelenov in the immediate vicinity of the image. If you use one of my photos · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-kiwi2.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kivi · Karadeniz’de çok yetişir. Pergolaya sarılır; güneş ve nem yeter.",
+     "en": "Kiwi · grown widely on the Black Sea. Train it on a pergola; sun and moisture are enough.",
+     "cr": "Foto · Photo: JJ Harrison · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-fig.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "İncir · güneşli, rüzgârdan korunmuş, süzek bir duvar dibi.",
+     "en": "Fig · a sunny, sheltered, well-drained spot at the foot of a wall.",
+     "cr": "Foto · Photo: Photo by David J. Stang · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-mandarin.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Mandalina · korunaklı, güneşli bir teras. Hafif dona dikkat.",
+     "en": "Mandarin · a sheltered, sunny terrace. Watch for a light frost.",
+     "cr": "Foto · Photo: 4028mdk09 · CC BY-SA 3.0 · Wikimedia Commons",
+     "pos": "50% 40%"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-laurel2.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Defne · herdem yeşil. Gölgeye dayanır, nemi sever; yaprağı mutfakta.",
+     "en": "Bay laurel · evergreen. Shade-tolerant, likes moisture; the leaf is for the kitchen.",
+     "cr": "Foto · Photo: Shuvaev · CC BY 4.0 · Wikimedia Commons",
+     "pos": "50% 40%"
+    },
+    {
+     "k": "hzphoto",
+     "d": 19,
+     "f": "m/h29-wisteria.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Mor salkım, taşın üzerinde. Güneşli bir cephe, sağlam bir destek.",
+     "en": "Wisteria on the stone. A sunny face, and a strong support.",
+     "cr": "Foto · Photo: Eric Kilby from Somerville, MA, USA · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-wisteria2.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Duvarı tamamen sarabilir. İlkbaharda bu kadar açar.",
+     "en": "It can cover a whole wall. In spring it opens like this.",
+     "cr": "Foto · Photo: Andrew Dunn · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-ferns4.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Eğrelti · taşın gölgesi, sürekli nem. Karadeniz ormanının bitkisi.",
+     "en": "Ferns · the shade of the stone, and steady damp. A plant of the Black Sea woods.",
+     "cr": "Foto · Photo: Dominicus Johannes Bergsma · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-maple.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Japon akçaağacı · yarı gölge, nemli asitli toprak. Yazın yakıcı güneşten koruyun.",
+     "en": "Japanese maple · part shade, moist acidic soil. Keep it off the harshest summer sun.",
+     "cr": "Foto · Photo: Jeremy Reding from Seattle, USA · CC BY-SA 2.0 · Wikimedia Commons",
+     "pos": "50% 45%"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-boxwood.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Şimşir · yarı gölgeye dayanır; yatakları çerçeveler, taşı tamamlar.",
+     "en": "Boxwood · happy in part shade; it frames the beds and suits the stone.",
+     "cr": "Foto · Photo: Acabashi · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-jasmine.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yasemin · güneşli sıcak bir duvar, akşam kokusu.",
+     "en": "Jasmine · a sunny warm wall, and scent in the evening.",
+     "cr": "Foto · Photo: Dinesh Valke from Thane, India · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-rose.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gül · güneş ve hava ister. Açık bir teras, ıslak bir kuytu değil.",
+     "en": "Rose · it wants sun and air. An open terrace, not a wet hollow.",
+     "cr": "Foto · Photo: Acabashi · CC BY-SA 4.0 · Wikimedia Commons",
+     "pos": "50% 55%"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "Işık",
+     "tr": "Taşların arasına yumuşak bahçe ışığı: yolu gösterin, ağacı aydınlatmayın.",
+     "en": "Soft garden lights among the stone: show the path, don’t flood the tree.",
+     "src": "Taş villa bahçesi · A stone-villa garden",
+     "c1": "#1a241c",
+     "c2": "#060806"
     }
    ]
   }

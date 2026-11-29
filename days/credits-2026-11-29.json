@@ -271,5 +271,343 @@
   "orig": 1024,
   "q": "File:Sırt köyü.jpg",
   "f": "m/h29-sirt.jpg"
+ },
+ "rosemary": {
+  "title": "Rosmarinus officinalis (rosemary), flowering shrubs (SaatPilot).jpg",
+  "artist": "Steffen Bauer (www.saatpilot.de)",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rosmarinus_officinalis_(rosemary),_flowering_shrubs_(SaatPilot).jpg",
+  "size": [
+   1448,
+   1086
+  ],
+  "orig": 1448,
+  "q": "Salvia rosmarinus rosemary bush flowers",
+  "f": "m/h29-rosemary.jpg"
+ },
+ "hydrangea": {
+  "title": "'Hydrangea macrophylla' hortensia at a beer garden at Nuthurst West Sussex England.jpg",
+  "artist": "Acabashi",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%27Hydrangea_macrophylla%27_hortensia_at_a_beer_garden_at_Nuthurst_West_Sussex_England.jpg",
+  "size": [
+   1700,
+   1133
+  ],
+  "orig": 3000,
+  "q": "Hydrangea macrophylla blue mophead garden",
+  "f": "m/h29-hydrangea.jpg"
+ },
+ "camellia": {
+  "title": "Camellia japonica 'Rubescens Major' at RHS Garden Hyde Hall, Essex, England 03.jpg",
+  "artist": "Acabashi",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camellia_japonica_%27Rubescens_Major%27_at_RHS_Garden_Hyde_Hall,_Essex,_England_03.jpg",
+  "size": [
+   1133,
+   1700
+  ],
+  "orig": 2333,
+  "q": "Camellia japonica red flowers shrub",
+  "f": "m/h29-camellia.jpg"
+ },
+ "rhodo": {
+  "title": "Rhododendron ponticum actm 04.jpg",
+  "artist": "Agnes Monkelbaan",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rhododendron_ponticum_actm_04.jpg",
+  "size": [
+   1700,
+   1700
+  ],
+  "orig": 3372,
+  "q": "Rhododendron ponticum in flower",
+  "f": "m/h29-rhodo.jpg"
+ },
+ "teaplant": {
+  "title": "Tea flower close up.jpg",
+  "artist": "This photo was taken by Anton Zelenov. Please credit this with : Photo : Anton Zelenov in the immediate vicinity of the image. If you use one of my photos, please email me (account needed) or leave me a short message on my discussion page. It would be greatly appreciated. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms.",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tea_flower_close_up.jpg",
+  "size": [
+   1700,
+   1250
+  ],
+  "orig": 2600,
+  "q": "Camellia sinensis tea bush close leaves",
+  "f": "m/h29-teaplant.jpg"
+ },
+ "kiwi": {
+  "title": "Kiwi (Actinidia chinensis) 1 Luc Viatour.jpg",
+  "artist": "Luc Viatour",
+  "lic": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Kiwi_(Actinidia_chinensis)_1_Luc_Viatour.jpg",
+  "size": [
+   1700,
+   1161
+  ],
+  "orig": 3983,
+  "q": "Actinidia deliciosa kiwi vine fruit",
+  "f": "m/h29-kiwi.jpg"
+ },
+ "fig": {
+  "title": "Ficus carica 0zz.jpg",
+  "artist": "Photo by David J. Stang",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ficus_carica_0zz.jpg",
+  "size": [
+   1000,
+   665
+  ],
+  "orig": 1000,
+  "q": "Ficus carica fig tree fruit garden",
+  "f": "m/h29-fig.jpg"
+ },
+ "mandarin": {
+  "title": "Citrus reticulata April 2013 Nordbaden.JPG",
+  "artist": "4028mdk09",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Citrus_reticulata_April_2013_Nordbaden.JPG",
+  "size": [
+   1275,
+   1700
+  ],
+  "orig": 2736,
+  "q": "Citrus reticulata mandarin tree fruit",
+  "f": "m/h29-mandarin.jpg"
+ },
+ "laurel": {
+  "title": "Dafinë (Albanian); Laurus nobilis (Latin); Bay laurel (English) - Butrint National Park, Albania.jpg",
+  "artist": "A.A",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dafin%C3%AB_(Albanian);_Laurus_nobilis_(Latin);_Bay_laurel_(English)_-_Butrint_National_Park,_Albania.jpg",
+  "size": [
+   1275,
+   1700
+  ],
+  "orig": 3024,
+  "q": "Laurus nobilis bay laurel tree",
+  "f": "m/h29-laurel.jpg"
+ },
+ "maple": {
+  "title": "Portland Japanese Garden maple.jpg",
+  "artist": "Jeremy Reding from Seattle, USA",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Portland_Japanese_Garden_maple.jpg",
+  "size": [
+   1275,
+   1700
+  ],
+  "orig": 2304,
+  "q": "Acer palmatum Japanese maple garden",
+  "f": "m/h29-maple.jpg"
+ },
+ "boxwood": {
+  "title": "Formal garden Harlow Museum & Walled Gardens, Essex 01.jpg",
+  "artist": "Acabashi",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Formal_garden_Harlow_Museum_%26_Walled_Gardens,_Essex_01.jpg",
+  "size": [
+   1700,
+   1133
+  ],
+  "orig": 5996,
+  "q": "Buxus sempervirens formal hedge garden",
+  "f": "m/h29-boxwood.jpg"
+ },
+ "jasmine": {
+  "title": "Jasmine (364260027).jpg",
+  "artist": "Dinesh Valke from Thane, India",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jasmine_(364260027).jpg",
+  "size": [
+   1632,
+   1224
+  ],
+  "orig": 1632,
+  "q": "Jasminum officinale white flowers vine",
+  "f": "m/h29-jasmine.jpg"
+ },
+ "rose": {
+  "title": "A rose bush in Great Waltham, Essex, England.JPG",
+  "artist": "Acabashi",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_rose_bush_in_Great_Waltham,_Essex,_England.JPG",
+  "size": [
+   1133,
+   1700
+  ],
+  "orig": 3648,
+  "q": "pink garden rose bush shrub",
+  "f": "m/h29-rose.jpg"
+ },
+ "grasses": {
+  "title": "Miscanthus sinensis 'Cosmopolitan' 6 2021 Ornamental Grass- (51264236723).jpg",
+  "artist": "F. D. Richards from Clinton, MI",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Miscanthus_sinensis_%27Cosmopolitan%27_6_2021_Ornamental_Grass-_(51264236723).jpg",
+  "size": [
+   1700,
+   1126
+  ],
+  "orig": 4928,
+  "q": "Miscanthus sinensis ornamental grass garden",
+  "f": "m/h29-grasses.jpg"
+ },
+ "olive": {
+  "title": "Korfu (GR), Agii Douli, Olivenhain -- 2018 -- 1284-8.jpg",
+  "artist": "Dietmar Rabich",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korfu_(GR),_Agii_Douli,_Olivenhain_--_2018_--_1284-8.jpg",
+  "size": [
+   1700,
+   1134
+  ],
+  "orig": 6712,
+  "q": "Olea europaea olive grove trees",
+  "f": "m/h29-olive.jpg"
+ },
+ "ferns2": {
+  "title": "CHARLES McKIMM - BOTANIC GARDENS BELFAST Ref-765 (14965091310).jpg",
+  "artist": "William Murphy from Dublin, Ireland",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CHARLES_McKIMM_-_BOTANIC_GARDENS_BELFAST_Ref-765_(14965091310).jpg",
+  "size": [
+   1700,
+   1133
+  ],
+  "orig": 6000,
+  "q": "tree ferns woodland garden path",
+  "f": "m/h29-ferns2.jpg"
+ },
+ "lights2": {
+  "title": "Elena-Lukina-portrait-2014.jpg",
+  "artist": "ElenaLukinaArt",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Elena-Lukina-portrait-2014.jpg",
+  "size": [
+   1531,
+   1633
+  ],
+  "orig": 1531,
+  "q": "stone terrace garden lights evening",
+  "f": "m/h29-lights2.jpg"
+ },
+ "wisteria": {
+  "title": "Wisteria Vine and Stone Wall (18178443668).jpg",
+  "artist": "Eric Kilby from Somerville, MA, USA",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wisteria_Vine_and_Stone_Wall_(18178443668).jpg",
+  "size": [
+   1700,
+   1132
+  ],
+  "orig": 3973,
+  "q": "File:Wisteria Vine and Stone Wall (18178443668).jpg",
+  "f": "m/h29-wisteria.jpg"
+ },
+ "wisteria2": {
+  "title": "Wisteria Sinensis trained along a wall.jpg",
+  "artist": "Andrew Dunn",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wisteria_Sinensis_trained_along_a_wall.jpg",
+  "size": [
+   1210,
+   832
+  ],
+  "orig": 1210,
+  "q": "File:Wisteria Sinensis trained along a wall.jpg",
+  "f": "m/h29-wisteria2.jpg"
+ },
+ "ferns": {
+  "title": "In the Fern Garden at Blarney Castle - geograph.org.uk - 8146721.jpg",
+  "artist": "Marathon",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:In_the_Fern_Garden_at_Blarney_Castle_-_geograph.org.uk_-_8146721.jpg",
+  "size": [
+   1700,
+   1275
+  ],
+  "orig": 3200,
+  "q": "File:In the Fern Garden at Blarney Castle - geograph.org.uk - 8146721.jpg",
+  "f": "m/h29-ferns.jpg"
+ },
+ "ferns3": {
+  "title": "Tsukuba Botanical Garden Fern Garden P4218431.jpg",
+  "artist": "Kestrel",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tsukuba_Botanical_Garden_Fern_Garden_P4218431.jpg",
+  "size": [
+   1700,
+   1275
+  ],
+  "orig": 2560,
+  "q": "File:Tsukuba Botanical Garden Fern Garden P4218431.jpg",
+  "f": "m/h29-ferns3.jpg"
+ },
+ "lights3": {
+  "title": "Boston Public Garden night.jpg",
+  "artist": "Jylcat at English Wikipedia",
+  "lic": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Boston_Public_Garden_night.jpg",
+  "size": [
+   1700,
+   603
+  ],
+  "orig": 3773,
+  "q": "File:Boston Public Garden night.jpg",
+  "f": "m/h29-lights3.jpg"
+ },
+ "ferns4": {
+  "title": "Polystichum setiferum 'Pulcherrimum Bevis' 01.JPG",
+  "artist": "Dominicus Johannes Bergsma",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Polystichum_setiferum_%27Pulcherrimum_Bevis%27_01.JPG",
+  "size": [
+   1700,
+   1275
+  ],
+  "orig": 4435,
+  "q": "File:Polystichum setiferum 'Pulcherrimum Bevis' 01.JPG",
+  "f": "m/h29-ferns4.jpg"
+ },
+ "laurel2": {
+  "title": "Laurus nobilis, Tallinn Botanic Garden 02.jpg",
+  "artist": "Shuvaev",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Laurus_nobilis,_Tallinn_Botanic_Garden_02.jpg",
+  "size": [
+   1275,
+   1700
+  ],
+  "orig": 3456,
+  "q": "File:Laurus nobilis, Tallinn Botanic Garden 02.jpg",
+  "f": "m/h29-laurel2.jpg"
+ },
+ "kiwi2": {
+  "title": "Actinidia chinensis - Austins Ferry.jpg",
+  "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Actinidia_chinensis_-_Austins_Ferry.jpg",
+  "size": [
+   1700,
+   1133
+  ],
+  "orig": 2500,
+  "q": "File:Actinidia chinensis - Austins Ferry.jpg",
+  "f": "m/h29-kiwi2.jpg"
+ },
+ "grasses2": {
+  "title": "芒 Miscanthus sinensis -香港公園 Hong Kong Park- (9237443719).jpg",
+  "artist": "阿橋 HQ",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%8A%92_Miscanthus_sinensis_-%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park-_(9237443719).jpg",
+  "size": [
+   1421,
+   1244
+  ],
+  "orig": 1421,
+  "q": "File:芒 Miscanthus sinensis -香港公園 Hong Kong Park- (9237443719).jpg",
+  "f": "m/h29-grasses2.jpg"
  }
 }

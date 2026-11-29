@@ -1163,3 +1163,23 @@ Reused (already credited): m/h29-ceceva.jpg, m/ev-tea.jpg, m/so-pokut.jpg.
 m/h10-yason.jpg, m/h10-kumbet.jpg, m/h10-kaymakli.jpg, m/h9-sera.jpg, m/h15-kuzalan.jpg, m/h15-elevitmist.jpg, m/h12-machu.jpg, m/h12-petra.jpg, m/h12-celsus.jpg, m/h74-zhangjiajie.jpg, m/h74-taj.jpg, m/h13-fuji.jpg, m/h14-dragontree.jpg, m/h14-faroe.jpg, m/h14-grandcanyon.jpg, m/h14-manarola.jpg, m/h14-moraine.jpg, m/h14-prague.jpg, m/h14-aurora.jpg, m/h15-matheson.jpg, m/h10-reef.jpg, m/h10-lavender.jpg, m/h9-murmur.jpg, m/h9-pillars.jpg, m/h9-paleblue.jpg, m/h9-istnight.jpg, m/h9-lightning.jpg, m/h14-fjordstars.jpg, m/h14-milkyway2.jpg, m/h15-starlake.jpg, m/h16-mb-airglow.jpg, m/h16-mb-paranal.jpg, m/h14-kemence.jpg
 Reused already in tree: m/ev-meydan.jpg, m/hs-harbour.jpg, m/hs-ayasofya.jpg, m/ev-uzunsokak.jpg, m/so-stars.jpg, m/so-rain.jpg.
 
+## 2026-11-29 evening (rev 92) — Bahçe İlhamı garden stills
+m/h29-olive.jpg — Korfu (GR), Agii Douli, Olivenhain -- 2018 -- 1284-8.jpg — Dietmar Rabich — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Korfu_(GR),_Agii_Douli,_Olivenhain_--_2018_--_1284-8.jpg
+m/h29-rosemary.jpg — Rosmarinus officinalis (rosemary), flowering shrubs (SaatPilot).jpg — Steffen Bauer (www.saatpilot.de) — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Rosmarinus_officinalis_(rosemary),_flowering_shrubs_(SaatPilot).jpg
+m/h29-hydrangea.jpg — 'Hydrangea macrophylla' hortensia at a beer garden at Nuthurst West Sussex England.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:%27Hydrangea_macrophylla%27_hortensia_at_a_beer_garden_at_Nuthurst_West_Sussex_England.jpg
+m/h29-camellia.jpg — Camellia japonica 'Rubescens Major' at RHS Garden Hyde Hall, Essex, England 03.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Camellia_japonica_%27Rubescens_Major%27_at_RHS_Garden_Hyde_Hall,_Essex,_England_03.jpg
+m/h29-rhodo.jpg — Rhododendron ponticum actm 04.jpg — Agnes Monkelbaan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Rhododendron_ponticum_actm_04.jpg
+m/h29-teaplant.jpg — Tea flower close up.jpg — This photo was taken by Anton Zelenov. Please credit this with : Photo : Anton Zelenov in the immediate vicinity of the image. If you use one of my photos, please email me (account needed) or leave me a short message on my discussion page. It would be greatly appreciated. Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms. — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Tea_flower_close_up.jpg
+m/h29-kiwi2.jpg — Actinidia chinensis - Austins Ferry.jpg — JJ Harrison (https://www.jjharrison.com.au/) — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Actinidia_chinensis_-_Austins_Ferry.jpg
+m/h29-fig.jpg — Ficus carica 0zz.jpg — Photo by David J. Stang — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ficus_carica_0zz.jpg
+m/h29-mandarin.jpg — Citrus reticulata April 2013 Nordbaden.JPG — 4028mdk09 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Citrus_reticulata_April_2013_Nordbaden.JPG
+m/h29-laurel2.jpg — Laurus nobilis, Tallinn Botanic Garden 02.jpg — Shuvaev — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Laurus_nobilis,_Tallinn_Botanic_Garden_02.jpg
+m/h29-wisteria.jpg — Wisteria Vine and Stone Wall (18178443668).jpg — Eric Kilby from Somerville, MA, USA — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Wisteria_Vine_and_Stone_Wall_(18178443668).jpg
+m/h29-wisteria2.jpg — Wisteria Sinensis trained along a wall.jpg — Andrew Dunn — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Wisteria_Sinensis_trained_along_a_wall.jpg
+m/h29-ferns4.jpg — Polystichum setiferum 'Pulcherrimum Bevis' 01.JPG — Dominicus Johannes Bergsma — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Polystichum_setiferum_%27Pulcherrimum_Bevis%27_01.JPG
+m/h29-maple.jpg — Portland Japanese Garden maple.jpg — Jeremy Reding from Seattle, USA — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Portland_Japanese_Garden_maple.jpg
+m/h29-boxwood.jpg — Formal garden Harlow Museum & Walled Gardens, Essex 01.jpg — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Formal_garden_Harlow_Museum_%26_Walled_Gardens,_Essex_01.jpg
+m/h29-jasmine.jpg — Jasmine (364260027).jpg — Dinesh Valke from Thane, India — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Jasmine_(364260027).jpg
+m/h29-rose.jpg — A rose bush in Great Waltham, Essex, England.JPG — Acabashi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:A_rose_bush_in_Great_Waltham,_Essex,_England.JPG
+Reused: m/h10-lavender.jpg (already credited).
+

@@ -1,5 +1,8 @@
 ## 2026-11-29 (rev 88, originally rev 87, hourly sets 14:00–02:00, days/2026-11-29.json) · Sunday · with Şerif
 
+### Evening garden segment (rev 92) — Bahçe İlhamı
+Timed override from ~17:47 to 18:20 (Europe/Istanbul), then the 18:00 illusions resume. Real Commons stills for a stone villa garden in Arsin/Trabzon (mild, very wet, hilly, partly shaded): olive (in place of a palm), lavender, rosemary, hydrangea, camellia, native rhododendron, tea, kiwi, fig, mandarin, laurel, wisteria on stone, ferns, Japanese maple, boxwood, jasmine, rose, plus a short lighting note. 15–20s scenes, short TR+EN captions (sun/shade and why it suits), light CSS zoom (`soft:1`). No football, no YouTube, no welcome loop. New stills m/h29-olive.jpg, rosemary, hydrangea, camellia, rhodo, teaplant, kiwi2, fig, mandarin, laurel2, wisteria, wisteria2, ferns4, maple, boxwood, jasmine, rose; reused m/h10-lavender.jpg.
+
 ### Evening refresh (rev 91) — no football, livelier 17:00–22:00
 Permanent rule: never football or Trabzonspor on the TV (also in requests.md Standing rules and README). Replaced the 17:00 Trabzonspor hour and 18:00–22:00 with faster 15–20s scenes, short captions, group quizzes (guess the place / true or false / guess the year / which is bigger), wow facts, world’s most beautiful places, and CSS-moving illusions. 20:00 friendship welcome for M, Şerif and Osman is now a one-minute one-shot at 20:00, then the hour continues without looping it. 23:00 bedtime reel kept. Photos reused from the archive / tree (not shown in the last 7 days); no new Commons downloads.
 
