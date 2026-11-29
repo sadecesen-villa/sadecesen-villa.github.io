@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "rev": 92,
+ "rev": 93,
  "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept. Rev 91: replaced 17:00–22:00 with a livelier fireside evening (no football; 15–20s scenes, quizzes, beautiful places, CSS illusions). 20:00 friendship welcome is a one-minute one-shot. 23:00 bedtime reel kept. Rev 92: mid-evening Bahçe İlhamı garden segment for the villa (Arsin/Trabzon climate).",
  "sets": [
   {
@@ -1653,6 +1653,318 @@
      "src": "Taş villa bahçesi · A stone-villa garden",
      "c1": "#1a241c",
      "c2": "#060806"
+    }
+   ]
+  },
+  {
+   "id": "sp-11-29-stairs",
+   "name": "Merdiven Altı: M’nin fikri · Bahçe İlhamı",
+   "from": "2026-11-29T18:00",
+   "until": "2026-11-29T18:40",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 19,
+     "f": "m/h29-stairs.jpg",
+     "soft": 1,
+     "lb": "Merdiven Altı · Under the Stairs · Gerçek Fotoğraf · Real Photo",
+     "tr": "Osman, merdiven altı köşe bu. Zeytin, çakıl ve yeşillik hazır — ışık henüz değil.",
+     "en": "Osman, this is the corner under the stairs. The olive, pebbles and plants are in — the light is not there yet.",
+     "cr": "Foto · Photo: Villa Sadece Sen · gerçek fotoğraf / real photo"
+    },
+    {
+     "k": "hzphoto",
+     "d": 19,
+     "f": "m/h29-olive.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Zeytin · merdiven altında duruyor; bahçede palmiyenin yerine. Güneş ve süzek toprak.",
+     "en": "Olive · already under the stairs; in the garden, in place of the palm. Sun and well-drained soil.",
+     "cr": "Foto · Photo: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-ferns4.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Eğrelti · merdiven altının gölgesi ve nemli taş için biçilmiş kaftan.",
+     "en": "Ferns · made for the shade under the stairs, and for damp stone.",
+     "cr": "Foto · Photo: Dominicus Johannes Bergsma · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-stairs-globes.jpg",
+     "soft": 1,
+     "lb": "Merdiven Altı · Under the Stairs · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sorun bu plastik küreler: ışık sert, görünüm ucuz. M bunu istemiyor.",
+     "en": "These plastic globes are the problem: harsh light, a cheap look. M doesn’t want this.",
+     "cr": "Foto · Photo: Villa Sadece Sen · gerçek fotoğraf / real photo"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-boxwood.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Şimşir · yarı gölgede mutlu; yatağı çerçeveler, taşa yakışır. Saksıda da durur.",
+     "en": "Boxwood · happy in part shade; it frames the beds and suits the stone. It also works in a pot.",
+     "cr": "Foto · Photo: Acabashi · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-jasmine.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yasemin veya sarmaşık · taş duvarda. Güneşli yüzde yasemin; gölgede sarmaşık.",
+     "en": "Jasmine or ivy on the stone. Jasmine for a sunny face; ivy for the shade.",
+     "cr": "Foto · Photo: Dinesh Valke from Thane, India · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 19,
+     "f": "m/h29-stairs-cob.jpg",
+     "soft": 1,
+     "lb": "Tasarım önerisi · Design suggestion · Hayal ürünü · Imagined",
+     "tr": "Hedef: 2700K, taşın yumuşak ışıması, ışık havuzları. Butik otel hissi. Altın ve pirinç yok.",
+     "en": "The goal: 2700K, softly glowing stone, pools of light. A boutique-hotel feel. No gold or brass.",
+     "cr": "Öneri görseli · Design suggestion · hayal ürünü / imagined — Villa Sadece Sen"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-laurel2.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Defne · herdem yeşil. Gölgeye dayanır, nemi sever; yaprağı mutfakta.",
+     "en": "Bay laurel · evergreen. Shade-tolerant, likes moisture; the leaf is for the kitchen.",
+     "cr": "Foto · Photo: Shuvaev · CC BY 4.0 · Wikimedia Commons",
+     "pos": "50% 40%"
+    },
+    {
+     "k": "hzphoto",
+     "d": 19,
+     "f": "m/h29-hydrangea.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ortanca · Karadeniz’in klasiği. Yarı gölge, nemli, asitli toprak.",
+     "en": "Hydrangea · a Black Sea classic. Part shade, damp, acidic soil.",
+     "cr": "Foto · Photo: Acabashi · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 19,
+     "f": "m/h29-stairs.jpg",
+     "soft": 1,
+     "lb": "Merdiven Altı · Under the Stairs · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yön 1 — çakılların arasına üfleme cam (Foscarini Gregg, iç veya dış). Camın içinden yumuşak ışık.",
+     "en": "Direction 1 — blown-glass pebbles among the stones (Foscarini Gregg, indoor or outdoor). Soft light from inside the glass.",
+     "cr": "Foto · Photo: Villa Sadece Sen · gerçek fotoğraf / real photo"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-camellia.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kamelya · kışın çiçek açar. Yarı gölge, asitli ve nemli toprak.",
+     "en": "Camellia · it flowers in winter. Part shade, acidic, moist soil.",
+     "cr": "Foto · Photo: Acabashi · CC BY-SA 4.0 · Wikimedia Commons",
+     "pos": "50% 35%"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-rhodo.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Orman gülü · burada yerli (Rhododendron). Gölge ve asitli toprak sever.",
+     "en": "Rhododendron · native here. It loves shade and acidic soil.",
+     "cr": "Foto · Photo: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 18,
+     "big": "Yön 1",
+     "tr": "Osman: mevcut E27 uçları kullanılabilir. Çakıl ıslaksa doğru IP; kablo gizli; dimmer veya Hue.",
+     "en": "Osman: the existing E27 sockets can be reused. The right IP if the pebbles get damp; hidden cable; a dimmer or Hue.",
+     "src": "Osman’a not · Note for Osman",
+     "c1": "#2a1f14",
+     "c2": "#0c0806"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-maple.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Japon akçaağacı · yarı gölge, nemli asitli toprak. Yazın yakıcı güneşten koruyun.",
+     "en": "Japanese maple · part shade, moist acidic soil. Keep it off the harshest summer sun.",
+     "cr": "Foto · Photo: Jeremy Reding from Seattle, USA · CC BY-SA 2.0 · Wikimedia Commons",
+     "pos": "50% 45%"
+    },
+    {
+     "k": "hzphoto",
+     "d": 19,
+     "f": "m/h29-wisteria.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Mor salkım, taşın üzerinde. Güneşli bir cephe, sağlam bir destek.",
+     "en": "Wisteria on the stone. A sunny face, and a strong support.",
+     "cr": "Foto · Photo: Eric Kilby from Somerville, MA, USA · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 18,
+     "big": "Yön 2",
+     "tr": "Bayburt oniksi veya traverten küpler — BA Onyx. Oniks + ahşap Mantar da var. Taşın kendisi ışır.",
+     "en": "Cubes of Bayburt onyx or travertine — BA Onyx, Turkish craft. There is also the onyx-and-wood Mantar. The stone itself glows.",
+     "src": "Oniks ve traverten · Onyx and travertine",
+     "c1": "#2a1f14",
+     "c2": "#0c0806"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-wisteria2.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Duvarı tamamen sarabilir. İlkbaharda bu kadar açar.",
+     "en": "It can cover a whole wall. In spring it opens like this.",
+     "cr": "Foto · Photo: Andrew Dunn · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-teaplant.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Çay · bu iklimin bitkisi. Yamaçta, yarı güneş; yaprakları da bir kamelya.",
+     "en": "Tea · a plant of this climate. On a slope, in part sun; the leaves are a camellia too.",
+     "cr": "Foto · Photo: Anton Zelenov · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 18,
+     "big": "Yön 2",
+     "tr": "Osman: küpler çakılın üstüne veya arasına oturur. Besleme gizlenir; 2700K; dimmer. Islak zemin için IP.",
+     "en": "Osman: the cubes sit on or among the pebbles. Hide the feed; 2700K; a dimmer. An IP rating if the bed is damp.",
+     "src": "Osman’a not · Note for Osman",
+     "c1": "#2a1f14",
+     "c2": "#0c0806"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-kiwi2.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kivi · Karadeniz’de çok yetişir. Pergolaya sarılır; güneş ve nem yeter.",
+     "en": "Kiwi · grown widely on the Black Sea. Train it on a pergola; sun and moisture are enough.",
+     "cr": "Foto · Photo: JJ Harrison · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-fig.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "İncir · güneşli, rüzgârdan korunmuş, süzek bir duvar dibi.",
+     "en": "Fig · a sunny, sheltered, well-drained spot at the foot of a wall.",
+     "cr": "Foto · Photo: Photo by David J. Stang · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 19,
+     "f": "m/h29-stairs-hue.jpg",
+     "soft": 1,
+     "lb": "Tasarım önerisi · Design suggestion · Hayal ürünü · Imagined",
+     "tr": "Yön 3 — gizli sıcak şerit taşı yalar; zeytinin dibinden yukarı ışık. Şerit görünmez. Hue Neon veya benzeri.",
+     "en": "Direction 3 — a hidden warm strip grazes the stone; an uplight at the olive. The strip stays out of sight. Hue Neon or similar.",
+     "cr": "Öneri görseli · Design suggestion · hayal ürünü / imagined — Villa Sadece Sen"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h29-mandarin.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Mandalina · korunaklı, güneşli bir teras. Hafif dona dikkat.",
+     "en": "Mandarin · a sheltered, sunny terrace. Watch for a light frost.",
+     "cr": "Foto · Photo: 4028mdk09 · CC BY-SA 3.0 · Wikimedia Commons",
+     "pos": "50% 40%"
+    },
+    {
+     "k": "hzphoto",
+     "d": 18,
+     "f": "m/h10-lavender.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lavanta · güneşli, kuru, süzek bir köşe ister. Yağmurda kökü boğulmasın.",
+     "en": "Lavender · wants a sunny, dry, well-drained corner. Don’t let winter wet sit on the roots.",
+     "cr": "Foto · Photo: John Samuel · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 19,
+     "f": "m/h29-stairs-cob.jpg",
+     "soft": 1,
+     "lb": "Tasarım önerisi · Design suggestion · Hayal ürünü · Imagined",
+     "tr": "Osman: kabloyu gizle; E27 uçlarını kapat. Basamak altı ve saksı kenarı da ışığı saklar. Dimmer veya Hue.",
+     "en": "Osman: hide the cable; cap the E27s. The stair undersides and the planter lip can hide the light too. A dimmer or Hue.",
+     "cr": "Öneri görseli · Design suggestion · hayal ürünü / imagined — Villa Sadece Sen"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-rosemary.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Biberiye · lavanta gibi: tam güneş, süzek toprak, az nem.",
+     "en": "Rosemary · like lavender: full sun, sharp drainage, not too wet.",
+     "cr": "Foto · Photo: Steffen Bauer · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-rose.jpg",
+     "soft": 1,
+     "lb": "Bahçe İlhamı · Garden Inspiration · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gül · güneş ve hava ister. Açık bir teras, ıslak bir kuytu değil.",
+     "en": "Rose · it wants sun and air. An open terrace, not a wet hollow.",
+     "cr": "Foto · Photo: Acabashi · CC BY-SA 4.0 · Wikimedia Commons",
+     "pos": "50% 55%"
+    },
+    {
+     "k": "hzsteps",
+     "d": 20,
+     "start": 4,
+     "gap": 5,
+     "lb": "Osman’dan istediğimiz · What we need from Osman",
+     "q": "Osman, senden bunları istiyoruz",
+     "e": "Osman, this is what we need from you",
+     "f": "m/h29-stairs.jpg",
+     "c1": "#2a1f14",
+     "c2": "#0c0806",
+     "steps": [
+      [
+       "Mevcut E27 uçları: cam küre için kullan, şerit için gizle veya kapat",
+       "Existing E27 sockets: reuse for glass globes, or hide/cap them for a strip",
+       ""
+      ],
+      [
+       "Islak çakıl ve taş için doğru IP; kablo görünmesin",
+       "The right IP rating for the pebble bed and stone; no visible cable",
+       ""
+      ],
+      [
+       "2700K, dimmer veya Hue. Altın ve pirinç yok — taş ve zeytin yumuşak ışısın",
+       "2700K, a dimmer or Hue. No gold or brass — let the stone and the olive glow softly",
+       ""
+      ]
+     ]
     }
    ]
   }
