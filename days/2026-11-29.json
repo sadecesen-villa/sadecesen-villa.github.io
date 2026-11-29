@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "rev": 94,
+ "rev": 95,
  "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept. Rev 91: replaced 17:00–22:00 with a livelier fireside evening (no football; 15–20s scenes, quizzes, beautiful places, CSS illusions). 20:00 friendship welcome is a one-minute one-shot. 23:00 bedtime reel kept. Rev 92: mid-evening Bahçe İlhamı garden segment for the villa (Arsin/Trabzon climate).",
  "sets": [
   {
@@ -723,7 +723,7 @@
   },
   {
    "id": "h-11-29-20w",
-   "name": "Üç Dost · Three Friends",
+   "name": "İki Dost · Two Friends",
    "from": "2026-11-29T20:00",
    "until": "2026-11-29T20:01",
    "items": [
@@ -734,7 +734,7 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo · Kaçkar Yedigöller",
      "lines": [
       [
-       "Üç dost",
+       "İki dost",
        7.4
       ],
       [
@@ -742,9 +742,9 @@
        6.6
       ]
      ],
-     "names": "M · Şerif · Osman",
-     "tr": "Bu akşam villada: M, Şerif ve Osman",
-     "en": "This evening at the villa: M, Şerif and Osman",
+     "names": "M · Şerif",
+     "tr": "Bu akşam villada: M ve Şerif",
+     "en": "This evening at the villa: M and Şerif",
      "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons"
     }
    ]
@@ -1668,8 +1668,8 @@
      "f": "m/h29-stairs.jpg",
      "soft": 1,
      "lb": "Merdiven Altı · Under the Stairs · Gerçek Fotoğraf · Real Photo",
-     "tr": "Osman, merdiven altı köşe bu. Zeytin, çakıl ve yeşillik hazır — ışık henüz değil.",
-     "en": "Osman, this is the corner under the stairs. The olive, pebbles and plants are in — the light is not there yet.",
+     "tr": "Merdiven altı köşe bu. Zeytin, çakıl ve yeşillik hazır — ışık henüz değil.",
+     "en": "This is the corner under the stairs. The olive, pebbles and plants are in — the light is not there yet.",
      "cr": "Foto · Photo: Villa Sadece Sen · gerçek fotoğraf / real photo"
     },
     {
@@ -1797,9 +1797,9 @@
      "k": "hzfact",
      "d": 18,
      "big": "Yön 1",
-     "tr": "Osman: mevcut E27 uçları kullanılabilir. Çakıl ıslaksa doğru IP; kablo gizli; dimmer veya Hue.",
-     "en": "Osman: the existing E27 sockets can be reused. The right IP if the pebbles get damp; hidden cable; a dimmer or Hue.",
-     "src": "Osman’a not · Note for Osman",
+     "tr": "Bu köşe için: mevcut E27 uçları kullanılabilir. Çakıl ıslaksa doğru IP; kablo gizli; dimmer veya Hue.",
+     "en": "For the corner: the existing E27 sockets can be reused. The right IP if the pebbles get damp; hidden cable; a dimmer or Hue.",
+     "src": "Köşe için not · Note for the corner",
      "c1": "#2a1f14",
      "c2": "#0c0806"
     },
@@ -1867,9 +1867,9 @@
      "k": "hzfact",
      "d": 18,
      "big": "Yön 2",
-     "tr": "Osman: küpler çakılın üstüne veya arasına oturur. Besleme gizlenir; 2700K; dimmer. Islak zemin için IP.",
-     "en": "Osman: the cubes sit on or among the pebbles. Hide the feed; 2700K; a dimmer. An IP rating if the bed is damp.",
-     "src": "Osman’a not · Note for Osman",
+     "tr": "Bu köşe için: küpler çakılın üstüne veya arasına oturur. Besleme gizlenir; 2700K; dimmer. Islak zemin için IP.",
+     "en": "For the corner: the cubes sit on or among the pebbles. Hide the feed; 2700K; a dimmer. An IP rating if the bed is damp.",
+     "src": "Köşe için not · Note for the corner",
      "c1": "#2a1f14",
      "c2": "#0c0806"
     },
@@ -1930,8 +1930,8 @@
      "f": "m/h29-stairs-cob.jpg",
      "soft": 1,
      "lb": "Tasarım önerisi · Design suggestion · Hayal ürünü · Imagined",
-     "tr": "Osman: kabloyu gizle; E27 uçlarını kapat. Basamak altı ve saksı kenarı da ışığı saklar. Dimmer veya Hue.",
-     "en": "Osman: hide the cable; cap the E27s. The stair undersides and the planter lip can hide the light too. A dimmer or Hue.",
+     "tr": "Bu köşe için: kabloyu gizle; E27 uçlarını kapat. Basamak altı ve saksı kenarı da ışığı saklar. Dimmer veya Hue.",
+     "en": "For the corner: hide the cable; cap the E27s. The stair undersides and the planter lip can hide the light too. A dimmer or Hue.",
      "cr": "Öneri görseli · Design suggestion · hayal ürünü / imagined — Villa Sadece Sen"
     },
     {
@@ -1960,9 +1960,9 @@
      "d": 20,
      "start": 4,
      "gap": 5,
-     "lb": "Osman’dan istediğimiz · What we need from Osman",
-     "q": "Osman, senden bunları istiyoruz",
-     "e": "Osman, this is what we need from you",
+     "lb": "Bu köşe için gerekenler · What the corner needs",
+     "q": "Bu köşe için bunları not edelim",
+     "e": "Here’s what the corner needs",
      "f": "m/h29-stairs.jpg",
      "c1": "#2a1f14",
      "c2": "#0c0806",
