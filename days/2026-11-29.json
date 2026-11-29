@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "rev": 95,
+ "rev": 96,
  "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept. Rev 91: replaced 17:00–22:00 with a livelier fireside evening (no football; 15–20s scenes, quizzes, beautiful places, CSS illusions). 20:00 friendship welcome is a one-minute one-shot. 23:00 bedtime reel kept. Rev 92: mid-evening Bahçe İlhamı garden segment for the villa (Arsin/Trabzon climate).",
  "sets": [
   {
@@ -723,7 +723,7 @@
   },
   {
    "id": "h-11-29-20w",
-   "name": "İki Dost · Two Friends",
+   "name": "Dört Dost · Four Friends",
    "from": "2026-11-29T20:00",
    "until": "2026-11-29T20:01",
    "items": [
@@ -734,7 +734,7 @@
      "lb": "Hoş Geldiniz · Welcome — Gerçek Fotoğraf · Real Photo · Kaçkar Yedigöller",
      "lines": [
       [
-       "İki dost",
+       "Dört dost",
        7.4
       ],
       [
@@ -742,9 +742,9 @@
        6.6
       ]
      ],
-     "names": "M · Şerif",
-     "tr": "Bu akşam villada: M ve Şerif",
-     "en": "This evening at the villa: M and Şerif",
+     "names": "Mami · Şerif · Heja · Serkan",
+     "tr": "Bu akşam villada: Mami, Şerif, Heja ve Serkan",
+     "en": "This evening at the villa: Mami, Şerif, Heja and Serkan",
      "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons"
     }
    ]
@@ -1660,7 +1660,7 @@
    "id": "sp-11-29-stairs",
    "name": "Merdiven Altı: M’nin fikri · Bahçe İlhamı",
    "from": "2026-11-29T18:00",
-   "until": "2026-11-29T18:40",
+   "until": "2026-11-29T18:26",
    "items": [
     {
      "k": "hzphoto",
@@ -1983,6 +1983,639 @@
        ""
       ]
      ]
+    }
+   ]
+  },
+  {
+   "id": "sp-11-29-heja",
+   "name": "Hoş Geldiniz Heja & Serkan · Welcome Heja & Serkan — Sürpriz!",
+   "from": "2026-11-29T18:26",
+   "until": "2026-11-29T18:37",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-heja-welcome.jpg",
+     "lb": "Hoş Geldiniz · Welcome — Sürpriz!",
+     "tr": "Hoş geldiniz Heja ve Serkan! Sürpriz! Mami’nin evinde, ateş yanıyor.",
+     "en": "Welcome Heja and Serkan! A surprise! The fire is on at Mami’s.",
+     "cr": "Kart · Card · hayal ürünü / imagined graphic — Villa Sadece Sen"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-heja-star.jpg",
+     "lb": "Bu Akşamın Yıldızı · Tonight’s Singer",
+     "tr": "Bu akşamın yıldızı: Heja. Serkan en ön sırada; Şerif Bey de burada.",
+     "en": "Tonight’s star: Heja. Serkan in the front row — and Şerif Bey is here too.",
+     "cr": "Kart · Card · hayal ürünü / imagined graphic — Villa Sadece Sen"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-serif-honour.jpg",
+     "soft": 0,
+     "lb": "Şerif Bey’e özel · Especially for Şerif",
+     "tr": "Şerif Bey yerinde: asıl onur konuğu. Şarap ve çayın tadımcısı da o.",
+     "en": "Şerif Bey is in his place: the true guest of honour — and taster of wine and tea.",
+     "cr": "Onur beratı · Honour card · hayal ürünü / imagined graphic — Villa Sadece Sen"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/ev-trabzon-night.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Trabzon gecesi. Şimdi evde: ateş, şarap, şarkı.",
+     "en": "A Trabzon night. Now at home: the fire, the wine, a song.",
+     "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/so-fire.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Gülpembe, gülpembe…” — devamı, dostlar!",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Gülpembe — Barış Manço",
+     "ae": "Gülpembe — Barış Manço",
+     "sec": 9,
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/so-galata.jpg",
+     "lb": "Doğru mu? · True or False?",
+     "q": "Sertab Erener, Eurovision’u Türkiye için kazandı. Doğru mu?",
+     "qe": "Sertab Erener won Eurovision for Turkey. True or false?",
+     "a": "Doğru! 2003, “Everyway That I Can”.",
+     "ae": "True! 2003, “Everyway That I Can”.",
+     "sec": 8,
+     "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/so-galata.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Şımarık…” — birlikte!",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Şımarık — Tarkan",
+     "ae": "Şımarık — Tarkan",
+     "sec": 9,
+     "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/so-fire.jpg",
+     "soft": 1,
+     "lb": "Şömine Başı · By the Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ateş yanıyor. Heja, bir şarkı daha?",
+     "en": "The fire is on. Heja — one more song?",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-heja-welcome.jpg",
+     "lb": "Hoş Geldiniz · Welcome — Sürpriz!",
+     "tr": "Hoş geldiniz Heja ve Serkan! Sürpriz! Mami’nin evinde, ateş yanıyor.",
+     "en": "Welcome Heja and Serkan! A surprise! The fire is on at Mami’s.",
+     "cr": "Kart · Card · hayal ürünü / imagined graphic — Villa Sadece Sen"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "Şerefe",
+     "tr": "Kadehler dolu. Mami, Şerif, Heja ve Serkan — bu gece evdeyiz.",
+     "en": "Glasses are full. Mami, Şerif, Heja and Serkan — tonight we’re home.",
+     "src": "Villa Sadece Sen",
+     "c1": "#2a1610",
+     "c2": "#0a0604"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/so-fire.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Şarkı söylemek lazım…” — Heja, bu senin!",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Şarkı Söylemek Lazım — Sezen Aksu",
+     "ae": "Şarkı Söylemek Lazım — Sezen Aksu",
+     "sec": 9,
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/ev-bosphorus.jpg",
+     "soft": 1,
+     "lb": "İstanbul · Boğaz · Gerçek Fotoğraf · Real Photo",
+     "tr": "Boğaz’ın ışıkları. Şerefe, dostlar.",
+     "en": "The lights of the Bosphorus. Cheers, friends.",
+     "cr": "Foto · Photo: Andrey Filippov · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-heja-star.jpg",
+     "lb": "Bu Akşamın Yıldızı · Tonight’s Singer",
+     "tr": "Bu akşamın yıldızı: Heja. Serkan en ön sırada; Şerif Bey de burada.",
+     "en": "Tonight’s star: Heja. Serkan in the front row — and Şerif Bey is here too.",
+     "cr": "Kart · Card · hayal ürünü / imagined graphic — Villa Sadece Sen"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/ev-tea.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Gülümse…” — Sezen’le gülümseyin.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Gülümse — Sezen Aksu",
+     "ae": "Gülümse — Sezen Aksu",
+     "sec": 9,
+     "cr": "Foto · Photo: Cemallamec · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/h27-campfire.jpg",
+     "lb": "Birlikte · Together",
+     "q": "“Şarkı Söylemek Lazım” kimin? Heja, bu sana göre.",
+     "qe": "Who sings Şarkı Söylemek Lazım? This one’s for Heja.",
+     "a": "Sezen Aksu.",
+     "ae": "Sezen Aksu.",
+     "sec": 8,
+     "cr": "Foto · Photo: kallerna · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/ev-bosphorus.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Ele güne karşı…” — MFÖ!",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Ele Güne Karşı — MFÖ",
+     "ae": "Ele Güne Karşı — MFÖ (Mazhar-Fuat-Özkan)",
+     "sec": 9,
+     "cr": "Foto · Photo: Andrey Filippov · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/ev-raki.jpg",
+     "soft": 0,
+     "lb": "Sofra · The Table · Hayal ürünü · Imagined",
+     "tr": "Sofra kuruldu, şarap açık. Mami’nin evi.",
+     "en": "The table is set, the wine is open. Mami’s house.",
+     "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-heja-welcome.jpg",
+     "lb": "Hoş Geldiniz · Welcome — Sürpriz!",
+     "tr": "Hoş geldiniz Heja ve Serkan! Sürpriz! Mami’nin evinde, ateş yanıyor.",
+     "en": "Welcome Heja and Serkan! A surprise! The fire is on at Mami’s.",
+     "cr": "Kart · Card · hayal ürünü / imagined graphic — Villa Sadece Sen"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/so-fire.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Arkadaşım eşek…” — birlikte, yüksek sesle!",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Arkadaşım Eşek — Barış Manço",
+     "ae": "Arkadaşım Eşek — Barış Manço",
+     "sec": 9,
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/ev-bosphorus.jpg",
+     "lb": "Birlikte · Together",
+     "q": "Şımarık kimin şarkısı? Heja, Sen, Şerif — birlikte!",
+     "qe": "Whose song is Şımarık? Everyone together!",
+     "a": "Tarkan — ve dünya da söylemişti.",
+     "ae": "Tarkan — and the world sang it too.",
+     "sec": 8,
+     "cr": "Foto · Photo: Andrey Filippov · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/ev-trabzon-night.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Yaz yaz yaz…” — Ajda gibi!",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Yaz Yaz Yaz — Ajda Pekkan",
+     "ae": "Yaz Yaz Yaz — Ajda Pekkan",
+     "sec": 9,
+     "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/so-moon.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Hadi bakalım…” — Sezen, hep birlikte.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Hadi Bakalım — Sezen Aksu",
+     "ae": "Hadi Bakalım — Sezen Aksu",
+     "sec": 9,
+     "cr": "Foto · Photo: Alfredo J G A Borba · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/so-moon.jpg",
+     "soft": 1,
+     "lb": "Gece · Night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ay çıktı. Şarkıya devam, dostlar.",
+     "en": "The moon is up. Keep the song going, friends.",
+     "cr": "Foto · Photo: Alfredo J G A Borba · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/ev-bosphorus.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Yanarım…” — Sertab.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Yanarım — Sertab Erener",
+     "ae": "Yanarım — Sertab Erener",
+     "sec": 9,
+     "cr": "Foto · Photo: Andrey Filippov · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/h27-campfire.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Uslanmıyor…” — Melike Şahin.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Uslanmıyor Bu — Melike Şahin",
+     "ae": "Uslanmıyor Bu — Melike Şahin",
+     "sec": 9,
+     "cr": "Foto · Photo: kallerna · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/so-galata.jpg",
+     "soft": 1,
+     "lb": "Galata · İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Galata ışıkta. Heja, bir dize daha.",
+     "en": "Galata in the lights. Heja — one more line.",
+     "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/ev-trabzon-night.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Çok yazık…” — Zeynep Bastık.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Çok Yazık — Zeynep Bastık",
+     "ae": "Çok Yazık — Zeynep Bastık",
+     "sec": 9,
+     "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/so-fire.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Dudu…” — Tarkan.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Dudu — Tarkan",
+     "ae": "Dudu — Tarkan",
+     "sec": 9,
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/so-fire.jpg",
+     "soft": 1,
+     "lb": "Şömine Başı · By the Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ateş hâlâ yanıyor. Şerefe — Mami’nin evinde.",
+     "en": "The fire is still on. Cheers — at Mami’s.",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "sp-11-29-party",
+   "name": "Şarkı Söyleyelim · Let’s Sing — Heja, Serkan, Şerif, Mami",
+   "from": "2026-11-29T18:37",
+   "until": "2026-11-29T20:00",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/h29-serif-honour.jpg",
+     "soft": 0,
+     "lb": "Şerif Bey’e özel · Especially for Şerif",
+     "tr": "Şerif Bey yerinde: asıl onur konuğu. Şarap ve çayın tadımcısı da o.",
+     "en": "Şerif Bey is in his place: the true guest of honour — and taster of wine and tea.",
+     "cr": "Onur beratı · Honour card · hayal ürünü / imagined graphic — Villa Sadece Sen"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/so-fire.jpg",
+     "soft": 1,
+     "lb": "Şömine Başı · By the Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ateş yanıyor. Heja, bir şarkı daha?",
+     "en": "The fire is on. Heja — one more song?",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/so-fire.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Gülpembe, gülpembe…” — devamı, dostlar!",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Gülpembe — Barış Manço",
+     "ae": "Gülpembe — Barış Manço",
+     "sec": 9,
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "Şerefe",
+     "tr": "Kadehler dolu. Mami, Şerif, Heja ve Serkan — bu gece evdeyiz.",
+     "en": "Glasses are full. Mami, Şerif, Heja and Serkan — tonight we’re home.",
+     "src": "Villa Sadece Sen",
+     "c1": "#2a1610",
+     "c2": "#0a0604"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/so-fire.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Şarkı söylemek lazım…” — Heja, bu senin!",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Şarkı Söylemek Lazım — Sezen Aksu",
+     "ae": "Şarkı Söylemek Lazım — Sezen Aksu",
+     "sec": 9,
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/ev-trabzon-night.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Trabzon gecesi. Şimdi evde: ateş, şarap, şarkı.",
+     "en": "A Trabzon night. Now at home: the fire, the wine, a song.",
+     "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/h27-campfire.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Kuzu kuzu…” — Tarkan.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Kuzu Kuzu — Tarkan",
+     "ae": "Kuzu Kuzu — Tarkan",
+     "sec": 9,
+     "cr": "Foto · Photo: kallerna · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/ev-bosphorus.jpg",
+     "lb": "Birlikte · Together",
+     "q": "Şımarık kimin şarkısı? Heja, Sen, Şerif — birlikte!",
+     "qe": "Whose song is Şımarık? Everyone together!",
+     "a": "Tarkan — ve dünya da söylemişti.",
+     "ae": "Tarkan — and the world sang it too.",
+     "sec": 8,
+     "cr": "Foto · Photo: Andrey Filippov · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/ev-bosphorus.jpg",
+     "soft": 1,
+     "lb": "İstanbul · Boğaz · Gerçek Fotoğraf · Real Photo",
+     "tr": "Boğaz’ın ışıkları. Şerefe, dostlar.",
+     "en": "The lights of the Bosphorus. Cheers, friends.",
+     "cr": "Foto · Photo: Andrey Filippov · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/ev-raki.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric",
+     "q": "“Aşkım aşkım…” — Kenan Doğulu.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Aşkım Aşkım — Kenan Doğulu",
+     "ae": "Aşkım Aşkım — Kenan Doğulu",
+     "sec": 9,
+     "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
+    },
+    {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/ev-trabzon-night.jpg",
+     "lb": "Doğru mu? · True or False?",
+     "q": "Ajda Pekkan’a “süperstar” denir. Doğru mu?",
+     "qe": "Ajda Pekkan is called a “superstar.” True or false?",
+     "a": "Doğru — ve hâlâ sahnede parlıyor.",
+     "ae": "True — and she still lights up the stage.",
+     "sec": 8,
+     "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/so-galata.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Dudu…” — bir Tarkan daha.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Dudu — Tarkan",
+     "ae": "Dudu — Tarkan",
+     "sec": 9,
+     "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 17,
+     "f": "m/so-galata.jpg",
+     "soft": 1,
+     "lb": "Galata · İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Galata. İstanbul’da şarkılar buradan da yükselir.",
+     "en": "Galata. In Istanbul, songs rise from here too.",
+     "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/ev-trabzon-night.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Çok yazık…” — Zeynep Bastık.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Çok Yazık — Zeynep Bastık",
+     "ae": "Çok Yazık — Zeynep Bastık",
+     "sec": 9,
+     "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/so-fire.jpg",
+     "lb": "Birlikte · Together",
+     "q": "Gülpembe kimin eseri?",
+     "qe": "Who made Gülpembe?",
+     "a": "Barış Manço.",
+     "ae": "Barış Manço.",
+     "sec": 8,
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h27-campfire.jpg",
+     "soft": 1,
+     "lb": "Şömine Başı · By the Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kıvılcımlar. Gece uzun, sesler güzel.",
+     "en": "Sparks in the dark. A long night, and good voices.",
+     "cr": "Foto · Photo: kallerna · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/h27-campfire.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Uslanmıyor…” — Melike Şahin.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Uslanmıyor Bu — Melike Şahin",
+     "ae": "Uslanmıyor Bu — Melike Şahin",
+     "sec": 9,
+     "cr": "Foto · Photo: kallerna · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "Horon",
+     "tr": "Karadeniz’de horon bakır kazanın ritmidir. İsterseniz masada da olur!",
+     "en": "On the Black Sea, the horon keeps the beat of the copper pot. It works at the table too!",
+     "src": "Karadeniz · The Black Sea",
+     "c1": "#2a1610",
+     "c2": "#0a0604"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/ev-raki.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric",
+     "q": "“Bambaşka biri…” — Ajda.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Bambaşka Biri — Ajda Pekkan",
+     "ae": "Bambaşka Biri — Ajda Pekkan",
+     "sec": 9,
+     "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/so-moon.jpg",
+     "soft": 1,
+     "lb": "Gece · Night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ay çıktı. Şerif, Heja, Serkan — Mami’nin evinde bir gece.",
+     "en": "The moon is up. Şerif, Heja, Serkan — a night at Mami’s.",
+     "cr": "Foto · Photo: Alfredo J G A Borba · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/so-moon.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Hadi bakalım…” — Sezen.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Hadi Bakalım — Sezen Aksu",
+     "ae": "Hadi Bakalım — Sezen Aksu",
+     "sec": 9,
+     "cr": "Foto · Photo: Alfredo J G A Borba · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 18,
+     "f": "m/so-moon.jpg",
+     "lb": "Doğru mu? · True or False?",
+     "q": "Barış Manço dünyayı dolaşan bir gezgindi. Doğru mu?",
+     "qe": "Barış Manço was a traveller who went around the world. True or false?",
+     "a": "Doğru — ve şarkılarını yolda yazdı.",
+     "ae": "True — and he wrote songs on the way.",
+     "sec": 8,
+     "cr": "Foto · Photo: Alfredo J G A Borba · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/so-moon.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Sarı çizmeli…” — Manço.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Sarı Çizmeli Mehmet Ağa — Barış Manço",
+     "ae": "Sarı Çizmeli Mehmet Ağa — Barış Manço",
+     "sec": 9,
+     "cr": "Foto · Photo: Alfredo J G A Borba · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 16,
+     "f": "m/h9-istnight.jpg",
+     "soft": 1,
+     "lb": "İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "İstanbul geceden parlıyor. Şarkıya devam.",
+     "en": "Istanbul shining at night. Keep the song going.",
+     "cr": "Foto · Photo: NASA / Johnson Space Center · kamu malı · public domain"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/ev-bosphorus.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Yanarım…” — Sertab.",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Yanarım — Sertab Erener",
+     "ae": "Yanarım — Sertab Erener",
+     "sec": 9,
+     "cr": "Foto · Photo: Andrey Filippov · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 16,
+     "big": "Birlikte",
+     "tr": "Heja söylesin, hepimiz tutalım. Serkan, Şerif, Mami — sahne sizin.",
+     "en": "Heja starts it, we all come in. Serkan, Şerif, Mami — the stage is yours.",
+     "src": "Bu gece · Tonight",
+     "c1": "#2a1610",
+     "c2": "#0a0604"
+    },
+    {
+     "k": "hzguess",
+     "d": 19,
+     "f": "m/so-fire.jpg",
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Arkadaşım eşek…” — birlikte, yüksek sesle!",
+     "qe": "Finish it — then we’ll say the song.",
+     "a": "Arkadaşım Eşek — Barış Manço",
+     "ae": "Arkadaşım Eşek — Barış Manço",
+     "sec": 9,
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     }
    ]
   }
