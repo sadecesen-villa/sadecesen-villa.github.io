@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "rev": 103,
+ "rev": 104,
  "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept. Rev 91: replaced 17:00–22:00 with a livelier fireside evening (no football; 15–20s scenes, quizzes, beautiful places, CSS illusions). 20:00 friendship welcome is a one-minute one-shot. 23:00 bedtime reel kept. Rev 92: mid-evening Bahçe İlhamı garden segment for the villa (Arsin/Trabzon climate).",
  "sets": [
   {
@@ -5465,7 +5465,7 @@
    "id": "sp-11-29-photo",
    "name": "Hoş Geldiniz Dostlar · Mami'nin evi, sizin eviniz",
    "from": "2026-11-29T20:53",
-   "until": "2026-11-30T02:00",
+   "until": "2026-11-29T21:00",
    "items": [
     {
      "k": "hzcard",
@@ -5932,6 +5932,456 @@
      "name": "Hüseyin",
      "tr": "Dostların yanında, evindesin.",
      "en": "Among friends, you are at home."
+    }
+   ]
+  },
+  {
+   "id": "sp-11-29-keepsake",
+   "name": "Hoş Geldiniz Dostlar · Mami'nin evi, sizin eviniz",
+   "from": "2026-11-29T21:00",
+   "until": "2026-11-30T02:00",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 60,
+     "f": "m/so-fire.jpg",
+     "title": "Hoş geldiniz",
+     "names": "Şerif · Mehmet · Hüseyin",
+     "tr": "Mami'nin evi, sizin eviniz",
+     "en": "Mami's home is your home"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-fire.jpg",
+     "soft": 1,
+     "lb": "Şömine · The Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ateş yanıyor. Konuşun; ekran size bakar.",
+     "en": "The fire is on. Talk — the screen will wait.",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-uzunsokak.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Uzun Sokak geride. Şimdi ev, dostlar, bu gece.",
+     "en": "Uzun Sokak is behind you. Now home, friends, this night.",
+     "cr": "Foto · Photo: Alaexis · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "Sağlığınıza",
+     "tr": "İster çay, ister şerbet, ister bir kadeh. Sağlığınıza — her bardakta.",
+     "en": "Tea, şerbet, or a glass of wine. To your health — whatever is in the glass.",
+     "src": "Villa Sadece Sen",
+     "c1": "#2a1a14",
+     "c2": "#0c0806"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-sea.jpg",
+     "soft": 1,
+     "lb": "Karadeniz · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karadeniz, gece. Karanlık, derin, yakın.",
+     "en": "The Black Sea at night. Dark, deep, and close.",
+     "cr": "Foto · Photo: Alexey Komarov · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzcard",
+     "d": 60,
+     "f": "m/so-fire.jpg",
+     "name": "Şerif",
+     "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
+     "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/hs-harbour.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Liman · Gerçek Fotoğraf · Real Photo",
+     "tr": "Trabzon limanı, bakır bir ışıkta.",
+     "en": "The harbour at Trabzon, in a copper light.",
+     "cr": "Foto · Photo: Bertramz · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 28,
+     "f": "m/h9-lightning.jpg",
+     "soft": 1,
+     "lb": "Gece · Night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Denizin üzerinde bir çakım. Sonra yine sessizlik.",
+     "en": "A flash over the sea. Then quiet again.",
+     "cr": "Foto · Photo: bigwavephoto · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "Derinlik",
+     "tr": "Karadeniz’in en derin yeri 2.200 metreden fazladır — Grand Canyon’dan daha derin.",
+     "en": "The Black Sea’s deepest point is more than 2,200 metres — deeper than the Grand Canyon.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#161820",
+     "c2": "#07080c"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h9-sera.jpg",
+     "soft": 1,
+     "lb": "Sera Gölü · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sera Gölü, hemen yakınızda — Akçaabat.",
+     "en": "Sera Lake, just nearby — in Akçaabat.",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-galata.jpg",
+     "soft": 1,
+     "lb": "Galata · İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Galata, İstanbul ışığında.",
+     "en": "Galata, in Istanbul’s light.",
+     "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-bosphorus.jpg",
+     "soft": 1,
+     "lb": "Boğaz · İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Boğaz’ın köprüsü, gece gibi yavaş.",
+     "en": "The Bosphorus bridge, slow as the night.",
+     "cr": "Foto · Photo: Andrey Filippov · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzcard",
+     "d": 60,
+     "f": "m/so-sea.jpg",
+     "name": "Mehmet",
+     "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
+     "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-bosphorus.jpg",
+     "soft": 1,
+     "lb": "Boğaz · Gerçek Fotoğraf · Real Photo",
+     "tr": "İki kıyı, bir su, bin ışık.",
+     "en": "Two shores, one water, a thousand lights.",
+     "cr": "Foto · Photo: SeablueTravelOfficial · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h9-istnight.jpg",
+     "soft": 1,
+     "lb": "İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "İstanbul, uzaydan — bir ışıltı.",
+     "en": "Istanbul, from space — a glow.",
+     "cr": "Foto · Photo: NASA / Johnson Space Center · kamu malı · public domain"
+    },
+    {
+     "k": "hzcard",
+     "d": 60,
+     "f": "m/ev-trabzon-night.jpg",
+     "name": "Hüseyin",
+     "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
+     "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "İstanbul",
+     "tr": "Bu ışıklar, uzaydan da görünür. Bizim şehrimiz, bir kıvılcım gibi.",
+     "en": "These lights can be seen from space. Our city, like a spark.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#161820",
+     "c2": "#07080c"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h27-bosphorusbr.jpg",
+     "soft": 1,
+     "lb": "İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Cihangir’den Boğaz, günün son rengi.",
+     "en": "The Bosphorus from Cihangir, in the last colour of the day.",
+     "cr": "Foto · Photo: Mireia Saenz · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzcard",
+     "d": 60,
+     "f": "m/so-sea.jpg",
+     "title": "Hoş geldiniz",
+     "names": "Şerif · Mehmet · Hüseyin",
+     "tr": "Mami'nin evi, sizin eviniz",
+     "en": "Mami's home is your home"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-trabzon-night.jpg",
+     "soft": 1,
+     "lb": "Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Trabzon gecesi. Ev burası.",
+     "en": "A Trabzon night. This is home.",
+     "cr": "Foto · Photo: Aleksasfi · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-kackar.jpg",
+     "soft": 1,
+     "lb": "Kaçkar · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kaçkar, Yedigöller. Yüksek ve sessiz.",
+     "en": "The Kaçkar, Yedigöller. High, and quiet.",
+     "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "Kaçkar",
+     "tr": "Kaçkar Dağı yaklaşık 3.937 metre. Machu Picchu’dan daha yüksekte durur.",
+     "en": "Mount Kaçkar is about 3,937 metres. It stands higher than Machu Picchu.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#161820",
+     "c2": "#07080c"
+    },
+    {
+     "k": "hzguess",
+     "d": 32,
+     "f": "m/ev-tea.jpg",
+     "soft": 1,
+     "lb": "Söyle Söyle · Finish the Lyric — Gerçek Fotoğraf · Real Photo",
+     "q": "“Gülümse…” — isterseniz, usulca.",
+     "qe": "If you like, softly — finish it together.",
+     "a": "Gülümse — Sezen Aksu",
+     "ae": "Gülümse — Sezen Aksu",
+     "sec": 18,
+     "cr": "Foto · Photo: Cemallamec · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzcard",
+     "d": 60,
+     "f": "m/h27-campfire.jpg",
+     "name": "Şerif",
+     "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
+     "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-zilkale.jpg",
+     "soft": 1,
+     "lb": "Çamlıhemşin · Gerçek Fotoğraf · Real Photo",
+     "tr": "Zil Kale, Fırtına vadisine bakar.",
+     "en": "Zil Kale looks over the Fırtına valley.",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-ayder.jpg",
+     "soft": 1,
+     "lb": "Ayder · Rize · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ayder yaylası, sisin içinde.",
+     "en": "The Ayder plateau, in the mist.",
+     "cr": "Foto · Photo: Dr. Zeynel Cebeci · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-hamsikoy.jpg",
+     "soft": 1,
+     "lb": "Hamsiköy · Gerçek Fotoğraf · Real Photo",
+     "tr": "Hamsiköy. Dağ ile ev, yan yana.",
+     "en": "Hamsiköy. The mountain and the house, side by side.",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h27-campfire.jpg",
+     "soft": 1,
+     "lb": "Ateş · Fire · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kıvılcımlar. Gece uzun, söz yeter.",
+     "en": "Sparks. The night is long; talk is enough.",
+     "cr": "Foto · Photo: kallerna · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 28,
+     "f": "m/ev-tea.jpg",
+     "soft": 1,
+     "lb": "Çay · Tea · Gerçek Fotoğraf · Real Photo",
+     "tr": "İnce belli bir çay. Yanında sohbet.",
+     "en": "A thin-waisted glass of tea. Conversation beside it.",
+     "cr": "Foto · Photo: Cemallamec · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/so-rain.jpg",
+     "soft": 1,
+     "lb": "Yağmur · Rain · Gerçek Fotoğraf · Real Photo",
+     "tr": "Camda yağmur. İçerisi sıcak.",
+     "en": "Rain on the glass. Inside, it is warm.",
+     "cr": "Foto · Photo: Tomascastelazo · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzcard",
+     "d": 60,
+     "f": "m/hs-harbour.jpg",
+     "name": "Mehmet",
+     "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
+     "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-moon.jpg",
+     "soft": 1,
+     "lb": "Ay · The Moon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ay, denizin üstünde.",
+     "en": "The moon, over the sea.",
+     "cr": "Foto · Photo: Alfredo J G A Borba · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-stars.jpg",
+     "soft": 1,
+     "lb": "Yıldızlar · Stars · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tavanımız, bu.",
+     "en": "This is our ceiling.",
+     "cr": "Foto · Photo: Thomas Bresson · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzcard",
+     "d": 60,
+     "f": "m/ev-sunset.jpg",
+     "name": "Hüseyin",
+     "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
+     "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h15-starlake.jpg",
+     "soft": 1,
+     "lb": "Gece · Night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yıldızlar, bir gölün üstünde.",
+     "en": "Stars, over a lake.",
+     "cr": "Foto · Photo: Jacob W. Frank, National Park Service · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzcard",
+     "d": 60,
+     "f": "m/ev-trabzon-night.jpg",
+     "title": "Hoş geldiniz",
+     "names": "Şerif · Mehmet · Hüseyin",
+     "tr": "Mami'nin evi, sizin eviniz",
+     "en": "Mami's home is your home"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h14-fjordstars.jpg",
+     "soft": 1,
+     "lb": "Yıldızlar · Stars · Gerçek Fotoğraf · Real Photo",
+     "tr": "Samanyolu, suyun kıyısında.",
+     "en": "The Milky Way, at the water’s edge.",
+     "cr": "Foto · Photo: W.carter · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h14-aurora.jpg",
+     "soft": 1,
+     "lb": "Aurora · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kuzeyin ışığı, bir kez daha.",
+     "en": "The light of the north, once more.",
+     "cr": "Foto · Photo: Carsten · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "Dünya",
+     "tr": "Dönen gökyüzü değil, biziz: Dünya her saatte 15 derece döner.",
+     "en": "It is not the sky that turns — it is us. The Earth turns 15 degrees every hour.",
+     "src": "Biliyor muydunuz? · Did you know?",
+     "c1": "#121820",
+     "c2": "#05070a"
+    },
+    {
+     "k": "hzcard",
+     "d": 60,
+     "f": "m/ev-sahil.jpg",
+     "name": "Şerif",
+     "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
+     "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h14-milkyway2.jpg",
+     "soft": 1,
+     "lb": "Yıldızlar · Stars · Gerçek Fotoğraf · Real Photo",
+     "tr": "Biri bakıyor; gökyüzü cevap veriyor.",
+     "en": "Someone is looking; the sky answers.",
+     "cr": "Foto · Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h9-pillars.jpg",
+     "soft": 1,
+     "lb": "Uzay · Space · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yaratılış Sütunları — Hubble’ın gözünden.",
+     "en": "The Pillars of Creation — through Hubble’s eye.",
+     "cr": "Foto · Photo: NASA, ESA, and the Hubble Heritage Team · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h9-paleblue.jpg",
+     "soft": 1,
+     "lb": "Uzay · Space · Gerçek Fotoğraf · Real Photo",
+     "tr": "6 milyar kilometreden: bizim noktamız.",
+     "en": "From 6 billion kilometres: our speck.",
+     "cr": "Foto · Photo: NASA/JPL-Caltech · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzcard",
+     "d": 60,
+     "f": "m/so-moon.jpg",
+     "name": "Mehmet",
+     "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
+     "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
+    },
+    {
+     "k": "hzfact",
+     "d": 28,
+     "big": "Ev",
+     "tr": "Bu ev, bu gece. Kapı dostlara açık.",
+     "en": "This house, this night. The door is open to friends.",
+     "src": "Villa Sadece Sen",
+     "c1": "#2a1a14",
+     "c2": "#0c0806"
+    },
+    {
+     "k": "hzcard",
+     "d": 60,
+     "f": "m/so-fire.jpg",
+     "name": "Hüseyin",
+     "tr": "Sadece Sen’de, Trabzon’da bir akşam · 29 Kasım 2026",
+     "en": "An evening at Sadece Sen, Trabzon · 29 November 2026"
     }
    ]
   }
