@@ -232,5 +232,44 @@
   "lic": "CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Fireplace,_Wood_fire,_Rostov-on-Don,_Russia.jpg",
   "f": "m/so-fire.jpg"
+ },
+ "ceceva2": {
+  "title": "Çeçeva, rize.jpg",
+  "artist": "İmmortalance",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%87e%C3%A7eva,_rize.jpg",
+  "size": [
+   956,
+   1700
+  ],
+  "orig": 1080,
+  "q": "File:Çeçeva, rize.jpg",
+  "f": "m/h29-ceceva2.jpg"
+ },
+ "harvest2": {
+  "title": "Rize Tea culture harvest and transport 4522.jpg",
+  "artist": "Dosseman",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rize_Tea_culture_harvest_and_transport_4522.jpg",
+  "size": [
+   1700,
+   1129
+  ],
+  "orig": 4288,
+  "q": "File:Rize Tea culture harvest and transport 4522.jpg",
+  "f": "m/h29-harvest2.jpg"
+ },
+ "sirt": {
+  "title": "Sırt köyü.jpg",
+  "artist": "Karduelis",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:S%C4%B1rt_k%C3%B6y%C3%BC.jpg",
+  "size": [
+   1024,
+   768
+  ],
+  "orig": 1024,
+  "q": "File:Sırt köyü.jpg",
+  "f": "m/h29-sirt.jpg"
  }
 }

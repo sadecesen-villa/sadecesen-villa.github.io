@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "rev": 89,
+ "rev": 90,
  "_note": "Hourly sets for the villa TV, Sunday 29 Nov 2026, for M and Şerif. Built by days/build_2026-11-29.py. 14:00–02:00, Turkish first, no video. Content log: used-content.md Rev 88: today-only welcome for Şerif & Osman on 14–16, evening line naming M, Şerif and Osman at 20:00. Rev 89: removed looping Şerif & Osman welcomes from 14–16; 20:00 friendship line kept.",
  "sets": [
   {
@@ -679,6 +679,201 @@
      "en": "Good night",
      "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
      "quiet": 1
+    }
+   ]
+  },
+  {
+   "id": "sp-11-29-ceceva",
+   "name": "Çeçeva Çay Bahçeleri · Çeçeva Tea Gardens — Çayeli, Rize",
+   "from": "2026-11-29T16:33",
+   "until": "2026-11-29T16:56",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 85,
+     "f": "m/h29-ceceva.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Çeçeva, Çayeli · Rize",
+     "tr": "Az önce gördüğünüz manzara: soldaki ev, önünde aile çayı",
+     "en": "The view you just saw: the house on the left, and the family’s tea in front",
+     "cr": "Foto · Photo: İmmortalance · CC0 · kamu malı · public domain · Wikimedia Commons",
+     "fact": "Çeçeva (tabelada Haremtepe de yazar), Çayeli / Rize. Köy yaklaşık 510 metre yükseklikte.",
+     "facte": "Çeçeva — also signed Haremtepe — is a village in Çayeli, Rize, at about 510 metres."
+    },
+    {
+     "k": "hzphoto",
+     "d": 85,
+     "f": "m/h29-ceceva2.jpg",
+     "fit": "contain",
+     "lb": "Gerçek Fotoğraf · Real Photo · Çeçeva, Çayeli · Rize",
+     "tr": "Aynı köy yukarıdan: her yamaçta çay sıraları, aralarında evler",
+     "en": "The same village from higher up: tea rows on every slope, houses among them",
+     "cr": "Foto · Photo: İmmortalance · CC0 · kamu malı · public domain · Wikimedia Commons",
+     "fact": "Rize’de evler çoğu zaman ailenin kendi çayının kenarına kurulur.",
+     "facte": "In Rize, houses are often built at the edge of the family’s own tea garden."
+    },
+    {
+     "k": "hzfact",
+     "d": 50,
+     "big": "6 km",
+     "tr": "Çeçeva, Çayeli merkezine 6 kilometre — dar, virajlı köy yoluyla yaklaşık 15 dakika. Rize merkeze kabaca 24 km / 35 dakika.",
+     "en": "Çeçeva is 6 kilometres from Çayeli centre — about 15 minutes on a narrow winding village road. From Rize centre it is roughly 24 km, or 35 minutes.",
+     "src": "Çeçeva · Haremtepe · Çayeli",
+     "c1": "#14352a",
+     "c2": "#06110c"
+    },
+    {
+     "k": "hzphoto",
+     "d": 78,
+     "f": "m/h29-sirt.jpg",
+     "pos": "50% 42%",
+     "lb": "Gerçek Fotoğraf · Real Photo · Sırt köyü, Çayeli · Rize",
+     "tr": "Çayeli’nin bir başka çay köyü: Sırt",
+     "en": "Sırt, another tea village in Çayeli",
+     "cr": "Foto · Photo: Karduelis · kamu malı · public domain · Wikimedia Commons",
+     "fact": "Cami, dere, köprü ve yamaçlardaki evler — tipik bir Çayeli köy manzarası.",
+     "facte": "The mosque, the stream, the bridge and the houses on the slopes — a typical Çayeli village view."
+    },
+    {
+     "k": "hzsteps",
+     "d": 85,
+     "lb": "Rize Evleri · Houses of Rize",
+     "q": "Çay yamaçlarındaki evler",
+     "e": "The houses on the tea slopes",
+     "c1": "#14352a",
+     "c2": "#06110c",
+     "gap": 7,
+     "steps": [
+      [
+       "Bugün çoğu ev 2–3 katlıdır; balkon ailenin çayına bakar",
+       "Today most houses are two or three storeys, with a balcony looking over the family’s tea",
+       ""
+      ],
+      [
+       "Cepheler genelde açık renk; yanında tuğla veya ahşap ayrıntılar görülür",
+       "Facades are often pale, with brick or wood details at the side",
+       ""
+      ],
+      [
+       "Eski düzenin parçası seranderdir: nemli iklimde erzakı kuru tutan, ayaklı ahşap ambar",
+       "The older companion is the serander: a wooden granary on stilts, to keep stores dry in this damp climate",
+       ""
+      ]
+     ],
+     "fin": "Soldaki ev, tam da bu düzendir: çayın kenarında, balkonu bahçeye açık",
+     "fine": "The house on the left is exactly this pattern: at the edge of the tea, balcony open to the garden"
+    },
+    {
+     "k": "hzphoto",
+     "d": 80,
+     "f": "m/h29-harvest2.jpg",
+     "pos": "50% 30%",
+     "lb": "Gerçek Fotoğraf · Real Photo · Rize · çay hasadı",
+     "tr": "Hasat hâlâ çoğunlukla elle; yapraklar sırtta taşınan sepete konur",
+     "en": "The harvest is still mostly done by hand; the leaves go in a basket carried on the back",
+     "cr": "Foto · Photo: Dosseman · CC BY-SA 4.0 · Wikimedia Commons",
+     "fact": "Bu sepete Karadeniz’de sırt sepeti denir.",
+     "facte": "On the Black Sea this basket is called a sırt sepeti."
+    },
+    {
+     "k": "hzsteps",
+     "d": 95,
+     "lb": "Çay Hasadı · The Tea Harvest",
+     "q": "Mayıs’tan ekime, üç sürgün",
+     "e": "From May to October, three flushes",
+     "c1": "#14352a",
+     "c2": "#06110c",
+     "gap": 7,
+     "steps": [
+      [
+       "ÇAYKUR her yıl yaş çay alım sezonunu açıklar; resmi kampanya genelde Mayıs’tan ekim sonuna kadar sürer",
+       "ÇAYKUR announces the fresh-leaf buying season each year; the official campaign usually runs from May to the end of October",
+       ""
+      ],
+      [
+       "Birinci sürgün, orta Mayıs–Haziran: en nitelikli yaprak. Sezon çoğu yıl 10–20 Mayıs civarında açılır",
+       "The first flush, mid-May to June, is the finest leaf. The season often opens around 10–20 May",
+       ""
+      ],
+      [
+       "İkinci sürgün Temmuz–Ağustos; üçüncü sürgün Eylül–Ekim. Bazı yıllar dördüncü bir tur da olur",
+       "The second flush is July–August; the third is September–October. Some years there is a fourth pick too",
+       ""
+      ]
+     ],
+     "fin": "En çok aranan çay, ilk sürgündür",
+     "fine": "The most prized tea is the first flush"
+    },
+    {
+     "k": "hzfact",
+     "d": 55,
+     "big": "1971",
+     "tr": "Çay Kurumu 6 Aralık 1971’de kanunla kuruldu; Rize’de 1973’te işe başladı. 1983’te adı Çay İşletmeleri Genel Müdürlüğü — ÇAYKUR — oldu. Merkezi Rize’dedir; taze yaprağın büyük kısmını hâlâ o alır.",
+     "en": "The Tea Institution was founded by law on 6 December 1971 and began work in Rize in 1973. In 1983 it was renamed ÇAYKUR. Its headquarters are in Rize, and it still buys much of the fresh leaf.",
+     "src": "ÇAYKUR · Devlet çay işletmesi · The state tea enterprise",
+     "c1": "#1a2b36",
+     "c2": "#04070a"
+    },
+    {
+     "k": "hzfact",
+     "d": 52,
+     "big": "1947",
+     "tr": "Rize’deki ilk çay fabrikası 1947’de Fener’de açıldı; günde 60 ton yaş çay işleyebiliyordu. 1984 Çay Kanunu özel fabrikaları da serbest bıraktı.",
+     "en": "Rize’s first tea factory opened at Fener in 1947, able to process 60 tonnes of fresh leaf a day. The 1984 Tea Law also allowed private factories.",
+     "src": "Rize Fener · İlk çay fabrikası · The first tea factory",
+     "c1": "#1a2b36",
+     "c2": "#04070a"
+    },
+    {
+     "k": "hzphoto",
+     "d": 70,
+     "f": "m/ev-tea.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo",
+     "tr": "Bu yamaçların vardığı yer: bir bardak Rize çayı",
+     "en": "What those slopes become: a glass of Rize tea",
+     "cr": "Foto · Photo: Cemallamec · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzsteps",
+     "d": 100,
+     "lb": "Arsin’den Çeçeva’ya · From Arsin to Çeçeva",
+     "q": "Villadan yarım günlük bir yol",
+     "e": "A half-day trip from the villa",
+     "c1": "#14352a",
+     "c2": "#06110c",
+     "gap": 6,
+     "steps": [
+      [
+       "Arsin’den Karadeniz sahil yolunu (D010) doğuya takip edin",
+       "From Arsin, follow the Black Sea coastal road (D010) east",
+       ""
+      ],
+      [
+       "Of ve Rize üzerinden Çayeli’ye — sahilde yaklaşık bir saat on beş dakika",
+       "Through Of and Rize to Çayeli — about an hour and a quarter along the coast",
+       ""
+      ],
+      [
+       "Çayeli merkezinde tabelalarda Haremtepe yazar; navigasyona “Çeçeva” yazın",
+       "In Çayeli the signs say Haremtepe; in a navigator, search for “Çeçeva”",
+       ""
+      ],
+      [
+       "Sonra 6 kilometre — yaklaşık 15 dakika — dar bir köy yoluyla yukarı. Yakıt Çayeli’nde; köyde istasyon yok",
+       "Then 6 kilometres up, about 15 minutes, on a narrow village road. Take fuel in Çayeli; there is no station in the village",
+       ""
+      ]
+     ],
+     "fin": "Toplam kabaca bir buçuk saat. Dönüşte aynı sahil yolu sizi villaya getirir.",
+     "fine": "All told, about an hour and a half. The same coastal road brings you back to the villa."
+    },
+    {
+     "k": "hzphoto",
+     "d": 60,
+     "f": "m/so-pokut.jpg",
+     "lb": "Gerçek Fotoğraf · Real Photo · Pokut Yaylası, Çamlıhemşin",
+     "tr": "Daha doğuya, Çamlıhemşin’e doğru devam ederseniz, çay yerini yaylalara bırakır — Pokut gibi",
+     "en": "If you continue east toward Çamlıhemşin, the tea gives way to highland pastures — places like Pokut",
+     "cr": "Foto · Photo: Kadir KARA · CC BY-SA 4.0 · Wikimedia Commons"
     }
    ]
   }

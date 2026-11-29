@@ -1152,3 +1152,10 @@ m/h29-hazelnuts.jpg — Hazelnuts.jpg — Fir0002 at English Wikipedia — CC BY
 m/h29-misir.jpg — Mısır ekmeği - tereyağı.jpg — E4024 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:M%C4%B1s%C4%B1r_ekme%C4%9Fi_-_tereya%C4%9F%C4%B1.jpg
 m/h29-ceceva.jpg — Çeçeva çay bahçesi.jpg — İmmortalance — CC0 — https://commons.wikimedia.org/wiki/File:%C3%87e%C3%A7eva_%C3%A7ay_bah%C3%A7esi.jpg
 Reused (already credited above, not shown in the previous 7 days): m/ev-sunset.jpg, m/ev-tea.jpg, m/ev-tea2.jpg, m/ev-boat.jpg, m/ev-sahil.jpg, m/ev-hamsi.jpg, m/ev-trabzon-night.jpg, m/so-kackar.jpg, m/so-pokut.jpg, m/so-zilkale.jpg, m/so-hamsikoy.jpg, m/so-sea.jpg, m/so-fire.jpg.
+
+## 2026-11-29 special (rev 90) — Çeçeva / Çayeli tea gardens
+m/h29-ceceva2.jpg — "Çeçeva, rize.jpg" by İmmortalance, CC0, https://commons.wikimedia.org/wiki/File:%C3%87e%C3%A7eva,_rize.jpg (resized)
+m/h29-harvest2.jpg — "Rize Tea culture harvest and transport 4522.jpg" by Dosseman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rize_Tea_culture_harvest_and_transport_4522.jpg (resized)
+m/h29-sirt.jpg — "Sırt köyü.jpg" by Karduelis, Public domain, https://commons.wikimedia.org/wiki/File:S%C4%B1rt_k%C3%B6y%C3%BC.jpg (resized)
+Reused (already credited): m/h29-ceceva.jpg, m/ev-tea.jpg, m/so-pokut.jpg.
+
