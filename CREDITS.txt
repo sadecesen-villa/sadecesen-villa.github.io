@@ -1202,3 +1202,32 @@ Night stills reused and already credited: ev-trabzon-night, ev-bosphorus, so-gal
 21:00 reuses already-credited stills: ev-uzunsokak, ev-tea, ev-tea2, ev-hamsi, h29-kuymak, h29-hazelnuts, h29-misir, so-fire, h14-kemence, hs-harbour. 20:01 swaps h10-lavender for so-galata (already credited). No new photo downloads.
 
 m/../f/Playfair-*.woff2 — Playfair Display (Claus Eggers Sørensen) — SIL Open Font License 1.1 — https://github.com/google/fonts/tree/main/ofl/playfairdisplay
+
+## 2026-11-30 (rev 108) — new wow morning stills m/h30-* (Wikimedia Commons)
+m/h30-balloons.jpg — Balloons Cappadocia Toni Salabasev.jpg — Salabasev — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Balloons_Cappadocia_Toni_Salabasev.jpg
+m/h30-chimneys.jpg — Cappadocia Chimneys Wikimedia Commons.jpg — Benh LIEU SONG — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Cappadocia_Chimneys_Wikimedia_Commons.jpg
+m/h30-pamukkale.jpg — Hot Springs of Pamukkale Turkey.jpg — Brocken Inaglory — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Hot_Springs_of_Pamukkale_Turkey.jpg
+m/h30-palovit.jpg — Palovit Waterfall 04.jpg — BSRF — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Palovit_Waterfall_04.jpg
+m/h30-oludeniz.jpg — Oludeniz.jpg — Dan Taylor — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Oludeniz.jpg
+m/h30-saklikent.jpg — Saklıkent Kanyonu.jpg — Cobija — CC0 — https://commons.wikimedia.org/wiki/File:Sakl%C4%B1kent_Kanyonu.jpg
+m/h30-bluemarble.jpg — The Blue Marble (remastered).jpg — NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans — Public domain — https://commons.wikimedia.org/wiki/File:The_Blue_Marble_(remastered).jpg
+m/h30-webb.jpg — Webb's First Deep Field.jpg — NASA, ESA, CSA, and STScI — Public domain — https://commons.wikimedia.org/wiki/File:Webb%27s_First_Deep_Field.jpg
+m/h30-cliffs.jpg — NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg — Image: National Aeronautics and Space Administration (a U.S. federal government  — Public domain — https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Webb_Reveals_Cosmic_Cliffs,_Glittering_Landscape_of_Star_Birth.jpg
+m/h30-aurora.jpg — Aurora borealis over snowy mountains, South Iceland (DSC01438).jpg — Tetiana Stepanets — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_snowy_mountains,_South_Iceland_(DSC01438).jpg
+m/h30-iss.jpg — ISS-46 Northern India at night.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:ISS-46_Northern_India_at_night.jpg
+m/h30-saturn.jpg — Saturn during Equinox.jpg — NASA / JPL / Space Science Institute — Public domain — https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg
+m/h30-manta.jpg — Giant Manta AdF.jpg — Arturo de Frias Marques — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Giant_Manta_AdF.jpg
+m/h30-humpback.jpg — Humpback stellwagen edit.jpg — Whit Welles Wwelles14 — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Humpback_stellwagen_edit.jpg
+m/h30-flamingos.jpg — Mixed flock of Lesser and Greater Flamingos in Kenya.jpg — AlexanderMirschel — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Mixed_flock_of_Lesser_and_Greater_Flamingos_in_Kenya.jpg
+m/h30-hummingbird.jpg — Hummingbird hovering in flight.jpg — Jonathan Rodgers — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Hummingbird_hovering_in_flight.jpg
+m/h30-burj.jpg — Burj Khalifa Night View 01.jpg — Sergei Gussev — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Burj_Khalifa_Night_View_01.jpg
+m/h30-victoria.jpg — Victoria Falls, Zimbabwe 04.jpg — Bernard Gagnon — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Victoria_Falls,_Zimbabwe_04.jpg
+m/h30-uyuni.jpg — Reflection on the Salar de Uyuni, bolivia.jpg — Christopher Crouzet — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Reflection_on_the_Salar_de_Uyuni,_bolivia.jpg
+m/h30-antelope.jpg — Shaft of Light in Antelope Canyon.jpg — Eric Kilby — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Shaft_of_Light_in_Antelope_Canyon.jpg
+m/h30-prismatic.jpg — Grand Prismatic Spring 2013.jpg — James St. John from Newark, Ohio — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_2013.jpg
+m/h30-icecave.jpg — Blue ice texture in a glacier cave, Vatnajokull glacier, Iceland (DSC01566).jpg — Tetiana Stepanets — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Blue_ice_texture_in_a_glacier_cave,_Vatnajokull_glacier,_Iceland_(DSC01566).jpg
+m/h30-opera.jpg — Sydney Opera House Sails.jpg — Roybb95umed (based on copyr — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_Sails.jpg
+m/h30-sagrada.jpg — Sagrada Familia 01.jpg — Bernard Gagnon — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Sagrada_Familia_01.jpg
+m/h30-jelly.jpg — Chrysaora fuscescens 1.jpg — Stan Shebs — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Chrysaora_fuscescens_1.jpg
+m/h30-pulpit.jpg — Preikestolen Norge.jpg — Stefan Krause, Germany — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Preikestolen_Norge.jpg
+m/h30-andromeda.jpg — Andromeda Galaxy (with h-alpha).jpg — Adam Evans — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg

@@ -1,0 +1,340 @@
+{
+ "_note": "Monday 30 Nov 2026 morning wow set for the villa TV. 08:55–12:00, Turkish first, real credited photos, Ken Burns, live info every ~5 scenes, no names, no quizzes, no Uzungöl, no football.",
+ "rev": 108,
+ "sets": [
+  {
+   "id": "h-11-30-wowam",
+   "name": "Günaydın · Good morning — a wow morning at Sadece Sen",
+   "from": "2026-11-30T08:55",
+   "until": "2026-11-30T12:00",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 35,
+     "f": "m/so-capp2.jpg",
+     "name": "Günaydın",
+     "tr": "Sadece Sen’de yeni bir sabah.",
+     "en": "Good morning — a new morning at Sadece Sen."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30-bluemarble.jpg",
+     "soft": 1,
+     "lb": "Mavi Bilye · The Blue Marble · Gerçek Fotoğraf · Real Photo",
+     "tr": "1972’de Ay yolunda çekildi: insanlığın kendine baktığı ilk tam Dünya portresi.",
+     "en": "Taken in 1972 on the way to the Moon: humanity’s first full portrait of itself.",
+     "cr": "Foto · Photo: NASA / Apollo 17 · kamu malı · public domain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/hs-sumela.jpg",
+     "soft": 1,
+     "lb": "Sümela · Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sümela Manastırı, vadinin 300 metre üzerinde bir uçuruma asılıdır — yaklaşık 1.600 yıldır.",
+     "en": "Sumela Monastery hangs 300 metres up a cliff above the valley — and has been there some 1,600 years.",
+     "cr": "Foto · Photo: Bjørn Christian Tørrissen · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30-webb.jpg",
+     "soft": 1,
+     "lb": "Uzay · Space · Webb · Gerçek Fotoğraf · Real Photo",
+     "tr": "Webb’in ilk derin alanı: evren henüz çok gençken parlayan binlerce galaksi, tek karede.",
+     "en": "Webb’s first deep field: thousands of galaxies, shining when the universe was still young, in a single frame.",
+     "cr": "Foto · Photo: NASA, ESA, CSA, and STScI · kamu malı · public domain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-pamukkale.jpg",
+     "soft": 1,
+     "lb": "Pamukkale · Gerçek Fotoğraf · Real Photo",
+     "tr": "Pamukkale’nin beyaz terasları, kalsiyum zengin suların binlerce yıldır ördüğü bir ‘pamuk kale’.",
+     "en": "Pamukkale’s white terraces are a ‘cotton castle’, woven over thousands of years by calcium-rich water.",
+     "cr": "Foto · Photo: Brocken Inaglory · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-aurora.jpg",
+     "soft": 1,
+     "lb": "Aurora · İzlanda · Iceland · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kutup ışıkları, Güneş’ten gelen parçacıkların 100 kilometre yukarıda havayı yakmasıdır.",
+     "en": "The aurora is the Sun’s particles setting the air alight some 100 kilometres up.",
+     "cr": "Foto · Photo: Tetiana Stepanets · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-humpback.jpg",
+     "soft": 1,
+     "lb": "Kambur Balina · Humpback · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kambur balinalar okyanusun en uzun şarkılarından birini söyler — bir beste 30 dakika sürebilir.",
+     "en": "Humpback whales sing some of the ocean’s longest songs — a single composition can last 30 minutes.",
+     "cr": "Foto · Photo: Whit Welles · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-chimneys.jpg",
+     "soft": 1,
+     "lb": "Kapadokya · Peribacaları · Gerçek Fotoğraf · Real Photo",
+     "tr": "Peribacaları, rüzgar ve yağmurun milyonlarca yılda kestiği volkanik tüftür.",
+     "en": "The fairy chimneys are volcanic tuff, carved by wind and rain over millions of years.",
+     "cr": "Foto · Photo: Benh LIEU SONG · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30-iss.jpg",
+     "soft": 1,
+     "lb": "Dünya, gece · Earth at night · NASA · Gerçek Fotoğraf · Real Photo",
+     "tr": "Uzay istasyonu dünyayı 90 dakikada bir dolaşır — gece şehirleri bir devre gibi parlar.",
+     "en": "The space station circles the Earth every 90 minutes — cities at night light up like a circuit board.",
+     "cr": "Foto · Photo: NASA · kamu malı · public domain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-victoria.jpg",
+     "soft": 1,
+     "lb": "Victoria Şelalesi · Victoria Falls · Gerçek Fotoğraf · Real Photo",
+     "tr": "Victoria Şelalesi, 1,7 kilometrelik bir uçurumdan 108 metre iner — dumanı kilometrelerce ötesinden görünür.",
+     "en": "Victoria Falls drops 108 metres along a 1.7-kilometre cliff — its spray can be seen for kilometres.",
+     "cr": "Foto · Photo: Bernard Gagnon · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-manta.jpg",
+     "soft": 1,
+     "lb": "Manta · Gerçek Fotoğraf · Real Photo",
+     "tr": "Manta vatozunun kanat açıklığı 7 metreyi bulabilir — beyni, balıklar arasında en büyüklerdendir.",
+     "en": "A manta’s wingspan can reach 7 metres — and it has one of the largest brains of any fish.",
+     "cr": "Foto · Photo: Arturo de Frias Marques · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-palovit.jpg",
+     "soft": 1,
+     "lb": "Palovit · Rize · Gerçek Fotoğraf · Real Photo",
+     "tr": "Palovit Şelalesi, Rize ormanının içinde saklıdır — yemyeşil bir kanyona perdesini indirir.",
+     "en": "Palovit Falls is hidden in the forests of Rize — a curtain of water in a green canyon.",
+     "cr": "Foto · Photo: BSRF · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30-cliffs.jpg",
+     "soft": 1,
+     "lb": "Carina Bulutsusu · Carina Nebula · Webb · Gerçek Fotoğraf · Real Photo",
+     "tr": "Carina’daki bu ‘kozmik uçurum’, yeni yıldızların doğduğu yaklaşık 7 ışık yılı genişliğinde bir duvardır.",
+     "en": "These ‘cosmic cliffs’ in Carina are a wall about 7 light-years wide, where new stars are being born.",
+     "cr": "Foto · Photo: NASA, ESA, CSA, and STScI · kamu malı · public domain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-burj.jpg",
+     "soft": 1,
+     "lb": "Burj Khalifa · Gerçek Fotoğraf · Real Photo",
+     "tr": "Burj Khalifa 828 metre: dünyanın en yüksek binası — zirvesi bazen çöl bulutlarının üstündedir.",
+     "en": "Burj Khalifa stands 828 metres: the world’s tallest building — its tip sometimes sits above the desert clouds.",
+     "cr": "Foto · Photo: Sergei Gussev · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzcard",
+     "d": 35,
+     "f": "m/so-capp2.jpg",
+     "name": "Günaydın",
+     "tr": "Sadece Sen’de yeni bir sabah.",
+     "en": "Good morning — a new morning at Sadece Sen."
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30-balloons.jpg",
+     "soft": 1,
+     "lb": "Kapadokya · Kapadokya dawn · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kapadokya sabahı: vadinin üstünde onlarca balon, gün doğumuyla birlikte havalanır.",
+     "en": "A Cappadocia morning: dozens of balloons lift off over the valley with the sunrise.",
+     "cr": "Foto · Photo: Salabasev · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-uyuni.jpg",
+     "soft": 1,
+     "lb": "Uyuni · Bolivya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Uyuni Tuz Çölü, yağmurdan sonra dünyanın en büyük aynası olur — 10.000 kilometrekare gökyüzü.",
+     "en": "After rain, the Uyuni salt flat becomes the world’s largest mirror — 10,000 square kilometres of sky.",
+     "cr": "Foto · Photo: Christopher Crouzet · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-flamingos.jpg",
+     "soft": 1,
+     "lb": "Flamingolar · Flamingos · Gerçek Fotoğraf · Real Photo",
+     "tr": "On binlerce flamingo sığ bir gölü pembeye çevirir — renk, yedikleri minik kabuklulardan gelir.",
+     "en": "Tens of thousands of flamingos turn a shallow lake pink — the colour comes from the tiny crustaceans they eat.",
+     "cr": "Foto · Photo: AlexanderMirschel · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-oludeniz.jpg",
+     "soft": 1,
+     "lb": "Ölüdeniz · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ölüdeniz, adını sakin sularından alır — mavi lagün, açık denize neredeyse kapalıdır.",
+     "en": "Ölüdeniz takes its name from still water — the blue lagoon is almost closed to the open sea.",
+     "cr": "Foto · Photo: Dan Taylor · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-saturn.jpg",
+     "soft": 1,
+     "lb": "Satürn · Saturn · NASA · Gerçek Fotoğraf · Real Photo",
+     "tr": "Satürn’ün halkaları neredeyse tamamen buzdur — bazı yerleri ev kadar incedir.",
+     "en": "Saturn’s rings are almost entirely ice — in places only as thick as a house.",
+     "cr": "Foto · Photo: NASA / JPL / Space Science Institute · kamu malı · public domain"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-antelope.jpg",
+     "soft": 1,
+     "lb": "Antilop Kanyonu · Antelope Canyon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Antilop Kanyonu’nun kıvrımları, sellerin kumu kumaş gibi oymasıyla oluştu.",
+     "en": "Antelope Canyon’s curves were carved by flash floods, as if sand were cloth.",
+     "cr": "Foto · Photo: Eric Kilby · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-prismatic.jpg",
+     "soft": 1,
+     "lb": "Grand Prismatic · Gerçek Fotoğraf · Real Photo",
+     "tr": "Grand Prismatic, ABD’nin en büyük sıcak kaynağıdır — renkleri, ısıya göre dizilmiş mikroskobik canlılardır.",
+     "en": "Grand Prismatic is the largest hot spring in the United States — its colours are microbes, lined up by heat.",
+     "cr": "Foto · Photo: James St. John · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h30-hummingbird.jpg",
+     "soft": 1,
+     "lb": "Sinekkuşu · Hummingbird · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sinekkuşu kanatlarını saniyede 50 kez çırpar — geriye doğru uçabilen tek kuştur.",
+     "en": "A hummingbird beats its wings about 50 times a second — the only bird that can fly backwards.",
+     "cr": "Foto · Photo: Jonathan Rodgers · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-saklikent.jpg",
+     "soft": 1,
+     "lb": "Saklıkent · Gerçek Fotoğraf · Real Photo",
+     "tr": "Saklıkent, 18 kilometrelik bir kanyondur — bazı yerde duvarlar 300 metre yükselir.",
+     "en": "Saklıkent is an 18-kilometre canyon — in places the walls rise 300 metres.",
+     "cr": "Foto · Photo: Cobija · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-icecave.jpg",
+     "soft": 1,
+     "lb": "Buz Mağarası · Ice cave · İzlanda · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bu buz mağarası, bir buzulun içinde eriyerek açıldı — tavanı, donmuş bir nehir gibidir.",
+     "en": "This ice cave opened as a glacier melted from within — its ceiling is like a frozen river.",
+     "cr": "Foto · Photo: Tetiana Stepanets · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "clocks"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-sagrada.jpg",
+     "soft": 1,
+     "lb": "Sagrada Família · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sagrada Família 1882’den beri yükseliyor — tamamlanması, başlangıcından 150 yılı aşabilir.",
+     "en": "The Sagrada Família has been rising since 1882 — it may take more than 150 years to finish.",
+     "cr": "Foto · Photo: Bernard Gagnon · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-opera.jpg",
+     "soft": 1,
+     "lb": "Sidney Opera Binası · Sydney Opera House · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sidney Opera Binası’nın yelkenleri, bir milyondan fazla ayrı beyaz çiniden oluşur.",
+     "en": "The sails of the Sydney Opera House are made of more than a million individual white tiles.",
+     "cr": "Foto · Photo: Roybb95 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/h30-jelly.jpg",
+     "soft": 1,
+     "lb": "Deniz Isırganı · Sea nettle · Gerçek Fotoğraf · Real Photo",
+     "tr": "Pasifik deniz ısırganının dokunaçları metrelerce uzar — her biri görünmez bir zehir ağıdır.",
+     "en": "The Pacific sea nettle’s tentacles stretch for metres — each one a nearly invisible net of venom.",
+     "cr": "Foto · Photo: Stan Shebs · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-pulpit.jpg",
+     "soft": 1,
+     "lb": "Preikestolen · Norveç · Gerçek Fotoğraf · Real Photo",
+     "tr": "Preikestolen, 604 metre yüksekliğinde bir kaya kürsüsüdür — tepesi neredeyse düz bir sofradır.",
+     "en": "Pulpit Rock is a 604-metre cliff — its top is almost as flat as a table.",
+     "cr": "Foto · Photo: Stefan Krause · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30-andromeda.jpg",
+     "soft": 1,
+     "lb": "Andromeda · Gerçek Fotoğraf · Real Photo",
+     "tr": "Andromeda, çıplak gözle görülebilen en uzak büyük cisimdir — ışığı 2,5 milyon yılda ulaşır.",
+     "en": "Andromeda is the farthest large object visible to the naked eye — its light took 2.5 million years to arrive.",
+     "cr": "Foto · Photo: Adam Evans · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "fx"
+    }
+   ]
+  }
+ ]
+}
