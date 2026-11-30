@@ -1,6 +1,6 @@
 {
- "_note": "Monday 30 Nov 2026 morning wow set for the villa TV. 08:55–12:00, Turkish first, real credited photos, Ken Burns, live info every ~5 scenes, no names, no quizzes, no Uzungöl, no football.",
- "rev": 108,
+ "_note": "Monday 30 Nov 2026. Morning wow 08:55–12:00 (rev 108). Afternoon lounge/golden hour 15:25–17:15 and night city lights 17:15–23:00 (rev 109). Turkish first, real credited photos, Ken Burns, live info every ~5 scenes, at most one gentle quiz per loop, no names, no Uzungöl, no football. Sunset in Arsin today 16:53 — no sunset scenes after 17:15.",
+ "rev": 109,
  "sets": [
   {
    "id": "h-11-30-wowam",
@@ -328,6 +328,468 @@
      "tr": "Andromeda, çıplak gözle görülebilen en uzak büyük cisimdir — ışığı 2,5 milyon yılda ulaşır.",
      "en": "Andromeda is the farthest large object visible to the naked eye — its light took 2.5 million years to arrive.",
      "cr": "Foto · Photo: Adam Evans · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "fx"
+    }
+   ]
+  },
+  {
+   "id": "h-11-30-lounge",
+   "name": "İkindi · Golden hour — coast, rooftops, sunset",
+   "from": "2026-11-30T15:25",
+   "until": "2026-11-30T17:15",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30p-santorini.jpg",
+     "soft": 1,
+     "lb": "Oia · Santorini · Gerçek Fotoğraf · Real Photo",
+     "tr": "Oia’nın terasları, bir yanardağın kenarına kurulmuş beyaz bir seyir yeridir.",
+     "en": "Oia’s terraces are a white lookout, built on the rim of a volcano.",
+     "cr": "Foto · Photo: Anna Tsolidou · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-gumusluk.jpg",
+     "soft": 1,
+     "lb": "Gümüşlük · Bodrum · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gümüşlük’te masalar suyun hemen kenarına kurulur — Ege, sofranın bir parçasıdır.",
+     "en": "In Gümüşlük the tables sit at the water’s edge — the Aegean is part of the table.",
+     "cr": "Foto · Photo: Yilmaz Oevuenc · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30p-positano.jpg",
+     "soft": 1,
+     "lb": "Positano · Amalfi · Gerçek Fotoğraf · Real Photo",
+     "tr": "Positano, uçuruma asılmış bir kasabadır — evler denize doğru basamak basamak iner.",
+     "en": "Positano is a town hung on a cliff — the houses step down to the sea.",
+     "cr": "Foto · Photo: Ricardo Gomez Angel · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30p-uskudar.jpg",
+     "soft": 1,
+     "lb": "Üsküdar · İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Üsküdar’dan bakınca İstanbul, boğazın üzerine bir gölge gibi uzanır.",
+     "en": "From Üsküdar, Istanbul stretches like a silhouette across the Bosphorus.",
+     "cr": "Foto · Photo: Ezzeldin Elbaksawy · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30p-como.jpg",
+     "soft": 1,
+     "lb": "Como Gölü · Lake Como · Gerçek Fotoğraf · Real Photo",
+     "tr": "Como Gölü, Alpler’in ortasında bir ayna gibi durur — 400 metreden daha derindir.",
+     "en": "Lake Como lies like a mirror among the Alps — it is more than 400 metres deep.",
+     "cr": "Foto · Photo: Luca Casartelli · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-antalya.jpg",
+     "soft": 1,
+     "lb": "Antalya · Kaleiçi · Gerçek Fotoğraf · Real Photo",
+     "tr": "Antalya’nın eski limanı, kayalığın kucağında durur — akşam ışığı tekneleri tek tek yakar.",
+     "en": "Antalya’s old harbour sits in the arm of the cliff — evening light finds every boat.",
+     "cr": "Foto · Photo: José Espanca · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-kas.jpg",
+     "soft": 1,
+     "lb": "Kaş · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kaş’ın önündeki adalar neredeyse dokunacak kadar yakındır — gün, denizin içinde biter.",
+     "en": "The islands off Kaş feel close enough to touch — the day ends in the water.",
+     "cr": "Foto · Photo: Alexkom000 · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-bodrum.jpg",
+     "soft": 1,
+     "lb": "Bodrum Kalesi · Bodrum Castle · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bodrum Kalesi, 15. yüzyılda denizden yükselen bir şövalye kalesidir.",
+     "en": "Bodrum Castle rose from the sea in the 15th century — a knights’ fortress.",
+     "cr": "Foto · Photo: Mustang Joe · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-lisbon.jpg",
+     "soft": 1,
+     "lb": "Lisbon · Miradouro da Graça · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lisbon’un kırmızı çatıları, 25 Nisan Köprüsü’ne kadar bir bakışta iner.",
+     "en": "Lisbon’s red roofs fall in a single glance toward the 25 de Abril Bridge.",
+     "cr": "Foto · Photo: TheDumpy · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30p-orcia.jpg",
+     "soft": 1,
+     "lb": "Val d’Orcia · Toskana · Gerçek Fotoğraf · Real Photo",
+     "tr": "Val d’Orcia’nın kıvrımları yüzyıllardır aynı yoldan geçer: servi, toprak, ışık.",
+     "en": "The curves of Val d’Orcia have followed the same path for centuries: cypress, earth, light.",
+     "cr": "Foto · Photo: Fabrizio Lunardi · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-cannes.jpg",
+     "soft": 1,
+     "lb": "Cannes · Gerçek Fotoğraf · Real Photo",
+     "tr": "Cannes’ın eski sokaklarında akşam ışığı, taş cepheleri bir film gibi boyar.",
+     "en": "In the old streets of Cannes, evening light paints the stone façades like a film.",
+     "cr": "Foto · Photo: Ștefan Jurcă · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-capri.jpg",
+     "soft": 1,
+     "lb": "Capri · Gerçek Fotoğraf · Real Photo",
+     "tr": "Capri’nin uçurumları denize dik iner — teras, bir tiyatro locası gibidir.",
+     "en": "Capri’s cliffs drop straight to the sea — the terrace is like a box at the theatre.",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-fethiye.jpg",
+     "soft": 1,
+     "lb": "Fethiye · Gerçek Fotoğraf · Real Photo",
+     "tr": "Fethiye’nin tepelerinde gün, çamların arkasından bir anda iner.",
+     "en": "Above Fethiye the sun drops suddenly behind the pines.",
+     "cr": "Foto · Photo: Önder Tatar · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30p-levant.jpg",
+     "soft": 1,
+     "lb": "Levanto · Ligurya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ligurya kıyısında gökyüzü, birkaç dakika içinde ateş rengine döner.",
+     "en": "On the Ligurian coast the sky turns the colour of fire in a few minutes.",
+     "cr": "Foto · Photo: And-co · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-cannessea.jpg",
+     "soft": 1,
+     "lb": "Cannes · Gerçek Fotoğraf · Real Photo",
+     "tr": "Akdeniz’de güneş dağın sırtına değdiğinde su, bakır bir yol olur.",
+     "en": "When the sun touches the ridge, the Mediterranean becomes a path of copper.",
+     "cr": "Foto · Photo: qwesy qwesy · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 32,
+     "f": "m/h30p-oiasun.jpg",
+     "lb": "Bil Bakalım · Can You Guess? — Gerçek Fotoğraf · Real Photo",
+     "q": "Bu beyaz değirmen hangi adada?",
+     "qe": "On which island does this white windmill stand?",
+     "a": "Santorini — Oia.",
+     "ae": "Santorini — Oia.",
+     "sec": 16,
+     "cr": "Foto · Photo: Navin75 · CC BY-SA 2.0 · Wikimedia Commons",
+     "hint": "Ege’de, bir yanardağın kenarında · In the Aegean, on the rim of a volcano"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30p-oiasun.jpg",
+     "soft": 1,
+     "lb": "Oia · Santorini · Gerçek Fotoğraf · Real Photo",
+     "tr": "Santorini’de gün batımı, bir değirmenin arkasından denize iner.",
+     "en": "On Santorini the sun sets into the sea behind a windmill.",
+     "cr": "Foto · Photo: Navin75 · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-lisbon2.jpg",
+     "soft": 1,
+     "lb": "Lisbon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lisbon’da gün, tepelerin arkasından şehrin üzerine yavaşça kapanır.",
+     "en": "In Lisbon the day closes slowly over the city from behind the hills.",
+     "cr": "Foto · Photo: mhx · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30p-turk.jpg",
+     "soft": 1,
+     "lb": "Ege · Aegean · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ege’de gün, dağların dişlerinin arasından kaybolur — deniz bir süre daha parlır.",
+     "en": "On the Aegean the sun slips between the teeth of the mountains — the sea keeps glowing a little longer.",
+     "cr": "Foto · Photo: Mustang Joe · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "clocks"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "fx"
+    }
+   ]
+  },
+  {
+   "id": "h-11-30-night",
+   "name": "Gece · Night lights — city and calm sea",
+   "from": "2026-11-30T17:15",
+   "until": "2026-11-30T23:00",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30n-hongkong.jpg",
+     "soft": 1,
+     "lb": "Hong Kong · Gerçek Fotoğraf · Real Photo",
+     "tr": "Hong Kong, dünyanın en yoğun gökdelen ormanlarından biridir — liman, iki şehri birden yansıtır.",
+     "en": "Hong Kong is one of the densest forests of skyscrapers on earth — the harbour reflects two cities at once.",
+     "cr": "Foto · Photo: Base64 / CarolSpears · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-galatabr.jpg",
+     "soft": 1,
+     "lb": "Karaköy · İstanbul · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karaköy’den bakınca Yeni Cami ve köprü ışıkları, Haliç’in üzerine bir kolye gibi dizilir.",
+     "en": "From Karaköy the New Mosque and the bridge lights line the Golden Horn like a necklace.",
+     "cr": "Foto · Photo: Choi2451 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-tokyo.jpg",
+     "soft": 1,
+     "lb": "Tokyo Tower · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tokyo Tower 333 metredir — kırmızı-beyaz boyası, uçaklara bir deniz feneri gibi görünür.",
+     "en": "Tokyo Tower stands 333 metres — its red and white paint is a lighthouse for aircraft.",
+     "cr": "Foto · Photo: David Kernan · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30n-okhotsk.jpg",
+     "soft": 1,
+     "lb": "Ay yolu · Moon path · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ayın denize düşen yolu, suyun en sakin yerinde en düzgün durur.",
+     "en": "The moon’s path on the water is steadiest where the sea is calmest.",
+     "cr": "Foto · Photo: Benford Choi · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-paris.jpg",
+     "soft": 1,
+     "lb": "Seine · Paris · Gerçek Fotoğraf · Real Photo",
+     "tr": "Seine, gece Paris’i iki yakadan birden aydınlatır — nehir bir ayna gibi çalışır.",
+     "en": "At night the Seine lights Paris from both banks — the river works like a mirror.",
+     "cr": "Foto · Photo: Ninara · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-singapore.jpg",
+     "soft": 1,
+     "lb": "Marina Bay · Singapur · Gerçek Fotoğraf · Real Photo",
+     "tr": "Marina Bay’in ışıkları, bir zamanlar açık deniz olan bir koyu geceye çevirir.",
+     "en": "The lights of Marina Bay turn a cove that was once open sea into night.",
+     "cr": "Foto · Photo: Bijay Chaurasia · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30n-budapest.jpg",
+     "soft": 1,
+     "lb": "Budapeşte · Budapest · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tuna’nın üzerindeki Parlamento 691 odaya sahiptir — gece, bir taç gibi durur.",
+     "en": "Parliament on the Danube has 691 rooms — at night it sits like a crown.",
+     "cr": "Foto · Photo: Pierre Blaché · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-porto.jpg",
+     "soft": 1,
+     "lb": "Porto · Ribeira · Gerçek Fotoğraf · Real Photo",
+     "tr": "Porto’nun Ribeira’sı, Douro’nun yansımasında iki kez görünür.",
+     "en": "Porto’s Ribeira appears twice — once on the hill, once in the Douro.",
+     "cr": "Foto · Photo: Michael Gaylard · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-mykonos.jpg",
+     "soft": 1,
+     "lb": "Mykonos · Gerçek Fotoğraf · Real Photo",
+     "tr": "Mykonos’un değirmenleri akşam olunca içeriden yanar — beyaz taş, bir fener gibi durur.",
+     "en": "The windmills of Mykonos glow from within at dusk — the white stone stands like a lantern.",
+     "cr": "Foto · Photo: Zigomitros Athanasios · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-nyhavn.jpg",
+     "soft": 1,
+     "lb": "Nyhavn · Kopenhag · Gerçek Fotoğraf · Real Photo",
+     "tr": "Nyhavn’ın renkli evleri 17. yüzyıldan kalma — gece, suya bir kolye gibi dizilir.",
+     "en": "Nyhavn’s coloured houses date from the 17th century — at night they line the water like a necklace.",
+     "cr": "Foto · Photo: Ingimar Erl · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-london.jpg",
+     "soft": 1,
+     "lb": "London · Thames · Gerçek Fotoğraf · Real Photo",
+     "tr": "London Eye, Thames’in üzerinde 135 metre döner — bir tur yaklaşık 30 dakika sürer.",
+     "en": "The London Eye turns 135 metres over the Thames — one rotation takes about 30 minutes.",
+     "cr": "Foto · Photo: mattbuck · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-osaka.jpg",
+     "soft": 1,
+     "lb": "Dotonbori · Osaka · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dotonbori, Japonya’nın en parlak caddelerinden biridir — nehir, neonları ikiye katlar.",
+     "en": "Dotonbori is one of Japan’s brightest streets — the canal doubles the neon.",
+     "cr": "Foto · Photo: Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30n-rome.jpg",
+     "soft": 1,
+     "lb": "Roma · Rome · Gerçek Fotoğraf · Real Photo",
+     "tr": "Castel Sant’Angelo ve Aziz Petrus, Tiber’in üzerinde aynı kadrajda buluşur.",
+     "en": "Castel Sant’Angelo and St Peter’s meet in a single frame over the Tiber.",
+     "cr": "Foto · Photo: Jebulon · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-shanghai.jpg",
+     "soft": 1,
+     "lb": "The Bund · Şanghay · Shanghai · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bund’un karşısındaki kuleler, otuz yılda yepyeni bir ufuk çizgisi yarattı.",
+     "en": "The towers across the Bund made a brand-new skyline in just thirty years.",
+     "cr": "Foto · Photo: Ernest Jourdier · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-brooklyn.jpg",
+     "soft": 1,
+     "lb": "Brooklyn Köprüsü · Brooklyn Bridge · Gerçek Fotoğraf · Real Photo",
+     "tr": "Brooklyn Köprüsü 1883’te açıldı — çelik kabloları, o yılların bir harikasıydı.",
+     "en": "The Brooklyn Bridge opened in 1883 — its steel cables were a wonder of their age.",
+     "cr": "Foto · Photo: Andrew Choy · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzguess",
+     "d": 32,
+     "f": "m/h30n-budapest.jpg",
+     "lb": "Bil Bakalım · Can You Guess? — Gerçek Fotoğraf · Real Photo",
+     "q": "Tuna’nın üzerindeki bu aydınlık yapı hangi başkentte?",
+     "qe": "In which capital does this lit building stand on the Danube?",
+     "a": "Budapeşte — Parlamento.",
+     "ae": "Budapest — the Parliament.",
+     "sec": 16,
+     "cr": "Foto · Photo: Pierre Blaché · CC0 · kamu malı · public domain · Wikimedia Commons",
+     "hint": "Macaristan’ın başkenti · The capital of Hungary"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "clocks"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30n-moonsea.jpg",
+     "soft": 1,
+     "lb": "Dolunay · Full moon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dolunay, bulutların arkasından denizi gümüş bir yol gibi çizer.",
+     "en": "A full moon draws a silver path on the sea through the clouds.",
+     "cr": "Foto · Photo: Alfredo J. G. A. Borba · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-lyon.jpg",
+     "soft": 1,
+     "lb": "Lyon · Saône · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lyon’da Saône, köprülerin altından yavaşça geçer — taş ve ışık, nehri bir salon yapar.",
+     "en": "In Lyon the Saône slips under the bridges — stone and light make a salon of the river.",
+     "cr": "Foto · Photo: Thomas Roessler · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-nice.jpg",
+     "soft": 1,
+     "lb": "Nice · Promenade des Anglais · Gerçek Fotoğraf · Real Photo",
+     "tr": "Promenade des Anglais gece bir ışık şeridi olur — deniz, şehrin soluk nefesidir.",
+     "en": "At night the Promenade des Anglais becomes a ribbon of light — the sea is the city’s quiet breath.",
+     "cr": "Foto · Photo: Dmytro Rodionov · CC BY-SA 2.5 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzinfo",
+     "d": 34,
+     "kind": "forecast"
     },
     {
      "k": "hzinfo",

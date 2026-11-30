@@ -1231,3 +1231,41 @@ m/h30-sagrada.jpg — Sagrada Familia 01.jpg — Bernard Gagnon — CC BY-SA 3.0
 m/h30-jelly.jpg — Chrysaora fuscescens 1.jpg — Stan Shebs — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Chrysaora_fuscescens_1.jpg
 m/h30-pulpit.jpg — Preikestolen Norge.jpg — Stefan Krause, Germany — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Preikestolen_Norge.jpg
 m/h30-andromeda.jpg — Andromeda Galaxy (with h-alpha).jpg — Adam Evans — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg
+
+## 2026-11-30 (rev 109) — afternoon golden hour (m/h30p-*) and night (m/h30n-*) stills, Wikimedia Commons
+m/h30p-santorini.jpg — Oia - Santorini 2019.jpg — Anna Tsolidou — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Oia_-_Santorini_2019.jpg
+m/h30p-positano.jpg — Positano's sunset (Unsplash).jpg — Ricardo Gomez Angel — CC0 — https://commons.wikimedia.org/wiki/File:Positano's_sunset_(Unsplash).jpg
+m/h30p-antalya.jpg — TURQUIA - ANTALYA - Porto maritimo - panoramio.jpg — José Espanca — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:TURQUIA_-_ANTALYA_-_Porto_maritimo_-_panoramio.jpg
+m/h30p-lisbon.jpg — Lisbon Sunset from Miradouro da Graça.jpg — TheDumpy — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Lisbon_Sunset_from_Miradouro_da_Graça.jpg
+m/h30p-como.jpg — Lake Como (98252753).jpeg — Luca Casartelli — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Lake_Como_(98252753).jpeg
+m/h30p-uskudar.jpg — The great Sunset in Üsküdar.jpg — Ezzeldin Elbaksawy — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:The_great_Sunset_in_Üsküdar.jpg
+m/h30p-kas.jpg — 2023-11-20 Sunset in Kaş.jpg — Alexkom000 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2023-11-20_Sunset_in_Kaş.jpg
+m/h30p-mykonos.jpg — Windmills - sunset Mykonos.jpg — Zigomitros Athanasios — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Windmills_-_sunset_Mykonos.jpg
+m/h30p-gumusluk.jpg — Gümüslük-BODRUM-Turkey (3373518836).jpg — Yilmaz Oevuenc — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Gümüslük-BODRUM-Turkey_(3373518836).jpg
+m/h30p-bodrum.jpg — Bodrum Castle, Turkey.jpg — Mustang Joe — CC0 — https://commons.wikimedia.org/wiki/File:Bodrum_Castle,_Turkey.jpg
+m/h30p-fethiye.jpg — Fethiye Sunset.jpg — Önder Tatar — Public domain — https://commons.wikimedia.org/wiki/File:Fethiye_Sunset.jpg
+m/h30p-cannes.jpg — Sunset over cannes (45451435151).jpg — Ștefan Jurcă — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Sunset_over_cannes_(45451435151).jpg
+m/h30p-capri.jpg — Capri, Italy, Capri island sunset over Mount Solaro.jpg — Vyacheslav Argenberg — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Capri,_Italy,_Capri_island_sunset_over_Mount_Solaro.jpg
+m/h30n-hongkong.jpg — Hong Kong Night Skyline.jpg — Base64, retouched by CarolSpears — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Hong_Kong_Night_Skyline.jpg
+m/h30n-tokyo.jpg — Tokyo Tower, Minato City.jpg — David Kernan — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg
+m/h30n-singapore.jpg — Marina Bay Singapore-3499.jpg — Bijay Chaurasia — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Marina_Bay_Singapore-3499.jpg
+m/h30n-shanghai.jpg — Bund at night Shanghai.jpg — Ernest Jourdier — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Bund_at_night_Shanghai.jpg
+m/h30n-brooklyn.jpg — Brooklyn Bridge at Night.jpg — Andrew Choy — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_at_Night.jpg
+m/h30n-paris.jpg — Seine River in Paris at night (51689812889).jpg — Ninara — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Seine_River_in_Paris_at_night_(51689812889).jpg
+m/h30n-budapest.jpg — Hungarian Parliament Building 2023-9.jpg — Pierre Blaché — CC0 — https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_2023-9.jpg
+m/h30n-porto.jpg — Porto by Night Ribeira Waterfront and Douro River Reflections (55245781032).jpg — Michael Gaylard — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Porto_by_Night_Ribeira_Waterfront_and_Douro_River_Reflections_(55245781032).jpg
+m/h30n-nyhavn.jpg — Copenhagen by night nyhavn 20151103-IE 1.jpg — Ingimar Erl — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Copenhagen_by_night_nyhavn_20151103-IE_1.jpg
+m/h30n-london.jpg — London MMB »025 River Thames and London Eye.jpg — mattbuck — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:London_MMB_»025_River_Thames_and_London_Eye.jpg
+m/h30n-osaka.jpg — Dotonbori, Osaka, at night, November 2016.jpg — Martin Falbisoner — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Dotonbori,_Osaka,_at_night,_November_2016.jpg
+m/h30n-rome.jpg — Saint Peter's Basilica, Sant'Angelo bridge, by night, Rome, Italy.jpg — Jebulon — CC0 — https://commons.wikimedia.org/wiki/File:Saint_Peter's_Basilica,_Sant'Angelo_bridge,_by_night,_Rome,_Italy.jpg
+m/h30n-lyon.jpg — Lyon, Pont Bonaparte at night (165456515).jpg — Thomas Roessler — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Lyon,_Pont_Bonaparte_at_night_(165456515).jpg
+m/h30n-moonsea.jpg — Full Moon Over the Sea.jpg — Alfredo J G A Borba — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Full_Moon_Over_the_Sea.jpg
+m/h30n-okhotsk.jpg — The Full Moon on Sea of Okhotsk (オホーツク海での十五夜月) - panoramio.jpg — Benford Choi — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:The_Full_Moon_on_Sea_of_Okhotsk_(オホーツク海での十五夜月)_-_panoramio.jpg
+m/h30n-nice.jpg — Night view on Promenade d'Anglais.JPG — Dmytro Rodionov — CC BY-SA 2.5 — https://commons.wikimedia.org/wiki/File:Night_view_on_Promenade_d'Anglais.JPG
+m/h30n-galatabr.jpg — Galata Bridge at night from Karakoy on January 31st, 2015.jpg — Choi2451 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Galata_Bridge_at_night_from_Karakoy_on_January_31st,_2015.jpg
+m/h30p-orcia.jpg — Val D Orcia In Autumn (179351679).jpeg — Fabrizio Lunardi — CC0 — https://commons.wikimedia.org/wiki/File:Val_D_Orcia_In_Autumn_(179351679).jpeg
+m/h30p-cannessea.jpg — Sunset, Cannes - panoramio (1).jpg — qwesy qwesy — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Sunset,_Cannes_-_panoramio_(1).jpg
+m/h30p-oiasun.jpg — Oia, Santorini sunset.jpg — Navin75 — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Oia,_Santorini_sunset.jpg
+m/h30p-levant.jpg — Sunset Levanto Portofino, Italy.jpg — And-co — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Sunset_Levanto_Portofino,_Italy.jpg
+m/h30p-lisbon2.jpg — Lisbon Sunset (16542598054).jpg — mhx — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Lisbon_Sunset_(16542598054).jpg
+m/h30p-turk.jpg — Turkish sunset (53858917713).jpg — Mustang Joe — CC0 — https://commons.wikimedia.org/wiki/File:Turkish_sunset_(53858917713).jpg
