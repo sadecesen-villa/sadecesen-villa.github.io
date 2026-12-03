@@ -1,3 +1,39 @@
+## 2026-12-03 (rev 113, late-night set 20:55–01:00, days/2026-12-03.json) · Thursday · M alone
+
+Şerif went home; the Paris evening (rev 112) is replaced with a calm late-night lounge to sit with the jazz house until 01:00. Reused credited night stills already in the repo: Monte-Carlo and the Marina Bay Sands rooftop pool, Manhattan moonlight, Trabzon and the Black Sea at night, the moon on the water, a fireplace and a candle, Istanbul from space, the Maiden’s Tower and Dolmabahçe, stars and a fjord, Tokyo and Singapore, a quiet Lapland cabin, Sydney Harbour and Lake Zurich. Live cards mixed in: Arsin weather, the forecast, the Black Sea, the moon, world clocks (Trabzon, Istanbul, London, New York), and exchange rates. 30–34s, no quizzes, no name cards, no football, no YouTube, no daylight. After 01:00 the existing calm late-night rotation resumes. No new photo downloads.
+
+### 20:55–01:00 · Gece · Late night — lights, sea, and a quiet fire
+- 20 | hzphoto | Monte-Carlo Operası, gece (gerçek) | m/d01-monaco.jpg
+- 20 | hzphoto | Marina Bay Sands çatı havuzu (gerçek) | m/d01-rooftop.jpg
+- 20 | hzphoto | Manhattan, ay ve 432 Park Avenue (gerçek) | m/d01-manhattan.jpg
+- 20 | hzphoto | Tepeden Trabzon’un ışıkları ve koyu deniz (gerçek) | m/ev-trabzon-night.jpg
+- 20 | hzinfo now | Arsin hava durumu · live weather | —
+- 20 | hzphoto | Dolunay, denizde gümüş yol (gerçek) | m/h30n-moonsea.jpg
+- 20 | hzphoto | Karadeniz’de gece, kıyı ışıkları (gerçek) | m/so-sea.jpg
+- 20 | hzphoto | Ay ve deniz (gerçek) | m/so-moon.jpg
+- 20 | hzphoto | Positano, denize dökülen ışıklar (gerçek) | m/d01-positano.jpg
+- 20 | hzinfo forecast | Arsin tahmini · forecast | —
+- 20 | hzphoto | Şömine başı (gerçek) | m/so-fire.jpg
+- 20 | hzphoto | Bir mum (gerçek) | m/h81-candle.jpg
+- 20 | hzphoto | Casino de Monte-Carlo (gerçek) | m/d01-casino.jpg
+- 20 | hzphoto | Midtown Manhattan ışıkları (gerçek) | m/d01-midtown.jpg
+- 20 | hzinfo sea | Karadeniz · the Black Sea | —
+- 20 | hzphoto | İstanbul, uzaydan (gerçek, NASA) | m/h9-istnight.jpg
+- 20 | hzphoto | Kız Kulesi (gerçek) | m/d01-kizkulesi.jpg
+- 20 | hzphoto | Dolmabahçe Sarayı gece (gerçek) | m/d01-dolmabahce.jpg
+- 20 | hzinfo sunmoon | Ay · moon | —
+- 20 | hzphoto | Yıldızlar (gerçek) | m/so-stars.jpg
+- 20 | hzphoto | Fiyort ve Samanyolu (gerçek) | m/h14-fjordstars.jpg
+- 20 | hzinfo clocks | Dünya saatleri · Trabzon, İstanbul, Londra, New York | —
+- 20 | hzphoto | Venedik, Büyük Kanal (gerçek) | m/d01-venice.jpg
+- 20 | hzphoto | Tokyo Tower (gerçek) | m/h30n-tokyo.jpg
+- 20 | hzphoto | Marina Bay, Singapur (gerçek) | m/h30n-singapore.jpg
+- 20 | hzphoto | Laponya’da kar, orman ve yıldızlar (gerçek) | m/h27-lappcabin.jpg
+- 20 | hzinfo fx | Döviz · exchange rates | —
+- 20 | hzphoto | Sidney Liman Köprüsü (gerçek) | m/d01-sydney.jpg
+- 20 | hzphoto | Kamp ateşi (gerçek) | m/h27-campfire.jpg
+- 20 | hzphoto | Zürih Gölü gece (gerçek) | m/d01-zurich.jpg
+
 ## 2026-12-03 (rev 112, evening set 17:50–01:00, days/2026-12-03.json) · Thursday · with Şerif
 
 Cinematic Paris and France night, rebuilt after M asked for stronger French vibes (17:41) and said AI scenes were welcome if the TV looked beautiful for Şerif. Mix of the best Rev 111 real night stills and ten new 16:9 imagined scenes (Hayal ürünü · Imagined): Trocadéro balcony with champagne and a sparkling Eiffel, a candlelit café terrace in the rain, a Seine night cruise under lit bridges, a Montmartre painter’s street, Versailles Hall of Mirrors by candlelight, a Haussmann balcony over the city, macarons and a croissant on marble, Provence lavender under the moon, a Côte d’Azur yacht harbour, and Christmas snow on the Champs-Élysées. French phrases in GreatVibes script (hzquote, palette night), with Turkish and English: Bonsoir, mes amis; La vie est belle; Joie de vivre. Two Paris wow facts (20,000 sparkle bulbs; Louvre 1793). Live cards kept but fewer, so the pictures lead: Arsin weather, the moon, world clocks with Paris beside Trabzon, and EUR/TRY. 30–34s, no quizzes, no name cards, no football, no YouTube, no daylight. Until 01:00, then the existing calm late-night rotation. Real photos credited in CREDITS.txt (unchanged from rev 111’s Commons stills).
