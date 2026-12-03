@@ -1289,3 +1289,18 @@ m/d01-lympia.jpg — Port Lympia at night.jpg — Miguel Mendez — CC BY 2.0 �
 m/d01-venice.jpg — Grand Canal Ponte degli Scalzi.jpg — kallerna — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Grand_Canal_Ponte_degli_Scalzi.jpg
 m/d01-rivieraiss.jpg — City Lights at Night along the France-Italy Border.JPG — NASA Expedition 23 crew — Public domain — https://commons.wikimedia.org/wiki/File:City_Lights_at_Night_along_the_France-Italy_Border.JPG
 m/d01-dubrovnikh.jpg — Dubrovnik at night (53325376095).jpg — Nan Palmero — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Dubrovnik_at_night_(53325376095).jpg
+
+m/d03-eiffel.jpg — Blue Europa twinkling Eiffel Tower (2672065794).jpg — François Philipp — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Blue_Europa_twinkling_Eiffel_Tower_(2672065794).jpg
+m/d03-rooftop.jpg — North view from the rooftop at the Hôtel Raphael in Paris - 2019-08-24.jpg — Bretwa — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:North_view_from_the_rooftop_at_the_H%C3%B4tel_Raphael_in_Paris_-_2019-08-24.jpg
+m/d03-champs.jpg — Champs-Élysées from the Arc de Triomphe at night 2007.jpg — Niklas Bildhauer — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Champs-%C3%89lys%C3%A9es_from_the_Arc_de_Triomphe_at_night_2007.jpg
+m/d03-arc.jpg — Arc de Triomphe de l'Étoile at night (38945430622).jpg — Ninara — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_de_l%27%C3%89toile_at_night_(38945430622).jpg
+m/d03-louvre.jpg — Louvre Pyramid at night from the northwest (Unsplash).jpg — Shubhagata Sengupta — CC0 — https://commons.wikimedia.org/wiki/File:Louvre_Pyramid_at_night_from_the_northwest_(Unsplash).jpg
+m/d03-pontarts.jpg — Pont des Arts & The Louvre at night (30106619883).jpg — Roi Roiability — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Pont_des_Arts_%26_The_Louvre_at_night_(30106619883).jpg
+m/d03-sacre.jpg — Night view sacre coeur paris.jpg — John Salatas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Night_view_sacre_coeur_paris.jpg
+m/d03-montmartre.jpg — Night view of Basilique du Sacré-Cœur de Montmartre Paris Aug 2026.jpg — Heidi Meudt — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Night_view_of_Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre_Paris_Aug_2026.jpg
+m/d03-cafe.jpg — Le Café Noir at night, Rue d'Argout and Rue Montmartre, Paris, 2016.jpg — DimiTalen — CC0 — https://commons.wikimedia.org/wiki/File:Le_Caf%C3%A9_Noir_at_night,_Rue_d%27Argout_and_Rue_Montmartre,_Paris,_2016.jpg
+m/d03-moulin.jpg — The Moulin Rouge at night in rain.jpg — Berlinuno — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:The_Moulin_Rouge_at_night_in_rain.jpg
+m/d03-notredame.jpg — Cathédrale Notre-Dame de Paris at night, across the Seine (254708041).jpg — Real Dreaming Reality — CC0 — https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre-Dame_de_Paris_at_night,_across_the_Seine_(254708041).jpg
+m/d03-cannes.jpg — Cannes by night (24266088625).jpg — Jeanne Menjoulet — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Cannes_by_night_(24266088625).jpg
+m/d03-marseille.jpg — Marseille Le Vieux Port (190389433).jpeg — Laurent Virzi — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Marseille_Le_Vieux_Port_(190389433).jpeg
+m/d03-sttropez.jpg — SAINT TROPEZ LA PONCHE DE NUIT (7787064512).jpg — Steve Lorillere — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:SAINT_TROPEZ_LA_PONCHE_DE_NUIT_(7787064512).jpg

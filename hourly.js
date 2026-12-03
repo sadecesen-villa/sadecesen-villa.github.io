@@ -1,4 +1,4 @@
-/* hourly.js v89 — v89: hzinfo live weather/sea/sun/clocks/fx (ES5 XHR). keepsake line size on hzcard. v87: hzcard (still, photo-worthy name cards; hides clock). v86: hzslit (double slit) hzeuler (Königsberg bridges) hzbuz (calm night: frost on the window) + illusions hzrubin (Rubin’s vase) hznecker (Necker cube) hzkoffka (Koffka ring). v85: hzbz (Barkley excitable-medium spirals, BZ-like) hzpiwalk (walk on π) hzschelling (Schelling model) hzburc (calm night: constellations) + illusions hztusi (Tusi couple) hzflashlag (flash-lag). v84: hzbrown hzpolya hzehren hzplak hzbulut (calm night). v82: hzvideo (muted looping YouTube embed, poster still fallback). v80 — reusable scene library for the hourly day schedules (days/YYYY-MM-DD.json). ES5 only. Requires wow.js helpers (wEl, wCv, wLoop, WOW).
+/* hourly.js v90 — v90: hzinfo clocks can list Paris (or custom cities). v89: hzinfo live weather/sea/sun/clocks/fx (ES5 XHR). keepsake line size on hzcard. v87: hzcard (still, photo-worthy name cards; hides clock). v86: hzslit (double slit) hzeuler (Königsberg bridges) hzbuz (calm night: frost on the window) + illusions hzrubin (Rubin’s vase) hznecker (Necker cube) hzkoffka (Koffka ring). v85: hzbz (Barkley excitable-medium spirals, BZ-like) hzpiwalk (walk on π) hzschelling (Schelling model) hzburc (calm night: constellations) + illusions hztusi (Tusi couple) hzflashlag (flash-lag). v84: hzbrown hzpolya hzehren hzplak hzbulut (calm night). v82: hzvideo (muted looping YouTube embed, poster still fallback). v80 — reusable scene library for the hourly day schedules (days/YYYY-MM-DD.json). ES5 only. Requires wow.js helpers (wEl, wCv, wLoop, WOW).
    Data-driven templates: hzphoto (quiet:1 = dim ambient still, tiny caption, fade only) hzquote hzriddle hzsteps hzfact.  Living art: hzpend hzgalton hzharmono hzphyllo hzboids hzfourier hzripple hzmonte hzulam hzfirefly hzsleep.
    Illusions: hzcafe hzebb hzkaniz hzlilac hzstep hzhermann hzafter.  v56: hzpwave hzlangton hzchaos hzmaze hzkoch hzaurora + illusions hzcheck hzdrift.  v58: hzchladni hzsort hzspiro hzrose hzmoire hzkoi + illusion hzzoll.  v59: hzturing hzvoronoi hzcollatz hzsnow + illusions hzpogg hzwhite.  v60: hzdla hzsandpile hzgalaxy hzmoonsea + illusions hzhering hzponzo.  v62: hzlorenz hzlife hztree hzdragon hzrainwin + illusions hzmuller hzjastrow.  v63: group templates hzwelcome hzchoose hzguess + party game hzstroop.  v64: hzmeta hzkaleido hzyakamoz (calm night) + illusions hzmib hzcorn hzfraser.  v66: hzfern hzhilbert hzorrery hzfener + hzshepard hzbezold.  v68: hzflow hzlissa hzrule hzlantern + hzscint hzchecker.  v69: hzmandel hzbuffon hzember (calm night) + illusions hzouchi hzmach hzbarber.  v71: hztimes hzmonty hztsp hzbalikci (calm night) + illusions hzcurve hzpinna.  v73: hzrecaman hzsieve hzhalve hzyayla (calm night) + illusions hzwaterfall hztroxler.  v66: hzfern hzhilbert hzorrery hzfener (calm night) + illusions hzshepard hzbezold.  v75: hzpack hzbenford hzbirthday hztren (calm night) + illusions hzsilence hzsfm.  v76: hzclifford hzperc hzstop hzkoy (calm night) + illusions hzneon hzocclude.  v77: hzphysarum hzaxelrod hzcrowd hzstartrail (calm night) + illusions hzdelboeuf hzwagon.  v78: hzglowworm (calm imagined glowworm cave).  v79: hzdoublepend hzhanoi hzwalk hzwhale (calm night) + illusions hzbenham hzenigma.  v84: hzbrown (Brownian motion) hzpolya (Pólya urn) hzplak (imagined record, jazz lounge) hzbulut (calm night: moon and clouds) + illusion hzehren (Ehrenstein).  v80: hzpenrose (Penrose tiling) + fixes: fitEl waits until the scene is attached; stronger caption gradient on hzphoto.  See README.md "Hourly day schedule". */
 (function(){
@@ -2022,19 +2022,24 @@ W.hzinfo=function(L,it){
 
   if(kind==='clocks'){
     tvliveShell(L,'m/ev-trabzon-night.jpg','50% 40%');
-    tvliveMark(L,"Türkiye'de şimdi",'The time now');
+    tvliveMark(L,it.mark||"Türkiye'de şimdi",it.marken||'The time now');
     var box=wEl('div','hzcardin',null,'position:absolute;top:22vh;left:5vw;right:5vw;bottom:8vh;display:flex;justify-content:center;align-items:center;width:90%;color:#f6f0e6');
-    var cities=[['Trabzon','Europe/Istanbul',3],['İstanbul','Europe/Istanbul',3],['Kuveyt','Asia/Kuwait',3],['Londra','Europe/London',tvliveLondonOff()]];
-    var cells=[],k,c,timeEl,city;
+    var cities=it.cities||[['Trabzon','Europe/Istanbul',3,'Trabzon'],['İstanbul','Europe/Istanbul',3,'Istanbul'],['Kuveyt','Asia/Kuwait',3,'Kuwait'],['Londra','Europe/London',tvliveLondonOff(),'London']];
+    var cells=[],k,c,timeEl,city,off,fs=cities.length>4?'4.4vw':'5.6vw';
     for(k=0;k<cities.length;k++){
       city=cities[k];
-      c=wEl('div','',null,'flex:1;text-align:center;padding:0 1.2vw;margin:0 .6vw');
-      timeEl=wEl('div','',tvliveClockStr(city[1],city[2]),'font-family:HzSerif,Georgia,serif;font-weight:600;font-size:5.6vw;line-height:1;text-shadow:0 .16vw 2vw rgba(0,0,0,.85)');
+      off=city[2];
+      if(typeof off!=='number'){
+        if(city[1]==='Europe/London')off=tvliveLondonOff();
+        else if(city[1]==='Europe/Paris')off=tvliveLondonOff()+1;
+        else off=3;
+      }
+      c=wEl('div','',null,'flex:1;text-align:center;padding:0 1vw;margin:0 .5vw');
+      timeEl=wEl('div','',tvliveClockStr(city[1],off),'font-family:HzSerif,Georgia,serif;font-weight:600;font-size:'+fs+';line-height:1;text-shadow:0 .16vw 2vw rgba(0,0,0,.85)');
       c.appendChild(timeEl);
       c.appendChild(wEl('div','',city[0],'font-family:HzSerif,Georgia,serif;font-weight:600;font-size:1.8vw;margin-top:1.4vh'));
-      var en={Trabzon:'Trabzon',İstanbul:'Istanbul',Kuveyt:'Kuwait',Londra:'London'};
-      c.appendChild(wEl('div','',en[city[0]],'font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:1.2vw;margin-top:.4vh;color:rgba(232,224,210,.85)'));
-      box.appendChild(c);cells.push({el:timeEl,tz:city[1],off:city[2]})}
+      c.appendChild(wEl('div','',city[3]||city[0],'font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:1.2vw;margin-top:.4vh;color:rgba(232,224,210,.85)'));
+      box.appendChild(c);cells.push({el:timeEl,tz:city[1],off:off})}
     L.appendChild(box);
     wLoop(L,function(){var i,st;for(i=0;i<cells.length;i++){st=tvliveClockStr(cells[i].tz,cells[i].off);if(cells[i].el.innerHTML!==st)cells[i].el.innerHTML=st}});
     return L}

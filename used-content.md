@@ -1,3 +1,34 @@
+## 2026-12-03 (rev 111, evening set 17:00–01:00, days/2026-12-03.json) · Thursday · with Şerif
+
+Already dark (sunset ~16:35). A Paris and France night on the living-room TV, because Şerif loves France: sparkling Eiffel Tower, Seine and Pont des Arts, Montmartre and Sacré-Cœur, Champs-Élysées and Arc de Triomphe, Louvre pyramid, Paris rooftops and a café, Moulin Rouge in the rain, Notre-Dame, then Cannes, Marseille’s Vieux-Port and Saint-Tropez (La Ponche) at night. Three wow facts (20,000 sparkle bulbs; 37 Seine bridges; Louvre became a museum in 1793). Live Arsin weather and forecast, Black Sea, moon, world clocks including Paris, and exchange rates including EUR/TRY. Fresh stills, none reused from Rev 110 (Monte Carlo / Manhattan / Riviera) or Rev 109’s Paris Seine / Nice / Lyon night photos. Turkish first, real credited Commons photos, soft zoom, 30–34s scenes. No quizzes, no name cards, no football, no YouTube, no daylight or golden-hour scenes. Runs until 01:00, then the existing calm late-night/bedtime rotation resumes. hourly.js v90: clocks card accepts a custom city list so Paris can sit beside Trabzon.
+
+### 17:00–01:00 · Akşam · Evening — Paris and France at night
+- 17 | hzphoto | Eyfel Kulesi — her saat başı 5 dakika, 20.000 ampul | m/d03-eiffel.jpg
+- 17 | hzphoto | Paris çatıları, Hôtel Raphael’den kuzeye | m/d03-rooftop.jpg
+- 17 | hzphoto | Champs-Élysées, Arc de Triomphe’dan | m/d03-champs.jpg
+- 17 | hzfact | 20.000 — Eyfel’in ışıltısı (2003) | —
+- 17 | hzinfo now | Arsin hava durumu · live weather | —
+- 17 | hzphoto | Arc de Triomphe, gece | m/d03-arc.jpg
+- 17 | hzphoto | Louvre Piramidi, I. M. Pei, 1989 | m/d03-louvre.jpg
+- 17 | hzphoto | Pont des Arts ve Seine | m/d03-pontarts.jpg
+- 17 | hzfact | 37 — Seine üzerindeki köprüler | —
+- 17 | hzinfo forecast | Arsin tahmin · forecast | —
+- 17 | hzphoto | Sacré-Cœur, Montmartre | m/d03-sacre.jpg
+- 17 | hzphoto | Montmartre merdivenleri, bazilikaya | m/d03-montmartre.jpg
+- 17 | hzphoto | Le Café Noir, Rue d’Argout | m/d03-cafe.jpg
+- 17 | hzphoto | Moulin Rouge, yağmurda | m/d03-moulin.jpg
+- 17 | hzinfo sea | Karadeniz · live sea | —
+- 17 | hzphoto | Notre-Dame, Seine’in üzerinden | m/d03-notredame.jpg
+- 17 | hzphoto | Cannes’ta bir gece sokağı | m/d03-cannes.jpg
+- 17 | hzphoto | Marsilya Vieux-Port | m/d03-marseille.jpg
+- 17 | hzphoto | La Ponche, Saint-Tropez | m/d03-sttropez.jpg
+- 17 | hzinfo sunmoon | Ay ve güneş · moon | —
+- 17 | hzfact | 1793 — Louvre müze oldu | —
+- 17 | hzinfo clocks | Dünya saatleri, Paris saati dahil | —
+- 17 | hzinfo fx | Döviz, EUR/TRY dahil | —
+
+New Commons stills: m/d03-eiffel, rooftop, champs, arc, louvre, pontarts, sacre, montmartre, cafe, moulin, notredame, cannes, marseille, sttropez. No pending requests in requests.md.
+
 ## 2026-11-29 (rev 88, originally rev 87, hourly sets 14:00–02:00, days/2026-11-29.json) · Sunday · with Şerif
 
 ### Evening garden segment (rev 92) — Bahçe İlhamı

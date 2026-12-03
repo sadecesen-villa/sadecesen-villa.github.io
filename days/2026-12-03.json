@@ -1,0 +1,249 @@
+{
+  "_note": "Thursday 3 Dec 2026 evening, 17:00–01:00. Already dark (sunset ~16:35). A Paris and France night for the living-room TV: sparkling Eiffel Tower, Seine and bridges, Montmartre and Sacré-Cœur, Champs-Élysées and Arc de Triomphe, Louvre pyramid, rooftops and cafés, plus Cannes, Marseille and Saint-Tropez at night, with a few wow facts. Turkish first, real credited photos, soft Ken Burns, live Arsin weather, a Paris clock and EUR/TRY with the other rates. No quizzes, no names, no football, no YouTube, no daylight or sunset scenes. After 01:00 the existing calm late-night/bedtime rotation resumes.",
+  "rev": 111,
+  "sets": [
+    {
+      "id": "h-12-03-evening",
+      "name": "Akşam · Evening — Paris and France at night",
+      "from": "2026-12-03T17:00",
+      "until": "2026-12-04T01:00",
+      "items": [
+        {
+          "k": "hzphoto",
+          "d": 34,
+          "f": "m/d03-eiffel.jpg",
+          "soft": 1,
+          "lb": "Eyfel Kulesi · Eiffel Tower · Gerçek Fotoğraf · Real Photo",
+          "tr": "Karanlık çöktükten sonra, her saat başı Eyfel 5 dakika boyunca 20.000 ampulle ışıldar.",
+          "en": "After dark, the Eiffel Tower sparkles for five minutes at the start of every hour — 20,000 bulbs.",
+          "cr": "Foto · Photo: François Philipp · CC BY 2.0 · Wikimedia Commons",
+          "pos": "50% 28%"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
+          "f": "m/d03-rooftop.jpg",
+          "soft": 1,
+          "lb": "Paris çatıları · Paris rooftops · Gerçek Fotoğraf · Real Photo",
+          "tr": "Hôtel Raphael’in çatısından kuzeye bakış — Arc de Triomphe ve şehrin gece ışıkları bir tepsi gibi durur.",
+          "en": "Looking north from the rooftop of Hôtel Raphael — the Arc de Triomphe and the city’s lights sit like a tray.",
+          "cr": "Foto · Photo: Bretwa · CC BY-SA 4.0 · Wikimedia Commons"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
+          "f": "m/d03-champs.jpg",
+          "soft": 1,
+          "lb": "Champs-Élysées · Gerçek Fotoğraf · Real Photo",
+          "tr": "Champs-Élysées, Arc de Triomphe’dan Place de la Concorde’a 1,9 kilometredir — gece, ağaçların altından bir ışık nehri akar.",
+          "en": "The Champs-Élysées runs 1.9 kilometres from the Arc de Triomphe to Place de la Concorde — at night a river of light runs under the trees.",
+          "cr": "Foto · Photo: Niklas Bildhauer · CC BY-SA 3.0 · Wikimedia Commons"
+        },
+        {
+          "k": "hzfact",
+          "d": 32,
+          "lb": "Biliyor muydunuz? · Did you know?",
+          "big": "20.000",
+          "tr": "Eyfel’in ışıltısı 2003’te eklendi — her saat başı beş dakika, 20.000 flaş ampulü.",
+          "en": "The Eiffel Tower’s sparkle was added in 2003 — five minutes at the start of each hour, 20,000 flash bulbs.",
+          "src": "Eyfel Kulesi · Eiffel Tower",
+          "c1": "#1a1520",
+          "c2": "#07040a"
+        },
+        {
+          "k": "hzinfo",
+          "d": 32,
+          "kind": "now"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
+          "f": "m/d03-arc.jpg",
+          "soft": 1,
+          "lb": "Arc de Triomphe · Gerçek Fotoğraf · Real Photo",
+          "tr": "Arc de Triomphe, Napoléon’un 1806’da sipariş ettiği bir zafer takıdır — 1836’da tamamlandı; 12 cadde buradan açılır.",
+          "en": "The Arc de Triomphe was commissioned by Napoleon in 1806 and finished in 1836 — twelve avenues open from here.",
+          "cr": "Foto · Photo: Ninara · CC BY 2.0 · Wikimedia Commons",
+          "pos": "50% 55%"
+        },
+        {
+          "k": "hzphoto",
+          "d": 34,
+          "f": "m/d03-louvre.jpg",
+          "soft": 1,
+          "lb": "Louvre Piramidi · Louvre Pyramid · Gerçek Fotoğraf · Real Photo",
+          "tr": "Louvre Piramidi, I. M. Pei’nin işidir ve 1989’da açıldı — 673 cam panel, avluyu gece bir fener gibi tutar.",
+          "en": "The Louvre Pyramid is the work of I. M. Pei and opened in 1989 — 673 panes of glass hold the courtyard like a lantern at night.",
+          "cr": "Foto · Photo: Shubhagata Sengupta · CC0 · Wikimedia Commons"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
+          "f": "m/d03-pontarts.jpg",
+          "soft": 1,
+          "lb": "Pont des Arts · Seine · Gerçek Fotoğraf · Real Photo",
+          "tr": "Pont des Arts, Seine üzerindeki yaya köprülerindendir — gece su, Louvre’un ışıklarını bir ayna gibi çoğaltır.",
+          "en": "The Pont des Arts is one of the Seine’s footbridges — at night the water multiplies the Louvre’s lights like a mirror.",
+          "cr": "Foto · Photo: Roi Roiability · CC BY-SA 2.0 · Wikimedia Commons"
+        },
+        {
+          "k": "hzfact",
+          "d": 32,
+          "lb": "Biliyor muydunuz? · Did you know?",
+          "big": "37",
+          "tr": "Paris’te Seine’in üzerinde 37 köprü vardır — her birinin kendi ışığı, kendi saati vardır.",
+          "en": "Paris has 37 bridges over the Seine — each with its own lights, and its own hour.",
+          "src": "Seine · Paris",
+          "c1": "#1a1520",
+          "c2": "#07040a"
+        },
+        {
+          "k": "hzinfo",
+          "d": 34,
+          "kind": "forecast"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
+          "f": "m/d03-sacre.jpg",
+          "soft": 1,
+          "lb": "Sacré-Cœur · Montmartre · Gerçek Fotoğraf · Real Photo",
+          "tr": "Sacré-Cœur, Paris’in en yüksek tepesinde durur — 1914’te tamamlandı; gece, beyaz taş kendi ışığıyla parlar.",
+          "en": "Sacré-Cœur stands on the highest hill in Paris — finished in 1914, its white stone shines with its own light at night.",
+          "cr": "Foto · Photo: John Salatas · CC BY-SA 4.0 · Wikimedia Commons"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
+          "f": "m/d03-montmartre.jpg",
+          "soft": 1,
+          "lb": "Montmartre · Gerçek Fotoğraf · Real Photo",
+          "tr": "Montmartre’ın merdivenleri, bazilikaya çıkar — burası eskiden bir bağ ve değirmen tepesiydi; şimdi bütün şehir ayakların altındadır.",
+          "en": "The steps of Montmartre climb to the basilica — once a hill of vines and windmills; now the whole city lies at your feet.",
+          "cr": "Foto · Photo: Heidi Meudt · CC BY 4.0 · Wikimedia Commons",
+          "pos": "50% 40%"
+        },
+        {
+          "k": "hzphoto",
+          "d": 30,
+          "f": "m/d03-cafe.jpg",
+          "soft": 1,
+          "lb": "Le Café Noir · Paris · Gerçek Fotoğraf · Real Photo",
+          "tr": "Rue d’Argout’ta, Montmartre sokağının köşesinde bir kafe — Paris’te gece, sohbet ve ışık aynı masada oturur.",
+          "en": "A café on the corner of Rue d’Argout and Rue Montmartre — in Paris at night, talk and light sit at the same table.",
+          "cr": "Foto · Photo: DimiTalen · CC0 · Wikimedia Commons"
+        },
+        {
+          "k": "hzphoto",
+          "d": 30,
+          "f": "m/d03-moulin.jpg",
+          "soft": 1,
+          "lb": "Moulin Rouge · Gerçek Fotoğraf · Real Photo",
+          "tr": "Moulin Rouge 1889’da açıldı — kırmızı değirmen, yağmurda bile Pigalle’in üzerinde döner.",
+          "en": "The Moulin Rouge opened in 1889 — its red windmill still turns over Pigalle, even in the rain.",
+          "cr": "Foto · Photo: Berlinuno · CC BY-SA 4.0 · Wikimedia Commons"
+        },
+        {
+          "k": "hzinfo",
+          "d": 32,
+          "kind": "sea"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
+          "f": "m/d03-notredame.jpg",
+          "soft": 1,
+          "lb": "Notre-Dame · Seine · Gerçek Fotoğraf · Real Photo",
+          "tr": "Notre-Dame, Île de la Cité’de neredeyse 860 yıldır Seine’e bakmaktadır — gece, kuleler nehrin üzerinde bir gölge gibi durur.",
+          "en": "Notre-Dame has looked over the Seine from the Île de la Cité for nearly 860 years — at night its towers stand like a shadow on the river.",
+          "cr": "Foto · Photo: Real Dreaming Reality · CC0 · Wikimedia Commons",
+          "pos": "50% 45%"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
+          "f": "m/d03-cannes.jpg",
+          "soft": 1,
+          "lb": "Cannes · Côte d’Azur · Gerçek Fotoğraf · Real Photo",
+          "tr": "Cannes’ta sakin bir gece sokağı — taş duvar, bir lamba, ve uzakta kentin ışıkları.",
+          "en": "A quiet night street in Cannes — a stone wall, a lamp, and the town’s lights in the distance.",
+          "cr": "Foto · Photo: Jeanne Menjoulet · CC BY 2.0 · Wikimedia Commons"
+        },
+        {
+          "k": "hzphoto",
+          "d": 34,
+          "f": "m/d03-marseille.jpg",
+          "soft": 1,
+          "lb": "Vieux-Port · Marsilya · Gerçek Fotoğraf · Real Photo",
+          "tr": "Marsilya’nın Vieux-Port’u, Fransa’nın en eski limanıdır — 2.600 yıldır burada durur; gece, teknelerin ışıkları suda çoğalır.",
+          "en": "Marseille’s Vieux-Port is the oldest harbour in France — it has stood here for 2,600 years; at night the boats’ lights multiply on the water.",
+          "cr": "Foto · Photo: Laurent Virzi · CC BY-SA 3.0 · Wikimedia Commons"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
+          "f": "m/d03-sttropez.jpg",
+          "soft": 1,
+          "lb": "La Ponche · Saint-Tropez · Gerçek Fotoğraf · Real Photo",
+          "tr": "La Ponche, Saint-Tropez’nin eski balıkçı mahallesidir — renkli evler, gece kayalık kıyıya bir fener gibi bakar.",
+          "en": "La Ponche is the old fishing quarter of Saint-Tropez — at night the coloured houses look out over the rocks like a lantern.",
+          "cr": "Foto · Photo: Steve Lorillere · CC BY-SA 2.0 · Wikimedia Commons"
+        },
+        {
+          "k": "hzinfo",
+          "d": 32,
+          "kind": "sunmoon"
+        },
+        {
+          "k": "hzfact",
+          "d": 32,
+          "lb": "Biliyor muydunuz? · Did you know?",
+          "big": "1793",
+          "tr": "Louvre, 1793’te müzeye dönüştürüldü — bugün dünyanın en çok ziyaret edilen müzesidir.",
+          "en": "The Louvre became a museum in 1793 — today it is the world’s most visited museum.",
+          "src": "Musée du Louvre",
+          "c1": "#1a1520",
+          "c2": "#07040a"
+        },
+        {
+          "k": "hzinfo",
+          "d": 32,
+          "kind": "clocks",
+          "mark": "Dünya saatleri",
+          "marken": "World clocks",
+          "cities": [
+            [
+              "Trabzon",
+              "Europe/Istanbul",
+              3,
+              "Trabzon"
+            ],
+            [
+              "Paris",
+              "Europe/Paris",
+              1,
+              "Paris"
+            ],
+            [
+              "İstanbul",
+              "Europe/Istanbul",
+              3,
+              "Istanbul"
+            ],
+            [
+              "Londra",
+              "Europe/London",
+              0,
+              "London"
+            ]
+          ]
+        },
+        {
+          "k": "hzinfo",
+          "d": 32,
+          "kind": "fx"
+        }
+      ]
+    }
+  ]
+}
