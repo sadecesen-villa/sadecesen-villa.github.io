@@ -1,33 +1,34 @@
-## 2026-12-03 (rev 111, evening set 17:00–01:00, days/2026-12-03.json) · Thursday · with Şerif
+## 2026-12-03 (rev 112, evening set 17:50–01:00, days/2026-12-03.json) · Thursday · with Şerif
 
-Already dark (sunset ~16:35). A Paris and France night on the living-room TV, because Şerif loves France: sparkling Eiffel Tower, Seine and Pont des Arts, Montmartre and Sacré-Cœur, Champs-Élysées and Arc de Triomphe, Louvre pyramid, Paris rooftops and a café, Moulin Rouge in the rain, Notre-Dame, then Cannes, Marseille’s Vieux-Port and Saint-Tropez (La Ponche) at night. Three wow facts (20,000 sparkle bulbs; 37 Seine bridges; Louvre became a museum in 1793). Live Arsin weather and forecast, Black Sea, moon, world clocks including Paris, and exchange rates including EUR/TRY. Fresh stills, none reused from Rev 110 (Monte Carlo / Manhattan / Riviera) or Rev 109’s Paris Seine / Nice / Lyon night photos. Turkish first, real credited Commons photos, soft zoom, 30–34s scenes. No quizzes, no name cards, no football, no YouTube, no daylight or golden-hour scenes. Runs until 01:00, then the existing calm late-night/bedtime rotation resumes. hourly.js v90: clocks card accepts a custom city list so Paris can sit beside Trabzon.
+Cinematic Paris and France night, rebuilt after M asked for stronger French vibes (17:41) and said AI scenes were welcome if the TV looked beautiful for Şerif. Mix of the best Rev 111 real night stills and ten new 16:9 imagined scenes (Hayal ürünü · Imagined): Trocadéro balcony with champagne and a sparkling Eiffel, a candlelit café terrace in the rain, a Seine night cruise under lit bridges, a Montmartre painter’s street, Versailles Hall of Mirrors by candlelight, a Haussmann balcony over the city, macarons and a croissant on marble, Provence lavender under the moon, a Côte d’Azur yacht harbour, and Christmas snow on the Champs-Élysées. French phrases in GreatVibes script (hzquote, palette night), with Turkish and English: Bonsoir, mes amis; La vie est belle; Joie de vivre. Two Paris wow facts (20,000 sparkle bulbs; Louvre 1793). Live cards kept but fewer, so the pictures lead: Arsin weather, the moon, world clocks with Paris beside Trabzon, and EUR/TRY. 30–34s, no quizzes, no name cards, no football, no YouTube, no daylight. Until 01:00, then the existing calm late-night rotation. Real photos credited in CREDITS.txt (unchanged from rev 111’s Commons stills).
 
-### 17:00–01:00 · Akşam · Evening — Paris and France at night
-- 17 | hzphoto | Eyfel Kulesi — her saat başı 5 dakika, 20.000 ampul | m/d03-eiffel.jpg
-- 17 | hzphoto | Paris çatıları, Hôtel Raphael’den kuzeye | m/d03-rooftop.jpg
-- 17 | hzphoto | Champs-Élysées, Arc de Triomphe’dan | m/d03-champs.jpg
-- 17 | hzfact | 20.000 — Eyfel’in ışıltısı (2003) | —
+### 17:50–01:00 · Akşam · Evening — Paris, la belle nuit
+- 17 | hzphoto | Trocadéro balkonundan ışıltılı Eyfel ve şampanya (hayal) | m/d12-trocadero.jpg
+- 17 | hzquote | Bonsoir, mes amis | —
+- 17 | hzphoto | Eyfel Kulesi — her saat başı 5 dakika, 20.000 ampul (gerçek) | m/d03-eiffel.jpg
+- 17 | hzphoto | Yağmurda mumlu Paris terası (hayal) | m/d12-caferain.jpg
+- 17 | hzphoto | Haussmann balkon, şehir ışıkları (hayal) | m/d12-balcony.jpg
+- 17 | hzphoto | Champs-Élysées, Arc de Triomphe’dan (gerçek) | m/d03-champs.jpg
+- 17 | hzphoto | Seine’de gece yolculuğu (hayal) | m/d12-seine.jpg
+- 17 | hzfact | 20.000 — Eyfel’in ışıltısı | —
 - 17 | hzinfo now | Arsin hava durumu · live weather | —
-- 17 | hzphoto | Arc de Triomphe, gece | m/d03-arc.jpg
-- 17 | hzphoto | Louvre Piramidi, I. M. Pei, 1989 | m/d03-louvre.jpg
-- 17 | hzphoto | Pont des Arts ve Seine | m/d03-pontarts.jpg
-- 17 | hzfact | 37 — Seine üzerindeki köprüler | —
-- 17 | hzinfo forecast | Arsin tahmin · forecast | —
-- 17 | hzphoto | Sacré-Cœur, Montmartre | m/d03-sacre.jpg
-- 17 | hzphoto | Montmartre merdivenleri, bazilikaya | m/d03-montmartre.jpg
-- 17 | hzphoto | Le Café Noir, Rue d’Argout | m/d03-cafe.jpg
-- 17 | hzphoto | Moulin Rouge, yağmurda | m/d03-moulin.jpg
-- 17 | hzinfo sea | Karadeniz · live sea | —
-- 17 | hzphoto | Notre-Dame, Seine’in üzerinden | m/d03-notredame.jpg
-- 17 | hzphoto | Cannes’ta bir gece sokağı | m/d03-cannes.jpg
-- 17 | hzphoto | Marsilya Vieux-Port | m/d03-marseille.jpg
-- 17 | hzphoto | La Ponche, Saint-Tropez | m/d03-sttropez.jpg
-- 17 | hzinfo sunmoon | Ay ve güneş · moon | —
+- 17 | hzphoto | Versailles, Aynalar Galerisi mum ışığında (hayal) | m/d12-versailles.jpg
+- 17 | hzphoto | Louvre Piramidi (gerçek) | m/d03-louvre.jpg
+- 17 | hzphoto | Montmartre’da ressam sokağı (hayal) | m/d12-montmartre.jpg
+- 17 | hzphoto | Sacré-Cœur (gerçek) | m/d03-sacre.jpg
+- 17 | hzquote | La vie est belle | —
+- 17 | hzphoto | Makaronlar ve kruvasan, mermer masa (hayal) | m/d12-macarons.jpg
+- 17 | hzphoto | Côte d’Azur yat limanı (hayal) | m/d12-harbour.jpg
+- 17 | hzinfo sunmoon | Ay · moon | —
+- 17 | hzphoto | Provence lavantaları, dolunay (hayal) | m/d12-lavender.jpg
+- 17 | hzphoto | Champs-Élysées’de kar ve Noel ışıkları (hayal) | m/d12-snow.jpg
+- 17 | hzphoto | Pont des Arts ve Seine (gerçek) | m/d03-pontarts.jpg
+- 17 | hzquote | Joie de vivre | —
 - 17 | hzfact | 1793 — Louvre müze oldu | —
 - 17 | hzinfo clocks | Dünya saatleri, Paris saati dahil | —
 - 17 | hzinfo fx | Döviz, EUR/TRY dahil | —
 
-New Commons stills: m/d03-eiffel, rooftop, champs, arc, louvre, pontarts, sacre, montmartre, cafe, moulin, notredame, cannes, marseille, sttropez. No pending requests in requests.md.
+New imagined stills m/d12-*.jpg. Reused real Commons stills from rev 111: m/d03-eiffel, champs, louvre, sacre, pontarts. No pending requests in requests.md.
 
 ## 2026-11-29 (rev 88, originally rev 87, hourly sets 14:00–02:00, days/2026-11-29.json) · Sunday · with Şerif
 

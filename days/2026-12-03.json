@@ -1,16 +1,35 @@
 {
-  "_note": "Thursday 3 Dec 2026 evening, 17:00–01:00. Already dark (sunset ~16:35). A Paris and France night for the living-room TV: sparkling Eiffel Tower, Seine and bridges, Montmartre and Sacré-Cœur, Champs-Élysées and Arc de Triomphe, Louvre pyramid, rooftops and cafés, plus Cannes, Marseille and Saint-Tropez at night, with a few wow facts. Turkish first, real credited photos, soft Ken Burns, live Arsin weather, a Paris clock and EUR/TRY with the other rates. No quizzes, no names, no football, no YouTube, no daylight or sunset scenes. After 01:00 the existing calm late-night/bedtime rotation resumes.",
-  "rev": 111,
+  "_note": "Thursday 3 Dec 2026 evening, 17:50–01:00, Rev 112. A cinematic Paris and France night for Şerif: the best real night photos mixed with high-quality imagined scenes (Trocadéro champagne and a sparkling Eiffel, a candlelit café in the rain, a Seine cruise, Montmartre painters, Versailles by candlelight, a Haussmann balcony, macarons, moonlight over Provence lavender, a Côte d’Azur harbour, Christmas snow on the Champs-Élysées). French phrases in script lettering (Bonsoir, mes amis; La vie est belle; Joie de vivre) with Turkish and English. Two Paris wow facts. Live cards kept but fewer: Arsin weather, the moon, world clocks with Paris beside Trabzon, and EUR/TRY. Turkish first, imagined scenes labelled Hayal ürünü · Imagined, real photos credited. No quizzes, no names, no football, no YouTube, no daylight. After 01:00 the existing calm late-night/bedtime rotation resumes.",
+  "rev": 112,
   "sets": [
     {
       "id": "h-12-03-evening",
-      "name": "Akşam · Evening — Paris and France at night",
-      "from": "2026-12-03T17:00",
+      "name": "Akşam · Evening — Paris, la belle nuit",
+      "from": "2026-12-03T17:50",
       "until": "2026-12-04T01:00",
       "items": [
         {
           "k": "hzphoto",
           "d": 34,
+          "f": "m/d12-trocadero.jpg",
+          "soft": 1,
+          "lb": "Trocadéro · Paris · Hayal ürünü · Imagined",
+          "tr": "Trocadéro balkonundan Eyfel’in ışıltısı ve iki kadeh şampanya — bonsoir, Paris.",
+          "en": "The sparkling Eiffel Tower from a Trocadéro balcony, and two glasses of champagne — bonsoir, Paris.",
+          "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
+        },
+        {
+          "k": "hzquote",
+          "d": 30,
+          "pal": "night",
+          "lb": "Ce soir · Bu gece · Tonight",
+          "tr": "Bonsoir, mes amis",
+          "en": "İyi akşamlar, dostlar · Good evening, my friends",
+          "by": "Fransızca · French"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
           "f": "m/d03-eiffel.jpg",
           "soft": 1,
           "lb": "Eyfel Kulesi · Eiffel Tower · Gerçek Fotoğraf · Real Photo",
@@ -21,13 +40,23 @@
         },
         {
           "k": "hzphoto",
-          "d": 32,
-          "f": "m/d03-rooftop.jpg",
+          "d": 34,
+          "f": "m/d12-caferain.jpg",
           "soft": 1,
-          "lb": "Paris çatıları · Paris rooftops · Gerçek Fotoğraf · Real Photo",
-          "tr": "Hôtel Raphael’in çatısından kuzeye bakış — Arc de Triomphe ve şehrin gece ışıkları bir tepsi gibi durur.",
-          "en": "Looking north from the rooftop of Hôtel Raphael — the Arc de Triomphe and the city’s lights sit like a tray.",
-          "cr": "Foto · Photo: Bretwa · CC BY-SA 4.0 · Wikimedia Commons"
+          "lb": "Terrasse · Paris · Hayal ürünü · Imagined",
+          "tr": "Yağmurda, mum ışığında bir Paris terası — ıslak taşlar altın gibi parlar.",
+          "en": "A Paris terrace in the rain, by candlelight — the wet cobbles shine like gold.",
+          "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
+          "f": "m/d12-balcony.jpg",
+          "soft": 1,
+          "lb": "Balcon haussmannien · Paris · Hayal ürünü · Imagined",
+          "tr": "Açık bir Fransız penceresi, bir kadeh şarap, ve aşağıda şehrin ışıkları — la vie est belle.",
+          "en": "An open French window, a glass of wine, and the city lights below — la vie est belle.",
+          "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
         },
         {
           "k": "hzphoto",
@@ -35,18 +64,28 @@
           "f": "m/d03-champs.jpg",
           "soft": 1,
           "lb": "Champs-Élysées · Gerçek Fotoğraf · Real Photo",
-          "tr": "Champs-Élysées, Arc de Triomphe’dan Place de la Concorde’a 1,9 kilometredir — gece, ağaçların altından bir ışık nehri akar.",
-          "en": "The Champs-Élysées runs 1.9 kilometres from the Arc de Triomphe to Place de la Concorde — at night a river of light runs under the trees.",
+          "tr": "Champs-Élysées, Arc de Triomphe’dan Place de la Concorde’a 1,9 kilometredir — gece bir ışık nehri.",
+          "en": "The Champs-Élysées runs 1.9 kilometres from the Arc de Triomphe to Place de la Concorde — at night, a river of light.",
           "cr": "Foto · Photo: Niklas Bildhauer · CC BY-SA 3.0 · Wikimedia Commons"
+        },
+        {
+          "k": "hzphoto",
+          "d": 34,
+          "f": "m/d12-seine.jpg",
+          "soft": 1,
+          "lb": "Croisière sur la Seine · Hayal ürünü · Imagined",
+          "tr": "Seine’de, ışıklı köprülerin altından geçen sakin bir gece yolculuğu.",
+          "en": "A quiet night cruise on the Seine, gliding under the lit bridges.",
+          "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
         },
         {
           "k": "hzfact",
           "d": 32,
-          "lb": "Biliyor muydunuz? · Did you know?",
+          "lb": "Biliyor muydunuz? · Le saviez-vous? · Did you know?",
           "big": "20.000",
           "tr": "Eyfel’in ışıltısı 2003’te eklendi — her saat başı beş dakika, 20.000 flaş ampulü.",
           "en": "The Eiffel Tower’s sparkle was added in 2003 — five minutes at the start of each hour, 20,000 flash bulbs.",
-          "src": "Eyfel Kulesi · Eiffel Tower",
+          "src": "Tour Eiffel · Paris",
           "c1": "#1a1520",
           "c2": "#07040a"
         },
@@ -57,24 +96,98 @@
         },
         {
           "k": "hzphoto",
-          "d": 32,
-          "f": "m/d03-arc.jpg",
+          "d": 34,
+          "f": "m/d12-versailles.jpg",
           "soft": 1,
-          "lb": "Arc de Triomphe · Gerçek Fotoğraf · Real Photo",
-          "tr": "Arc de Triomphe, Napoléon’un 1806’da sipariş ettiği bir zafer takıdır — 1836’da tamamlandı; 12 cadde buradan açılır.",
-          "en": "The Arc de Triomphe was commissioned by Napoleon in 1806 and finished in 1836 — twelve avenues open from here.",
-          "cr": "Foto · Photo: Ninara · CC BY 2.0 · Wikimedia Commons",
-          "pos": "50% 55%"
+          "lb": "Galerie des Glaces · Versailles · Hayal ürünü · Imagined",
+          "tr": "Aynalar Galerisi, mum ışığında — altın, kristal ve uzun bir sessizlik.",
+          "en": "The Hall of Mirrors by candlelight — gold, crystal, and a long quiet.",
+          "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
+          "f": "m/d03-louvre.jpg",
+          "soft": 1,
+          "lb": "Louvre Piramidi · Louvre Pyramid · Gerçek Fotoğraf · Real Photo",
+          "tr": "Louvre Piramidi, I. M. Pei’nin işidir ve 1989’da açıldı — 673 cam panel gece bir fener gibi durur.",
+          "en": "The Louvre Pyramid is the work of I. M. Pei and opened in 1989 — 673 panes of glass stand like a lantern at night.",
+          "cr": "Foto · Photo: Shubhagata Sengupta · CC0 · Wikimedia Commons"
         },
         {
           "k": "hzphoto",
           "d": 34,
-          "f": "m/d03-louvre.jpg",
+          "f": "m/d12-montmartre.jpg",
           "soft": 1,
-          "lb": "Louvre Piramidi · Louvre Pyramid · Gerçek Fotoğraf · Real Photo",
-          "tr": "Louvre Piramidi, I. M. Pei’nin işidir ve 1989’da açıldı — 673 cam panel, avluyu gece bir fener gibi tutar.",
-          "en": "The Louvre Pyramid is the work of I. M. Pei and opened in 1989 — 673 panes of glass hold the courtyard like a lantern at night.",
-          "cr": "Foto · Photo: Shubhagata Sengupta · CC0 · Wikimedia Commons"
+          "lb": "Montmartre · Hayal ürünü · Imagined",
+          "tr": "Montmartre’ın kaldırımında bir ressamın şövalesi — sokağın sonunda Sacré-Cœur ışıldar.",
+          "en": "A painter’s easel on a Montmartre street — at the end of the lane, Sacré-Cœur is lit.",
+          "cr": "Hayal ürünü · Imagined — Villa Sadece Sen",
+          "pos": "58% 50%"
+        },
+        {
+          "k": "hzphoto",
+          "d": 32,
+          "f": "m/d03-sacre.jpg",
+          "soft": 1,
+          "lb": "Sacré-Cœur · Montmartre · Gerçek Fotoğraf · Real Photo",
+          "tr": "Sacré-Cœur, Paris’in en yüksek tepesinde durur — 1914’te tamamlandı; gece beyaz taş kendi ışığıyla parlar.",
+          "en": "Sacré-Cœur stands on the highest hill in Paris — finished in 1914, its white stone shines with its own light at night.",
+          "cr": "Foto · Photo: John Salatas · CC BY-SA 4.0 · Wikimedia Commons"
+        },
+        {
+          "k": "hzquote",
+          "d": 30,
+          "pal": "night",
+          "lb": "Un mot · Bir söz · A few words",
+          "tr": "La vie est belle",
+          "en": "Hayat güzeldir · Life is beautiful",
+          "by": "Fransızca · French"
+        },
+        {
+          "k": "hzphoto",
+          "d": 30,
+          "f": "m/d12-macarons.jpg",
+          "soft": 1,
+          "lb": "Pâtisserie · Paris · Hayal ürünü · Imagined",
+          "tr": "Mermer bir masada makaronlar, bir kruvasan ve kahve — pencerede gece yağmuru.",
+          "en": "Macarons, a croissant and coffee on a marble table — night rain on the window.",
+          "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
+        },
+        {
+          "k": "hzphoto",
+          "d": 34,
+          "f": "m/d12-harbour.jpg",
+          "soft": 1,
+          "lb": "Côte d’Azur · Hayal ürünü · Imagined",
+          "tr": "Côte d’Azur’da, yatların ışıkları sakin denizde çoğalır — bir liman, bir yıldızlı gece.",
+          "en": "On the Côte d’Azur, the lights of the yachts multiply in a calm harbour under the stars.",
+          "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
+        },
+        {
+          "k": "hzinfo",
+          "d": 32,
+          "kind": "sunmoon"
+        },
+        {
+          "k": "hzphoto",
+          "d": 34,
+          "f": "m/d12-lavender.jpg",
+          "soft": 1,
+          "lb": "Provence · Clair de lune · Hayal ürünü · Imagined",
+          "tr": "Provence lavantaları, dolunayın altında gümüş bir denize döner.",
+          "en": "The lavender fields of Provence turn to a silver sea under the full moon.",
+          "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
+        },
+        {
+          "k": "hzphoto",
+          "d": 34,
+          "f": "m/d12-snow.jpg",
+          "soft": 1,
+          "lb": "Noël à Paris · Hayal ürünü · Imagined",
+          "tr": "Champs-Élysées’de kar ve Noel ışıkları — Arc de Triomphe, kış gecesinin sonunda durur.",
+          "en": "Snow and Christmas lights on the Champs-Élysées — the Arc de Triomphe stands at the end of a winter night.",
+          "cr": "Hayal ürünü · Imagined — Villa Sadece Sen"
         },
         {
           "k": "hzphoto",
@@ -87,117 +200,18 @@
           "cr": "Foto · Photo: Roi Roiability · CC BY-SA 2.0 · Wikimedia Commons"
         },
         {
-          "k": "hzfact",
-          "d": 32,
-          "lb": "Biliyor muydunuz? · Did you know?",
-          "big": "37",
-          "tr": "Paris’te Seine’in üzerinde 37 köprü vardır — her birinin kendi ışığı, kendi saati vardır.",
-          "en": "Paris has 37 bridges over the Seine — each with its own lights, and its own hour.",
-          "src": "Seine · Paris",
-          "c1": "#1a1520",
-          "c2": "#07040a"
-        },
-        {
-          "k": "hzinfo",
-          "d": 34,
-          "kind": "forecast"
-        },
-        {
-          "k": "hzphoto",
-          "d": 32,
-          "f": "m/d03-sacre.jpg",
-          "soft": 1,
-          "lb": "Sacré-Cœur · Montmartre · Gerçek Fotoğraf · Real Photo",
-          "tr": "Sacré-Cœur, Paris’in en yüksek tepesinde durur — 1914’te tamamlandı; gece, beyaz taş kendi ışığıyla parlar.",
-          "en": "Sacré-Cœur stands on the highest hill in Paris — finished in 1914, its white stone shines with its own light at night.",
-          "cr": "Foto · Photo: John Salatas · CC BY-SA 4.0 · Wikimedia Commons"
-        },
-        {
-          "k": "hzphoto",
-          "d": 32,
-          "f": "m/d03-montmartre.jpg",
-          "soft": 1,
-          "lb": "Montmartre · Gerçek Fotoğraf · Real Photo",
-          "tr": "Montmartre’ın merdivenleri, bazilikaya çıkar — burası eskiden bir bağ ve değirmen tepesiydi; şimdi bütün şehir ayakların altındadır.",
-          "en": "The steps of Montmartre climb to the basilica — once a hill of vines and windmills; now the whole city lies at your feet.",
-          "cr": "Foto · Photo: Heidi Meudt · CC BY 4.0 · Wikimedia Commons",
-          "pos": "50% 40%"
-        },
-        {
-          "k": "hzphoto",
+          "k": "hzquote",
           "d": 30,
-          "f": "m/d03-cafe.jpg",
-          "soft": 1,
-          "lb": "Le Café Noir · Paris · Gerçek Fotoğraf · Real Photo",
-          "tr": "Rue d’Argout’ta, Montmartre sokağının köşesinde bir kafe — Paris’te gece, sohbet ve ışık aynı masada oturur.",
-          "en": "A café on the corner of Rue d’Argout and Rue Montmartre — in Paris at night, talk and light sit at the same table.",
-          "cr": "Foto · Photo: DimiTalen · CC0 · Wikimedia Commons"
-        },
-        {
-          "k": "hzphoto",
-          "d": 30,
-          "f": "m/d03-moulin.jpg",
-          "soft": 1,
-          "lb": "Moulin Rouge · Gerçek Fotoğraf · Real Photo",
-          "tr": "Moulin Rouge 1889’da açıldı — kırmızı değirmen, yağmurda bile Pigalle’in üzerinde döner.",
-          "en": "The Moulin Rouge opened in 1889 — its red windmill still turns over Pigalle, even in the rain.",
-          "cr": "Foto · Photo: Berlinuno · CC BY-SA 4.0 · Wikimedia Commons"
-        },
-        {
-          "k": "hzinfo",
-          "d": 32,
-          "kind": "sea"
-        },
-        {
-          "k": "hzphoto",
-          "d": 32,
-          "f": "m/d03-notredame.jpg",
-          "soft": 1,
-          "lb": "Notre-Dame · Seine · Gerçek Fotoğraf · Real Photo",
-          "tr": "Notre-Dame, Île de la Cité’de neredeyse 860 yıldır Seine’e bakmaktadır — gece, kuleler nehrin üzerinde bir gölge gibi durur.",
-          "en": "Notre-Dame has looked over the Seine from the Île de la Cité for nearly 860 years — at night its towers stand like a shadow on the river.",
-          "cr": "Foto · Photo: Real Dreaming Reality · CC0 · Wikimedia Commons",
-          "pos": "50% 45%"
-        },
-        {
-          "k": "hzphoto",
-          "d": 32,
-          "f": "m/d03-cannes.jpg",
-          "soft": 1,
-          "lb": "Cannes · Côte d’Azur · Gerçek Fotoğraf · Real Photo",
-          "tr": "Cannes’ta sakin bir gece sokağı — taş duvar, bir lamba, ve uzakta kentin ışıkları.",
-          "en": "A quiet night street in Cannes — a stone wall, a lamp, and the town’s lights in the distance.",
-          "cr": "Foto · Photo: Jeanne Menjoulet · CC BY 2.0 · Wikimedia Commons"
-        },
-        {
-          "k": "hzphoto",
-          "d": 34,
-          "f": "m/d03-marseille.jpg",
-          "soft": 1,
-          "lb": "Vieux-Port · Marsilya · Gerçek Fotoğraf · Real Photo",
-          "tr": "Marsilya’nın Vieux-Port’u, Fransa’nın en eski limanıdır — 2.600 yıldır burada durur; gece, teknelerin ışıkları suda çoğalır.",
-          "en": "Marseille’s Vieux-Port is the oldest harbour in France — it has stood here for 2,600 years; at night the boats’ lights multiply on the water.",
-          "cr": "Foto · Photo: Laurent Virzi · CC BY-SA 3.0 · Wikimedia Commons"
-        },
-        {
-          "k": "hzphoto",
-          "d": 32,
-          "f": "m/d03-sttropez.jpg",
-          "soft": 1,
-          "lb": "La Ponche · Saint-Tropez · Gerçek Fotoğraf · Real Photo",
-          "tr": "La Ponche, Saint-Tropez’nin eski balıkçı mahallesidir — renkli evler, gece kayalık kıyıya bir fener gibi bakar.",
-          "en": "La Ponche is the old fishing quarter of Saint-Tropez — at night the coloured houses look out over the rocks like a lantern.",
-          "cr": "Foto · Photo: Steve Lorillere · CC BY-SA 2.0 · Wikimedia Commons"
-        },
-        {
-          "k": "hzinfo",
-          "d": 32,
-          "kind": "sunmoon"
+          "pal": "night",
+          "lb": "Un mot · Bir söz · A few words",
+          "tr": "Joie de vivre",
+          "en": "Yaşama sevinci · The joy of living",
+          "by": "Fransızca · French"
         },
         {
           "k": "hzfact",
           "d": 32,
-          "lb": "Biliyor muydunuz? · Did you know?",
+          "lb": "Biliyor muydunuz? · Le saviez-vous? · Did you know?",
           "big": "1793",
           "tr": "Louvre, 1793’te müzeye dönüştürüldü — bugün dünyanın en çok ziyaret edilen müzesidir.",
           "en": "The Louvre became a museum in 1793 — today it is the world’s most visited museum.",
