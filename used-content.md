@@ -1,3 +1,41 @@
+## 2026-12-04 (rev 114, morning set 08:55–12:30, days/2026-12-04.json) · Friday · M alone
+
+A calm, bright morning after Turkish coffee, to sit with the dawn/breakfast lounge until 12:30. Reused already-imagined morning stills in the repo (Black Sea shore, Turkish coffee at the window, breakfast, misty tea gardens, a sea terrace, tea on the stove) and credited real photos: a close cup of Turkish coffee, Ayder and Elevit in the mist, Hamsiköy, Gümüşlük at the water’s edge, a white terrace in Oia, Manarola, Ölüdeniz, Lake Como, Sumela, the Fırtına bridge, Pokut, a tulip glass of tea, Cape Jason, the Kaçkar lakes, and Palovit. Live cards mixed in: Arsin weather, the forecast, sunrise, the Black Sea, world clocks, and exchange rates. Three gentle wow facts (UNESCO Turkish coffee 2013; Sumela 300 m; a cup of coffee remembered for forty years). 30–34s, no quizzes, no name cards, no football, no YouTube, no night scenes. After 12:30 the existing rotation resumes. No new photo downloads (fresh AI stills were skipped after generation failed; existing morning and coastal assets were used instead).
+
+### 08:55–12:30 · Günaydın · Good morning — sea, coffee, and a quiet light
+- 08 | hzcard | Günaydın — Sadece Sen’de sakin, parlak bir sabah | m/mo-sea.jpg
+- 08 | hzphoto | Sakin bir Karadeniz sabahı, kıyıda kayık (hayal) | m/mo-sea.jpg
+- 08 | hzphoto | Pencere kenarında Türk kahvesi, sisli tepeler (hayal) | m/hs-coffee.jpg
+- 08 | hzphoto | Türk kahvesi, köpüklü fincan (gerçek) | m/ev-coffee2.jpg
+- 08 | hzphoto | Karadeniz kahvaltısı (hayal) | m/mo-breakfast.jpg
+- 08 | hzinfo now | Arsin hava durumu · live weather | —
+- 08 | hzphoto | Sisli çay bahçeleri (hayal) | m/mo-tea-hills.jpg
+- 08 | hzphoto | Ayder yaylası, sabah sisi (gerçek) | m/so-ayder.jpg
+- 08 | hzphoto | Elevit Yaylası, bulutların içinde (gerçek) | m/h15-elevitmist.jpg
+- 08 | hzphoto | Hamsiköy, yeşil vadi (gerçek) | m/so-hamsikoy.jpg
+- 08 | hzinfo forecast | Arsin tahmini · forecast | —
+- 08 | hzfact | 2013 — Türk kahvesi UNESCO listesinde | —
+- 08 | hzphoto | Denize bakan terasta kahve (hayal) | m/mo-terrace.jpg
+- 08 | hzphoto | Gümüşlük, suyun kenarında sofralar (gerçek) | m/h30p-gumusluk.jpg
+- 08 | hzphoto | Oia’da beyaz teras, sabah ışığı (gerçek) | m/h30p-santorini.jpg
+- 08 | hzinfo sunmoon | Güneş ve ay · sunrise | —
+- 08 | hzphoto | Manarola, Cinque Terre (gerçek) | m/h14-manarola.jpg
+- 08 | hzphoto | Ölüdeniz, turkuaz hilal (gerçek) | m/h30-oludeniz.jpg
+- 08 | hzphoto | Como Gölü, Altın ışık (gerçek) | m/h30p-como.jpg
+- 08 | hzinfo sea | Karadeniz · the Black Sea | —
+- 08 | hzphoto | Sümela Manastırı (gerçek) | m/hs-sumela.jpg
+- 08 | hzfact | 300 m — Sümela uçuruma asılı | —
+- 08 | hzphoto | Fırtına Deresi taş kemer (gerçek) | m/h27-firtina.jpg
+- 08 | hzphoto | Pokut Yaylası, çamlar ve Kaçkar (gerçek) | m/so-pokut.jpg
+- 08 | hzinfo clocks | Dünya saatleri · Trabzon, İstanbul, Londra, New York | —
+- 08 | hzphoto | Demlenen çay, fındık ve trabzon hurması (hayal) | m/mo-cay.jpg
+- 08 | hzphoto | İnce belli bardakta çay (gerçek) | m/ev-tea.jpg
+- 08 | hzphoto | Yason Burnu, yosunlu kayalar (gerçek) | m/h10-yason.jpg
+- 08 | hzfact | 40 yıl — bir fincan kahvenin hatırı | —
+- 08 | hzinfo fx | Döviz · exchange rates | —
+- 08 | hzphoto | Kaçkar Yedigöller (gerçek) | m/so-kackar.jpg
+- 08 | hzphoto | Palovit Şelalesi (gerçek) | m/h30-palovit.jpg
+
 ## 2026-12-03 (rev 113, late-night set 20:55–01:00, days/2026-12-03.json) · Thursday · M alone
 
 Şerif went home; the Paris evening (rev 112) is replaced with a calm late-night lounge to sit with the jazz house until 01:00. Reused credited night stills already in the repo: Monte-Carlo and the Marina Bay Sands rooftop pool, Manhattan moonlight, Trabzon and the Black Sea at night, the moon on the water, a fireplace and a candle, Istanbul from space, the Maiden’s Tower and Dolmabahçe, stars and a fjord, Tokyo and Singapore, a quiet Lapland cabin, Sydney Harbour and Lake Zurich. Live cards mixed in: Arsin weather, the forecast, the Black Sea, the moon, world clocks (Trabzon, Istanbul, London, New York), and exchange rates. 30–34s, no quizzes, no name cards, no football, no YouTube, no daylight. After 01:00 the existing calm late-night rotation resumes. No new photo downloads.

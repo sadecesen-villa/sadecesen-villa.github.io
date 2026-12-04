@@ -1,0 +1,299 @@
+{
+ "_note": "Friday 4 Dec 2026 morning, 08:55–12:30, Rev 114. M is alone after Turkish coffee, heading to the living room. A calm, bright morning to sit with the dawn/breakfast lounge: the Black Sea and Arsin/Trabzon mornings, Turkish coffee and breakfast, misty green hills, and Mediterranean coastal light (Santorini, Manarola, Ölüdeniz, Gümüşlük, Lake Como) to match the music. Turkish first, real credited photos plus a few already-imagined morning stills already in the repo, Ken Burns, live info mixed in (Arsin weather and forecast, the Black Sea, sunrise, world clocks, exchange rates). A few gentle wow facts, no quizzes, no name cards, no football, no YouTube, no night scenes. After 12:30 the existing rotation resumes.",
+ "rev": 114,
+ "sets": [
+  {
+   "id": "h-12-04-morning",
+   "name": "Günaydın · Good morning — sea, coffee, and a quiet light",
+   "from": "2026-12-04T08:55",
+   "until": "2026-12-04T12:30",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/mo-sea.jpg",
+     "name": "Günaydın",
+     "tr": "Sadece Sen’de sakin, parlak bir sabah.",
+     "en": "A calm, bright morning at Sadece Sen."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/mo-sea.jpg",
+     "soft": 1,
+     "lb": "Karadeniz · Sabah · Hayal ürünü · Imagined",
+     "tr": "Sakin bir Karadeniz sabahı; kıyıda bir kayık, yeşil dağlar henüz uyanıyor — hayal ürünü.",
+     "en": "A calm Black Sea morning; a boat at the shore, the green hills only just waking — imagined."
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/hs-coffee.jpg",
+     "soft": 1,
+     "lb": "Türk kahvesi · Turkish coffee · Hayal ürünü · Imagined",
+     "tr": "Pencere kenarında Türk kahvesi; sis, yeşil tepelerin arasında durur — hayal ürünü.",
+     "en": "Turkish coffee on the windowsill; mist rests among the green hills — imagined."
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-coffee2.jpg",
+     "soft": 1,
+     "lb": "Türk kahvesi · Turkish coffee · Gerçek Fotoğraf · Real Photo",
+     "tr": "Türk kahvesinin köpüğü, fincanın üzerinde bir örtü gibi durur.",
+     "en": "The foam on Turkish coffee sits over the cup like a soft lid.",
+     "cr": "Foto · Photo: Garrett Ziegler · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/mo-breakfast.jpg",
+     "soft": 1,
+     "lb": "Kahvaltı · Breakfast · Hayal ürünü · Imagined",
+     "tr": "Peynir, zeytin, bal-kaymak, menemen, simit ve çay — bir Karadeniz kahvaltısı — hayal ürünü.",
+     "en": "Cheese, olives, honey and kaymak, menemen, simit and tea — a Black Sea breakfast — imagined."
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/mo-tea-hills.jpg",
+     "soft": 1,
+     "lb": "Çay bahçeleri · Tea gardens · Hayal ürünü · Imagined",
+     "tr": "Sis, çay bahçelerinin üzerinden bir nehir gibi akar — hayal ürünü.",
+     "en": "Mist flows like a river over the tea gardens — imagined."
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-ayder.jpg",
+     "soft": 1,
+     "lb": "Ayder · Rize · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ayder yaylası, sabah sisinin içinde yeşil kalır.",
+     "en": "The Ayder plateau stays green inside the morning mist.",
+     "cr": "Foto · Photo: Dr. Zeynel Cebeci · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h15-elevitmist.jpg",
+     "soft": 1,
+     "lb": "Elevit · Rize · Gerçek Fotoğraf · Real Photo",
+     "tr": "Elevit Yaylası’nda bulutlar, evlerin omzuna iner.",
+     "en": "On the Elevit plateau the clouds settle on the shoulders of the houses.",
+     "cr": "Foto · Photo: Merve ÇELİK · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/so-hamsikoy.jpg",
+     "soft": 1,
+     "lb": "Hamsiköy · Maçka · Gerçek Fotoğraf · Real Photo",
+     "tr": "Hamsiköy, Maçka’nın yeşil vadisine yayılır — bulutlar henüz dağılmamış.",
+     "en": "Hamsiköy spreads through Maçka’s green valley — the clouds have not yet lifted.",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "2013",
+     "tr": "Türk kahvesi, 2013’te UNESCO’nun Somut Olmayan Kültürel Miras listesine girdi.",
+     "en": "Turkish coffee was added to UNESCO’s Intangible Cultural Heritage list in 2013.",
+     "src": "UNESCO",
+     "c1": "#24343c",
+     "c2": "#0a1214"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/mo-terrace.jpg",
+     "soft": 1,
+     "lb": "Teras · Terrace · Hayal ürünü · Imagined",
+     "tr": "Denize bakan bir terasta kahve ve gazete; sabah acele etmez — hayal ürünü.",
+     "en": "Coffee and a newspaper on a terrace above the sea; the morning is in no hurry — imagined."
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-gumusluk.jpg",
+     "soft": 1,
+     "lb": "Gümüşlük · Bodrum · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gümüşlük’te masalar suyun hemen kenarına kurulur — Ege, sofranın bir parçasıdır.",
+     "en": "In Gümüşlük the tables sit at the water’s edge — the Aegean is part of the table.",
+     "cr": "Foto · Photo: Yilmaz Oevuenc · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30p-santorini.jpg",
+     "soft": 1,
+     "lb": "Oia · Santorini · Gerçek Fotoğraf · Real Photo",
+     "tr": "Oia’da beyaz bir teras, sabah ışığında denizi bir ayna gibi tutar.",
+     "en": "In Oia a white terrace holds the sea like a mirror in the morning light.",
+     "cr": "Foto · Photo: Anna Tsolidou · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h14-manarola.jpg",
+     "soft": 1,
+     "lb": "Manarola · Cinque Terre · Gerçek Fotoğraf · Real Photo",
+     "tr": "Manarola, kayalığa asılmış renkli bir köydür — evler denize doğru basamak basamak iner.",
+     "en": "Manarola is a coloured village hung on the cliff — the houses step down to the sea.",
+     "cr": "Foto · Photo: Timothy A. Gonsalves · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-oludeniz.jpg",
+     "soft": 1,
+     "lb": "Ölüdeniz · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ölüdeniz’in kumsalı, bir hilal gibi turkuaz suya uzanır.",
+     "en": "Ölüdeniz’s beach reaches into the turquoise water like a crescent.",
+     "cr": "Foto · Photo: Dan Taylor · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30p-como.jpg",
+     "soft": 1,
+     "lb": "Como Gölü · Lake Como · Gerçek Fotoğraf · Real Photo",
+     "tr": "Como Gölü, Alpler’in ortasında bir ayna gibi durur — 400 metreden daha derindir.",
+     "en": "Lake Como lies like a mirror among the Alps — it is more than 400 metres deep.",
+     "cr": "Foto · Photo: Luca Casartelli · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/hs-sumela.jpg",
+     "soft": 1,
+     "lb": "Sümela · Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sümela Manastırı, vadinin 300 metre üzerinde bir uçuruma asılıdır — yaklaşık 1.600 yıldır.",
+     "en": "Sumela Monastery hangs 300 metres up a cliff above the valley — and has been there some 1,600 years.",
+     "cr": "Foto · Photo: Bjørn Christian Tørrissen · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "300 m",
+     "tr": "Sümela, vadinin 300 metre üzerinde bir uçuruma asılıdır — yaklaşık 1.600 yıldır oradadır.",
+     "en": "Sumela hangs 300 metres up a cliff above the valley — and has stood there some 1,600 years.",
+     "src": "Sümela · Trabzon",
+     "c1": "#24343c",
+     "c2": "#0a1214"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h27-firtina.jpg",
+     "soft": 1,
+     "lb": "Fırtına Deresi · Rize · Gerçek Fotoğraf · Real Photo",
+     "tr": "Fırtına Deresi üzerindeki taş kemer, yeşil vadiyi bir yay gibi tutar.",
+     "en": "The stone arch over the Fırtına River holds the green valley like a bow.",
+     "cr": "Foto · Photo: Dr. Zeynel Cebeci · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/so-pokut.jpg",
+     "soft": 1,
+     "lb": "Pokut · Çamlıhemşin · Gerçek Fotoğraf · Real Photo",
+     "tr": "Pokut Yaylası’nda çamlar, Kaçkar’ın önünde bir merdiven gibi durur.",
+     "en": "On the Pokut plateau the pines stand like a stair in front of the Kaçkar.",
+     "cr": "Foto · Photo: Kadir KARA · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/mo-cay.jpg",
+     "soft": 1,
+     "lb": "Çay · Tea · Hayal ürünü · Imagined",
+     "tr": "Çaydanlıkta demlenen çay, fındık ve bir trabzon hurması — hayal ürünü.",
+     "en": "Tea brewing in the double teapot, hazelnuts and a persimmon — imagined."
+    },
+    {
+     "k": "hzphoto",
+     "d": 30,
+     "f": "m/ev-tea.jpg",
+     "soft": 1,
+     "lb": "Çay · Tea · Gerçek Fotoğraf · Real Photo",
+     "tr": "İnce belli bir bardakta çay; arkasında Karadeniz’in yeşili.",
+     "en": "Tea in a tulip glass; the green of the Black Sea hills behind it.",
+     "cr": "Foto · Photo: Cemallamec · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h10-yason.jpg",
+     "soft": 1,
+     "lb": "Yason Burnu · Ordu · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yason Burnu’nda dalgalar, yosunlu kayalara çarpar — Karadeniz durulmadan nefes alır.",
+     "en": "At Cape Jason the waves strike the mossy rocks — the Black Sea breathes without settling.",
+     "cr": "Foto · Photo: Zeynel Cebeci · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "40 yıl",
+     "tr": "Bir fincan kahvenin kırk yıl hatırı vardır — küçük bir ikram, uzun bir dostluk bırakır.",
+     "en": "A cup of coffee is remembered for forty years — a small offering leaves a long friendship.",
+     "src": "Türk atasözü · Turkish proverb",
+     "c1": "#24343c",
+     "c2": "#0a1214"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/so-kackar.jpg",
+     "soft": 1,
+     "lb": "Kaçkar · Yedigöller · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kaçkar’ın Yedigöller’i, yüksek bir kâsenin içinde durgun durur.",
+     "en": "The Seven Lakes of the Kaçkar lie still in a high stone bowl.",
+     "cr": "Foto · Photo: Tohnjitor · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30-palovit.jpg",
+     "soft": 1,
+     "lb": "Palovit · Rize · Gerçek Fotoğraf · Real Photo",
+     "tr": "Palovit Şelalesi, yosunlu kayaların arasından tek bir perde gibi iner.",
+     "en": "Palovit Waterfall falls like a single curtain between mossy rocks.",
+     "cr": "Foto · Photo: BSRF · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ]
+  }
+ ]
+}
