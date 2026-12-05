@@ -1,3 +1,37 @@
+## 2026-12-05 (rev 115, evening set 18:15–01:00, days/2026-12-05.json) · Saturday · M alone · rainy night
+
+M turned the TV on after a day of rain and power cuts and asked for new things that would make him wonder. A late-night lounge to sit with the penthouse jazz house until 01:00. All stills are new credited night photographs, not reused from earlier sets: Petronas Towers over a rooftop pool, Doha’s West Bay, Baku’s Flame Towers, Tokyo from Skytree, Seoul and the Han River, the Supertrees at Gardens by the Bay, Porto’s Ribeira, Fushimi Inari’s torii at night, the Church of the Savior on Blood, the Colosseum, Christ the Redeemer, a close disk of the Moon, the Nile Delta and Italy at night from the ISS, JWST’s Cartwheel Galaxy and Tarantula Nebula, and the Crab Nebula. Live cards mixed in: Arsin weather and forecast (it is raining), the moon, the Black Sea, world clocks, and exchange rates. Four new wow facts (lightning at 30,000°C; the Moon receding 3.8 cm a year; anoxic Black Sea wrecks below 150 m; JWST seeing light more than 13 billion years old). 30–34s, no quizzes, no name cards, no football, no YouTube, no daylight. After 01:00 the existing calm late-night rotation resumes.
+
+### 18:15–01:00 · Merak · Wonder — new lights on a rainy night
+- 18 | hzcard | İyi akşamlar — yağmurlu bir gece, yeni yerler ve ışıklar | m/d05-petronas.jpg
+- 18 | hzphoto | Petronas Kuleleri, çatı havuzundan (gerçek) | m/d05-petronas.jpg
+- 18 | hzphoto | Doha, West Bay gece silüeti (gerçek) | m/d05-doha.jpg
+- 18 | hzphoto | Bakü Alev Kuleleri (gerçek) | m/d05-baku.jpg
+- 18 | hzinfo now | Arsin hava durumu · live weather | —
+- 18 | hzphoto | Tokyo Skytree’den gece şehri (gerçek) | m/d05-skytree.jpg
+- 18 | hzphoto | Seul ve Han Nehri (gerçek) | m/d05-seoul.jpg
+- 18 | hzphoto | Gardens by the Bay, Supertree’ler (gerçek) | m/d05-supertree.jpg
+- 18 | hzfact | 30.000 °C — yıldırım, Güneş’in yüzeyinden sıcak | —
+- 18 | hzinfo forecast | Arsin tahmini · forecast | —
+- 18 | hzphoto | Porto, Ribeira kıyısı (gerçek) | m/d05-porto.jpg
+- 18 | hzphoto | Fushimi Inari, gece torii kapıları (gerçek) | m/d05-fushimi.jpg
+- 18 | hzphoto | Kan Üzerindeki Kurtarıcı Kilisesi, St. Petersburg (gerçek) | m/d05-blood.jpg
+- 18 | hzphoto | Kolezyum, Roma, gece (gerçek) | m/d05-colosseum.jpg
+- 18 | hzinfo sunmoon | Ay · the moon | —
+- 18 | hzphoto | Kurtarıcı İsa, Rio, gece (gerçek) | m/d05-redeemer.jpg
+- 18 | hzphoto | Ay’ın diski, yakından (gerçek) | m/d05-moon.jpg
+- 18 | hzfact | 3,8 cm — Ay her yıl biraz uzaklaşır | —
+- 18 | hzphoto | Nil Deltası, uzaydan gece (gerçek, NASA) | m/d05-nile.jpg
+- 18 | hzinfo sea | Karadeniz · the Black Sea | —
+- 18 | hzphoto | İtalya, ISS’ten gece (gerçek, NASA) | m/d05-italyiss.jpg
+- 18 | hzfact | 150 m — Karadeniz’in oksijensiz derinliği ve eski batıklar | —
+- 18 | hzphoto | Cartwheel Galaksisi, JWST (gerçek, NASA) | m/d05-cartwheel.jpg
+- 18 | hzphoto | Tarantula Bulutsusu, JWST (gerçek, NASA) | m/d05-tarantula.jpg
+- 18 | hzphoto | Yengeç Bulutsusu (gerçek) | m/d05-crab.jpg
+- 18 | hzinfo clocks | Dünya saatleri · Trabzon, İstanbul, Londra, New York | —
+- 18 | hzfact | 13 milyar — JWST, çok eski galaksi ışığını yakalar | —
+- 18 | hzinfo fx | Döviz · exchange rates | —
+
 ## 2026-12-04 (rev 114, morning set 08:55–12:30, days/2026-12-04.json) · Friday · M alone
 
 A calm, bright morning after Turkish coffee, to sit with the dawn/breakfast lounge until 12:30. Reused already-imagined morning stills in the repo (Black Sea shore, Turkish coffee at the window, breakfast, misty tea gardens, a sea terrace, tea on the stove) and credited real photos: a close cup of Turkish coffee, Ayder and Elevit in the mist, Hamsiköy, Gümüşlük at the water’s edge, a white terrace in Oia, Manarola, Ölüdeniz, Lake Como, Sumela, the Fırtına bridge, Pokut, a tulip glass of tea, Cape Jason, the Kaçkar lakes, and Palovit. Live cards mixed in: Arsin weather, the forecast, sunrise, the Black Sea, world clocks, and exchange rates. Three gentle wow facts (UNESCO Turkish coffee 2013; Sumela 300 m; a cup of coffee remembered for forty years). 30–34s, no quizzes, no name cards, no football, no YouTube, no night scenes. After 12:30 the existing rotation resumes. No new photo downloads (fresh AI stills were skipped after generation failed; existing morning and coastal assets were used instead).

@@ -1304,3 +1304,20 @@ m/d03-notredame.jpg — Cathédrale Notre-Dame de Paris at night, across the Sei
 m/d03-cannes.jpg — Cannes by night (24266088625).jpg — Jeanne Menjoulet — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Cannes_by_night_(24266088625).jpg
 m/d03-marseille.jpg — Marseille Le Vieux Port (190389433).jpeg — Laurent Virzi — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Marseille_Le_Vieux_Port_(190389433).jpeg
 m/d03-sttropez.jpg — SAINT TROPEZ LA PONCHE DE NUIT (7787064512).jpg — Steve Lorillere — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:SAINT_TROPEZ_LA_PONCHE_DE_NUIT_(7787064512).jpg
+m/d05-petronas.jpg — Kuala Lumpur skyline and Petronas Twin Towers night view from Kampung Baru.jpg 05.jpg — Elizabeth Xiong — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_skyline_and_Petronas_Twin_Towers_night_view_from_Kampung_Baru.jpg_05.jpg
+m/d05-baku.jpg — Flame towers from Baku boulevard.JPG — Xoncha — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Flame_towers_from_Baku_boulevard.JPG
+m/d05-doha.jpg — Doha West Bay skyline by night (cropped).jpg — Nmnogueira — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Doha_West_Bay_skyline_by_night_(cropped).jpg
+m/d05-seoul.jpg — Seoul night skyline 2018.jpg — Takipoint123 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Seoul_night_skyline_2018.jpg
+m/d05-skytree.jpg — Views from Tokyo Skytree at night 20200815.jpg — Suicasmo — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Views_from_Tokyo_Skytree_at_night_20200815.jpg
+m/d05-blood.jpg — Church of the Savior on Blood - panoramio (2).jpg — Alexey Komarov — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Church_of_the_Savior_on_Blood_-_panoramio_(2).jpg
+m/d05-colosseum.jpg — Colosseum at night.jpg — Rosino — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Colosseum_at_night.jpg
+m/d05-redeemer.jpg — Christ the Redeemer in Rio de Janeiro, Brazil, at night.jpg — Ijon — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_in_Rio_de_Janeiro,_Brazil,_at_night.jpg
+m/d05-supertree.jpg — Supertree Grove, Gardens by the Bay, at night.jpg — Maksym Kozlenko — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_at_night.jpg
+m/d05-porto.jpg — Porto's riverside quarter, known as the Ribeira, is a hub for tourists.jpg — Peter K Burian — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Porto%27s_riverside_quarter,_known_as_the_Ribeira,_is_a_hub_for_tourists.jpg
+m/d05-cartwheel.jpg — Cartwheel Galaxy JWST NIRCam+MIRI Full Res.png — NASA, ESA, CSA, STScI — Public domain — https://commons.wikimedia.org/wiki/File:Cartwheel_Galaxy_JWST_NIRCam%2BMIRI_Full_Res.png
+m/d05-tarantula.jpg — Tarantula Nebula by JWST.jpg — NASA, ESA, CSA, STScI, Webb ERO Production Team — Public domain — https://commons.wikimedia.org/wiki/File:Tarantula_Nebula_by_JWST.jpg
+m/d05-crab.jpg — The Crab Nebula.jpg — Burkhard Mücke — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:The_Crab_Nebula.jpg
+m/d05-nile.jpg — Nile River Delta at Night cropped.JPG — NASA, ISS Expedition 25 crew — Public domain — https://commons.wikimedia.org/wiki/File:Nile_River_Delta_at_Night_cropped.JPG
+m/d05-moon.jpg — FullMoon2010.jpg — Gregory H. Revera — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg
+m/d05-italyiss.jpg — ISS-47 Italy night view.jpg — NASA — Public domain — https://commons.wikimedia.org/wiki/File:ISS-47_Italy_night_view.jpg
+m/d05-fushimi.jpg — 2026-06-29 kyoto-fushimi-inari torii-romon night.jpg — DuckMaestro — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2026-06-29_kyoto-fushimi-inari_torii-romon_night.jpg
