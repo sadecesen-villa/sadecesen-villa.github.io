@@ -1,6 +1,6 @@
 {
- "_note": "Monday 7 Dec 2026, afternoon into night, Rev 118. M is alone and turned the TV on at 12:51. Later he poured a glass of Château Buera Saperavi from Kakheti, bought in Batumi. Daylight coastal stills 12:45–15:40, a wine hour 15:40–17:00 covering today’s 16:51 sunset, a short generic evening 17:00–17:30, then a wine night timed to the HomePod lounge set (Sadece Sen – Evening 7 Dec, THE LOUNGE 777, fixed order): Monaco After Dark 17:30–19:05 (Port Hercule and yachts, the Opera, Casino and Palace, Villefranche, Nice’s Port Lympia, Menton, and the Riviera from the ISS), Manhattan After Dark 19:05–20:45 (a moon over Midtown, Top of the Rock, the Chrysler Building, Lower Manhattan and the Brooklyn Bridge), Bel Air Midnight 20:45–22:25 (Los Angeles from the hills, Beverly Hills, a fire and a glass), then Santorini moonlight and Mykonos at night 22:25–01:00 (Oia’s blue domes, Little Venice, the harbour and windmills, a moon path on still water). Candlelit wine, a cellar and a fireplace are woven through. Two verified wine facts (525 indigenous Georgian grape varieties; biomolecular evidence of grape wine in Georgia c. 6000 BCE). Turkish first, Ken Burns, live info mixed in about every 6–8 scenes (Arsin weather and forecast, the moon, world clocks including Kuwait, the Black Sea, exchange rates). 30–34s, no quizzes, no name cards, no football, no YouTube. Strictly night imagery after 17:30 — no daylight or sunset. After 01:00 the existing calm late-night rotation resumes.",
- "rev": 118,
+ "_note": "Monday 7 Dec 2026, afternoon into night, Rev 119. M is alone and turned the TV on at 12:51. Later he poured a glass of Château Buera Saperavi from Kakheti, bought in Batumi. Daylight coastal stills 12:45–15:40, a wine hour 15:40–17:00 covering today’s 16:51 sunset, a short generic evening 17:00–17:30, then Monaco After Dark 17:30–19:05 and the start of Manhattan After Dark 19:05–19:45, timed to the HomePod lounge set (Sadece Sen – Evening 7 Dec, THE LOUNGE 777). At about 19:45 he wanted to feel as if he were in a luxury lounge, a penthouse or a hotel lobby; the playlist continued from Manhattan After Dark (from about 19:46), then Bel Air Midnight, Santorini Moonlight Coast, Hollywood After Dark and Mykonos Midnight Island. The 19:05 Manhattan set was cut at 19:45; the earlier Bel Air and islands block was replaced. From 19:45 to 01:00: warm hotel lounges and lobbies (the St. Regis in Singapore and Osaka, the Four Seasons in Miami), interleaved with city lights timed to the sets — Manhattan 19:45–21:25 (including a night view west from a Midtown hotel, with the Chrysler and Empire State Buildings), Los Angeles from the hills 21:25–23:05, Santorini Moonlight 23:05–23:45, Hollywood After Dark 23:45–00:20 (Griffith Observatory over the basin, and rooftop lounge views), and Mykonos Midnight 00:20–01:00. A rooftop table lamp, the Marina Bay Sands pool, candlelit wine, a cellar and a fireplace are woven through. Licensed penthouse living rooms with true night floor-to-ceiling city views were scarce on Commons and were not used; interiors are warm hotel lounges with no daylight in the frame. Two verified wine facts (525 indigenous Georgian grape varieties; biomolecular evidence of grape wine in Georgia c. 6000 BCE). Turkish first, Ken Burns, live info mixed in about every 6–8 scenes (Arsin weather and forecast, the moon, world clocks including Kuwait, the Black Sea, exchange rates). 30–34s, no quizzes, no name cards, no football, no YouTube. Strictly night imagery after 17:30 — no daylight or sunset. After 01:00 the existing calm late-night rotation resumes.",
+ "rev": 119,
  "sets": [
   {
    "id": "h-12-07-afternoon",
@@ -905,7 +905,7 @@
    "id": "h-12-07-manhattan",
    "name": "Şarap gecesi · Manhattan After Dark",
    "from": "2026-12-07T19:05",
-   "until": "2026-12-07T20:45",
+   "until": "2026-12-07T19:45",
    "items": [
     {
      "k": "hzcard",
@@ -1052,37 +1052,196 @@
    ]
   },
   {
-   "id": "h-12-07-belair",
-   "name": "Şarap gecesi · Bel Air Midnight",
-   "from": "2026-12-07T20:45",
-   "until": "2026-12-07T22:25",
+   "id": "h-12-07-lounge-nyc",
+   "name": "Lounge · Manhattan After Dark",
+   "from": "2026-12-07T19:45",
+   "until": "2026-12-07T21:25",
    "items": [
     {
      "k": "hzcard",
      "d": 32,
-     "f": "m/d01-la.jpg",
-     "name": "Bel Air Midnight",
-     "tr": "Los Angeles tepelerinden gece — şehir, bir ışık ovası gibi durur.",
-     "en": "Night from the Los Angeles hills — the city lying there like a plain of light."
+     "f": "m/d07l-stregis.jpg",
+     "name": "Manhattan After Dark",
+     "tr": "Manhattan After Dark — sıcak bir lounge, aşağıda şehir ışıkları.",
+     "en": "Manhattan After Dark — a warm lounge, and the city lights below."
     },
     {
      "k": "hzphoto",
      "d": 34,
-     "f": "m/d01-la.jpg",
-     "lb": "Los Angeles, tepelerden · Gerçek Fotoğraf · Real Photo",
-     "tr": "Tepelerden bakınca Los Angeles’ın kuleleri, gece bir mücevher kutusu gibi durur.",
-     "en": "From the hills, the towers of downtown Los Angeles sit like a jewellery box at night.",
-     "cr": "Foto · Photo: Camiloarenivar · CC BY-SA 4.0 · Wikimedia Commons",
+     "f": "m/d07l-unplaza.jpg",
+     "lb": "Manhattan, otel katından · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir otel katından batıya bakış: Chrysler ve Empire State, gece mavisinde.",
+     "en": "Looking west from a hotel floor: the Chrysler and Empire State Buildings, blue in the night.",
+     "cr": "Foto · Photo: David Long · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07l-stregis.jpg",
+     "lb": "St. Regis, Singapur · Gerçek Fotoğraf · Real Photo",
+     "tr": "St. Regis, Singapur — avizeler yanıyor, lounge sessiz duruyor.",
+     "en": "The St. Regis, Singapore — the chandeliers are lit, the lounge is still.",
+     "cr": "Foto · Photo: Matt @ PEK · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-manhattan.jpg",
+     "lb": "Manhattan, ay · Gerçek Fotoğraf · Real Photo",
+     "tr": "432 Park Avenue, Midtown’ın en ince kulelerinden biridir — ay, şehrin üzerinde durur.",
+     "en": "432 Park Avenue is one of Midtown’s slimmest towers — the moon sits over the city.",
+     "cr": "Foto · Photo: Rhododendrites · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-rockefeller.jpg",
+     "lb": "Top of the Rock, gece · Manhattan · Gerçek Fotoğraf · Real Photo",
+     "tr": "Rockefeller Center’dan Empire State — Manhattan, gece bir çatı katından açılır.",
+     "en": "The Empire State Building from Rockefeller Center — Manhattan opening out from a high floor at night.",
+     "cr": "Foto · Photo: Velkiira · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-midtown.jpg",
+     "lb": "Midtown · Manhattan · Gerçek Fotoğraf · Real Photo",
+     "tr": "Midtown Manhattan, gece bir ışık haritasına döner — sokaklar, kulelerin arasında kalır.",
+     "en": "Midtown Manhattan turns into a map of light at night — the streets held between the towers.",
+     "cr": "Foto · Photo: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07l-osaka.jpg",
+     "lb": "St. Regis, Osaka · Gerçek Fotoğraf · Real Photo",
+     "tr": "St. Regis, Osaka: lambalar, bir şömine, oturma odası gibi bir lounge.",
+     "en": "The St. Regis, Osaka: lamps, a fireplace, a lounge like a living room.",
+     "cr": "Foto · Photo: moore · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-chrysler.jpg",
+     "lb": "Chrysler Building, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Chrysler Building’in tacı, gece çelik bir zambak gibi yanar — Art Deco’nun en sakin ışığı.",
+     "en": "The crown of the Chrysler Building glows like a steel lily at night — Art Deco, in a quiet light.",
+     "cr": "Foto · Photo: Russ Allison Loar · CC BY-SA 4.0 · Wikimedia Commons",
      "soft": 1
     },
     {
      "k": "hzphoto",
      "d": 34,
-     "f": "m/d07n-lacity.jpg",
-     "lb": "Los Angeles, gece · Gerçek Fotoğraf · Real Photo",
-     "tr": "Tepelerden Los Angeles — ev ışıkları, otoyollar ve uzakta merkezin kuleleri.",
-     "en": "Los Angeles from the hills — house lights, the freeways, and the downtown towers far off.",
-     "cr": "Foto · Photo: FairbanksMike · CC BY 2.0 · Wikimedia Commons",
+     "f": "m/d07n-nycview.jpg",
+     "lb": "Lower Manhattan, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lower Manhattan, limanın karanlığının kenarında durur — kuleler, suda çoğalır.",
+     "en": "Lower Manhattan stands at the edge of the dark harbour — the towers multiply on the water.",
+     "cr": "Foto · Photo: Jordan Merrick · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-wtc.jpg",
+     "lb": "One World Trade Center, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "One World Trade Center, gece suyun kenarında yükseliyor — Lower Manhattan’ın sakin bir silüeti.",
+     "en": "One World Trade Center rises at the water’s edge at night — a quiet silhouette of Lower Manhattan.",
+     "cr": "Foto · Photo: VynedJ · CC BY 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-brooklyn.jpg",
+     "lb": "Brooklyn Köprüsü, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Brooklyn Köprüsü gece suda durur — çelik kablolar, ılık bir gökyüzünün altında.",
+     "en": "The Brooklyn Bridge rests on the water at night — steel cables under a warm sky.",
+     "cr": "Foto · Photo: Andrew Choy · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07w-wineglass.jpg",
+     "lb": "Kırmızı şarap · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kadeh hâlâ burada — lounge, geceyle birlikte durur.",
+     "en": "The glass is still here — and the lounge stays with the night.",
+     "cr": "Foto · Photo: Photos Public Domain · Public domain · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "İstanbul",
+       "Europe/Istanbul",
+       3,
+       "Istanbul"
+      ],
+      [
+       "Kuveyt",
+       "Asia/Kuwait",
+       3,
+       "Kuwait"
+      ],
+      [
+       "Londra",
+       "Europe/London",
+       0,
+       "London"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h-12-07-lounge-belair",
+   "name": "Lounge · Bel Air Midnight",
+   "from": "2026-12-07T21:25",
+   "until": "2026-12-07T23:05",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d07l-lahills2.jpg",
+     "name": "Bel Air Midnight",
+     "tr": "Bel Air Midnight — tepelerden Los Angeles, içeride sakin bir lounge.",
+     "en": "Bel Air Midnight — Los Angeles from the hills, and a quiet lounge inside."
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-la.jpg",
+     "lb": "Los Angeles, tepelerden · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tepelerden bakınca Los Angeles’ın kuleleri, gece bir mücevher kutusu gibi durur.",
+     "en": "From the hills, the towers of downtown Los Angeles sit like a jewellery box at night.",
+     "cr": "Foto · Photo: Camiloarenivar · CC BY-SA 4.0 · Wikimedia Commons",
      "soft": 1
     },
     {
@@ -1093,6 +1252,36 @@
      "tr": "Vadinin üzerinden merkez kuleleri — Los Angeles, gece sonsuz bir ızgara gibi yanar.",
      "en": "The downtown towers across the valley — Los Angeles burning like an endless grid at night.",
      "cr": "Foto · Photo: Atomic Taco · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-lacity.jpg",
+     "lb": "Los Angeles, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tepelerden Los Angeles — ev ışıkları, otoyollar ve uzakta merkezin kuleleri.",
+     "en": "Los Angeles from the hills — house lights, the freeways, and the downtown towers far off.",
+     "cr": "Foto · Photo: FairbanksMike · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07l-lahills2.jpg",
+     "lb": "Los Angeles, tepelerden · Gerçek Fotoğraf · Real Photo",
+     "tr": "Los Angeles, tepelerden: vadinin ışık denizi, ortada kuleler.",
+     "en": "Los Angeles from the hills: a sea of lights in the basin, towers at the centre.",
+     "cr": "Foto · Photo: AnonymousAxolotl13 · CC BY 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07l-miami.jpg",
+     "lb": "Four Seasons, Miami · Gerçek Fotoğraf · Real Photo",
+     "tr": "Four Seasons, Miami — lambalar, ahşap, sessiz bir lobby köşesi.",
+     "en": "The Four Seasons, Miami — lamps, wood, a quiet corner of the lobby.",
+     "cr": "Foto · Photo: Averette · CC BY 3.0 · Wikimedia Commons",
      "soft": 1
     },
     {
@@ -1113,12 +1302,27 @@
     {
      "k": "hzphoto",
      "d": 32,
+     "f": "m/d07l-lamp.jpg",
+     "lb": "Çatı masası, lamba · Gerçek Fotoğraf · Real Photo",
+     "tr": "Çatıda bir masa lambası — uzakta şehir ışıkları, yumuşak ve uzak.",
+     "en": "A table lamp on a rooftop — city lights beyond, soft and far away.",
+     "cr": "Foto · Photo: PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
      "f": "m/d03-fire.jpg",
      "lb": "Şömine · Gerçek Fotoğraf · Real Photo",
-     "tr": "Dışarıda hava soğuk ve yağmurlu — içeride sakin bir ateş yeter.",
-     "en": "It is cold and rainy outside — inside, a quiet fire is enough.",
+     "tr": "Gece ilerledikçe, sakin bir ateş yeter.",
+     "en": "As the night goes on, a quiet fire is enough.",
      "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
      "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
     },
     {
      "k": "hzphoto",
@@ -1131,19 +1335,25 @@
      "soft": 1
     },
     {
-     "k": "hzinfo",
-     "d": 32,
-     "kind": "sunmoon"
-    },
-    {
      "k": "hzphoto",
      "d": 32,
      "f": "m/d07w-wineglass.jpg",
      "lb": "Kırmızı şarap · Gerçek Fotoğraf · Real Photo",
-     "tr": "Kadeh ve bir mum — gece henüz uzun.",
-     "en": "A glass and a candle — the night is still long.",
+     "tr": "Kadeh hâlâ burada — lounge, geceyle birlikte durur.",
+     "en": "The glass is still here — and the lounge stays with the night.",
      "cr": "Foto · Photo: Photos Public Domain · Public domain · Wikimedia Commons",
      "soft": 1
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "525",
+     "tr": "Gürcistan’da 525 yerli üzüm çeşidi vardır — dünyanın en zengin bağcılık miraslarından biri.",
+     "en": "Georgia is home to 525 indigenous grape varieties — one of the richest vine heritages in the world.",
+     "src": "Gürcistan Ulusal Şarap Ajansı",
+     "c1": "#24343c",
+     "c2": "#0a1214"
     },
     {
      "k": "hzinfo",
@@ -1153,22 +1363,22 @@
    ]
   },
   {
-   "id": "h-12-07-islands",
-   "name": "Şarap gecesi · Santorini Moonlight · Mykonos Midnight",
-   "from": "2026-12-07T22:25",
-   "until": "2026-12-08T01:00",
+   "id": "h-12-07-lounge-santorini",
+   "name": "Lounge · Santorini Moonlight Coast",
+   "from": "2026-12-07T23:05",
+   "until": "2026-12-07T23:45",
    "items": [
     {
      "k": "hzcard",
      "d": 32,
      "f": "m/d07n-oiadomes.jpg",
-     "name": "Santorini Moonlight",
-     "tr": "Santorini ve Mykonos — ay ışığı, beyaz evler ve sakin bir kıyı.",
-     "en": "Santorini and Mykonos — moonlight, white houses, and a quiet coast."
+     "name": "Santorini Moonlight Coast",
+     "tr": "Santorini — ay ışığı, beyaz evler ve sakin bir kıyı.",
+     "en": "Santorini — moonlight, white houses, and a quiet coast."
     },
     {
      "k": "hzphoto",
-     "d": 34,
+     "d": 32,
      "f": "m/d07n-oiadomes.jpg",
      "lb": "Oia, gece · Santorini · Gerçek Fotoğraf · Real Photo",
      "tr": "Oia’da mavi kubbeler, gece kalderanın kenarında durur — aşağıda birkaç tekne ışığı.",
@@ -1197,13 +1407,208 @@
      "soft": 1
     },
     {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30n-moonpath.jpg",
+     "lb": "Ay yolu · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dolunay, sakin suyun üzerine gümüş bir yol çeker — deniz neredeyse duruyor gibi durur.",
+     "en": "A full moon draws a silver path on still water — the sea looks almost as if it had stopped.",
+     "cr": "Foto · Photo: PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h26-winecellar.jpg",
+     "lb": "Château Kirwan mahzeni · Gerçek Fotoğraf · Real Photo",
+     "tr": "Mahzende fıçılar sıralanır — şarap, karanlıkta bekler.",
+     "en": "Barrels lined in the cellar — the wine waiting in the dark.",
+     "cr": "Foto · Photo: Jon · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
      "k": "hzinfo",
      "d": 32,
      "kind": "now"
     },
     {
      "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07w-wineglass.jpg",
+     "lb": "Kırmızı şarap · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kadeh hâlâ burada — lounge, geceyle birlikte durur.",
+     "en": "The glass is still here — and the lounge stays with the night.",
+     "cr": "Foto · Photo: Photos Public Domain · Public domain · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d03-fire.jpg",
+     "lb": "Şömine · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gece ilerledikçe, sakin bir ateş yeter.",
+     "en": "As the night goes on, a quiet fire is enough.",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    }
+   ]
+  },
+  {
+   "id": "h-12-07-lounge-hollywood",
+   "name": "Lounge · Hollywood After Dark",
+   "from": "2026-12-07T23:45",
+   "until": "2026-12-08T00:20",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d07l-griffith.jpg",
+     "name": "Hollywood After Dark",
+     "tr": "Hollywood After Dark — Griffith Gözlemevi, vadinin ışıkları üzerinde.",
+     "en": "Hollywood After Dark — Griffith Observatory, above the lights of the basin."
+    },
+    {
+     "k": "hzphoto",
      "d": 34,
+     "f": "m/d07l-griffith.jpg",
+     "lb": "Griffith Gözlemevi · Los Angeles · Gerçek Fotoğraf · Real Photo",
+     "tr": "Griffith Gözlemevi, Los Angeles havzasının ışıkları üzerinde durur.",
+     "en": "Griffith Observatory sits above the lights of the Los Angeles basin.",
+     "cr": "Foto · Photo: Angelin Song · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07l-griffithbldg.jpg",
+     "lb": "Griffith Gözlemevi, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Griffith Gözlemevi gece yanıyor — kapısı açık, merdivenler sessiz.",
+     "en": "Griffith Observatory lit at night — the door open, the steps quiet.",
+     "cr": "Foto · Photo: FairbanksMike · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07l-celavi.jpg",
+     "lb": "Çatı lounge’u, Singapur · Gerçek Fotoğraf · Real Photo",
+     "tr": "Singapur, bir çatı lounge’undan: Marina Bay, karanlık suyun üzerinde.",
+     "en": "Singapore from a rooftop lounge: Marina Bay, over dark water.",
+     "cr": "Foto · Photo: Stefan Fussan · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d01-rooftop.jpg",
+     "lb": "Marina Bay Sands · Singapur · Gerçek Fotoğraf · Real Photo",
+     "tr": "Marina Bay Sands’in çatı havuzu gece yanıyor — şehir, suyun kenarında durur.",
+     "en": "The rooftop pool at Marina Bay Sands is lit at night — the city waits at the water’s edge.",
+     "cr": "Foto · Photo: Jorge Cortell · CC BY 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h81-candle.jpg",
+     "lb": "Mum · Candle · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir mum yeterli.",
+     "en": "A candle is enough.",
+     "cr": "Foto · Photo: Andy / Andrew Fogg · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07w-wineglass.jpg",
+     "lb": "Kırmızı şarap · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kadeh hâlâ burada — lounge, geceyle birlikte durur.",
+     "en": "The glass is still here — and the lounge stays with the night.",
+     "cr": "Foto · Photo: Photos Public Domain · Public domain · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "İstanbul",
+       "Europe/Istanbul",
+       3,
+       "Istanbul"
+      ],
+      [
+       "Kuveyt",
+       "Asia/Kuwait",
+       3,
+       "Kuwait"
+      ],
+      [
+       "Londra",
+       "Europe/London",
+       0,
+       "London"
+      ]
+     ]
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d03-fire.jpg",
+     "lb": "Şömine · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gece ilerledikçe, sakin bir ateş yeter.",
+     "en": "As the night goes on, a quiet fire is enough.",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    }
+   ]
+  },
+  {
+   "id": "h-12-07-lounge-mykonos",
+   "name": "Lounge · Mykonos Midnight Island",
+   "from": "2026-12-08T00:20",
+   "until": "2026-12-08T01:00",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d07n-mykvenice.jpg",
+     "name": "Mykonos Midnight Island",
+     "tr": "Mykonos — Little Venice, liman ve yel değirmenleri; gece durur.",
+     "en": "Mykonos — Little Venice, the harbour and the windmills; the night holds still."
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
      "f": "m/d07n-mykvenice.jpg",
      "lb": "Little Venice, gece · Mykonos · Gerçek Fotoğraf · Real Photo",
      "tr": "Mykonos’ta Little Venice, gece suyun kenarında durur — boş masalar, sakin bir kıyı.",
@@ -1213,7 +1618,7 @@
     },
     {
      "k": "hzphoto",
-     "d": 34,
+     "d": 32,
      "f": "m/d07n-mykharb.jpg",
      "lb": "Mykonos limanı, gece · Gerçek Fotoğraf · Real Photo",
      "tr": "Mykonos limanı gece yatlarla durur — beyaz evler, tepeden denize iner.",
@@ -1232,9 +1637,19 @@
      "soft": 1
     },
     {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07w-wineglass.jpg",
+     "lb": "Kırmızı şarap · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kadeh hâlâ burada — lounge, geceyle birlikte durur.",
+     "en": "The glass is still here — and the lounge stays with the night.",
+     "cr": "Foto · Photo: Photos Public Domain · Public domain · Wikimedia Commons",
+     "soft": 1
+    },
+    {
      "k": "hzinfo",
      "d": 32,
-     "kind": "sunmoon"
+     "kind": "now"
     },
     {
      "k": "hzphoto",
@@ -1244,16 +1659,6 @@
      "tr": "Dolunay, sakin suyun üzerine gümüş bir yol çeker — deniz neredeyse duruyor gibi durur.",
      "en": "A full moon draws a silver path on still water — the sea looks almost as if it had stopped.",
      "cr": "Foto · Photo: PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
-     "soft": 1
-    },
-    {
-     "k": "hzphoto",
-     "d": 32,
-     "f": "m/h26-winecellar.jpg",
-     "lb": "Château Kirwan mahzeni · Gerçek Fotoğraf · Real Photo",
-     "tr": "Mahzende fıçılar sıralanır — şarap, karanlıkta bekler.",
-     "en": "Barrels lined in the cellar — the wine waiting in the dark.",
-     "cr": "Foto · Photo: Jon · CC BY 2.0 · Wikimedia Commons",
      "soft": 1
     },
     {
@@ -1314,16 +1719,6 @@
      "k": "hzinfo",
      "d": 32,
      "kind": "sea"
-    },
-    {
-     "k": "hzphoto",
-     "d": 32,
-     "f": "m/d07w-wineglass.jpg",
-     "lb": "Kırmızı şarap · Gerçek Fotoğraf · Real Photo",
-     "tr": "Kadeh hâlâ burada — lounge, geceyle birlikte durur.",
-     "en": "The glass is still here — and the lounge stays with the night.",
-     "cr": "Foto · Photo: Photos Public Domain · Public domain · Wikimedia Commons",
-     "soft": 1
     },
     {
      "k": "hzinfo",

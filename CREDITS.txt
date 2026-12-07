@@ -1381,3 +1381,14 @@ m/d07n-oiawhite.jpg — Oia by night.jpg — Piotr.Wassermann — CC BY-SA 4.0 �
 m/d07n-mykvenice.jpg — Little Venice in Mykonos at Night.jpg — Andreas Kakaris — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Little_Venice_in_Mykonos_at_Night.jpg
 m/d07n-mykharb.jpg — Mykonos harbour at night (53810392194).jpg — Mustang Joe — CC0 — https://commons.wikimedia.org/wiki/File:Mykonos_harbour_at_night_(53810392194).jpg
 m/d07n-mykwind.jpg — Night view of the Windmills of Mykonos.jpg — Andreas Kakaris — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Night_view_of_the_Windmills_of_Mykonos.jpg
+## 2026-12-07 (rev 119) — luxury lounge night stills m/d07l-* (Wikimedia Commons)
+m/d07l-stregis.jpg — St. Regis Singapore Lobby (3504234759).jpg — Matt @ PEK from Taipei, Taiwan — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:St._Regis_Singapore_Lobby_(3504234759).jpg
+m/d07l-osaka.jpg — ST.REGIS HOTEL OSAKA LOBY.JPG — moore — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:ST.REGIS_HOTEL_OSAKA_LOBY.JPG
+m/d07l-miami.jpg — Four Seasons Hotel Miami lobby.jpg — Averette — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_Miami_lobby.jpg
+m/d07l-unplaza.jpg — View west from Millenium UN Plaza Hotel at night.jpg — David Long — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:View_west_from_Millenium_UN_Plaza_Hotel_at_night.jpg
+m/d07l-griffith.jpg — Night view of Griffith Observatory - Los Angeles, California.jpg — Angelin Song — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Night_view_of_Griffith_Observatory_-_Los_Angeles,_California.jpg
+m/d07l-griffithbldg.jpg — Griffith Observatory night 2010.jpg — FairbanksMike — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Griffith_Observatory_night_2010.jpg
+m/d07l-lahills2.jpg — Los Angeles en la Noche.jpg — AnonymousAxolotl13 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Los_Angeles_en_la_Noche.jpg
+m/d07l-celavi.jpg — Singapore View from CE LA VI Club.jpg — Stefan Fussan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Singapore_View_from_CE_LA_VI_Club.jpg
+m/d07l-lamp.jpg — DFC 5212 A cozy rooftop table lit by a warm lamp overlooking Pattayas night lights.jpg — PattayaPatrol — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:DFC_5212_A_cozy_rooftop_table_lit_by_a_warm_lamp_overlooking_Pattayas_night_lights.jpg
+# Reused (already credited above): Manhattan, LA, Santorini and Mykonos night stills; m/d01-rooftop.jpg (Jorge Cortell, CC BY 3.0); wine glass, cellar, candle and fireplace.
