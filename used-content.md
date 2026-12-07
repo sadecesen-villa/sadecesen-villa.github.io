@@ -1,8 +1,8 @@
-## 2026-12-07 (rev 116, afternoon into night 12:45–01:00, days/2026-12-07.json) · Monday · M alone · lounge
+## 2026-12-07 (rev 117, afternoon into night 12:45–01:00, days/2026-12-07.json) · Monday · M alone · lounge, then a wine hour
 
-M turned the TV on at 12:51. A lounge afternoon into night to sit with the penthouse jazz house (Riviera, Portofino, Monaco, Malibu, Santorini). Daylight coastal stills 12:45–15:45: new credited day photographs of Portofino’s harbour, Monaco’s Port Hercule, Nice’s Promenade des Anglais, Malibu Pier, Villefranche-sur-Mer and Capri’s Faraglioni, plus Alaçatı, Bodrum Castle by the sea, Provence lavender, the Lavaux vineyards, Trabzon harbour, and an open-air cinema on Agistri. Golden hour 15:45–17:00, covering today’s 16:51 sunset: Portofino at sunset, Dubrovnik, Bozcaada, Ipanema, the Maldives, the Maiden’s Tower, the Bosphorus Bridge and an Eminönü ferry, Lisbon from Graça, and the Black Sea. Then dusk and night 17:00–01:00: Portofino, Cannes, Nice’s Port Lympia, Antibes, Saint-Tropez, Amalfi, Positano, Bellagio, Marseille, Monaco at night, Beverly Hills, Bodrum Castle, Ortaköy and Galata, Ganita and Trabzon’s Meydan, a moon path on calm water, stars, a quiet fire, and a view from the Burj Khalifa. Live cards mixed in: Arsin weather and forecast (a cold, rainy Monday), the Black Sea, sunrise and sunset, world clocks including Kuwait, and exchange rates. Five gentle wow facts (Monaco 2 km²; Côte d’Azur 1887; sunset 16:51; Mediterranean tide 20 cm; Promenade des Anglais 7 km). 30–34s, no quizzes, no name cards, no football, no YouTube, no daylight after dark. After 01:00 the existing calm late-night rotation resumes.
+M turned the TV on at 12:51. Later in the afternoon he poured a glass of Château Buera Saperavi from Kakheti, bought in Batumi. A lounge afternoon into night to sit with the penthouse jazz house (Riviera, Portofino, Monaco, Malibu, Santorini). Daylight coastal stills 12:45–15:40: new credited day photographs of Portofino’s harbour, Monaco’s Port Hercule, Nice’s Promenade des Anglais, Malibu Pier, Villefranche-sur-Mer and Capri’s Faraglioni, plus Alaçatı, Bodrum Castle by the sea, Provence lavender, the Lavaux vineyards, Trabzon harbour, and an open-air cinema on Agistri. Wine hour 15:40–17:00, covering today’s 16:51 sunset: Kakheti vineyards and a rainbow over the Alazani valley, Sighnaghi, the valley from Nekresi, Chianti, the Val d’Orcia and Bordeaux at golden hour, Vernazza’s terraced vines, Antibes and Cap Ferrat at dusk, a glass of red wine, Kakheti qvevri and the cellar at Château Kirwan, then Manarola and the Black Sea — with two wine facts (Saperavi; UNESCO qvevri, 2013). Then dusk and night 17:00–01:00: Portofino, Cannes, Nice’s Port Lympia, Antibes, Saint-Tropez, Amalfi, Positano, Bellagio, Marseille, Monaco at night, Beverly Hills, Bodrum Castle, Ortaköy and Galata, Ganita and Trabzon’s Meydan, a moon path on calm water, stars, a quiet fire, and a view from the Burj Khalifa. Live cards mixed in: Arsin weather and forecast (a cold, rainy Monday), the Black Sea, sunrise and sunset, world clocks including Kuwait, and exchange rates. Afternoon and evening wow facts remain (Monaco 2 km²; Côte d’Azur 1887; Mediterranean tide 20 cm; Promenade des Anglais 7 km). 30–34s, no quizzes, no name cards, no football, no YouTube, no daylight after dark. After 01:00 the existing calm late-night rotation resumes.
 
-### 12:45–15:45 · Lounge · Afternoon — Riviera light, a quiet Monday
+### 12:45–15:40 · Lounge · Afternoon — Riviera light, a quiet Monday
 - 12 | hzcard | İyi günler — yağmurlu bir pazartesi, Akdeniz ışığı | m/d07-portofino.jpg
 - 12 | hzphoto | Portofino limanı, gündüz (gerçek) | m/d07-portofino.jpg
 - 12 | hzphoto | Port Hercule, Monako (gerçek) | m/d07-monaco.jpg
@@ -25,24 +25,29 @@ M turned the TV on at 12:51. A lounge afternoon into night to sit with the penth
 - 12 | hzinfo clocks | Dünya saatleri · Trabzon, İstanbul, Kuveyt, Londra | —
 - 12 | hzinfo fx | Döviz · exchange rates | —
 
-### 15:45–17:00 · Gün batımı · Golden hour — Portofino to the Black Sea
-- 15 | hzcard | Gün batımı — Portofino’dan Karadeniz’e | m/h30p-portofino.jpg
-- 15 | hzphoto | Portofino, gün batımı (gerçek) | m/h30p-portofino.jpg
-- 15 | hzphoto | Dubrovnik, pastel gün batımı (gerçek) | m/h30p-dubrovnik.jpg
-- 15 | hzphoto | Bozcaada, gün batımı (gerçek) | m/h30p-bozcaada.jpg
+### 15:40–17:00 · Şarap saati · Wine hour — Saperavi, Kakheti’den kıyıya
+- 15 | hzcard | Şarap saati — Kakheti’den bir Saperavi | m/d07w-kakheti.jpg
+- 15 | hzphoto | Kakheti, Alazani vadisi, gökkuşağı (gerçek) | m/d07w-kakheti.jpg
+- 15 | hzphoto | Sighnaghi, Kakheti (gerçek) | m/d07w-sighnaghi.jpg
+- 15 | hzphoto | Alazani vadisi, Nekresi (gerçek) | m/d07w-alazani.jpg
 - 15 | hzinfo now | Arsin hava durumu · live weather | —
-- 15 | hzphoto | Ipanema, gün batımı (gerçek) | m/h30p-ipanema.jpg
-- 15 | hzphoto | Maldivler, Rannalhi gün batımı (gerçek) | m/h27-maldives.jpg
-- 15 | hzphoto | Kız Kulesi, gün batımı (gerçek) | m/h27-maidenstower.jpg
+- 15 | hzphoto | Chianti, gün batımı (gerçek) | m/d07w-chianti.jpg
+- 15 | hzphoto | Val d’Orcia, sonbahar (gerçek) | m/d07w-orcia.jpg
+- 15 | hzphoto | Bordeaux bağları, sonbahar (gerçek) | m/d07w-bordeaux.jpg
 - 15 | hzinfo sunmoon | Güneş ve ay · sunset 16:51 | —
-- 15 | hzphoto | Boğaziçi Köprüsü, gün batımı (gerçek) | m/h27-bosphorusbr.jpg
-- 15 | hzphoto | Eminönü vapuru, gün batımı (gerçek) | m/h27-eminonuferry.jpg
-- 15 | hzphoto | Miradouro da Graça, Lizbon (gerçek) | m/h27-miradouro.jpg
+- 15 | hzphoto | Vernazza, Cinque Terre, gün batımı (gerçek) | m/d07w-vernazza.jpg
+- 15 | hzphoto | Antibes limanı, alacakaranlık (gerçek) | m/d07w-antibes.jpg
+- 15 | hzphoto | Cap Ferrat, gün batımı (gerçek) | m/d07w-capferrat.jpg
+- 15 | hzinfo forecast | Arsin tahmini · forecast | —
+- 15 | hzphoto | Kırmızı şarap kadehi (gerçek) | m/d07w-wineglass.jpg
+- 15 | hzfact | Saperavi — Gürcücede “boyayan” | —
+- 15 | hzphoto | Kvevri, Velistsikhe, Kakheti (gerçek) | m/d07w-qvevri.jpg
+- 15 | hzfact | 2013 — UNESCO kvevri yöntemi | —
+- 15 | hzinfo clocks | Dünya saatleri · Trabzon, İstanbul, Kuveyt, Londra | —
+- 15 | hzphoto | Château Kirwan mahzeni (gerçek) | m/h26-winecellar.jpg
+- 15 | hzphoto | Manarola, Cinque Terre, gün batımı (gerçek) | m/d07w-manarola.jpg
 - 15 | hzinfo sea | Karadeniz · the Black Sea | —
 - 15 | hzphoto | Karadeniz, gün batımı (gerçek) | m/ev-sunset.jpg
-- 15 | hzfact | 16:51 — bugün Arsin’de gün batımı | —
-- 15 | hzinfo clocks | Dünya saatleri · Trabzon, İstanbul, Kuveyt, Londra | —
-- 15 | hzinfo forecast | Arsin tahmini · forecast | —
 - 15 | hzinfo fx | Döviz · exchange rates | —
 
 ### 17:00–01:00 · Akşam · Evening — coastal lights and a calm sea

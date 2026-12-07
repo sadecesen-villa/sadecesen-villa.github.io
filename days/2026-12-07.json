@@ -1,12 +1,12 @@
 {
- "_note": "Monday 7 Dec 2026, afternoon into night, Rev 116. M is alone and turned the TV on at 12:51. A lounge set to sit with the penthouse jazz house (Riviera, Portofino, Monaco, Malibu, Santorini): daylight coastal stills 12:45–15:45 (new credited day photos of Portofino, Monaco’s Port Hercule, Nice, Malibu, Villefranche and Capri, plus Alaçatı, Bodrum, Provence lavender, Lavaux, Trabzon harbour and an open-air cinema on Agistri), golden hour 15:45–17:00 covering today’s 16:51 sunset (Portofino, Dubrovnik, Bozcaada, Ipanema, the Maldives, the Maiden’s Tower, the Bosphorus and the Black Sea), then dusk and night 17:00–01:00 (Riviera and coastal lights, moon on a calm sea, Trabzon and a quiet fire). Turkish first, Ken Burns, live info mixed in (Arsin weather and forecast — a cold rainy Monday — the Black Sea, sunrise and sunset, world clocks including Kuwait, and exchange rates). Five gentle wow facts (Monaco 2 km²; Côte d’Azur 1887; sunset 16:51; Mediterranean tide 20 cm; Promenade des Anglais 7 km). 30–34s, no quizzes, no name cards, no football, no YouTube. No daylight after dark. After 01:00 the existing calm late-night rotation resumes.",
- "rev": 116,
+ "_note": "Monday 7 Dec 2026, afternoon into night, Rev 117. M is alone and turned the TV on at 12:51. Later in the afternoon he poured a glass of Château Buera Saperavi from Kakheti, bought in Batumi. A lounge set to sit with the penthouse jazz house (Riviera, Portofino, Monaco, Malibu, Santorini): daylight coastal stills 12:45–15:40 (new credited day photos of Portofino, Monaco’s Port Hercule, Nice, Malibu, Villefranche and Capri, plus Alaçatı, Bodrum, Provence lavender, Lavaux, Trabzon harbour and an open-air cinema on Agistri), a wine hour 15:40–17:00 covering today’s 16:51 sunset (Kakheti vineyards and Sighnaghi, the Alazani valley, Chianti, the Val d’Orcia and Bordeaux at golden hour, Vernazza, Antibes and Cap Ferrat at dusk, a glass of red wine, Kakheti qvevri and a cellar, then Manarola and the Black Sea), then dusk and night 17:00–01:00 (Riviera and coastal lights, moon on a calm sea, Trabzon and a quiet fire). Turkish first, Ken Burns, live info mixed in (Arsin weather and forecast — a cold rainy Monday — the Black Sea, sunrise and sunset, world clocks including Kuwait, and exchange rates). Wine-hour facts on Saperavi and the 2013 UNESCO qvevri tradition, plus the earlier afternoon and evening facts (Monaco 2 km²; Côte d’Azur 1887; Mediterranean tide 20 cm; Promenade des Anglais 7 km). 30–34s, no quizzes, no name cards, no football, no YouTube. No daylight after dark. After 01:00 the existing calm late-night rotation resumes.",
+ "rev": 117,
  "sets": [
   {
    "id": "h-12-07-afternoon",
    "name": "Lounge · Afternoon — Riviera light, a quiet Monday",
    "from": "2026-12-07T12:45",
-   "until": "2026-12-07T15:45",
+   "until": "2026-12-07T15:40",
    "items": [
     {
      "k": "hzcard",
@@ -219,47 +219,47 @@
    ]
   },
   {
-   "id": "h-12-07-golden",
-   "name": "Gün batımı · Golden hour — Portofino to the Black Sea",
-   "from": "2026-12-07T15:45",
+   "id": "h-12-07-wine",
+   "name": "Şarap saati · Wine hour — Saperavi, Kakheti’den kıyıya",
+   "from": "2026-12-07T15:40",
    "until": "2026-12-07T17:00",
    "items": [
     {
      "k": "hzcard",
      "d": 32,
-     "f": "m/h30p-portofino.jpg",
-     "name": "Gün batımı",
-     "tr": "Işık yumuşuyor — Portofino’dan Karadeniz’e, altın bir saat.",
-     "en": "The light is softening — a golden hour, from Portofino to the Black Sea."
+     "f": "m/d07w-kakheti.jpg",
+     "name": "Şarap saati",
+     "tr": "Kadeh dolu — Kakheti’den bir Saperavi, gün batımına doğru.",
+     "en": "The glass is poured — a Saperavi from Kakheti, toward sunset."
     },
     {
      "k": "hzphoto",
      "d": 34,
-     "f": "m/h30p-portofino.jpg",
-     "lb": "Portofino, gün batımı · Gerçek Fotoğraf · Real Photo",
-     "tr": "Chiavari’den Portofino’ya bakınca, gün batımı koyu altın bir çizgiye çevirir.",
-     "en": "From Chiavari, looking toward Portofino, the sunset turns the cove into a line of gold.",
-     "cr": "Foto · Photo: Bpossum · CC BY-SA 3.0 · Wikimedia Commons",
+     "f": "m/d07w-kakheti.jpg",
+     "lb": "Kakheti, Alazani vadisi · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kakheti’de, Sighnaghi yakınında — bağlar, yumuşak bir ışık ve vadinin üzerinden bir gökkuşağı.",
+     "en": "Near Sighnaghi in Kakheti — vineyards, soft light, and a rainbow over the valley.",
+     "cr": "Foto · Photo: Vladimir Pankratov · CC BY-SA 4.0 · Wikimedia Commons",
      "soft": 1
     },
     {
      "k": "hzphoto",
      "d": 32,
-     "f": "m/h30p-dubrovnik.jpg",
-     "lb": "Dubrovnik, gün batımı · Gerçek Fotoğraf · Real Photo",
-     "tr": "Dubrovnik kıyısında gün batımı pastel kalır — taş, deniz ve yumuşak bir gökyüzü.",
-     "en": "Sunset on the Dubrovnik coast stays pastel — stone, sea, and a soft sky.",
-     "cr": "Foto · Photo: Angshuman Chatterjee · CC BY-SA 3.0 · Wikimedia Commons",
+     "f": "m/d07w-sighnaghi.jpg",
+     "lb": "Sighnaghi, Kakheti · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sighnaghi, vadinin üstünde durur — Kakheti’nin bağlarla çevrili küçük kenti.",
+     "en": "Sighnaghi sits above the valley — Kakheti’s little town, ringed by vineyards.",
+     "cr": "Foto · Photo: Bernard Gagnon · CC BY 4.0 · Wikimedia Commons",
      "soft": 1
     },
     {
      "k": "hzphoto",
      "d": 32,
-     "f": "m/h30p-bozcaada.jpg",
-     "lb": "Bozcaada, gün batımı · Gerçek Fotoğraf · Real Photo",
-     "tr": "Bozcaada’da güneş denize iner — Ege, birkaç dakika altın kalır.",
-     "en": "On Bozcaada the sun steps down into the sea — the Aegean stays gold for a few minutes.",
-     "cr": "Foto · Photo: Glassmug29 · CC BY-SA 4.0 · Wikimedia Commons",
+     "f": "m/d07w-alazani.jpg",
+     "lb": "Alazani vadisi, Nekresi · Gerçek Fotoğraf · Real Photo",
+     "tr": "Nekresi’den Alazani vadisi — günün kenarında, bağlarla bölünmüş yumuşak bir ova.",
+     "en": "The Alazani valley from Nekresi — a soft plain of vineyard plots, at the edge of the day.",
+     "cr": "Foto · Photo: Alsandro (ალ-ო) · CC BY-SA 3.0 · Wikimedia Commons",
      "soft": 1
     },
     {
@@ -270,31 +270,31 @@
     {
      "k": "hzphoto",
      "d": 32,
-     "f": "m/h30p-ipanema.jpg",
-     "lb": "Ipanema, gün batımı · Gerçek Fotoğraf · Real Photo",
-     "tr": "Ipanema’da palmiyeler, gün batımında sahile gölge düşürür — Rio’nun açık, uzun plajı.",
-     "en": "In Ipanema the palms throw a late shadow on the sand — Rio’s long, open beach.",
-     "cr": "Foto · Photo: Asdfjrjjj · CC BY-SA 4.0 · Wikimedia Commons",
+     "f": "m/d07w-chianti.jpg",
+     "lb": "Chianti, gün batımı · Gerçek Fotoğraf · Real Photo",
+     "tr": "Chianti bağlarında gün batımı — Toskana, altın bir ışıkla kapanır.",
+     "en": "Sunset over the Chianti vineyards — Tuscany closing in a line of gold.",
+     "cr": "Foto · Photo: Julia Borst Brazas · CC BY-SA 4.0 · Wikimedia Commons",
      "soft": 1
     },
     {
      "k": "hzphoto",
      "d": 32,
-     "f": "m/h27-maldives.jpg",
-     "lb": "Rannalhi · Maldivler · Gerçek Fotoğraf · Real Photo",
-     "tr": "Maldivler’de gün batımı, sakin suyun üzerinde durur — ufuk, pembe ve altın olur.",
-     "en": "In the Maldives the sunset rests on still water — the horizon turns pink and gold.",
-     "cr": "Foto · Photo: Saumesh Kumar · CC0 · Wikimedia Commons",
+     "f": "m/d07w-orcia.jpg",
+     "lb": "Val d’Orcia, sonbahar · Gerçek Fotoğraf · Real Photo",
+     "tr": "Val d’Orcia’da sonbahar — serviler, yol ve altın bir saat.",
+     "en": "Autumn in the Val d’Orcia — cypresses, a road, and a golden hour.",
+     "cr": "Foto · Photo: Fabrizio Lunardi · CC0 · Wikimedia Commons",
      "soft": 1
     },
     {
      "k": "hzphoto",
-     "d": 34,
-     "f": "m/h27-maidenstower.jpg",
-     "lb": "Kız Kulesi, gün batımı · Gerçek Fotoğraf · Real Photo",
-     "tr": "Kız Kulesi, gün batımında silüet olur — İstanbul Boğazı, altın bir yola döner.",
-     "en": "The Maiden’s Tower becomes a silhouette at sunset — the Bosphorus turns into a path of gold.",
-     "cr": "Foto · Photo: Hamdigumus · CC0 · Wikimedia Commons",
+     "d": 32,
+     "f": "m/d07w-bordeaux.jpg",
+     "lb": "Bordeaux bağları, sonbahar · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bordeaux bağları sonbaharda altın kalır — sıralar, akşama doğru uzanır.",
+     "en": "Bordeaux vineyards stay gold in autumn — the rows run on toward evening.",
+     "cr": "Foto · Photo: Slywire · CC BY-SA 4.0 · Wikimedia Commons",
      "soft": 1
     },
     {
@@ -305,56 +305,77 @@
     {
      "k": "hzphoto",
      "d": 32,
-     "f": "m/h27-bosphorusbr.jpg",
-     "lb": "Boğaziçi Köprüsü, gün batımı · Gerçek Fotoğraf · Real Photo",
-     "tr": "Cihangir’den Boğaziçi Köprüsü, gün batımında İstanbul’un iki yakasını birleştirir.",
-     "en": "From Cihangir, the Bosphorus Bridge holds the two shores of Istanbul together at sunset.",
-     "cr": "Foto · Photo: Mireia Saenz · CC BY 2.0 · Wikimedia Commons",
+     "f": "m/d07w-vernazza.jpg",
+     "lb": "Vernazza, Cinque Terre · Gerçek Fotoğraf · Real Photo",
+     "tr": "Vernazza’da bulutlu bir gün batımı — yamaçtaki teraslı bağlar ve Ligurya denizi.",
+     "en": "A cloudy sunset over Vernazza — terraced vines on the hillside, and the Ligurian sea.",
+     "cr": "Foto · Photo: WikiLucas00 · CC BY-SA 4.0 · Wikimedia Commons",
      "soft": 1
     },
     {
      "k": "hzphoto",
      "d": 32,
-     "f": "m/h27-eminonuferry.jpg",
-     "lb": "Eminönü vapuru, gün batımı · Gerçek Fotoğraf · Real Photo",
-     "tr": "Eminönü vapuru, gün batımında Boğaz’dan geçer — şehir, suyun üzerinde yavaşlar.",
-     "en": "A ferry from Eminönü crosses the Bosphorus at sunset — the city slows on the water.",
-     "cr": "Foto · Photo: Tarikkaanmuslu · CC BY-SA 4.0 · Wikimedia Commons",
+     "f": "m/d07w-antibes.jpg",
+     "lb": "Antibes, alacakaranlık · Gerçek Fotoğraf · Real Photo",
+     "tr": "Antibes limanı alacakaranlıkta — tekneler, sakin su ve altın bir ufuk.",
+     "en": "The harbour at Antibes at dusk — boats, still water, and a gold horizon.",
+     "cr": "Foto · Photo: Pierre Blaché · CC0 · Wikimedia Commons",
      "soft": 1
     },
     {
      "k": "hzphoto",
      "d": 32,
-     "f": "m/h27-miradouro.jpg",
-     "lb": "Miradouro da Graça · Lizbon · Gerçek Fotoğraf · Real Photo",
-     "tr": "Lizbon’da Graça tepesinden gün batımı, kırmızı çatılar ve nehir üzerine iner.",
-     "en": "From the Graça viewpoint in Lisbon, sunset settles over red roofs and the river.",
-     "cr": "Foto · Photo: TheDumpy · CC BY-SA 4.0 · Wikimedia Commons",
+     "f": "m/d07w-capferrat.jpg",
+     "lb": "Cap Ferrat, gün batımı · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tête de Chien’den Cap Ferrat — Riviera, gün batımında yumuşak bir körfez olur.",
+     "en": "Cap Ferrat from the Tête de Chien — the Riviera becomes a soft bay at sunset.",
+     "cr": "Foto · Photo: Kent Wang · CC BY-SA 2.0 · Wikimedia Commons",
      "soft": 1
     },
     {
      "k": "hzinfo",
      "d": 32,
-     "kind": "sea"
+     "kind": "forecast"
     },
     {
      "k": "hzphoto",
-     "d": 34,
-     "f": "m/ev-sunset.jpg",
-     "lb": "Karadeniz, gün batımı · Gerçek Fotoğraf · Real Photo",
-     "tr": "Karadeniz’de gün batımı, bugün Arsin’de 16:51’de — aynı deniz, altın bir uçla kapanır.",
-     "en": "Sunset on the Black Sea is at 16:51 in Arsin today — the same sea, closing on a line of gold.",
-     "cr": "Foto · Photo: Yanina Pakhomova · CC BY-SA 4.0 · Wikimedia Commons",
+     "d": 32,
+     "f": "m/d07w-wineglass.jpg",
+     "lb": "Kırmızı şarap · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kadeh ve bir mum — şarap saatinin sakin ışığı.",
+     "en": "A glass and a candle — the quiet light of a wine hour.",
+     "cr": "Foto · Photo: Photos Public Domain · Public domain · Wikimedia Commons",
      "soft": 1
     },
     {
      "k": "hzfact",
      "d": 30,
      "lb": "Biliyor muydunuz? · Did you know?",
-     "big": "16:51",
-     "tr": "Bugün Arsin’de güneş 16:51’de batar — Aralık’ta ışık erken yumuşar, akşam erken gelir.",
-     "en": "The sun sets in Arsin at 16:51 today — in December the light softens early, and evening comes soon.",
-     "src": "Arsin · Trabzon",
+     "big": "Saperavi",
+     "tr": "Saperavi, Gürcücede “boyayan” demektir — eti de renkli bir üzüm, suyu baştan koyu çıkar.",
+     "en": "Saperavi means “something that dyes” in Georgian — a teinturier grape, with coloured flesh as well as skins, so the juice is already dark.",
+     "src": "Kakheti · Gürcistan",
+     "c1": "#24343c",
+     "c2": "#0a1214"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07w-qvevri.jpg",
+     "lb": "Kvevri, Velistsikhe · Kakheti · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kakheti’de, toprağa gömülü kvevriler — Gürcistan’ın eski şarap yöntemi.",
+     "en": "Qvevri buried in the ground in Kakheti — Georgia’s old way of making wine.",
+     "cr": "Foto · Photo: Jon Gudorf Photography · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "2013",
+     "tr": "Gürcistan’ın kvevri ile şarap yapma yöntemi, 2013’te UNESCO’nun somut olmayan kültürel miras listesine alındı.",
+     "en": "Georgia’s traditional qvevri winemaking method was inscribed in 2013 on UNESCO’s list of intangible cultural heritage.",
+     "src": "UNESCO · 2013",
      "c1": "#24343c",
      "c2": "#0a1214"
     },
@@ -392,9 +413,39 @@
      ]
     },
     {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h26-winecellar.jpg",
+     "lb": "Château Kirwan mahzeni · Gerçek Fotoğraf · Real Photo",
+     "tr": "Château Kirwan mahzeninde sıralanan fıçılar — serin, karanlık ve sakin.",
+     "en": "Barrels lined in the cellar at Château Kirwan — cool, dark, and still.",
+     "cr": "Foto · Photo: Jon · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07w-manarola.jpg",
+     "lb": "Manarola, Cinque Terre · Gerçek Fotoğraf · Real Photo",
+     "tr": "Manarola, gün batımında kayalara yaslanır — tekne suda, evler altın kalır.",
+     "en": "Manarola leans on the rocks at sunset — a boat on the water, the houses still gold.",
+     "cr": "Foto · Photo: Mona Hassan Abo-Abda · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
      "k": "hzinfo",
      "d": 32,
-     "kind": "forecast"
+     "kind": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/ev-sunset.jpg",
+     "lb": "Karadeniz, gün batımı · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karadeniz’de gün batımı, bugün Arsin’de 16:51’de — aynı deniz, altın bir uçla kapanır.",
+     "en": "Sunset on the Black Sea is at 16:51 in Arsin today — the same sea, closing on a line of gold.",
+     "cr": "Foto · Photo: Yanina Pakhomova · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
     },
     {
      "k": "hzinfo",
