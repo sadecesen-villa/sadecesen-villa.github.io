@@ -1,0 +1,713 @@
+{
+ "_note": "Monday 7 Dec 2026, afternoon into night, Rev 116. M is alone and turned the TV on at 12:51. A lounge set to sit with the penthouse jazz house (Riviera, Portofino, Monaco, Malibu, Santorini): daylight coastal stills 12:45–15:45 (new credited day photos of Portofino, Monaco’s Port Hercule, Nice, Malibu, Villefranche and Capri, plus Alaçatı, Bodrum, Provence lavender, Lavaux, Trabzon harbour and an open-air cinema on Agistri), golden hour 15:45–17:00 covering today’s 16:51 sunset (Portofino, Dubrovnik, Bozcaada, Ipanema, the Maldives, the Maiden’s Tower, the Bosphorus and the Black Sea), then dusk and night 17:00–01:00 (Riviera and coastal lights, moon on a calm sea, Trabzon and a quiet fire). Turkish first, Ken Burns, live info mixed in (Arsin weather and forecast — a cold rainy Monday — the Black Sea, sunrise and sunset, world clocks including Kuwait, and exchange rates). Five gentle wow facts (Monaco 2 km²; Côte d’Azur 1887; sunset 16:51; Mediterranean tide 20 cm; Promenade des Anglais 7 km). 30–34s, no quizzes, no name cards, no football, no YouTube. No daylight after dark. After 01:00 the existing calm late-night rotation resumes.",
+ "rev": 116,
+ "sets": [
+  {
+   "id": "h-12-07-afternoon",
+   "name": "Lounge · Afternoon — Riviera light, a quiet Monday",
+   "from": "2026-12-07T12:45",
+   "until": "2026-12-07T15:45",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d07-portofino.jpg",
+     "name": "İyi günler",
+     "tr": "Dışarıda yağmurlu, serin bir pazartesi — içeride Akdeniz ışığı ve sakin bir lounge.",
+     "en": "A cool, rainy Monday outside — and Mediterranean light, and a quiet lounge, in here."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07-portofino.jpg",
+     "lb": "Portofino · İtalya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Portofino’nun küçük limanı, renkli evlerin ve yatların arasında saklıdır — Ligurya’nın en sakin koylarından biri.",
+     "en": "Portofino’s little harbour sits among painted houses and yachts — one of the quietest coves on the Ligurian coast.",
+     "cr": "Foto · Photo: Quintin Soloviev · CC BY 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07-monaco.jpg",
+     "lb": "Port Hercule · Monako · Gerçek Fotoğraf · Real Photo",
+     "tr": "Port Hercule, Monako’nun yat limanıdır — yamaçtaki saray ve şehir, denizin hemen kenarında durur.",
+     "en": "Port Hercule is Monaco’s yacht harbour — the palace and the town stand just above the water.",
+     "cr": "Foto · Photo: Uhooep · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07-nice.jpg",
+     "lb": "Promenade des Anglais · Nice · Gerçek Fotoğraf · Real Photo",
+     "tr": "Nice’in Promenade des Anglais’i, palmiyeler ve turkuaz bir deniz boyunca yürür — Côte d’Azur’un açık yüzü.",
+     "en": "Nice’s Promenade des Anglais follows the palms and a turquoise sea — the Côte d’Azur, in open light.",
+     "cr": "Foto · Photo: Uhooep · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07-malibu.jpg",
+     "lb": "Malibu · Kaliforniya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Malibu iskelesi, Pasifik’in üzerine uzanır — altın kum, açık su, sakin bir kıyı.",
+     "en": "Malibu Pier reaches out over the Pacific — pale sand, open water, and a quiet shore.",
+     "cr": "Foto · Photo: Levi Clancy · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07-villefranche.jpg",
+     "lb": "Villefranche-sur-Mer · Gerçek Fotoğraf · Real Photo",
+     "tr": "Villefranche körfezi, Nice ile Monako’nun arasında derin ve korunaklıdır — pastel evler, yamaca dizilir.",
+     "en": "The bay of Villefranche, between Nice and Monaco, is deep and sheltered — pastel houses climb the hill.",
+     "cr": "Foto · Photo: Tom Corser · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07-capri.jpg",
+     "lb": "Faraglioni · Capri · Gerçek Fotoğraf · Real Photo",
+     "tr": "Capri’nin Faraglioni kayaları denizden yükselir — aralarından kayıklar geçer, su masmavi kalır.",
+     "en": "Capri’s Faraglioni rise from the sea — boats slip between them, and the water stays a deep blue.",
+     "cr": "Foto · Photo: Alessio Maffeis · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-alacati.jpg",
+     "lb": "Alaçatı · Çeşme · Gerçek Fotoğraf · Real Photo",
+     "tr": "Alaçatı sahili, rüzgârı ve sakin sığ deniziyle bilinir — Ege’nin açık, berrak bir köşesi.",
+     "en": "Alaçatı’s beach is known for its wind and a calm, shallow sea — a clear corner of the Aegean.",
+     "cr": "Foto · Photo: Nihat1988 · CC BY 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-bodrumsea.jpg",
+     "lb": "Bodrum Kalesi · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bodrum Kalesi, denizin kenarında durur — taş duvarlar, Ege’nin açık maviliğine bakar.",
+     "en": "Bodrum Castle stands at the edge of the sea — stone walls looking out on the open Aegean.",
+     "cr": "Foto · Photo: Patrickneil · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h10-lavender.jpg",
+     "lb": "Lavanta tarlası · Provence · Gerçek Fotoğraf · Real Photo",
+     "tr": "Provence’de lavanta sıraları, yazın mor bir deniz gibi durur — Akdeniz’in iç kesiminde, durgun bir koku.",
+     "en": "In Provence the rows of lavender lie like a purple sea in summer — a quiet scent inland from the Mediterranean.",
+     "cr": "Foto · Photo: John Samuel · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "2 km²",
+     "tr": "Monako yaklaşık 2 km²’dir — Vatikan’dan sonra dünyanın en küçük ikinci ülkesidir.",
+     "en": "Monaco is about 2 km² — the second-smallest country in the world, after the Vatican.",
+     "src": "Monako · Monaco",
+     "c1": "#24343c",
+     "c2": "#0a1214"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h27-lavaux.jpg",
+     "lb": "Lavaux · İsviçre · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lavaux bağları, Cenevre Gölü’nün yamacına teras teras iner — güneş, su ve asma yan yana durur.",
+     "en": "The Lavaux vineyards step down the slope of Lake Geneva — sun, water and vines, side by side.",
+     "cr": "Foto · Photo: Lorenz Poffet · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/hs-harbour.jpg",
+     "lb": "Trabzon limanı · Gerçek Fotoğraf · Real Photo",
+     "tr": "Trabzon limanı, Karadeniz’e açılır — bugün dışarıda yağmur var; deniz yine burada.",
+     "en": "Trabzon’s harbour opens onto the Black Sea — it is raining outside today, and the sea is still here.",
+     "cr": "Foto · Photo: Bertramz · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h27-opencinema.jpg",
+     "lb": "Açık hava sineması · Agistri · Gerçek Fotoğraf · Real Photo",
+     "tr": "Agistri’de açık bir sinema, Ege ışığında bekler — beyaz bir perde, mavi bir gökyüzü.",
+     "en": "An open-air cinema on Agistri waits in the Aegean light — a white screen, and a blue sky.",
+     "cr": "Foto · Photo: Kaethe17 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "1887",
+     "tr": "Côte d’Azur adı, Stéphen Liégeard’ın 1887’de yayımladığı kitaptan gelir — “masmavi kıyı”.",
+     "en": "The name Côte d’Azur comes from Stéphen Liégeard’s 1887 book — it means the azure coast.",
+     "src": "Côte d’Azur",
+     "c1": "#24343c",
+     "c2": "#0a1214"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "İstanbul",
+       "Europe/Istanbul",
+       3,
+       "Istanbul"
+      ],
+      [
+       "Kuveyt",
+       "Asia/Kuwait",
+       3,
+       "Kuwait"
+      ],
+      [
+       "Londra",
+       "Europe/London",
+       0,
+       "London"
+      ]
+     ]
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    }
+   ]
+  },
+  {
+   "id": "h-12-07-golden",
+   "name": "Gün batımı · Golden hour — Portofino to the Black Sea",
+   "from": "2026-12-07T15:45",
+   "until": "2026-12-07T17:00",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/h30p-portofino.jpg",
+     "name": "Gün batımı",
+     "tr": "Işık yumuşuyor — Portofino’dan Karadeniz’e, altın bir saat.",
+     "en": "The light is softening — a golden hour, from Portofino to the Black Sea."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30p-portofino.jpg",
+     "lb": "Portofino, gün batımı · Gerçek Fotoğraf · Real Photo",
+     "tr": "Chiavari’den Portofino’ya bakınca, gün batımı koyu altın bir çizgiye çevirir.",
+     "en": "From Chiavari, looking toward Portofino, the sunset turns the cove into a line of gold.",
+     "cr": "Foto · Photo: Bpossum · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-dubrovnik.jpg",
+     "lb": "Dubrovnik, gün batımı · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dubrovnik kıyısında gün batımı pastel kalır — taş, deniz ve yumuşak bir gökyüzü.",
+     "en": "Sunset on the Dubrovnik coast stays pastel — stone, sea, and a soft sky.",
+     "cr": "Foto · Photo: Angshuman Chatterjee · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-bozcaada.jpg",
+     "lb": "Bozcaada, gün batımı · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bozcaada’da güneş denize iner — Ege, birkaç dakika altın kalır.",
+     "en": "On Bozcaada the sun steps down into the sea — the Aegean stays gold for a few minutes.",
+     "cr": "Foto · Photo: Glassmug29 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30p-ipanema.jpg",
+     "lb": "Ipanema, gün batımı · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ipanema’da palmiyeler, gün batımında sahile gölge düşürür — Rio’nun açık, uzun plajı.",
+     "en": "In Ipanema the palms throw a late shadow on the sand — Rio’s long, open beach.",
+     "cr": "Foto · Photo: Asdfjrjjj · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h27-maldives.jpg",
+     "lb": "Rannalhi · Maldivler · Gerçek Fotoğraf · Real Photo",
+     "tr": "Maldivler’de gün batımı, sakin suyun üzerinde durur — ufuk, pembe ve altın olur.",
+     "en": "In the Maldives the sunset rests on still water — the horizon turns pink and gold.",
+     "cr": "Foto · Photo: Saumesh Kumar · CC0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h27-maidenstower.jpg",
+     "lb": "Kız Kulesi, gün batımı · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kız Kulesi, gün batımında silüet olur — İstanbul Boğazı, altın bir yola döner.",
+     "en": "The Maiden’s Tower becomes a silhouette at sunset — the Bosphorus turns into a path of gold.",
+     "cr": "Foto · Photo: Hamdigumus · CC0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h27-bosphorusbr.jpg",
+     "lb": "Boğaziçi Köprüsü, gün batımı · Gerçek Fotoğraf · Real Photo",
+     "tr": "Cihangir’den Boğaziçi Köprüsü, gün batımında İstanbul’un iki yakasını birleştirir.",
+     "en": "From Cihangir, the Bosphorus Bridge holds the two shores of Istanbul together at sunset.",
+     "cr": "Foto · Photo: Mireia Saenz · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h27-eminonuferry.jpg",
+     "lb": "Eminönü vapuru, gün batımı · Gerçek Fotoğraf · Real Photo",
+     "tr": "Eminönü vapuru, gün batımında Boğaz’dan geçer — şehir, suyun üzerinde yavaşlar.",
+     "en": "A ferry from Eminönü crosses the Bosphorus at sunset — the city slows on the water.",
+     "cr": "Foto · Photo: Tarikkaanmuslu · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h27-miradouro.jpg",
+     "lb": "Miradouro da Graça · Lizbon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lizbon’da Graça tepesinden gün batımı, kırmızı çatılar ve nehir üzerine iner.",
+     "en": "From the Graça viewpoint in Lisbon, sunset settles over red roofs and the river.",
+     "cr": "Foto · Photo: TheDumpy · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/ev-sunset.jpg",
+     "lb": "Karadeniz, gün batımı · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karadeniz’de gün batımı, bugün Arsin’de 16:51’de — aynı deniz, altın bir uçla kapanır.",
+     "en": "Sunset on the Black Sea is at 16:51 in Arsin today — the same sea, closing on a line of gold.",
+     "cr": "Foto · Photo: Yanina Pakhomova · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "16:51",
+     "tr": "Bugün Arsin’de güneş 16:51’de batar — Aralık’ta ışık erken yumuşar, akşam erken gelir.",
+     "en": "The sun sets in Arsin at 16:51 today — in December the light softens early, and evening comes soon.",
+     "src": "Arsin · Trabzon",
+     "c1": "#24343c",
+     "c2": "#0a1214"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "İstanbul",
+       "Europe/Istanbul",
+       3,
+       "Istanbul"
+      ],
+      [
+       "Kuveyt",
+       "Asia/Kuwait",
+       3,
+       "Kuwait"
+      ],
+      [
+       "Londra",
+       "Europe/London",
+       0,
+       "London"
+      ]
+     ]
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    }
+   ]
+  },
+  {
+   "id": "h-12-07-evening",
+   "name": "Akşam · Evening — coastal lights and a calm sea",
+   "from": "2026-12-07T17:00",
+   "until": "2026-12-08T01:00",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d01-portofino.jpg",
+     "name": "İyi akşamlar",
+     "tr": "Akşam oldu — kıyı ışıkları, sakin bir deniz; lounge devam ediyor.",
+     "en": "Evening now — coastal lights, a calm sea, and the lounge plays on."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d01-portofino.jpg",
+     "lb": "Portofino, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Portofino geceleri de küçüktür — liman ışıkları, renkli evlerin camlarına düşer.",
+     "en": "Portofino stays small at night — harbour lights fall on the windows of the painted houses.",
+     "cr": "Foto · Photo: kajikawa · CC BY 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d03-cannes.jpg",
+     "lb": "Cannes, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Cannes kıyısı gece boydan boya yanar — palmiyeler, Körfez’in karanlığının kenarında durur.",
+     "en": "The Cannes waterfront glows in a long line at night — palms standing at the edge of the dark bay.",
+     "cr": "Foto · Photo: Jeanne Menjoulet · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-niceport.jpg",
+     "lb": "Port Lympia · Nice · Gerçek Fotoğraf · Real Photo",
+     "tr": "Nice’in Port Lympia’sı, gece yatlarını ve taş binalarını sakin bir ışıkla tutar.",
+     "en": "Nice’s Port Lympia holds its yachts and stone buildings in a quiet light at night.",
+     "cr": "Foto · Photo: Miguel Mendez · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d01-antibes.jpg",
+     "lb": "Antibes, akşam · Gerçek Fotoğraf · Real Photo",
+     "tr": "Antibes’te akşam, sahil restoranları açılır — masalar sokağa taşar, deniz yakındadır.",
+     "en": "Evening in Antibes, and the waterfront restaurants open — tables spill into the street, close to the sea.",
+     "cr": "Foto · Photo: fr.zil · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d03-sttropez.jpg",
+     "lb": "Saint-Tropez, La Ponche · Gerçek Fotoğraf · Real Photo",
+     "tr": "Saint-Tropez’nin La Ponche mahallesi, gece taş ve sarı ışıkla durur — eski bir balıkçı limanı.",
+     "en": "The La Ponche quarter of Saint-Tropez rests in stone and yellow light — an old fishing harbour at night.",
+     "cr": "Foto · Photo: Steve Lorillere · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-amalfi.jpg",
+     "lb": "Amalfi, akşam · Gerçek Fotoğraf · Real Photo",
+     "tr": "Amalfi, akşam vakti yamaca ışık serper — kule ve evler, denizin üzerine dizilir.",
+     "en": "At dusk Amalfi scatters light down the hillside — the tower and the houses stand above the sea.",
+     "cr": "Foto · Photo: Astronautilus · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d01-sanpietro.jpg",
+     "lb": "Il San Pietro · Positano · Gerçek Fotoğraf · Real Photo",
+     "tr": "Positano’da Il San Pietro, kayalığın kenarında durur — mavi saat, kıyıyı yumuşak tutar.",
+     "en": "Il San Pietro in Positano stands on the edge of the cliff — the blue hour keeps the coast soft.",
+     "cr": "Foto · Photo: Kent Wang · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-bellagio.jpg",
+     "lb": "Bellagio, gece · Como Gölü · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bellagio, Como Gölü’nün ucunda gece yanar — su, kasabanın ışıklarını ikiye katlar.",
+     "en": "Bellagio lights up at the tip of Lake Como — the water doubles the town’s lights.",
+     "cr": "Foto · Photo: Uppa66 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d03-marseille.jpg",
+     "lb": "Vieux-Port · Marsilya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Marsilya’nın Vieux-Port’u, gece eski limanı bir ışık çanağı gibi tutar.",
+     "en": "Marseille’s Vieux-Port holds the old harbour at night like a bowl of light.",
+     "cr": "Foto · Photo: Laurent Virzi · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07-monaconight.jpg",
+     "lb": "Port Hercule, gece · Monako · Gerçek Fotoğraf · Real Photo",
+     "tr": "Port Hercule gece yatlarla dolar — Monako’nun ışıkları, güvertelerin üzerine düşer.",
+     "en": "At night Port Hercule fills with yachts — Monaco’s lights fall across the decks.",
+     "cr": "Foto · Photo: Renek78 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-beverly.jpg",
+     "lb": "Beverly Hills, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Beverly Hills’in gece silüeti, palmiyelerin arkasında durur — Kaliforniya’nın sakin bir lüksü.",
+     "en": "The Beverly Hills skyline at night sits behind the palms — a quiet kind of California luxury.",
+     "cr": "Foto · Photo: Paul Komarek · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d03-bodrum.jpg",
+     "lb": "Bodrum Kalesi, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bodrum Kalesi gece aydınlanır — Saint Peter’in taşları, Ege’nin karanlığında durur.",
+     "en": "Bodrum Castle is lit at night — the stones of St. Peter’s stand in the dark of the Aegean.",
+     "cr": "Foto · Photo: José Luiz · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-ortakoy.jpg",
+     "lb": "Ortaköy Camii, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ortaköy Camii, Boğaz’ın kenarında gece beyaz kalır — köprü ve su, onu çerçeveler.",
+     "en": "Ortaköy Mosque stays white at night on the edge of the Bosphorus — the bridge and the water frame it.",
+     "cr": "Foto · Photo: Thatdarkduck · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/so-galata.jpg",
+     "lb": "Galata Kulesi, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Galata Kulesi, İstanbul’un eski bir işareti gibi gece yanar — etrafında şehir yavaşça parlar.",
+     "en": "Galata Tower glows at night like an old marker of Istanbul — the city shines quietly around it.",
+     "cr": "Foto · Photo: Alexxx1979 · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d03-ganita.jpg",
+     "lb": "Ganita, gece · Trabzon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ganita, Trabzon’un deniz kenarıdır — gece kıyı ışıkları, Karadeniz’in üzerine düşer.",
+     "en": "Ganita is Trabzon’s edge of the sea — at night the shore lights fall onto the Black Sea.",
+     "cr": "Foto · Photo: Sinan Şahin · CC BY 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30n-moonpath.jpg",
+     "lb": "Ay yolu · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dolunay, sakin suyun üzerine gümüş bir yol çeker — deniz neredeyse duruyor gibi durur.",
+     "en": "A full moon draws a silver path on still water — the sea looks almost as if it had stopped.",
+     "cr": "Foto · Photo: PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d03-stars.jpg",
+     "lb": "Samanyolu · Gerçek Fotoğraf · Real Photo",
+     "tr": "Samanyolu, sakin bir gölün üzerinde kurur gibi durur — gece, geniş ve sessizdir.",
+     "en": "The Milky Way stands over a still lake — the night is wide, and quiet.",
+     "cr": "Foto · Photo: patrickkavanagh · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h15-starlake.jpg",
+     "lb": "Yıldızlı göl · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yıldızlar, dağ gölünün üzerinde açılır — su, gökyüzünü biraz daha koyu tutar.",
+     "en": "The stars open over a mountain lake — the water keeps the sky a little darker.",
+     "cr": "Foto · Photo: Jacob W. Frank, National Park Service · Public domain · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "20 cm",
+     "tr": "Akdeniz’de gelgit çoğu yerde yalnızca 20–30 cm kadardır — deniz, neredeyse duruyor gibi durur.",
+     "en": "In much of the Mediterranean the tide rises only 20–30 cm — the sea can look almost still.",
+     "src": "Akdeniz · The Mediterranean",
+     "c1": "#24343c",
+     "c2": "#0a1214"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "İstanbul",
+       "Europe/Istanbul",
+       3,
+       "Istanbul"
+      ],
+      [
+       "Kuveyt",
+       "Asia/Kuwait",
+       3,
+       "Kuwait"
+      ],
+      [
+       "Londra",
+       "Europe/London",
+       0,
+       "London"
+      ]
+     ]
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d03-fire.jpg",
+     "lb": "Şömine · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dışarıda hava soğuk ve yağmurlu — içeride sakin bir ateş yeter.",
+     "en": "It is cold and rainy outside — inside, a quiet fire is enough.",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d03-trabzon.jpg",
+     "lb": "Trabzon, Meydan · gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Trabzon Meydanı gece aşağıda kalır — şehir ışıkları, Karadeniz’in kenarında durur.",
+     "en": "Trabzon’s Meydan sits below at night — the city’s lights rest at the edge of the Black Sea.",
+     "cr": "Foto · Photo: Robot8A · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d03-burj.jpg",
+     "lb": "Burj Khalifa’dan · Dubai · Gerçek Fotoğraf · Real Photo",
+     "tr": "Burj Khalifa’nın 128. katından gece, şehir bir ışık denizi olur — yüksek, sakin bir bakış.",
+     "en": "From the 128th floor of the Burj Khalifa, the city at night becomes a sea of light — a high, quiet view.",
+     "cr": "Foto · Photo: Shwetasarvesh · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "7 km",
+     "tr": "Nice’in Promenade des Anglais’i yaklaşık 7 km’dir — Akdeniz’e bakan, palmiyeli bir yürüyüş yolu.",
+     "en": "Nice’s Promenade des Anglais runs for about 7 km — a palm-lined walk along the Mediterranean.",
+     "src": "Nice · Promenade des Anglais",
+     "c1": "#24343c",
+     "c2": "#0a1214"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    }
+   ]
+  }
+ ]
+}

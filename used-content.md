@@ -1,3 +1,82 @@
+## 2026-12-07 (rev 116, afternoon into night 12:45–01:00, days/2026-12-07.json) · Monday · M alone · lounge
+
+M turned the TV on at 12:51. A lounge afternoon into night to sit with the penthouse jazz house (Riviera, Portofino, Monaco, Malibu, Santorini). Daylight coastal stills 12:45–15:45: new credited day photographs of Portofino’s harbour, Monaco’s Port Hercule, Nice’s Promenade des Anglais, Malibu Pier, Villefranche-sur-Mer and Capri’s Faraglioni, plus Alaçatı, Bodrum Castle by the sea, Provence lavender, the Lavaux vineyards, Trabzon harbour, and an open-air cinema on Agistri. Golden hour 15:45–17:00, covering today’s 16:51 sunset: Portofino at sunset, Dubrovnik, Bozcaada, Ipanema, the Maldives, the Maiden’s Tower, the Bosphorus Bridge and an Eminönü ferry, Lisbon from Graça, and the Black Sea. Then dusk and night 17:00–01:00: Portofino, Cannes, Nice’s Port Lympia, Antibes, Saint-Tropez, Amalfi, Positano, Bellagio, Marseille, Monaco at night, Beverly Hills, Bodrum Castle, Ortaköy and Galata, Ganita and Trabzon’s Meydan, a moon path on calm water, stars, a quiet fire, and a view from the Burj Khalifa. Live cards mixed in: Arsin weather and forecast (a cold, rainy Monday), the Black Sea, sunrise and sunset, world clocks including Kuwait, and exchange rates. Five gentle wow facts (Monaco 2 km²; Côte d’Azur 1887; sunset 16:51; Mediterranean tide 20 cm; Promenade des Anglais 7 km). 30–34s, no quizzes, no name cards, no football, no YouTube, no daylight after dark. After 01:00 the existing calm late-night rotation resumes.
+
+### 12:45–15:45 · Lounge · Afternoon — Riviera light, a quiet Monday
+- 12 | hzcard | İyi günler — yağmurlu bir pazartesi, Akdeniz ışığı | m/d07-portofino.jpg
+- 12 | hzphoto | Portofino limanı, gündüz (gerçek) | m/d07-portofino.jpg
+- 12 | hzphoto | Port Hercule, Monako (gerçek) | m/d07-monaco.jpg
+- 12 | hzphoto | Promenade des Anglais, Nice (gerçek) | m/d07-nice.jpg
+- 12 | hzinfo now | Arsin hava durumu · live weather | —
+- 12 | hzphoto | Malibu iskelesi (gerçek) | m/d07-malibu.jpg
+- 12 | hzphoto | Villefranche-sur-Mer (gerçek) | m/d07-villefranche.jpg
+- 12 | hzphoto | Faraglioni, Capri (gerçek) | m/d07-capri.jpg
+- 12 | hzinfo forecast | Arsin tahmini · forecast | —
+- 12 | hzphoto | Alaçatı sahili (gerçek) | m/h30p-alacati.jpg
+- 12 | hzphoto | Bodrum Kalesi ve deniz (gerçek) | m/h30p-bodrumsea.jpg
+- 12 | hzphoto | Provence lavantaları (gerçek) | m/h10-lavender.jpg
+- 12 | hzinfo sea | Karadeniz · the Black Sea | —
+- 12 | hzfact | 2 km² — Monako, dünyanın en küçük ikinci ülkesi | —
+- 12 | hzphoto | Lavaux bağları, Cenevre Gölü (gerçek) | m/h27-lavaux.jpg
+- 12 | hzphoto | Trabzon limanı (gerçek) | m/hs-harbour.jpg
+- 12 | hzphoto | Açık hava sineması, Agistri (gerçek) | m/h27-opencinema.jpg
+- 12 | hzinfo sunmoon | Güneş ve ay · sunrise / sunset | —
+- 12 | hzfact | 1887 — Côte d’Azur adı | —
+- 12 | hzinfo clocks | Dünya saatleri · Trabzon, İstanbul, Kuveyt, Londra | —
+- 12 | hzinfo fx | Döviz · exchange rates | —
+
+### 15:45–17:00 · Gün batımı · Golden hour — Portofino to the Black Sea
+- 15 | hzcard | Gün batımı — Portofino’dan Karadeniz’e | m/h30p-portofino.jpg
+- 15 | hzphoto | Portofino, gün batımı (gerçek) | m/h30p-portofino.jpg
+- 15 | hzphoto | Dubrovnik, pastel gün batımı (gerçek) | m/h30p-dubrovnik.jpg
+- 15 | hzphoto | Bozcaada, gün batımı (gerçek) | m/h30p-bozcaada.jpg
+- 15 | hzinfo now | Arsin hava durumu · live weather | —
+- 15 | hzphoto | Ipanema, gün batımı (gerçek) | m/h30p-ipanema.jpg
+- 15 | hzphoto | Maldivler, Rannalhi gün batımı (gerçek) | m/h27-maldives.jpg
+- 15 | hzphoto | Kız Kulesi, gün batımı (gerçek) | m/h27-maidenstower.jpg
+- 15 | hzinfo sunmoon | Güneş ve ay · sunset 16:51 | —
+- 15 | hzphoto | Boğaziçi Köprüsü, gün batımı (gerçek) | m/h27-bosphorusbr.jpg
+- 15 | hzphoto | Eminönü vapuru, gün batımı (gerçek) | m/h27-eminonuferry.jpg
+- 15 | hzphoto | Miradouro da Graça, Lizbon (gerçek) | m/h27-miradouro.jpg
+- 15 | hzinfo sea | Karadeniz · the Black Sea | —
+- 15 | hzphoto | Karadeniz, gün batımı (gerçek) | m/ev-sunset.jpg
+- 15 | hzfact | 16:51 — bugün Arsin’de gün batımı | —
+- 15 | hzinfo clocks | Dünya saatleri · Trabzon, İstanbul, Kuveyt, Londra | —
+- 15 | hzinfo forecast | Arsin tahmini · forecast | —
+- 15 | hzinfo fx | Döviz · exchange rates | —
+
+### 17:00–01:00 · Akşam · Evening — coastal lights and a calm sea
+- 17 | hzcard | İyi akşamlar — kıyı ışıkları ve sakin bir deniz | m/d01-portofino.jpg
+- 17 | hzphoto | Portofino, gece (gerçek) | m/d01-portofino.jpg
+- 17 | hzphoto | Cannes, gece (gerçek) | m/d03-cannes.jpg
+- 17 | hzphoto | Port Lympia, Nice, gece (gerçek) | m/d01-niceport.jpg
+- 17 | hzphoto | Antibes, akşam restoranları (gerçek) | m/d01-antibes.jpg
+- 17 | hzinfo now | Arsin hava durumu · live weather | —
+- 17 | hzphoto | Saint-Tropez, La Ponche (gerçek) | m/d03-sttropez.jpg
+- 17 | hzphoto | Amalfi, akşam (gerçek) | m/d01-amalfi.jpg
+- 17 | hzphoto | Il San Pietro, Positano (gerçek) | m/d01-sanpietro.jpg
+- 17 | hzphoto | Bellagio, Como Gölü, gece (gerçek) | m/d01-bellagio.jpg
+- 17 | hzinfo forecast | Arsin tahmini · forecast | —
+- 17 | hzphoto | Vieux-Port, Marsilya (gerçek) | m/d03-marseille.jpg
+- 17 | hzphoto | Port Hercule, Monako, gece (gerçek) | m/d07-monaconight.jpg
+- 17 | hzphoto | Beverly Hills, gece (gerçek) | m/d01-beverly.jpg
+- 17 | hzphoto | Bodrum Kalesi, gece (gerçek) | m/d03-bodrum.jpg
+- 17 | hzinfo sea | Karadeniz · the Black Sea | —
+- 17 | hzphoto | Ortaköy Camii, gece (gerçek) | m/h30n-ortakoy.jpg
+- 17 | hzphoto | Galata Kulesi, gece (gerçek) | m/so-galata.jpg
+- 17 | hzphoto | Ganita, Trabzon, gece (gerçek) | m/d03-ganita.jpg
+- 17 | hzinfo sunmoon | Ay · the moon | —
+- 17 | hzphoto | Ay yolu, sakin su (gerçek) | m/h30n-moonpath.jpg
+- 17 | hzphoto | Samanyolu, göl üzerinde (gerçek) | m/d03-stars.jpg
+- 17 | hzphoto | Yıldızlı dağ gölü (gerçek) | m/h15-starlake.jpg
+- 17 | hzfact | 20 cm — Akdeniz’de gelgit | —
+- 17 | hzinfo clocks | Dünya saatleri · Trabzon, İstanbul, Kuveyt, Londra | —
+- 17 | hzphoto | Şömine (gerçek) | m/d03-fire.jpg
+- 17 | hzphoto | Trabzon Meydanı, gece (gerçek) | m/d03-trabzon.jpg
+- 17 | hzphoto | Burj Khalifa’dan gece (gerçek) | m/d03-burj.jpg
+- 17 | hzfact | 7 km — Promenade des Anglais | —
+- 17 | hzinfo fx | Döviz · exchange rates | —
+
 ## 2026-12-05 (rev 115, evening set 18:15–01:00, days/2026-12-05.json) · Saturday · M alone · rainy night
 
 M turned the TV on after a day of rain and power cuts and asked for new things that would make him wonder. A late-night lounge to sit with the penthouse jazz house until 01:00. All stills are new credited night photographs, not reused from earlier sets: Petronas Towers over a rooftop pool, Doha’s West Bay, Baku’s Flame Towers, Tokyo from Skytree, Seoul and the Han River, the Supertrees at Gardens by the Bay, Porto’s Ribeira, Fushimi Inari’s torii at night, the Church of the Savior on Blood, the Colosseum, Christ the Redeemer, a close disk of the Moon, the Nile Delta and Italy at night from the ISS, JWST’s Cartwheel Galaxy and Tarantula Nebula, and the Crab Nebula. Live cards mixed in: Arsin weather and forecast (it is raining), the moon, the Black Sea, world clocks, and exchange rates. Four new wow facts (lightning at 30,000°C; the Moon receding 3.8 cm a year; anoxic Black Sea wrecks below 150 m; JWST seeing light more than 13 billion years old). 30–34s, no quizzes, no name cards, no football, no YouTube, no daylight. After 01:00 the existing calm late-night rotation resumes.
