@@ -1,6 +1,6 @@
-## 2026-12-07 (rev 117, afternoon into night 12:45–01:00, days/2026-12-07.json) · Monday · M alone · lounge, then a wine hour
+## 2026-12-07 (rev 118, afternoon into a wine night 12:45–01:00, days/2026-12-07.json) · Monday · M alone · lounge, wine hour, then wine night
 
-M turned the TV on at 12:51. Later in the afternoon he poured a glass of Château Buera Saperavi from Kakheti, bought in Batumi. A lounge afternoon into night to sit with the penthouse jazz house (Riviera, Portofino, Monaco, Malibu, Santorini). Daylight coastal stills 12:45–15:40: new credited day photographs of Portofino’s harbour, Monaco’s Port Hercule, Nice’s Promenade des Anglais, Malibu Pier, Villefranche-sur-Mer and Capri’s Faraglioni, plus Alaçatı, Bodrum Castle by the sea, Provence lavender, the Lavaux vineyards, Trabzon harbour, and an open-air cinema on Agistri. Wine hour 15:40–17:00, covering today’s 16:51 sunset: Kakheti vineyards and a rainbow over the Alazani valley, Sighnaghi, the valley from Nekresi, Chianti, the Val d’Orcia and Bordeaux at golden hour, Vernazza’s terraced vines, Antibes and Cap Ferrat at dusk, a glass of red wine, Kakheti qvevri and the cellar at Château Kirwan, then Manarola and the Black Sea — with two wine facts (Saperavi; UNESCO qvevri, 2013). Then dusk and night 17:00–01:00: Portofino, Cannes, Nice’s Port Lympia, Antibes, Saint-Tropez, Amalfi, Positano, Bellagio, Marseille, Monaco at night, Beverly Hills, Bodrum Castle, Ortaköy and Galata, Ganita and Trabzon’s Meydan, a moon path on calm water, stars, a quiet fire, and a view from the Burj Khalifa. Live cards mixed in: Arsin weather and forecast (a cold, rainy Monday), the Black Sea, sunrise and sunset, world clocks including Kuwait, and exchange rates. Afternoon and evening wow facts remain (Monaco 2 km²; Côte d’Azur 1887; Mediterranean tide 20 cm; Promenade des Anglais 7 km). 30–34s, no quizzes, no name cards, no football, no YouTube, no daylight after dark. After 01:00 the existing calm late-night rotation resumes.
+M turned the TV on at 12:51. Later in the afternoon he poured a glass of Château Buera Saperavi from Kakheti, bought in Batumi. A lounge afternoon into night to sit with the penthouse jazz house (Riviera, Portofino, Monaco, Malibu, Santorini). Daylight coastal stills 12:45–15:40: new credited day photographs of Portofino’s harbour, Monaco’s Port Hercule, Nice’s Promenade des Anglais, Malibu Pier, Villefranche-sur-Mer and Capri’s Faraglioni, plus Alaçatı, Bodrum Castle by the sea, Provence lavender, the Lavaux vineyards, Trabzon harbour, and an open-air cinema on Agistri. Wine hour 15:40–17:00, covering today’s 16:51 sunset: Kakheti vineyards and a rainbow over the Alazani valley, Sighnaghi, the valley from Nekresi, Chianti, the Val d’Orcia and Bordeaux at golden hour, Vernazza’s terraced vines, Antibes and Cap Ferrat at dusk, a glass of red wine, Kakheti qvevri and the cellar at Château Kirwan, then Manarola and the Black Sea — with two wine facts (Saperavi; UNESCO qvevri, 2013). A short generic evening 17:00–17:30, then from 17:30 a wine night timed to the HomePod lounge set (Sadece Sen – Evening 7 Dec, THE LOUNGE 777): Monaco After Dark 17:30–19:05 — Port Hercule and yachts, the Opera, Casino and Palace, Villefranche-sur-Mer, Nice’s Port Lympia, Menton, and the Riviera from the ISS; Manhattan After Dark 19:05–20:45 — a moon over Midtown, Top of the Rock, the Chrysler Building, Lower Manhattan and the Brooklyn Bridge; Bel Air Midnight 20:45–22:25 — Los Angeles from the hills, Beverly Hills, a fire and a glass; Santorini moonlight and Mykonos at night 22:25–01:00 — Oia’s blue domes, Little Venice, the harbour and windmills, a moon path on still water. Candlelit wine, a cellar and a fireplace are woven through. Two further wine facts (525 indigenous Georgian grape varieties; biomolecular evidence of grape wine in Georgia c. 6000 BCE), plus the earlier afternoon facts (Monaco 2 km²; Côte d’Azur 1887). Live cards mixed in about every 6–8 scenes: Arsin weather and forecast (a cold, rainy Monday), the moon, world clocks including Kuwait, the Black Sea, and exchange rates. 30–34s, no quizzes, no name cards, no football, no YouTube. Strictly night imagery after 17:30 — no daylight or sunset. After 01:00 the existing calm late-night rotation resumes.
 
 ### 12:45–15:40 · Lounge · Afternoon — Riviera light, a quiet Monday
 - 12 | hzcard | İyi günler — yağmurlu bir pazartesi, Akdeniz ışığı | m/d07-portofino.jpg
@@ -50,7 +50,7 @@ M turned the TV on at 12:51. Later in the afternoon he poured a glass of Châtea
 - 15 | hzphoto | Karadeniz, gün batımı (gerçek) | m/ev-sunset.jpg
 - 15 | hzinfo fx | Döviz · exchange rates | —
 
-### 17:00–01:00 · Akşam · Evening — coastal lights and a calm sea
+### 17:00–17:30 · Akşam · Evening — coastal lights and a calm sea (already played; cut short for the wine night)
 - 17 | hzcard | İyi akşamlar — kıyı ışıkları ve sakin bir deniz | m/d01-portofino.jpg
 - 17 | hzphoto | Portofino, gece (gerçek) | m/d01-portofino.jpg
 - 17 | hzphoto | Cannes, gece (gerçek) | m/d03-cannes.jpg
@@ -81,6 +81,70 @@ M turned the TV on at 12:51. Later in the afternoon he poured a glass of Châtea
 - 17 | hzphoto | Burj Khalifa’dan gece (gerçek) | m/d03-burj.jpg
 - 17 | hzfact | 7 km — Promenade des Anglais | —
 - 17 | hzinfo fx | Döviz · exchange rates | —
+
+### 17:30–19:05 · Şarap gecesi · Monaco After Dark
+- 17 | hzcard | Monaco After Dark — yatlar, kıyı ışıkları | m/d07n-mcharbour.jpg
+- 17 | hzphoto | Port Hercule, gece, yukarıdan (gerçek) | m/d07n-mcharbour.jpg
+- 17 | hzphoto | Port Hercule, yat (gerçek) | m/d07n-yacht.jpg
+- 17 | hzphoto | Monte-Carlo Operası, gece (gerçek) | m/d01-monaco.jpg
+- 17 | hzphoto | Casino de Monte-Carlo, gece (gerçek) | m/d01-casino.jpg
+- 17 | hzphoto | Prenslik Sarayı, gece (gerçek) | m/d07n-palais.jpg
+- 17 | hzinfo now | Arsin hava durumu · live weather | —
+- 17 | hzphoto | Port Hercule, Aralık (gerçek) | m/d07n-monacodec.jpg
+- 17 | hzphoto | Villefranche-sur-Mer, gece (gerçek) | m/d07n-villefr.jpg
+- 17 | hzphoto | Port Lympia, Nice, gece (gerçek) | m/d01-lympia.jpg
+- 17 | hzphoto | Menton, gece (gerçek) | m/d01-menton.jpg
+- 17 | hzphoto | Kırmızı şarap kadehi (gerçek) | m/d07w-wineglass.jpg
+- 17 | hzinfo sunmoon | Ay · the moon | —
+- 17 | hzphoto | Riviera, uzaydan, gece (gerçek) | m/d01-rivieraiss.jpg
+- 17 | hzinfo sea | Karadeniz · the Black Sea | —
+
+### 19:05–20:45 · Şarap gecesi · Manhattan After Dark
+- 19 | hzcard | Manhattan After Dark — çatı katından ışıklar | m/d01-manhattan.jpg
+- 19 | hzphoto | Manhattan, ay ve 432 Park Avenue (gerçek) | m/d01-manhattan.jpg
+- 19 | hzphoto | Top of the Rock, Empire State, gece (gerçek) | m/d07n-rockefeller.jpg
+- 19 | hzphoto | Midtown Manhattan ışıkları (gerçek) | m/d01-midtown.jpg
+- 19 | hzphoto | Chrysler Building, gece (gerçek) | m/d07n-chrysler.jpg
+- 19 | hzinfo forecast | Arsin tahmini · forecast | —
+- 19 | hzphoto | Lower Manhattan, gece (gerçek) | m/d07n-nycview.jpg
+- 19 | hzphoto | One World Trade Center, gece (gerçek) | m/d07n-wtc.jpg
+- 19 | hzphoto | Brooklyn Köprüsü, gece (gerçek) | m/h30n-brooklyn.jpg
+- 19 | hzphoto | Château Kirwan mahzeni (gerçek) | m/h26-winecellar.jpg
+- 19 | hzinfo clocks | Dünya saatleri · Trabzon, İstanbul, Kuveyt, Londra | —
+- 19 | hzfact | 525 — Gürcistan’ın yerli üzüm çeşitleri | —
+- 19 | hzinfo fx | Döviz · exchange rates | —
+
+### 20:45–22:25 · Şarap gecesi · Bel Air Midnight
+- 20 | hzcard | Bel Air Midnight — tepelerden Los Angeles | m/d01-la.jpg
+- 20 | hzphoto | Los Angeles, tepelerden gece (gerçek) | m/d01-la.jpg
+- 20 | hzphoto | Los Angeles, gece ışık ovası (gerçek) | m/d07n-lacity.jpg
+- 20 | hzphoto | Los Angeles, vadiden kuleler (gerçek) | m/d07n-lahills.jpg
+- 20 | hzinfo now | Arsin hava durumu · live weather | —
+- 20 | hzphoto | Beverly Hills, gece (gerçek) | m/d01-beverly.jpg
+- 20 | hzphoto | Şömine (gerçek) | m/d03-fire.jpg
+- 20 | hzphoto | Mum (gerçek) | m/h81-candle.jpg
+- 20 | hzinfo sunmoon | Ay · the moon | —
+- 20 | hzphoto | Kırmızı şarap kadehi (gerçek) | m/d07w-wineglass.jpg
+- 20 | hzinfo forecast | Arsin tahmini · forecast | —
+
+### 22:25–01:00 · Şarap gecesi · Santorini Moonlight · Mykonos Midnight
+- 22 | hzcard | Santorini Moonlight — ay ışığı ve sakin bir kıyı | m/d07n-oiadomes.jpg
+- 22 | hzphoto | Oia, mavi kubbeler, gece (gerçek) | m/d07n-oiadomes.jpg
+- 22 | hzphoto | Oia, gece yamacı (gerçek) | m/d07n-oianight.jpg
+- 22 | hzphoto | Oia, teras ışıkları (gerçek) | m/d07n-oiawhite.jpg
+- 22 | hzinfo now | Arsin hava durumu · live weather | —
+- 22 | hzphoto | Little Venice, Mykonos, gece (gerçek) | m/d07n-mykvenice.jpg
+- 22 | hzphoto | Mykonos limanı, gece (gerçek) | m/d07n-mykharb.jpg
+- 22 | hzphoto | Mykonos yel değirmenleri, gece (gerçek) | m/d07n-mykwind.jpg
+- 22 | hzinfo sunmoon | Ay · the moon | —
+- 22 | hzphoto | Ay yolu, sakin su (gerçek) | m/h30n-moonpath.jpg
+- 22 | hzphoto | Château Kirwan mahzeni (gerçek) | m/h26-winecellar.jpg
+- 22 | hzfact | 8.000 — Gürcistan’da üzüm şarabının en eski kimyasal izleri | —
+- 22 | hzinfo clocks | Dünya saatleri · Trabzon, İstanbul, Kuveyt, Londra | —
+- 22 | hzphoto | Şömine (gerçek) | m/d03-fire.jpg
+- 22 | hzinfo sea | Karadeniz · the Black Sea | —
+- 22 | hzphoto | Kırmızı şarap kadehi (gerçek) | m/d07w-wineglass.jpg
+- 22 | hzinfo fx | Döviz · exchange rates | —
 
 ## 2026-12-05 (rev 115, evening set 18:15–01:00, days/2026-12-05.json) · Saturday · M alone · rainy night
 

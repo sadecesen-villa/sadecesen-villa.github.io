@@ -1,6 +1,6 @@
 {
- "_note": "Monday 7 Dec 2026, afternoon into night, Rev 117. M is alone and turned the TV on at 12:51. Later in the afternoon he poured a glass of Château Buera Saperavi from Kakheti, bought in Batumi. A lounge set to sit with the penthouse jazz house (Riviera, Portofino, Monaco, Malibu, Santorini): daylight coastal stills 12:45–15:40 (new credited day photos of Portofino, Monaco’s Port Hercule, Nice, Malibu, Villefranche and Capri, plus Alaçatı, Bodrum, Provence lavender, Lavaux, Trabzon harbour and an open-air cinema on Agistri), a wine hour 15:40–17:00 covering today’s 16:51 sunset (Kakheti vineyards and Sighnaghi, the Alazani valley, Chianti, the Val d’Orcia and Bordeaux at golden hour, Vernazza, Antibes and Cap Ferrat at dusk, a glass of red wine, Kakheti qvevri and a cellar, then Manarola and the Black Sea), then dusk and night 17:00–01:00 (Riviera and coastal lights, moon on a calm sea, Trabzon and a quiet fire). Turkish first, Ken Burns, live info mixed in (Arsin weather and forecast — a cold rainy Monday — the Black Sea, sunrise and sunset, world clocks including Kuwait, and exchange rates). Wine-hour facts on Saperavi and the 2013 UNESCO qvevri tradition, plus the earlier afternoon and evening facts (Monaco 2 km²; Côte d’Azur 1887; Mediterranean tide 20 cm; Promenade des Anglais 7 km). 30–34s, no quizzes, no name cards, no football, no YouTube. No daylight after dark. After 01:00 the existing calm late-night rotation resumes.",
- "rev": 117,
+ "_note": "Monday 7 Dec 2026, afternoon into night, Rev 118. M is alone and turned the TV on at 12:51. Later he poured a glass of Château Buera Saperavi from Kakheti, bought in Batumi. Daylight coastal stills 12:45–15:40, a wine hour 15:40–17:00 covering today’s 16:51 sunset, a short generic evening 17:00–17:30, then a wine night timed to the HomePod lounge set (Sadece Sen – Evening 7 Dec, THE LOUNGE 777, fixed order): Monaco After Dark 17:30–19:05 (Port Hercule and yachts, the Opera, Casino and Palace, Villefranche, Nice’s Port Lympia, Menton, and the Riviera from the ISS), Manhattan After Dark 19:05–20:45 (a moon over Midtown, Top of the Rock, the Chrysler Building, Lower Manhattan and the Brooklyn Bridge), Bel Air Midnight 20:45–22:25 (Los Angeles from the hills, Beverly Hills, a fire and a glass), then Santorini moonlight and Mykonos at night 22:25–01:00 (Oia’s blue domes, Little Venice, the harbour and windmills, a moon path on still water). Candlelit wine, a cellar and a fireplace are woven through. Two verified wine facts (525 indigenous Georgian grape varieties; biomolecular evidence of grape wine in Georgia c. 6000 BCE). Turkish first, Ken Burns, live info mixed in about every 6–8 scenes (Arsin weather and forecast, the moon, world clocks including Kuwait, the Black Sea, exchange rates). 30–34s, no quizzes, no name cards, no football, no YouTube. Strictly night imagery after 17:30 — no daylight or sunset. After 01:00 the existing calm late-night rotation resumes.",
+ "rev": 118,
  "sets": [
   {
    "id": "h-12-07-afternoon",
@@ -458,7 +458,7 @@
    "id": "h-12-07-evening",
    "name": "Akşam · Evening — coastal lights and a calm sea",
    "from": "2026-12-07T17:00",
-   "until": "2026-12-08T01:00",
+   "until": "2026-12-07T17:30",
    "items": [
     {
      "k": "hzcard",
@@ -752,6 +752,578 @@
      "src": "Nice · Promenade des Anglais",
      "c1": "#24343c",
      "c2": "#0a1214"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    }
+   ]
+  },
+  {
+   "id": "h-12-07-monaco",
+   "name": "Şarap gecesi · Monaco After Dark",
+   "from": "2026-12-07T17:30",
+   "until": "2026-12-07T19:05",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d07n-mcharbour.jpg",
+     "name": "Monaco After Dark",
+     "tr": "Monako gecesi — yatlar, kıyı ışıkları; kadeh dolu, lounge devam ediyor.",
+     "en": "Monaco after dark — yachts, coast lights, a glass poured, and the lounge plays on."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07n-mcharbour.jpg",
+     "lb": "Port Hercule, gece · Monako · Gerçek Fotoğraf · Real Photo",
+     "tr": "Port Hercule gece yukarıdan durur — yatlar, kıvrılan kıyı ve Monako’nun yamaç ışıkları.",
+     "en": "Port Hercule at night, seen from above — yachts, the curve of the harbour, and Monaco’s hillside lights.",
+     "cr": "Foto · Photo: FromMorningToMidnight · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-yacht.jpg",
+     "lb": "Port Hercule, yat · Monako · Gerçek Fotoğraf · Real Photo",
+     "tr": "Port Hercule’de uzun bir yat, suyun üzerinde durur — arkada Monako’nun ışıkları.",
+     "en": "A long yacht rests on the water in Port Hercule — Monaco’s lights behind it.",
+     "cr": "Foto · Photo: Renek78 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-monaco.jpg",
+     "lb": "Monte-Carlo Operası, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Monte-Carlo Operası, denize bakan yüzüyle gece ılık ışıkla yanar — Charles Garnier’nin işi.",
+     "en": "The Monte-Carlo Opera glows on its sea face at night — the work of Charles Garnier.",
+     "cr": "Foto · Photo: Santiago Puig Vilado · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-casino.jpg",
+     "lb": "Casino de Monte-Carlo, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Monte-Carlo Casino, palmiyelerin arasında gece altın durur — 1863’ten beri aynı cephe.",
+     "en": "The Casino de Monte-Carlo stands gold among the palms at night — the same façade since 1863.",
+     "cr": "Foto · Photo: Sam Garza · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-palais.jpg",
+     "lb": "Prenslik Sarayı, gece · Monako · Gerçek Fotoğraf · Real Photo",
+     "tr": "Monako Prenslik Sarayı, gece sakin ve ılık yanar — meydanda toplar, pencerelerde ışık.",
+     "en": "The Prince’s Palace of Monaco glows quietly at night — cannons on the square, light in the windows.",
+     "cr": "Foto · Photo: Zil · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-monacodec.jpg",
+     "lb": "Port Hercule, Aralık · Monako · Gerçek Fotoğraf · Real Photo",
+     "tr": "Aralık’ta Port Hercule — liman, yamaç ve birkaç kış ışığı, aynı koyda durur.",
+     "en": "Port Hercule in December — the harbour, the hill, and a few winter lights, all in the same cove.",
+     "cr": "Foto · Photo: Zil · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07n-villefr.jpg",
+     "lb": "Villefranche-sur-Mer, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Villefranche limanı gece sarı cephelerle yanar — tekneler, suda ışığı çoğaltır.",
+     "en": "The harbour at Villefranche glows in ochre at night — the boats multiply the light on the water.",
+     "cr": "Foto · Photo: Tristan Durand · CC BY 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-lympia.jpg",
+     "lb": "Port Lympia · Nice · Gerçek Fotoğraf · Real Photo",
+     "tr": "Port Lympia, Nice’in tarihi limanıdır — gece yatlar, sarı cepheleri suda çoğaltır.",
+     "en": "Port Lympia is Nice’s historic harbour — at night the yachts multiply the ochre façades in the water.",
+     "cr": "Foto · Photo: Miguel Mendez · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-menton.jpg",
+     "lb": "Menton, gece · Riviera · Gerçek Fotoğraf · Real Photo",
+     "tr": "Menton’un Saint-Michel kulesi, limon kentini gece ılık bir ışıkla boyar.",
+     "en": "Menton’s Saint-Michel tower washes the lemon town of the Riviera in warm night light.",
+     "cr": "Foto · Photo: Peter Gugerell · CC BY 2.5 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07w-wineglass.jpg",
+     "lb": "Kırmızı şarap · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kadeh ve bir mum — şarap gecesinin sakin ışığı.",
+     "en": "A glass and a candle — the quiet light of a wine night.",
+     "cr": "Foto · Photo: Photos Public Domain · Public domain · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d01-rivieraiss.jpg",
+     "lb": "Riviera, uzaydan · Gerçek Fotoğraf · Real Photo",
+     "tr": "Uluslararası Uzay İstasyonu’ndan Fransız-İtalyan Rivierası — ay, Akdeniz’i bir yol gibi çizer.",
+     "en": "The French–Italian Riviera from the International Space Station — the moon draws a path on the Mediterranean.",
+     "cr": "Foto · Photo: NASA Expedition 23 · kamu malı · public domain · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    }
+   ]
+  },
+  {
+   "id": "h-12-07-manhattan",
+   "name": "Şarap gecesi · Manhattan After Dark",
+   "from": "2026-12-07T19:05",
+   "until": "2026-12-07T20:45",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d01-manhattan.jpg",
+     "name": "Manhattan After Dark",
+     "tr": "Manhattan gecesi — çatı katından ışıklar; lounge, şehrin üzerine yayılır.",
+     "en": "Manhattan after dark — lights from a high floor, and the lounge spreading over the city."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d01-manhattan.jpg",
+     "lb": "Manhattan, ay · Gerçek Fotoğraf · Real Photo",
+     "tr": "432 Park Avenue, Midtown’ın en ince kulelerinden biridir — ay, şehrin üzerinde durur.",
+     "en": "432 Park Avenue is one of Midtown’s slimmest towers — the moon sits over the city.",
+     "cr": "Foto · Photo: Rhododendrites · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07n-rockefeller.jpg",
+     "lb": "Top of the Rock, gece · Manhattan · Gerçek Fotoğraf · Real Photo",
+     "tr": "Rockefeller Center’dan Empire State — Manhattan, gece bir çatı katından açılır.",
+     "en": "The Empire State Building from Rockefeller Center — Manhattan opening out from a high floor at night.",
+     "cr": "Foto · Photo: Velkiira · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-midtown.jpg",
+     "lb": "Midtown · Manhattan · Gerçek Fotoğraf · Real Photo",
+     "tr": "Midtown Manhattan, gece bir ışık haritasına döner — sokaklar, kulelerin arasında kalır.",
+     "en": "Midtown Manhattan turns into a map of light at night — the streets held between the towers.",
+     "cr": "Foto · Photo: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-chrysler.jpg",
+     "lb": "Chrysler Building, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Chrysler Building’in tacı, gece çelik bir zambak gibi yanar — Art Deco’nun en sakin ışığı.",
+     "en": "The crown of the Chrysler Building glows like a steel lily at night — Art Deco, in a quiet light.",
+     "cr": "Foto · Photo: Russ Allison Loar · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07n-nycview.jpg",
+     "lb": "Lower Manhattan, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lower Manhattan, limanın karanlığının kenarında durur — kuleler, suda çoğalır.",
+     "en": "Lower Manhattan stands at the edge of the dark harbour — the towers multiply on the water.",
+     "cr": "Foto · Photo: Jordan Merrick · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-wtc.jpg",
+     "lb": "One World Trade Center, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "One World Trade Center, gece suyun kenarında yükseliyor — Lower Manhattan’ın sakin bir silüeti.",
+     "en": "One World Trade Center rises at the water’s edge at night — a quiet silhouette of Lower Manhattan.",
+     "cr": "Foto · Photo: VynedJ · CC BY 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h30n-brooklyn.jpg",
+     "lb": "Brooklyn Köprüsü, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Brooklyn Köprüsü gece suda durur — çelik kablolar, ılık bir gökyüzünün altında.",
+     "en": "The Brooklyn Bridge rests on the water at night — steel cables under a warm sky.",
+     "cr": "Foto · Photo: Andrew Choy · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h26-winecellar.jpg",
+     "lb": "Château Kirwan mahzeni · Gerçek Fotoğraf · Real Photo",
+     "tr": "Château Kirwan mahzeninde sıralanan fıçılar — serin, karanlık ve sakin.",
+     "en": "Barrels lined in the cellar at Château Kirwan — cool, dark, and still.",
+     "cr": "Foto · Photo: Jon · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "İstanbul",
+       "Europe/Istanbul",
+       3,
+       "Istanbul"
+      ],
+      [
+       "Kuveyt",
+       "Asia/Kuwait",
+       3,
+       "Kuwait"
+      ],
+      [
+       "Londra",
+       "Europe/London",
+       0,
+       "London"
+      ]
+     ]
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "525",
+     "tr": "Gürcistan’da 525 yerli üzüm çeşidi vardır — dünyanın en zengin bağcılık miraslarından biri.",
+     "en": "Georgia is home to 525 indigenous grape varieties — one of the richest vine heritages in the world.",
+     "src": "Gürcistan Ulusal Şarap Ajansı",
+     "c1": "#24343c",
+     "c2": "#0a1214"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    }
+   ]
+  },
+  {
+   "id": "h-12-07-belair",
+   "name": "Şarap gecesi · Bel Air Midnight",
+   "from": "2026-12-07T20:45",
+   "until": "2026-12-07T22:25",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d01-la.jpg",
+     "name": "Bel Air Midnight",
+     "tr": "Los Angeles tepelerinden gece — şehir, bir ışık ovası gibi durur.",
+     "en": "Night from the Los Angeles hills — the city lying there like a plain of light."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d01-la.jpg",
+     "lb": "Los Angeles, tepelerden · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tepelerden bakınca Los Angeles’ın kuleleri, gece bir mücevher kutusu gibi durur.",
+     "en": "From the hills, the towers of downtown Los Angeles sit like a jewellery box at night.",
+     "cr": "Foto · Photo: Camiloarenivar · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07n-lacity.jpg",
+     "lb": "Los Angeles, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tepelerden Los Angeles — ev ışıkları, otoyollar ve uzakta merkezin kuleleri.",
+     "en": "Los Angeles from the hills — house lights, the freeways, and the downtown towers far off.",
+     "cr": "Foto · Photo: FairbanksMike · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-lahills.jpg",
+     "lb": "Los Angeles, tepelerden gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Vadinin üzerinden merkez kuleleri — Los Angeles, gece sonsuz bir ızgara gibi yanar.",
+     "en": "The downtown towers across the valley — Los Angeles burning like an endless grid at night.",
+     "cr": "Foto · Photo: Atomic Taco · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d01-beverly.jpg",
+     "lb": "Beverly Hills, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Beverly Hills’in gece silüeti, palmiyelerin arkasında durur — Kaliforniya’nın sakin bir lüksü.",
+     "en": "The Beverly Hills skyline at night sits behind the palms — a quiet kind of California luxury.",
+     "cr": "Foto · Photo: Paul Komarek · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d03-fire.jpg",
+     "lb": "Şömine · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dışarıda hava soğuk ve yağmurlu — içeride sakin bir ateş yeter.",
+     "en": "It is cold and rainy outside — inside, a quiet fire is enough.",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h81-candle.jpg",
+     "lb": "Mum · Candle · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir mum yeterli.",
+     "en": "A candle is enough.",
+     "cr": "Foto · Photo: Andy / Andrew Fogg · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07w-wineglass.jpg",
+     "lb": "Kırmızı şarap · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kadeh ve bir mum — gece henüz uzun.",
+     "en": "A glass and a candle — the night is still long.",
+     "cr": "Foto · Photo: Photos Public Domain · Public domain · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    }
+   ]
+  },
+  {
+   "id": "h-12-07-islands",
+   "name": "Şarap gecesi · Santorini Moonlight · Mykonos Midnight",
+   "from": "2026-12-07T22:25",
+   "until": "2026-12-08T01:00",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d07n-oiadomes.jpg",
+     "name": "Santorini Moonlight",
+     "tr": "Santorini ve Mykonos — ay ışığı, beyaz evler ve sakin bir kıyı.",
+     "en": "Santorini and Mykonos — moonlight, white houses, and a quiet coast."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07n-oiadomes.jpg",
+     "lb": "Oia, gece · Santorini · Gerçek Fotoğraf · Real Photo",
+     "tr": "Oia’da mavi kubbeler, gece kalderanın kenarında durur — aşağıda birkaç tekne ışığı.",
+     "en": "The blue domes of Oia stand at the edge of the caldera at night — a few boat lights below.",
+     "cr": "Foto · Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-oianight.jpg",
+     "lb": "Oia, gece · Santorini · Gerçek Fotoğraf · Real Photo",
+     "tr": "Oia, gece yamaca dizilir — beyaz evler, kalderanın karanlığına bakar.",
+     "en": "Oia gathers on the cliff at night — white houses looking out into the dark of the caldera.",
+     "cr": "Foto · Photo: Giles Laurent · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-oiawhite.jpg",
+     "lb": "Oia, gece ışıkları · Santorini · Gerçek Fotoğraf · Real Photo",
+     "tr": "Oia’nın terasları gece ılık yanar — merdivenler, evlerin arasında kaybolur.",
+     "en": "The terraces of Oia glow warmly at night — stairways disappearing among the houses.",
+     "cr": "Foto · Photo: Piotr.Wassermann · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07n-mykvenice.jpg",
+     "lb": "Little Venice, gece · Mykonos · Gerçek Fotoğraf · Real Photo",
+     "tr": "Mykonos’ta Little Venice, gece suyun kenarında durur — boş masalar, sakin bir kıyı.",
+     "en": "Little Venice on Mykonos sits at the water’s edge at night — empty tables, and a quiet shore.",
+     "cr": "Foto · Photo: Andreas Kakaris · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d07n-mykharb.jpg",
+     "lb": "Mykonos limanı, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Mykonos limanı gece yatlarla durur — beyaz evler, tepeden denize iner.",
+     "en": "The harbour of Mykonos rests with its yachts at night — white houses stepping down to the sea.",
+     "cr": "Foto · Photo: Mustang Joe · CC0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07n-mykwind.jpg",
+     "lb": "Mykonos yel değirmenleri, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Mykonos’un yel değirmenleri gece beyaz kalır — kanatlar, karanlık bir gökyüzünün altında.",
+     "en": "The windmills of Mykonos stay white at night — their arms against a dark sky.",
+     "cr": "Foto · Photo: Andreas Kakaris · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/h30n-moonpath.jpg",
+     "lb": "Ay yolu · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dolunay, sakin suyun üzerine gümüş bir yol çeker — deniz neredeyse duruyor gibi durur.",
+     "en": "A full moon draws a silver path on still water — the sea looks almost as if it had stopped.",
+     "cr": "Foto · Photo: PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/h26-winecellar.jpg",
+     "lb": "Château Kirwan mahzeni · Gerçek Fotoğraf · Real Photo",
+     "tr": "Mahzende fıçılar sıralanır — şarap, karanlıkta bekler.",
+     "en": "Barrels lined in the cellar — the wine waiting in the dark.",
+     "cr": "Foto · Photo: Jon · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "8.000",
+     "tr": "Gürcistan’da üzüm şarabına dair en eski kimyasal izler, yaklaşık M.Ö. 6000’e — 8.000 yıl öncesine — uzanır.",
+     "en": "The earliest biomolecular evidence of grape wine, from sites in Georgia, dates to about 6000 BCE — some 8,000 years ago.",
+     "src": "McGovern et al. · PNAS, 2017",
+     "c1": "#24343c",
+     "c2": "#0a1214"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "İstanbul",
+       "Europe/Istanbul",
+       3,
+       "Istanbul"
+      ],
+      [
+       "Kuveyt",
+       "Asia/Kuwait",
+       3,
+       "Kuwait"
+      ],
+      [
+       "Londra",
+       "Europe/London",
+       0,
+       "London"
+      ]
+     ]
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d03-fire.jpg",
+     "lb": "Şömine · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gece ilerledikçe, sakin bir ateş yeter.",
+     "en": "As the night goes on, a quiet fire is enough.",
+     "cr": "Foto · Photo: Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d07w-wineglass.jpg",
+     "lb": "Kırmızı şarap · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kadeh hâlâ burada — lounge, geceyle birlikte durur.",
+     "en": "The glass is still here — and the lounge stays with the night.",
+     "cr": "Foto · Photo: Photos Public Domain · Public domain · Wikimedia Commons",
+     "soft": 1
     },
     {
      "k": "hzinfo",
