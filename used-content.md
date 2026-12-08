@@ -1,3 +1,133 @@
+## 2026-12-08 (rev 120, ilk kar · first-snow evening 17:30–01:00, days/2026-12-08.json) · Tuesday · M alone · penthouse jazz house city nights + snowy nights
+
+At 17:38 M said: “I’ve seen these photos. Show me new things, new ideas please.” Today was his first snow at the villa. All stills are new d08-* photos (none in earlier day files). Visuals follow “Sadece Sen – Evening 8 Dec” (NYC Rooftop, Stockholm, Dubai, San Francisco Skyline, Bangkok, Miami, Los Angeles penthouse, Calabasas, Hollywood After Dark, Groovy Jazz House Mix). New live card: hzinfo kind snow (Arsin snow forecast from hourly snowfall, hourly.js v91). No quizzes, no name cards, no YouTube, no football, night only. No licensed Black Sea winter-night coast photo and no Calabasas night photo were found; the Calabasas block uses LA hills at night, captioned as Los Angeles.
+
+
+### 17:30–18:15 · İlk kar · NYC Rooftop
+- 17 | hzcard | İlk Kar | m/d08-snowlamp.jpg
+- 17 | hzphoto | Çatıdan Manhattan, gece · New York · Gerçek Fotoğraf · Real Photo | m/d08-nyc-rooftop.jpg
+- 17 | hzphoto | Sokak lambası altında kar · Snow under a street lamp · Gerçek Fotoğraf · Real Photo | m/d08-snowlamp.jpg
+- 17 | hzinfo snow | Arsin kar tahmini · snow forecast | —
+- 17 | hzphoto | Kar tanesi, yakın çekim · Snowflake macro · Gerçek Fotoğraf · Real Photo | m/d08-flake.jpg
+- 17 | hzfact | 6 kol | m/d08-flake.jpg
+- 17 | hzinfo now | Arsin şimdi · live weather | —
+- 17 | hzphoto | NYC Rooftop, gece · New York · Gerçek Fotoğraf · Real Photo | m/d08-nyc-rooftop.jpg
+- 17 | hzphoto | Gece yağan kar · Falling snow at night · Gerçek Fotoğraf · Real Photo | m/d08-snowfall.jpg
+- 17 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 17 | hzphoto | Şömine, lounge · Fireplace lounge · Gerçek Fotoğraf · Real Photo | m/d08-firelounge.jpg
+- 17 | hzinfo fx | Döviz · exchange rates | —
+
+### 18:15–19:00 · Stockholm · Karlı gece
+- 18 | hzcard | Stockholm | m/d08-sthlm-house.jpg
+- 18 | hzphoto | Södermalm, Stockholm, karlı gece · Gerçek Fotoğraf · Real Photo | m/d08-sthlm-house.jpg
+- 18 | hzinfo forecast | Bu gece ve yarın · forecast | —
+- 18 | hzphoto | Stockholm, karlı park, gece · Gerçek Fotoğraf · Real Photo | m/d08-sthlm-snow.jpg
+- 18 | hzphoto | Kuzey ışıkları, Svolvær, Lofoten · Aurora · Gerçek Fotoğraf · Real Photo | m/d08-aurora.jpg
+- 18 | hzinfo sunmoon | Güneş ve ay · sun and moon | —
+- 18 | hzphoto | Stortorget, Gamla Stan, gece · Stockholm · Gerçek Fotoğraf · Real Photo | m/d08-sthlm-square.jpg
+- 18 | hzphoto | Sokak lambası altında kar · Snow under a street lamp · Gerçek Fotoğraf · Real Photo | m/d08-snowlamp.jpg
+- 18 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 18 | hzfact | ≈ %90 | —
+- 18 | hzinfo sea | Karadeniz · Black Sea | —
+
+### 19:00–19:45 · Dubai · Gece
+- 19 | hzcard | Dubai | m/d08-dubai-reflect.jpg
+- 19 | hzphoto | Dubai silüeti, gece · Gerçek Fotoğraf · Real Photo | m/d08-dubai-reflect.jpg
+- 19 | hzphoto | Dubai Marina kuleleri, gece · Gerçek Fotoğraf · Real Photo | m/d08-dubai-towers.jpg
+- 19 | hzinfo now | Arsin şimdi · live weather | —
+- 19 | hzphoto | Kar tanesi, yakın çekim · Snowflake macro · Gerçek Fotoğraf · Real Photo | m/d08-flake.jpg
+- 19 | hzinfo snow | Arsin kar tahmini · snow forecast | —
+- 19 | hzphoto | Dubai Marina, gece · Gerçek Fotoğraf · Real Photo | m/d08-dubai-marina.jpg
+- 19 | hzphoto | Södermalm, Stockholm, karlı gece · Gerçek Fotoğraf · Real Photo | m/d08-sthlm-house.jpg
+- 19 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 19 | hzinfo fx | Döviz · exchange rates | —
+- 19 | hzphoto | Gece yağan kar · Falling snow at night · Gerçek Fotoğraf · Real Photo | m/d08-snowfall.jpg
+
+### 19:45–20:30 · San Francisco Skyline
+- 19 | hzcard | San Francisco | m/d08-sf-skyline.jpg
+- 19 | hzphoto | San Francisco silüeti ve Bay Bridge, gece · Gerçek Fotoğraf · Real Photo | m/d08-sf-skyline.jpg
+- 19 | hzphoto | Bernal Heights’tan San Francisco, gece · Gerçek Fotoğraf · Real Photo | m/d08-sf-bernal.jpg
+- 19 | hzinfo forecast | Bu gece ve yarın · forecast | —
+- 19 | hzphoto | Sokak lambası altında kar · Snow under a street lamp · Gerçek Fotoğraf · Real Photo | m/d08-snowlamp.jpg
+- 19 | hzphoto | Kuzey ışıkları, Svolvær, Lofoten · Aurora · Gerçek Fotoğraf · Real Photo | m/d08-aurora.jpg
+- 19 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 19 | hzphoto | Şömine, lounge · Fireplace lounge · Gerçek Fotoğraf · Real Photo | m/d08-firelounge.jpg
+- 19 | hzphoto | Gece yağan kar · Falling snow at night · Gerçek Fotoğraf · Real Photo | m/d08-snowfall.jpg
+- 19 | hzinfo sunmoon | Güneş ve ay · sun and moon | —
+
+### 20:30–21:15 · Bangkok · Gece
+- 20 | hzcard | Bangkok | m/d08-bkk-river.jpg
+- 20 | hzphoto | Bangkok, nehir kenarı, gece · Gerçek Fotoğraf · Real Photo | m/d08-bkk-river.jpg
+- 20 | hzphoto | Wat Arun, gece · Bangkok · Gerçek Fotoğraf · Real Photo | m/d08-watarun.jpg
+- 20 | hzinfo now | Arsin şimdi · live weather | —
+- 20 | hzphoto | Gece yağan kar · Falling snow at night · Gerçek Fotoğraf · Real Photo | m/d08-snowfall.jpg
+- 20 | hzphoto | Bangkok, gece · Gerçek Fotoğraf · Real Photo | m/d08-bkk-sky.jpg
+- 20 | hzinfo snow | Arsin kar tahmini · snow forecast | —
+- 20 | hzphoto | Stockholm, karlı park, gece · Gerçek Fotoğraf · Real Photo | m/d08-sthlm-snow.jpg
+- 20 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 20 | hzinfo sea | Karadeniz · Black Sea | —
+
+### 21:15–22:00 · Miami · Gece kıyısı
+- 21 | hzcard | Miami | m/d08-miami-coast.jpg
+- 21 | hzphoto | Miami kıyısı, gece · Gerçek Fotoğraf · Real Photo | m/d08-miami-coast.jpg
+- 21 | hzphoto | Miami silüeti, sudan, gece · Gerçek Fotoğraf · Real Photo | m/d08-miami-sky.jpg
+- 21 | hzinfo forecast | Bu gece ve yarın · forecast | —
+- 21 | hzphoto | Sokak lambası altında kar · Snow under a street lamp · Gerçek Fotoğraf · Real Photo | m/d08-snowlamp.jpg
+- 21 | hzfact | 6 kol | m/d08-flake.jpg
+- 21 | hzphoto | Wat Arun, gece · Bangkok · Gerçek Fotoğraf · Real Photo | m/d08-watarun.jpg
+- 21 | hzphoto | Şömine, lounge · Fireplace lounge · Gerçek Fotoğraf · Real Photo | m/d08-firelounge.jpg
+- 21 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 21 | hzinfo fx | Döviz · exchange rates | —
+
+### 22:00–22:45 · Los Angeles · Penthouse
+- 22 | hzcard | Los Angeles | m/d08-la-hills.jpg
+- 22 | hzphoto | Tepelerden Los Angeles, gece · Gerçek Fotoğraf · Real Photo | m/d08-la-hills.jpg
+- 22 | hzphoto | Çatıdan Manhattan, gece · New York · Gerçek Fotoğraf · Real Photo | m/d08-nyc-rooftop.jpg
+- 22 | hzinfo now | Arsin şimdi · live weather | —
+- 22 | hzphoto | Kuzey ışıkları, Svolvær, Lofoten · Aurora · Gerçek Fotoğraf · Real Photo | m/d08-aurora.jpg
+- 22 | hzfact | 100–300 km | m/d08-aurora.jpg
+- 22 | hzphoto | Södermalm, Stockholm, karlı gece · Gerçek Fotoğraf · Real Photo | m/d08-sthlm-house.jpg
+- 22 | hzphoto | San Francisco silüeti ve Bay Bridge, gece · Gerçek Fotoğraf · Real Photo | m/d08-sf-skyline.jpg
+- 22 | hzinfo snow | Arsin kar tahmini · snow forecast | —
+- 22 | hzinfo clocks | Dünya saatleri · world clocks | —
+
+### 22:45–23:30 · Calabasas · Gece tepeleri
+- 22 | hzcard | Sakin Gece | m/d08-firelounge.jpg
+- 22 | hzphoto | Şömine, lounge · Fireplace lounge · Gerçek Fotoğraf · Real Photo | m/d08-firelounge.jpg
+- 22 | hzphoto | Tepelerden Los Angeles, gece · Gerçek Fotoğraf · Real Photo | m/d08-la-hills.jpg
+- 22 | hzphoto | Sokak lambası altında kar · Snow under a street lamp · Gerçek Fotoğraf · Real Photo | m/d08-snowlamp.jpg
+- 22 | hzinfo forecast | Bu gece ve yarın · forecast | —
+- 22 | hzphoto | Stortorget, Gamla Stan, gece · Stockholm · Gerçek Fotoğraf · Real Photo | m/d08-sthlm-square.jpg
+- 22 | hzphoto | Dubai Marina kuleleri, gece · Gerçek Fotoğraf · Real Photo | m/d08-dubai-towers.jpg
+- 22 | hzphoto | Kar tanesi, yakın çekim · Snowflake macro · Gerçek Fotoğraf · Real Photo | m/d08-flake.jpg
+- 22 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 22 | hzinfo sunmoon | Güneş ve ay · sun and moon | —
+
+### 23:30–00:15 · Hollywood After Dark
+- 23 | hzcard | Hollywood After Dark | m/d08-griffith.jpg
+- 23 | hzphoto | Griffith Gözlemevi terası, gece · Los Angeles · Gerçek Fotoğraf · Real Photo | m/d08-griffith.jpg
+- 23 | hzphoto | Bangkok, nehir kenarı, gece · Gerçek Fotoğraf · Real Photo | m/d08-bkk-river.jpg
+- 23 | hzinfo now | Arsin şimdi · live weather | —
+- 23 | hzphoto | Gece yağan kar · Falling snow at night · Gerçek Fotoğraf · Real Photo | m/d08-snowfall.jpg
+- 23 | hzphoto | Miami kıyısı, gece · Gerçek Fotoğraf · Real Photo | m/d08-miami-coast.jpg
+- 23 | hzinfo snow | Arsin kar tahmini · snow forecast | —
+- 23 | hzphoto | Kuzey ışıkları, Svolvær, Lofoten · Aurora · Gerçek Fotoğraf · Real Photo | m/d08-aurora.jpg
+- 23 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 23 | hzinfo sea | Karadeniz · Black Sea | —
+
+### 00:15–01:00 · Groovy Jazz House · Gece
+- 00 | hzcard | İyi Geceler | m/d08-aurora.jpg
+- 00 | hzphoto | Kuzey ışıkları, Svolvær, Lofoten · Aurora · Gerçek Fotoğraf · Real Photo | m/d08-aurora.jpg
+- 00 | hzphoto | Bernal Heights’tan San Francisco, gece · Gerçek Fotoğraf · Real Photo | m/d08-sf-bernal.jpg
+- 00 | hzphoto | Södermalm, Stockholm, karlı gece · Gerçek Fotoğraf · Real Photo | m/d08-sthlm-house.jpg
+- 00 | hzinfo forecast | Bu gece ve yarın · forecast | —
+- 00 | hzphoto | Dubai silüeti, gece · Gerçek Fotoğraf · Real Photo | m/d08-dubai-reflect.jpg
+- 00 | hzfact | ≈ %90 | —
+- 00 | hzphoto | Griffith Gözlemevi terası, gece · Los Angeles · Gerçek Fotoğraf · Real Photo | m/d08-griffith.jpg
+- 00 | hzphoto | Sokak lambası altında kar · Snow under a street lamp · Gerçek Fotoğraf · Real Photo | m/d08-snowlamp.jpg
+- 00 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 00 | hzinfo fx | Döviz · exchange rates | —
+
 ## 2026-12-07 (rev 119, afternoon into a luxury lounge night 12:45–01:00, days/2026-12-07.json) · Monday · M alone · lounge, wine hour, Monaco, then a luxury lounge night
 
 M turned the TV on at 12:51. Later in the afternoon he poured a glass of Château Buera Saperavi from Kakheti, bought in Batumi. A lounge afternoon into night to sit with the penthouse jazz house (Riviera, Portofino, Monaco, Malibu, Santorini). Daylight coastal stills 12:45–15:40: new credited day photographs of Portofino’s harbour, Monaco’s Port Hercule, Nice’s Promenade des Anglais, Malibu Pier, Villefranche-sur-Mer and Capri’s Faraglioni, plus Alaçatı, Bodrum Castle by the sea, Provence lavender, the Lavaux vineyards, Trabzon harbour, and an open-air cinema on Agistri. Wine hour 15:40–17:00, covering today’s 16:51 sunset: Kakheti vineyards and a rainbow over the Alazani valley, Sighnaghi, the valley from Nekresi, Chianti, the Val d’Orcia and Bordeaux at golden hour, Vernazza’s terraced vines, Antibes and Cap Ferrat at dusk, a glass of red wine, Kakheti qvevri and the cellar at Château Kirwan, then Manarola and the Black Sea — with two wine facts (Saperavi; UNESCO qvevri, 2013). A short generic evening 17:00–17:30, then from 17:30 a wine night timed to the HomePod lounge set (Sadece Sen – Evening 7 Dec, THE LOUNGE 777): Monaco After Dark 17:30–19:05 — Port Hercule and yachts, the Opera, Casino and Palace, Villefranche-sur-Mer, Nice’s Port Lympia, Menton, and the Riviera from the ISS; Manhattan After Dark started at 19:05. At about 19:45 he wanted to feel as if he were in a luxury lounge, a penthouse or a hotel lobby. The HomePod stayed on Sadece Sen – Evening 7 Dec, continuing from Manhattan After Dark (from about 19:46), then Bel Air Midnight, Santorini Moonlight Coast, Hollywood After Dark and Mykonos Midnight Island. The 19:05 Manhattan set was cut at 19:45; the earlier Bel Air and islands block from Rev 118 was replaced. From 19:45 to 01:00: warm hotel lounges and lobbies (the St. Regis in Singapore and Osaka, the Four Seasons in Miami), interleaved with city lights timed to the sets — Manhattan 19:45–21:25 (including a night view west from a Midtown hotel, with the Chrysler and Empire State Buildings), Los Angeles from the hills 21:25–23:05, Santorini Moonlight 23:05–23:45, Hollywood After Dark 23:45–00:20 (Griffith Observatory over the basin, and rooftop lounge views of Marina Bay), and Mykonos Midnight 00:20–01:00. A rooftop table lamp, candlelit wine, a cellar and a fireplace are woven through. Licensed penthouse living rooms with true night floor-to-ceiling city views were scarce on Commons and were not used; interiors are warm hotel lounges with no daylight in the frame. Two further wine facts (525 indigenous Georgian grape varieties; biomolecular evidence of grape wine in Georgia c. 6000 BCE), plus the earlier afternoon facts (Monaco 2 km²; Côte d’Azur 1887). Live cards mixed in about every 6–8 scenes: Arsin weather and forecast (a cold, rainy Monday), the moon, world clocks including Kuwait, the Black Sea, and exchange rates. 30–34s, no quizzes, no name cards, no football, no YouTube. Strictly night imagery after 17:30 — no daylight or sunset. After 01:00 the existing calm late-night rotation resumes.

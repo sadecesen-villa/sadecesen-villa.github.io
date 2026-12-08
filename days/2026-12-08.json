@@ -1,0 +1,1233 @@
+{
+ "_note": "Tuesday 8 Dec 2026 evening, Rev 120. M is alone (no name cards). His first snow at the villa today; he spent the day by the living-room window. He said at 17:38: “I’ve seen these photos. Show me new things, new ideas please.” All photos are new d08-* stills (none used in earlier day files). Visuals follow the HomePod playlist “Sadece Sen – Evening 8 Dec”: NYC Rooftop, Stockholm, Dubai, San Francisco Skyline, Bangkok, Miami, Los Angeles penthouse, Calabasas, Hollywood After Dark, Groovy Jazz House Mix. Snowy-night scenes, a new snowflake macro, a new aurora, a cozy fireplace lounge, and a new live Arsin snow-forecast card (hzinfo kind snow, hourly.js v91). Night only, no quizzes, no YouTube, no football.",
+ "rev": 120,
+ "sets": [
+  {
+   "id": "h-12-08-ilkkar-nyc",
+   "name": "İlk kar · NYC Rooftop",
+   "from": "2026-12-08T17:30",
+   "until": "2026-12-08T18:15",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d08-snowlamp.jpg",
+     "name": "İlk Kar",
+     "tr": "Villada ilk kar — bugün pencerenin önünde geçen bir gün, şimdi sakin bir gece.",
+     "en": "The first snow at the villa — a day spent by the window, and now a quiet night."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-nyc-rooftop.jpg",
+     "lb": "Çatıdan Manhattan, gece · New York · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir çatı korkuluğunun ardından Manhattan — pencereler tek tek yanar, şehir geceye yerleşir.",
+     "en": "Manhattan from behind a rooftop railing — windows light up one by one, and the city settles into the night.",
+     "cr": "Foto · Photo: Billie Grace Ward · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-snowlamp.jpg",
+     "lb": "Sokak lambası altında kar · Snow under a street lamp · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sokak lambasının ışığında yağan kar — altın çizgiler, karanlıkta sessizce iner.",
+     "en": "Snow falling through the light of a street lamp — golden streaks, drifting down in silence.",
+     "cr": "Foto · Photo: W.carter · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "snow"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-flake.jpg",
+     "lb": "Kar tanesi, yakın çekim · Snowflake macro · Gerçek Fotoğraf · Real Photo",
+     "tr": "Siyah bir atkının üstünde tek bir kar tanesi — altı ince kol, her biri kendi deseninde.",
+     "en": "A single snowflake on a black scarf — six delicate arms, each with its own pattern.",
+     "cr": "Foto · Photo: Lorie Shaull · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "İlk kar · First snow",
+     "big": "6 kol",
+     "tr": "Her kar tanesinin altı kolu vardır — buz kristalleri altıgen düzende büyür. 1611’de Johannes Kepler bu altı köşeli şeklin nedenini merak edip bir kitapçık yazdı.",
+     "en": "Every snowflake has six arms — ice crystals grow in a hexagonal pattern. In 1611 Johannes Kepler wrote a short book wondering why.",
+     "src": "Kepler · De nive sexangula, 1611",
+     "c1": "#1c2a3a",
+     "c2": "#05080d",
+     "f": "m/d08-flake.jpg"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-nyc-rooftop.jpg",
+     "lb": "NYC Rooftop, gece · New York · Gerçek Fotoğraf · Real Photo",
+     "tr": "New York, bir çatıdan — köprü uzakta bir ışık dizisi, gökyüzü lacivert.",
+     "en": "New York from a rooftop — the bridge a string of lights in the distance, the sky deep blue.",
+     "cr": "Foto · Photo: Billie Grace Ward · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-snowfall.jpg",
+     "lb": "Gece yağan kar · Falling snow at night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir sokak lambasının aydınlattığı yağan kar — gece, beyaz bir perde gibi.",
+     "en": "Falling snow lit by a street lamp — the night, like a white curtain.",
+     "cr": "Foto · Photo: Famartin · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "New York",
+       "America/New_York",
+       -5,
+       "New York"
+      ],
+      [
+       "Stockholm",
+       "Europe/Stockholm",
+       1,
+       "Stockholm"
+      ],
+      [
+       "Dubai",
+       "Asia/Dubai",
+       4,
+       "Dubai"
+      ]
+     ]
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-firelounge.jpg",
+     "lb": "Şömine, lounge · Fireplace lounge · Gerçek Fotoğraf · Real Photo",
+     "tr": "Şöminede küçük bir ateş — sıcak bir ışık, sakin bir lounge köşesi.",
+     "en": "A small fire in the hearth — warm light, and a quiet lounge corner.",
+     "cr": "Foto · Photo: Mtaylor848 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    }
+   ]
+  },
+  {
+   "id": "h-12-08-stockholm",
+   "name": "Stockholm · Karlı gece",
+   "from": "2026-12-08T18:15",
+   "until": "2026-12-08T19:00",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d08-sthlm-house.jpg",
+     "name": "Stockholm",
+     "tr": "Stockholm — karlı bir kış gecesi, sıcak pencereler.",
+     "en": "Stockholm — a snowy winter night, and warm windows."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-sthlm-house.jpg",
+     "lb": "Södermalm, Stockholm, karlı gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Stockholm’da karlı bir aralık gecesi — pencereler sıcak, çatılar beyaz, sokak sessiz.",
+     "en": "A snowy December night in Stockholm — warm windows, white roofs, and a quiet street.",
+     "cr": "Foto · Photo: Holger.Ellgaard · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-sthlm-snow.jpg",
+     "lb": "Stockholm, karlı park, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Stockholm’da karla örtülü bir park — ağaçların ardında yanan pencereler.",
+     "en": "A snow-covered park in Stockholm — lit windows behind the trees.",
+     "cr": "Foto · Photo: Tim Tregenza · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-aurora.jpg",
+     "lb": "Kuzey ışıkları, Svolvær, Lofoten · Aurora · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lofoten’de Svolvær’in üstünde kuzey ışıkları — yeşil bir perde, karlı dağların üstünde dalgalanır.",
+     "en": "The northern lights over Svolvær in Lofoten — a green curtain rippling above the snowy mountains.",
+     "cr": "Foto · Photo: Christoph Strässler · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-sthlm-square.jpg",
+     "lb": "Stortorget, Gamla Stan, gece · Stockholm · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gamla Stan’da Stortorget — renkli eski evler, gece ıslak taşlara yansır.",
+     "en": "Stortorget in Gamla Stan — the old colourful houses reflected on the wet stones at night.",
+     "cr": "Foto · Photo: Sergey Ashmarin · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-snowlamp.jpg",
+     "lb": "Sokak lambası altında kar · Snow under a street lamp · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sokak lambasının ışığında yağan kar — altın çizgiler, karanlıkta sessizce iner.",
+     "en": "Snow falling through the light of a street lamp — golden streaks, drifting down in silence.",
+     "cr": "Foto · Photo: W.carter · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "New York",
+       "America/New_York",
+       -5,
+       "New York"
+      ],
+      [
+       "Stockholm",
+       "Europe/Stockholm",
+       1,
+       "Stockholm"
+      ],
+      [
+       "Dubai",
+       "Asia/Dubai",
+       4,
+       "Dubai"
+      ]
+     ]
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "İlk kar · First snow",
+     "big": "≈ %90",
+     "tr": "Taze karın yaklaşık yüzde 90’ı havadır. Aradaki küçük hava boşlukları sesi yutar — bu yüzden karlı bir gece bu kadar sessizdir.",
+     "en": "About 90 percent of fresh snow is air. The tiny air pockets between the crystals absorb sound — that is why a snowy night is so quiet.",
+     "src": "Taze kar · Fresh snow",
+     "c1": "#1c2a3a",
+     "c2": "#05080d"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    }
+   ]
+  },
+  {
+   "id": "h-12-08-dubai",
+   "name": "Dubai · Gece",
+   "from": "2026-12-08T19:00",
+   "until": "2026-12-08T19:45",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d08-dubai-reflect.jpg",
+     "name": "Dubai",
+     "tr": "Dubai — gece, kuleler ve suda yansımalar.",
+     "en": "Dubai — night, towers, and reflections on the water."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-dubai-reflect.jpg",
+     "lb": "Dubai silüeti, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dubai’nin kuleleri gece suda iki kez durur — biri gökte, biri suda.",
+     "en": "Dubai’s towers stand twice at night — once in the sky, once in the water.",
+     "cr": "Foto · Photo: Robert Bock · CC0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-dubai-towers.jpg",
+     "lb": "Dubai Marina kuleleri, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yüksekten Dubai Marina — kuleler yan yana, aralarında sıcak ışıklar.",
+     "en": "Dubai Marina from above — towers side by side, with warm lights between them.",
+     "cr": "Foto · Photo: Gfilip · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-flake.jpg",
+     "lb": "Kar tanesi, yakın çekim · Snowflake macro · Gerçek Fotoğraf · Real Photo",
+     "tr": "Siyah bir atkının üstünde tek bir kar tanesi — altı ince kol, her biri kendi deseninde.",
+     "en": "A single snowflake on a black scarf — six delicate arms, each with its own pattern.",
+     "cr": "Foto · Photo: Lorie Shaull · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "snow"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-dubai-marina.jpg",
+     "lb": "Dubai Marina, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dubai Marina’da ışıklı bir tekne — kulelerin altında, suyun üstünde altın yansımalar.",
+     "en": "A lit boat on Dubai Marina — golden reflections on the water beneath the towers.",
+     "cr": "Foto · Photo: Iwona Rege · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-sthlm-house.jpg",
+     "lb": "Södermalm, Stockholm, karlı gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Stockholm’da karlı bir aralık gecesi — pencereler sıcak, çatılar beyaz, sokak sessiz.",
+     "en": "A snowy December night in Stockholm — warm windows, white roofs, and a quiet street.",
+     "cr": "Foto · Photo: Holger.Ellgaard · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "New York",
+       "America/New_York",
+       -5,
+       "New York"
+      ],
+      [
+       "Stockholm",
+       "Europe/Stockholm",
+       1,
+       "Stockholm"
+      ],
+      [
+       "Dubai",
+       "Asia/Dubai",
+       4,
+       "Dubai"
+      ]
+     ]
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-snowfall.jpg",
+     "lb": "Gece yağan kar · Falling snow at night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir sokak lambasının aydınlattığı yağan kar — gece, beyaz bir perde gibi.",
+     "en": "Falling snow lit by a street lamp — the night, like a white curtain.",
+     "cr": "Foto · Photo: Famartin · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    }
+   ]
+  },
+  {
+   "id": "h-12-08-sf",
+   "name": "San Francisco Skyline",
+   "from": "2026-12-08T19:45",
+   "until": "2026-12-08T20:30",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d08-sf-skyline.jpg",
+     "name": "San Francisco",
+     "tr": "San Francisco — silüet ve köprü, gece.",
+     "en": "San Francisco — the skyline and the bridge, at night."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-sf-skyline.jpg",
+     "lb": "San Francisco silüeti ve Bay Bridge, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "San Francisco silüeti ve Bay Bridge, gece — köprünün ışıkları suya ince bir çizgi çeker.",
+     "en": "The San Francisco skyline and the Bay Bridge at night — the bridge lights draw a thin line on the water.",
+     "cr": "Foto · Photo: Cgbriggs19 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-sf-bernal.jpg",
+     "lb": "Bernal Heights’tan San Francisco, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bernal Heights’tan gece San Francisco — sokak ışıkları bir ızgara gibi, uzakta köprü.",
+     "en": "San Francisco at night from Bernal Heights — street lights in a grid, and the bridge in the distance.",
+     "cr": "Foto · Photo: Dllu · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1,
+     "fit": "contain"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-snowlamp.jpg",
+     "lb": "Sokak lambası altında kar · Snow under a street lamp · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sokak lambasının ışığında yağan kar — altın çizgiler, karanlıkta sessizce iner.",
+     "en": "Snow falling through the light of a street lamp — golden streaks, drifting down in silence.",
+     "cr": "Foto · Photo: W.carter · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-aurora.jpg",
+     "lb": "Kuzey ışıkları, Svolvær, Lofoten · Aurora · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lofoten’de Svolvær’in üstünde kuzey ışıkları — yeşil bir perde, karlı dağların üstünde dalgalanır.",
+     "en": "The northern lights over Svolvær in Lofoten — a green curtain rippling above the snowy mountains.",
+     "cr": "Foto · Photo: Christoph Strässler · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "Bangkok",
+       "Asia/Bangkok",
+       7,
+       "Bangkok"
+      ],
+      [
+       "San Francisco",
+       "America/Los_Angeles",
+       -8,
+       "San Francisco"
+      ],
+      [
+       "Miami",
+       "America/New_York",
+       -5,
+       "Miami"
+      ]
+     ]
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-firelounge.jpg",
+     "lb": "Şömine, lounge · Fireplace lounge · Gerçek Fotoğraf · Real Photo",
+     "tr": "Şöminede küçük bir ateş — sıcak bir ışık, sakin bir lounge köşesi.",
+     "en": "A small fire in the hearth — warm light, and a quiet lounge corner.",
+     "cr": "Foto · Photo: Mtaylor848 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-snowfall.jpg",
+     "lb": "Gece yağan kar · Falling snow at night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir sokak lambasının aydınlattığı yağan kar — gece, beyaz bir perde gibi.",
+     "en": "Falling snow lit by a street lamp — the night, like a white curtain.",
+     "cr": "Foto · Photo: Famartin · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    }
+   ]
+  },
+  {
+   "id": "h-12-08-bangkok",
+   "name": "Bangkok · Gece",
+   "from": "2026-12-08T20:30",
+   "until": "2026-12-08T21:15",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d08-bkk-river.jpg",
+     "name": "Bangkok",
+     "tr": "Bangkok — nehir, kuleler ve gece ışıkları.",
+     "en": "Bangkok — the river, the towers, and the night lights."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-bkk-river.jpg",
+     "lb": "Bangkok, nehir kenarı, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bangkok gece — nehir kenarında yükselen kuleler, suda ince ışık yansımaları.",
+     "en": "Bangkok at night — towers rising along the river, thin reflections of light on the water.",
+     "cr": "Foto · Photo: OPK-Photography · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-watarun.jpg",
+     "lb": "Wat Arun, gece · Bangkok · Gerçek Fotoğraf · Real Photo",
+     "tr": "Chao Phraya kıyısında Wat Arun — altın kule, gece nehrin üstünde yanar.",
+     "en": "Wat Arun on the Chao Phraya — the golden prang glows above the river at night.",
+     "cr": "Foto · Photo: Takeaway · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1,
+     "fit": "contain"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-snowfall.jpg",
+     "lb": "Gece yağan kar · Falling snow at night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir sokak lambasının aydınlattığı yağan kar — gece, beyaz bir perde gibi.",
+     "en": "Falling snow lit by a street lamp — the night, like a white curtain.",
+     "cr": "Foto · Photo: Famartin · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-bkk-sky.jpg",
+     "lb": "Bangkok, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bangkok gece yukarıdan — gökdelenler, ışıklar ve şehrin içinden geçen bir hat.",
+     "en": "Bangkok from above at night — skyscrapers, lights, and a rail line running through the city.",
+     "cr": "Foto · Photo: Ninara · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "snow"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-sthlm-snow.jpg",
+     "lb": "Stockholm, karlı park, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Stockholm’da karla örtülü bir park — ağaçların ardında yanan pencereler.",
+     "en": "A snow-covered park in Stockholm — lit windows behind the trees.",
+     "cr": "Foto · Photo: Tim Tregenza · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "Bangkok",
+       "Asia/Bangkok",
+       7,
+       "Bangkok"
+      ],
+      [
+       "San Francisco",
+       "America/Los_Angeles",
+       -8,
+       "San Francisco"
+      ],
+      [
+       "Miami",
+       "America/New_York",
+       -5,
+       "Miami"
+      ]
+     ]
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    }
+   ]
+  },
+  {
+   "id": "h-12-08-miami",
+   "name": "Miami · Gece kıyısı",
+   "from": "2026-12-08T21:15",
+   "until": "2026-12-08T22:00",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d08-miami-coast.jpg",
+     "name": "Miami",
+     "tr": "Miami — gece kıyısı, sahil boyunca ışıklar.",
+     "en": "Miami — the night coast, lights along the shore."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-miami-coast.jpg",
+     "lb": "Miami kıyısı, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yukarıdan Miami kıyısı gece — sahil boyunca uzanan ışıklar, karanlık deniz.",
+     "en": "The Miami coastline from above at night — lights running along the shore, and a dark sea.",
+     "cr": "Foto · Photo: PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-miami-sky.jpg",
+     "lb": "Miami silüeti, sudan, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sudan Miami silüeti — köprünün mavi ışıkları, kuleler ve suda titreyen yansımalar.",
+     "en": "The Miami skyline from the water — blue bridge lights, towers, and reflections trembling on the surface.",
+     "cr": "Foto · Photo: Don Ramey Logan · CC BY 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-snowlamp.jpg",
+     "lb": "Sokak lambası altında kar · Snow under a street lamp · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sokak lambasının ışığında yağan kar — altın çizgiler, karanlıkta sessizce iner.",
+     "en": "Snow falling through the light of a street lamp — golden streaks, drifting down in silence.",
+     "cr": "Foto · Photo: W.carter · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "İlk kar · First snow",
+     "big": "6 kol",
+     "tr": "Her kar tanesinin altı kolu vardır — buz kristalleri altıgen düzende büyür. 1611’de Johannes Kepler bu altı köşeli şeklin nedenini merak edip bir kitapçık yazdı.",
+     "en": "Every snowflake has six arms — ice crystals grow in a hexagonal pattern. In 1611 Johannes Kepler wrote a short book wondering why.",
+     "src": "Kepler · De nive sexangula, 1611",
+     "c1": "#1c2a3a",
+     "c2": "#05080d",
+     "f": "m/d08-flake.jpg"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-watarun.jpg",
+     "lb": "Wat Arun, gece · Bangkok · Gerçek Fotoğraf · Real Photo",
+     "tr": "Chao Phraya kıyısında Wat Arun — altın kule, gece nehrin üstünde yanar.",
+     "en": "Wat Arun on the Chao Phraya — the golden prang glows above the river at night.",
+     "cr": "Foto · Photo: Takeaway · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1,
+     "fit": "contain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-firelounge.jpg",
+     "lb": "Şömine, lounge · Fireplace lounge · Gerçek Fotoğraf · Real Photo",
+     "tr": "Şöminede küçük bir ateş — sıcak bir ışık, sakin bir lounge köşesi.",
+     "en": "A small fire in the hearth — warm light, and a quiet lounge corner.",
+     "cr": "Foto · Photo: Mtaylor848 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "Bangkok",
+       "Asia/Bangkok",
+       7,
+       "Bangkok"
+      ],
+      [
+       "San Francisco",
+       "America/Los_Angeles",
+       -8,
+       "San Francisco"
+      ],
+      [
+       "Miami",
+       "America/New_York",
+       -5,
+       "Miami"
+      ]
+     ]
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    }
+   ]
+  },
+  {
+   "id": "h-12-08-la",
+   "name": "Los Angeles · Penthouse",
+   "from": "2026-12-08T22:00",
+   "until": "2026-12-08T22:45",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d08-la-hills.jpg",
+     "name": "Los Angeles",
+     "tr": "Los Angeles — tepelerden bir ışık denizi, gece.",
+     "en": "Los Angeles — a sea of lights from the hills, at night."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-la-hills.jpg",
+     "lb": "Tepelerden Los Angeles, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tepelerden Los Angeles gecesi — ışık denizi, uzakta merkezin kuleleri.",
+     "en": "Los Angeles at night from the hills — a sea of lights, and the downtown towers in the distance.",
+     "cr": "Foto · Photo: Thomas Pintaric · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-nyc-rooftop.jpg",
+     "lb": "Çatıdan Manhattan, gece · New York · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir çatı korkuluğunun ardından Manhattan — pencereler tek tek yanar, şehir geceye yerleşir.",
+     "en": "Manhattan from behind a rooftop railing — windows light up one by one, and the city settles into the night.",
+     "cr": "Foto · Photo: Billie Grace Ward · CC BY 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-aurora.jpg",
+     "lb": "Kuzey ışıkları, Svolvær, Lofoten · Aurora · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lofoten’de Svolvær’in üstünde kuzey ışıkları — yeşil bir perde, karlı dağların üstünde dalgalanır.",
+     "en": "The northern lights over Svolvær in Lofoten — a green curtain rippling above the snowy mountains.",
+     "cr": "Foto · Photo: Christoph Strässler · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "İlk kar · First snow",
+     "big": "100–300 km",
+     "tr": "Kuzey ışıkları, Güneş’ten gelen yüklü parçacıkların atmosferdeki oksijen ve azotla çarpışmasıyla doğar — çoğunlukla yerden 100–300 km yukarıda.",
+     "en": "The northern lights are born when charged particles from the Sun collide with oxygen and nitrogen in the atmosphere — mostly 100–300 km above the ground.",
+     "src": "Aurora borealis",
+     "c1": "#1c2a3a",
+     "c2": "#05080d",
+     "f": "m/d08-aurora.jpg"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-sthlm-house.jpg",
+     "lb": "Södermalm, Stockholm, karlı gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Stockholm’da karlı bir aralık gecesi — pencereler sıcak, çatılar beyaz, sokak sessiz.",
+     "en": "A snowy December night in Stockholm — warm windows, white roofs, and a quiet street.",
+     "cr": "Foto · Photo: Holger.Ellgaard · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-sf-skyline.jpg",
+     "lb": "San Francisco silüeti ve Bay Bridge, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "San Francisco silüeti ve Bay Bridge, gece — köprünün ışıkları suya ince bir çizgi çeker.",
+     "en": "The San Francisco skyline and the Bay Bridge at night — the bridge lights draw a thin line on the water.",
+     "cr": "Foto · Photo: Cgbriggs19 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "snow"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "New York",
+       "America/New_York",
+       -5,
+       "New York"
+      ],
+      [
+       "Stockholm",
+       "Europe/Stockholm",
+       1,
+       "Stockholm"
+      ],
+      [
+       "Dubai",
+       "Asia/Dubai",
+       4,
+       "Dubai"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h-12-08-calabasas",
+   "name": "Calabasas · Gece tepeleri",
+   "from": "2026-12-08T22:45",
+   "until": "2026-12-08T23:30",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d08-firelounge.jpg",
+     "name": "Sakin Gece",
+     "tr": "Sakin bir gece — ateş, kar ve uzakta şehir ışıkları.",
+     "en": "A quiet night — fire, snow, and city lights in the distance."
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-firelounge.jpg",
+     "lb": "Şömine, lounge · Fireplace lounge · Gerçek Fotoğraf · Real Photo",
+     "tr": "Şöminede küçük bir ateş — sıcak bir ışık, sakin bir lounge köşesi.",
+     "en": "A small fire in the hearth — warm light, and a quiet lounge corner.",
+     "cr": "Foto · Photo: Mtaylor848 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-la-hills.jpg",
+     "lb": "Tepelerden Los Angeles, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tepelerden Los Angeles gecesi — ışık denizi, uzakta merkezin kuleleri.",
+     "en": "Los Angeles at night from the hills — a sea of lights, and the downtown towers in the distance.",
+     "cr": "Foto · Photo: Thomas Pintaric · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-snowlamp.jpg",
+     "lb": "Sokak lambası altında kar · Snow under a street lamp · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sokak lambasının ışığında yağan kar — altın çizgiler, karanlıkta sessizce iner.",
+     "en": "Snow falling through the light of a street lamp — golden streaks, drifting down in silence.",
+     "cr": "Foto · Photo: W.carter · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-sthlm-square.jpg",
+     "lb": "Stortorget, Gamla Stan, gece · Stockholm · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gamla Stan’da Stortorget — renkli eski evler, gece ıslak taşlara yansır.",
+     "en": "Stortorget in Gamla Stan — the old colourful houses reflected on the wet stones at night.",
+     "cr": "Foto · Photo: Sergey Ashmarin · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-dubai-towers.jpg",
+     "lb": "Dubai Marina kuleleri, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yüksekten Dubai Marina — kuleler yan yana, aralarında sıcak ışıklar.",
+     "en": "Dubai Marina from above — towers side by side, with warm lights between them.",
+     "cr": "Foto · Photo: Gfilip · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d08-flake.jpg",
+     "lb": "Kar tanesi, yakın çekim · Snowflake macro · Gerçek Fotoğraf · Real Photo",
+     "tr": "Siyah bir atkının üstünde tek bir kar tanesi — altı ince kol, her biri kendi deseninde.",
+     "en": "A single snowflake on a black scarf — six delicate arms, each with its own pattern.",
+     "cr": "Foto · Photo: Lorie Shaull · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "Bangkok",
+       "Asia/Bangkok",
+       7,
+       "Bangkok"
+      ],
+      [
+       "San Francisco",
+       "America/Los_Angeles",
+       -8,
+       "San Francisco"
+      ],
+      [
+       "Miami",
+       "America/New_York",
+       -5,
+       "Miami"
+      ]
+     ]
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    }
+   ]
+  },
+  {
+   "id": "h-12-08-hollywood",
+   "name": "Hollywood After Dark",
+   "from": "2026-12-08T23:30",
+   "until": "2026-12-09T00:15",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d08-griffith.jpg",
+     "name": "Hollywood After Dark",
+     "tr": "Hollywood After Dark — gözlemevi terası, aşağıda ışık denizi.",
+     "en": "Hollywood After Dark — the observatory terrace, a sea of lights below."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-griffith.jpg",
+     "lb": "Griffith Gözlemevi terası, gece · Los Angeles · Gerçek Fotoğraf · Real Photo",
+     "tr": "Griffith Gözlemevi’nin terasından havza — Los Angeles, gece sonsuz bir ışık örtüsü.",
+     "en": "The basin from the terrace of Griffith Observatory — Los Angeles, an endless blanket of light at night.",
+     "cr": "Foto · Photo: Dancorona21 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-bkk-river.jpg",
+     "lb": "Bangkok, nehir kenarı, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bangkok gece — nehir kenarında yükselen kuleler, suda ince ışık yansımaları.",
+     "en": "Bangkok at night — towers rising along the river, thin reflections of light on the water.",
+     "cr": "Foto · Photo: OPK-Photography · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-snowfall.jpg",
+     "lb": "Gece yağan kar · Falling snow at night · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir sokak lambasının aydınlattığı yağan kar — gece, beyaz bir perde gibi.",
+     "en": "Falling snow lit by a street lamp — the night, like a white curtain.",
+     "cr": "Foto · Photo: Famartin · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-miami-coast.jpg",
+     "lb": "Miami kıyısı, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Yukarıdan Miami kıyısı gece — sahil boyunca uzanan ışıklar, karanlık deniz.",
+     "en": "The Miami coastline from above at night — lights running along the shore, and a dark sea.",
+     "cr": "Foto · Photo: PattayaPatrol · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "snow"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-aurora.jpg",
+     "lb": "Kuzey ışıkları, Svolvær, Lofoten · Aurora · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lofoten’de Svolvær’in üstünde kuzey ışıkları — yeşil bir perde, karlı dağların üstünde dalgalanır.",
+     "en": "The northern lights over Svolvær in Lofoten — a green curtain rippling above the snowy mountains.",
+     "cr": "Foto · Photo: Christoph Strässler · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "New York",
+       "America/New_York",
+       -5,
+       "New York"
+      ],
+      [
+       "Stockholm",
+       "Europe/Stockholm",
+       1,
+       "Stockholm"
+      ],
+      [
+       "Dubai",
+       "Asia/Dubai",
+       4,
+       "Dubai"
+      ]
+     ]
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    }
+   ]
+  },
+  {
+   "id": "h-12-08-groovy",
+   "name": "Groovy Jazz House · Gece",
+   "from": "2026-12-09T00:15",
+   "until": "2026-12-09T01:00",
+   "items": [
+    {
+     "k": "hzcard",
+     "d": 32,
+     "f": "m/d08-aurora.jpg",
+     "name": "İyi Geceler",
+     "tr": "İlk karın gecesi — kuzey ışıkları, kar ve sessiz şehirler.",
+     "en": "The night of the first snow — northern lights, snow, and quiet cities."
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-aurora.jpg",
+     "lb": "Kuzey ışıkları, Svolvær, Lofoten · Aurora · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lofoten’de Svolvær’in üstünde kuzey ışıkları — yeşil bir perde, karlı dağların üstünde dalgalanır.",
+     "en": "The northern lights over Svolvær in Lofoten — a green curtain rippling above the snowy mountains.",
+     "cr": "Foto · Photo: Christoph Strässler · CC BY-SA 2.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-sf-bernal.jpg",
+     "lb": "Bernal Heights’tan San Francisco, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bernal Heights’tan gece San Francisco — sokak ışıkları bir ızgara gibi, uzakta köprü.",
+     "en": "San Francisco at night from Bernal Heights — street lights in a grid, and the bridge in the distance.",
+     "cr": "Foto · Photo: Dllu · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1,
+     "fit": "contain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-sthlm-house.jpg",
+     "lb": "Södermalm, Stockholm, karlı gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Stockholm’da karlı bir aralık gecesi — pencereler sıcak, çatılar beyaz, sokak sessiz.",
+     "en": "A snowy December night in Stockholm — warm windows, white roofs, and a quiet street.",
+     "cr": "Foto · Photo: Holger.Ellgaard · CC BY-SA 3.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-dubai-reflect.jpg",
+     "lb": "Dubai silüeti, gece · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dubai’nin kuleleri gece suda iki kez durur — biri gökte, biri suda.",
+     "en": "Dubai’s towers stand twice at night — once in the sky, once in the water.",
+     "cr": "Foto · Photo: Robert Bock · CC0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "İlk kar · First snow",
+     "big": "≈ %90",
+     "tr": "Taze karın yaklaşık yüzde 90’ı havadır. Aradaki küçük hava boşlukları sesi yutar — bu yüzden karlı bir gece bu kadar sessizdir.",
+     "en": "About 90 percent of fresh snow is air. The tiny air pockets between the crystals absorb sound — that is why a snowy night is so quiet.",
+     "src": "Taze kar · Fresh snow",
+     "c1": "#1c2a3a",
+     "c2": "#05080d"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-griffith.jpg",
+     "lb": "Griffith Gözlemevi terası, gece · Los Angeles · Gerçek Fotoğraf · Real Photo",
+     "tr": "Griffith Gözlemevi’nin terasından havza — Los Angeles, gece sonsuz bir ışık örtüsü.",
+     "en": "The basin from the terrace of Griffith Observatory — Los Angeles, an endless blanket of light at night.",
+     "cr": "Foto · Photo: Dancorona21 · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d08-snowlamp.jpg",
+     "lb": "Sokak lambası altında kar · Snow under a street lamp · Gerçek Fotoğraf · Real Photo",
+     "tr": "Sokak lambasının ışığında yağan kar — altın çizgiler, karanlıkta sessizce iner.",
+     "en": "Snow falling through the light of a street lamp — golden streaks, drifting down in silence.",
+     "cr": "Foto · Photo: W.carter · CC BY-SA 4.0 · Wikimedia Commons",
+     "soft": 1
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "Bangkok",
+       "Asia/Bangkok",
+       7,
+       "Bangkok"
+      ],
+      [
+       "San Francisco",
+       "America/Los_Angeles",
+       -8,
+       "San Francisco"
+      ],
+      [
+       "Miami",
+       "America/New_York",
+       -5,
+       "Miami"
+      ]
+     ]
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-/* hourly.js v90 — v90: hzinfo clocks can list Paris (or custom cities). v89: hzinfo live weather/sea/sun/clocks/fx (ES5 XHR). keepsake line size on hzcard. v87: hzcard (still, photo-worthy name cards; hides clock). v86: hzslit (double slit) hzeuler (Königsberg bridges) hzbuz (calm night: frost on the window) + illusions hzrubin (Rubin’s vase) hznecker (Necker cube) hzkoffka (Koffka ring). v85: hzbz (Barkley excitable-medium spirals, BZ-like) hzpiwalk (walk on π) hzschelling (Schelling model) hzburc (calm night: constellations) + illusions hztusi (Tusi couple) hzflashlag (flash-lag). v84: hzbrown hzpolya hzehren hzplak hzbulut (calm night). v82: hzvideo (muted looping YouTube embed, poster still fallback). v80 — reusable scene library for the hourly day schedules (days/YYYY-MM-DD.json). ES5 only. Requires wow.js helpers (wEl, wCv, wLoop, WOW).
+/* hourly.js v91 — v91: hzinfo kind snow (live Arsin snow forecast, hourly snowfall) + snow-shower labels 77/85/86. v90: hzinfo clocks can list Paris (or custom cities). v89: hzinfo live weather/sea/sun/clocks/fx (ES5 XHR). keepsake line size on hzcard. v87: hzcard (still, photo-worthy name cards; hides clock). v86: hzslit (double slit) hzeuler (Königsberg bridges) hzbuz (calm night: frost on the window) + illusions hzrubin (Rubin’s vase) hznecker (Necker cube) hzkoffka (Koffka ring). v85: hzbz (Barkley excitable-medium spirals, BZ-like) hzpiwalk (walk on π) hzschelling (Schelling model) hzburc (calm night: constellations) + illusions hztusi (Tusi couple) hzflashlag (flash-lag). v84: hzbrown hzpolya hzehren hzplak hzbulut (calm night). v82: hzvideo (muted looping YouTube embed, poster still fallback). v80 — reusable scene library for the hourly day schedules (days/YYYY-MM-DD.json). ES5 only. Requires wow.js helpers (wEl, wCv, wLoop, WOW).
    Data-driven templates: hzphoto (quiet:1 = dim ambient still, tiny caption, fade only) hzquote hzriddle hzsteps hzfact.  Living art: hzpend hzgalton hzharmono hzphyllo hzboids hzfourier hzripple hzmonte hzulam hzfirefly hzsleep.
    Illusions: hzcafe hzebb hzkaniz hzlilac hzstep hzhermann hzafter.  v56: hzpwave hzlangton hzchaos hzmaze hzkoch hzaurora + illusions hzcheck hzdrift.  v58: hzchladni hzsort hzspiro hzrose hzmoire hzkoi + illusion hzzoll.  v59: hzturing hzvoronoi hzcollatz hzsnow + illusions hzpogg hzwhite.  v60: hzdla hzsandpile hzgalaxy hzmoonsea + illusions hzhering hzponzo.  v62: hzlorenz hzlife hztree hzdragon hzrainwin + illusions hzmuller hzjastrow.  v63: group templates hzwelcome hzchoose hzguess + party game hzstroop.  v64: hzmeta hzkaleido hzyakamoz (calm night) + illusions hzmib hzcorn hzfraser.  v66: hzfern hzhilbert hzorrery hzfener + hzshepard hzbezold.  v68: hzflow hzlissa hzrule hzlantern + hzscint hzchecker.  v69: hzmandel hzbuffon hzember (calm night) + illusions hzouchi hzmach hzbarber.  v71: hztimes hzmonty hztsp hzbalikci (calm night) + illusions hzcurve hzpinna.  v73: hzrecaman hzsieve hzhalve hzyayla (calm night) + illusions hzwaterfall hztroxler.  v66: hzfern hzhilbert hzorrery hzfener (calm night) + illusions hzshepard hzbezold.  v75: hzpack hzbenford hzbirthday hztren (calm night) + illusions hzsilence hzsfm.  v76: hzclifford hzperc hzstop hzkoy (calm night) + illusions hzneon hzocclude.  v77: hzphysarum hzaxelrod hzcrowd hzstartrail (calm night) + illusions hzdelboeuf hzwagon.  v78: hzglowworm (calm imagined glowworm cave).  v79: hzdoublepend hzhanoi hzwalk hzwhale (calm night) + illusions hzbenham hzenigma.  v84: hzbrown (Brownian motion) hzpolya (Pólya urn) hzplak (imagined record, jazz lounge) hzbulut (calm night: moon and clouds) + illusion hzehren (Ehrenstein).  v80: hzpenrose (Penrose tiling) + fixes: fitEl waits until the scene is attached; stronger caption gradient on hzphoto.  See README.md "Hourly day schedule". */
 (function(){
@@ -1825,7 +1825,7 @@ W.hzbuz=function(L,it){L.style.background='#040812';var bg=wCv(L),b=bg.getContex
 
 /* v89: live info scenes — Open-Meteo forecast + marine (Arsin 40.95, 39.93) and open.er-api.com FX.
    ES5 + XHR only (LG TV). If a card's data is missing, return null so the player skips it. */
-var TVWC={0:['Açık','Clear'],1:['Az bulutlu','Mostly clear'],2:['Parçalı bulutlu','Partly cloudy'],3:['Kapalı','Overcast'],45:['Sisli','Foggy'],48:['Sisli','Foggy'],51:['Çisenti','Drizzle'],53:['Çisenti','Drizzle'],55:['Çisenti','Drizzle'],61:['Yağmurlu','Rain'],63:['Yağmurlu','Rain'],65:['Sağanak','Heavy rain'],71:['Kar','Snow'],73:['Kar','Snow'],75:['Yoğun kar','Heavy snow'],80:['Sağanak','Showers'],81:['Sağanak','Showers'],82:['Sağanak','Showers'],95:['Gök gürültülü','Thunderstorm'],96:['Gök gürültülü','Thunderstorm'],99:['Gök gürültülü','Thunderstorm']};
+var TVWC={0:['Açık','Clear'],1:['Az bulutlu','Mostly clear'],2:['Parçalı bulutlu','Partly cloudy'],3:['Kapalı','Overcast'],45:['Sisli','Foggy'],48:['Sisli','Foggy'],51:['Çisenti','Drizzle'],53:['Çisenti','Drizzle'],55:['Çisenti','Drizzle'],61:['Yağmurlu','Rain'],63:['Yağmurlu','Rain'],65:['Sağanak','Heavy rain'],71:['Kar','Snow'],73:['Kar','Snow'],75:['Yoğun kar','Heavy snow'],77:['Kar taneleri','Snow grains'],80:['Sağanak','Showers'],81:['Sağanak','Showers'],82:['Sağanak','Showers'],85:['Kar sağanağı','Snow showers'],86:['Kar sağanağı','Snow showers'],95:['Gök gürültülü','Thunderstorm'],96:['Gök gürültülü','Thunderstorm'],99:['Gök gürültülü','Thunderstorm']};
 window.TVLIVE={wx:null,hourly:null,daily:null,sea:null,fx:null,at:0};
 
 function tvlivePad(n){n=Math.floor(n);return n<10?'0'+n:''+n}
@@ -1872,12 +1872,12 @@ function tvliveIcon(code,isDay){
   return '<svg viewBox="0 0 64 64" style="'+s+'"><path d="M40 18 a14 14 0 1 0 8 22 a11 11 0 1 1-8-22z" fill="none" stroke="'+c+'" stroke-width="2.2"/></svg>'}
 
 function tvlivePull(){
-  tvliveXhr('https://api.open-meteo.com/v1/forecast?latitude=40.95&longitude=39.93&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,precipitation_probability,precipitation,is_day&hourly=temperature_2m,precipitation_probability,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset,precipitation_probability_max,weather_code&timezone=Europe%2FIstanbul&forecast_days=2',function(j){
+  tvliveXhr('https://api.open-meteo.com/v1/forecast?latitude=40.95&longitude=39.93&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m,precipitation_probability,precipitation,is_day&hourly=temperature_2m,precipitation_probability,weather_code,snowfall&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset,precipitation_probability_max,weather_code&timezone=Europe%2FIstanbul&forecast_days=2',function(j){
     if(!j||!j.current)return;
     try{
       var c=j.current, lab=tvliveLabel(c.weather_code);
       window.TVLIVE.wx={t:c.temperature_2m,feels:c.apparent_temperature,wind:c.wind_speed_10m,rain:c.precipitation_probability,prec:c.precipitation,code:c.weather_code,isDay:c.is_day?1:0,tr:lab[0],en:lab[1],time:c.time};
-      if(j.hourly&&j.hourly.time){window.TVLIVE.hourly={time:j.hourly.time,t:j.hourly.temperature_2m,rain:j.hourly.precipitation_probability,code:j.hourly.weather_code}}
+      if(j.hourly&&j.hourly.time){window.TVLIVE.hourly={time:j.hourly.time,t:j.hourly.temperature_2m,rain:j.hourly.precipitation_probability,code:j.hourly.weather_code,snow:j.hourly.snowfall}}
       if(j.daily&&j.daily.time){window.TVLIVE.daily={date:j.daily.time,max:j.daily.temperature_2m_max,min:j.daily.temperature_2m_min,sunrise:j.daily.sunrise,sunset:j.daily.sunset,rain:j.daily.precipitation_probability_max,code:j.daily.weather_code}}
       window.TVLIVE.at=Date.now();
     }catch(e){}
@@ -2054,6 +2054,42 @@ W.hzinfo=function(L,it){
     col(tvliveNum(fx.eur,2)+' ₺','1 Euro','1 Euro');
     col(tvliveNum(fx.kwd,2)+' ₺','1 Kuveyt dinarı','1 Kuwaiti dinar');
     L.appendChild(box);return L}
+
+  if(kind==='snow'){
+    if(!hourly||!hourly.time||!hourly.snow)return null;
+    var now=tvliveNow(), y=now.getFullYear(), mo=now.getMonth()+1, da=now.getDate(), hr=now.getHours();
+    function sIso(Y,M,D,H){return Y+'-'+tvlivePad(M)+'-'+tvlivePad(D)+'T'+tvlivePad(H)+':00'}
+    function sFind(iso){var i;for(i=0;i<hourly.time.length;i++){if(hourly.time[i]===iso)return i}return -1}
+    var nx=new Date(y,mo-1,da+1), tom=[nx.getFullYear(),nx.getMonth()+1,nx.getDate()];
+    var idx=[], h, i, iso;
+    for(h=hr;h<=23;h++){i=sFind(sIso(y,mo,da,h));if(i>=0)idx.push(i)}
+    for(h=0;h<=9;h++){i=sFind(sIso(tom[0],tom[1],tom[2],h));if(i>=0)idx.push(i)}
+    if(!idx.length)return null;
+    var sum=0,k;for(k=0;k<idx.length;k++){var v=hourly.snow[idx[k]];if(typeof v==='number')sum+=v}
+    tvliveShell(L,it.bg||'m/d08-snowlamp.jpg','50% 55%');
+    tvliveMark(L,'Arsin · Kar tahmini','Snow forecast');
+    var wrap=wEl('div','hzcardin',null,'position:absolute;top:19vh;left:6vw;right:6vw;bottom:7vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#f6f0e6');
+    if(wx&&typeof wx.t==='number'){
+      wrap.appendChild(wEl('div','','Şimdi '+tvliveNum(wx.t,0)+'°','font-family:HzSerif,Georgia,serif;font-weight:600;font-size:5.2vw;line-height:1;text-shadow:0 .16vw 2vw rgba(0,0,0,.85)'));
+      wrap.appendChild(wEl('div','',(wx.tr?wx.tr+' · ':'')+(wx.en||''),'font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:1.4vw;margin-top:.6vh;color:rgba(232,224,210,.88)'));
+    }
+    var big,sub;
+    if(sum>=0.05){big='Bu gece ≈ '+tvliveNum(sum,1)+' cm kar';sub='About '+tvliveNum(sum,1)+' cm of snow forecast from now until morning'}
+    else{big='Bu gece yeni kar görünmüyor';sub='No new snow in the forecast from now until morning'}
+    wrap.appendChild(wEl('div','',big,'font-family:HzSerif,Georgia,serif;font-weight:600;font-size:3vw;margin-top:3vh;text-shadow:0 .12vw 1.6vw rgba(0,0,0,.85)'));
+    wrap.appendChild(wEl('div','',sub,'font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:1.35vw;margin-top:.6vh;color:rgba(232,224,210,.88)'));
+    var row=wEl('div','',null,'display:flex;justify-content:center;width:100%;margin-top:4.5vh');
+    var step=Math.max(1,Math.ceil(idx.length/6)), shown=0;
+    for(k=0;k<idx.length&&shown<6;k+=step){
+      var ix=idx[k], lab=tvliveLabel(hourly.code[ix]), sn=hourly.snow[ix];
+      var c=wEl('div','',null,'flex:1;max-width:13vw;text-align:center;padding:0 .6vw;margin:0 .3vw');
+      c.innerHTML='<div style="font-family:Helvetica,Arial,sans-serif;font-size:1.1vw;letter-spacing:.12em;color:rgba(246,240,230,.8)">'+tvliveHm(hourly.time[ix])+'</div>'+
+        '<div style="font-family:HzSerif,Georgia,serif;font-weight:600;font-size:2.5vw;margin-top:.5vh;text-shadow:0 .1vw 1.4vw rgba(0,0,0,.85)">'+tvliveNum(hourly.t[ix],0)+'°</div>'+
+        '<div style="font-family:HzSerif,Georgia,serif;font-size:1.1vw;margin-top:.4vh">'+lab[0]+'</div>'+
+        (typeof sn==='number'&&sn>0?'<div style="font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:1.05vw;margin-top:.3vh;color:rgba(232,224,210,.85)">'+tvliveNum(sn,1)+' cm kar · snow</div>':'');
+      row.appendChild(c);shown++}
+    wrap.appendChild(row);
+    L.appendChild(wrap);return L}
 
   return null};
 

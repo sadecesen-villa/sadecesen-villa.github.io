@@ -1392,3 +1392,26 @@ m/d07l-lahills2.jpg — Los Angeles en la Noche.jpg — AnonymousAxolotl13 — C
 m/d07l-celavi.jpg — Singapore View from CE LA VI Club.jpg — Stefan Fussan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Singapore_View_from_CE_LA_VI_Club.jpg
 m/d07l-lamp.jpg — DFC 5212 A cozy rooftop table lit by a warm lamp overlooking Pattayas night lights.jpg — PattayaPatrol — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:DFC_5212_A_cozy_rooftop_table_lit_by_a_warm_lamp_overlooking_Pattayas_night_lights.jpg
 # Reused (already credited above): Manhattan, LA, Santorini and Mykonos night stills; m/d01-rooftop.jpg (Jorge Cortell, CC BY 3.0); wine glass, cellar, candle and fireplace.
+
+## Rev 120 · 2026-12-08 evening (İlk kar · first-snow night, 17:30–01:00, days/2026-12-08.json)
+m/d08-nyc-rooftop.jpg — Rooftops. (23345597209).jpg — Billie Grace Ward — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Rooftops._(23345597209).jpg
+m/d08-snowlamp.jpg — Snow under a street lamp in Tuntorp 2.jpg — W.carter — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Snow_under_a_street_lamp_in_Tuntorp_2.jpg
+m/d08-snowfall.jpg — Falling snow illuminated by a street light at Ann M. Banchoff Park (Ewing Township, NJ) — Famartin — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:2026-02-23_03_14_53_Falling_snow_illuminated_by_a_street_light_at_Ann_M._Banchoff_Park_just_after_the_height_of_a_winter_storm_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg
+m/d08-flake.jpg — Snowflake macro on a black scarf (25821626718).jpg — Lorie Shaull — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Snowflake_macro_on_a_black_scarf_(25821626718).jpg
+m/d08-sthlm-house.jpg — Nytorgsgatan 5 dec 2010.jpg — Holger.Ellgaard — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Nytorgsgatan_5_dec_2010.jpg
+m/d08-sthlm-snow.jpg — Stockholm by night - panoramio.jpg — Tim Tregenza — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Stockholm_by_night_-_panoramio.jpg
+m/d08-sthlm-square.jpg — Stortorget at night - Stockholm, Sweden - panoramio.jpg — Sergey Ashmarin — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Stortorget_at_night_-_Stockholm,_Sweden_-_panoramio.jpg
+m/d08-aurora.jpg — Aurora Borealis (Northern Light) over Svolvær, Lofoten, Norway2.jpg — Christoph Strässler — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Aurora_Borealis_(Northern_Light)_over_Svolv%C3%A6r,_Lofoten,_Norway2.jpg
+m/d08-dubai-reflect.jpg — Dubai skyline unsplash.jpg — Robert Bock — CC0 — https://commons.wikimedia.org/wiki/File:Dubai_skyline_unsplash.jpg
+m/d08-dubai-towers.jpg — Dubai Marina Towers by night.jpg — Gfilip — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Dubai_Marina_Towers_by_night.jpg
+m/d08-dubai-marina.jpg — Dubai Marina Night View.jpg — Iwona Rege — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Dubai_Marina_Night_View.jpg
+m/d08-sf-skyline.jpg — San Francisco Skyline at night.jpg — Cgbriggs19 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:San_Francisco_Skyline_at_night.jpg
+m/d08-sf-bernal.jpg — San Francisco nighttime skyline from Bernal Heights.jpg — Dllu — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:San_Francisco_nighttime_skyline_from_Bernal_Heights.jpg
+m/d08-bkk-river.jpg — Bangkok, Thailand, Benjakitti Park, 2024.jpg — OPK-Photography — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bangkok,_Thailand,_Benjakitti_Park,_2024.jpg
+m/d08-bkk-sky.jpg — 4Y1A0046 Bangkok (32818284245).jpg — Ninara — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:4Y1A0046_Bangkok_(32818284245).jpg
+m/d08-watarun.jpg — Wat Arun night.jpg — Takeaway — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Wat_Arun_night.jpg
+m/d08-miami-coast.jpg — DZ6 0644 Moonlit coastline and city lights stretch along the beachfront as the night hums with life.jpg — PattayaPatrol — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:DZ6_0644_Moonlit_coastline_and_city_lights_stretch_along_the_beachfront_as_the_night_hums_with_life.jpg
+m/d08-miami-sky.jpg — Miami night skyline by Don Ramey Logan.jpg — Don Ramey Logan — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Miami_night_skyline_by_Don_Ramey_Logan.jpg
+m/d08-la-hills.jpg — LosAngeles03.jpg — Thomas Pintaric — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:LosAngeles03.jpg
+m/d08-griffith.jpg — Skyline from Griffith Observatory.jpg — Dancorona21 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Skyline_from_Griffith_Observatory.jpg
+m/d08-firelounge.jpg — Fireplace, Lounge, Railway Inn, Spofforth, North Yorkshire (3rd November 2018).jpg — Mtaylor848 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Fireplace,_Lounge,_Railway_Inn,_Spofforth,_North_Yorkshire_(3rd_November_2018).jpg
