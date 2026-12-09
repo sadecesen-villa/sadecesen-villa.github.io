@@ -1,3 +1,99 @@
+## 2026-12-09 (rev 121, sunny afternoon into a winter lounge night 13:15–01:00, days/2026-12-09.json) · Wednesday · M alone · Lounge 777 sunset sets (Capri, Cascais, Portofino, Ibiza)
+
+M turned the TV on at about 13:05, sitting in the glass winter garden with coffee on a bright sunny day after his first snow. Daylight Mediterranean coasts, a Ravello terrace and sunny snowy mountains 13:15–16:40; golden hour 16:40–17:30 around the 16:51 sunset; night only from 17:30 (lounge fireplaces, rooftop lounge, Lisbon, Seoul and Doha penthouse skylines, Matterhorn by moonlight, snowy street lamps) until 01:00. All 23 stills are new m/d09-* Commons photos, none used in earlier revs. Live info mixed in. No quizzes, no name cards, no YouTube, no football.
+
+### 13:15–15:00 · Capri · Güneşli öğleden sonra — Akdeniz ve karlı dağlar
+- 13 | hzcard | İyi günler | m/d09-capri.jpg
+- 13 | hzphoto | Capri, yukarıdan · İtalya (gerçek) | m/d09-capri.jpg
+- 13 | hzphoto | Kaçkarlar’da kış · Rize (gerçek) | m/d09-kackar-snow.jpg
+- 13 | hzinfo now | Arsin şimdi · live weather | —
+- 13 | hzphoto | Anacapri’den Marina Grande · Capri (gerçek) | m/d09-anacapri.jpg
+- 13 | hzphoto | Ayder yakınında karlı vadi · Rize (gerçek) | m/d09-ayder-snow.jpg
+- 13 | hzinfo forecast | Bu gece ve yarın · forecast | —
+- 13 | hzphoto | Capri · mavi deniz (gerçek) | m/d09-capri.jpg
+- 13 | hzfact | 589 m | m/d09-capri.jpg
+- 13 | hzinfo sea | Karadeniz · Black Sea | —
+- 13 | hzphoto | Kaçkarlar’da kış · kar ve çam (gerçek) | m/d09-kackar-snow.jpg
+- 13 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 13 | hzphoto | Anacapri’den deniz · Capri (gerçek) | m/d09-anacapri.jpg
+- 13 | hzinfo sunmoon | Güneş ve ay · sun and moon | —
+
+### 15:00–16:40 · Kıyılar ve teraslar · Cascais, Portofino, İbiza
+- 15 | hzcard | Kıyılar ve teraslar | m/d09-portofino.jpg
+- 15 | hzphoto | Portofino limanı · İtalya (gerçek) | m/d09-portofino.jpg
+- 15 | hzphoto | Cascais kayalık kıyısı · Portekiz (gerçek) | m/d09-cascais.jpg
+- 15 | hzinfo now | Arsin şimdi · live weather | —
+- 15 | hzphoto | Positano · Amalfi Kıyısı (gerçek) | m/d09-positano.jpg
+- 15 | hzphoto | Villa Cimbrone terası · Ravello (gerçek) | m/d09-ravello-terrace.jpg
+- 15 | hzinfo forecast | Bu gece ve yarın · forecast | —
+- 15 | hzphoto | Es Vedrà · İbiza (gerçek) | m/d09-ibiza.jpg
+- 15 | hzfact | 400 m | m/d09-ibiza.jpg
+- 15 | hzinfo sea | Karadeniz · Black Sea | —
+- 15 | hzphoto | Portofino limanı · tekneler (gerçek) | m/d09-portofino.jpg
+- 15 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 15 | hzphoto | Cascais · Atlantik (gerçek) | m/d09-cascais.jpg
+- 15 | hzinfo fx | Döviz · exchange rates | —
+
+### 16:40–17:30 · Altın saat · Mediterranean Sunset — Capri, Taormina, Positano
+- 16 | hzcard | Altın saat | m/d09-capri-sunset.jpg
+- 16 | hzphoto | Faraglioni, gün batımı · Capri (gerçek) | m/d09-capri-sunset.jpg
+- 16 | hzinfo sunmoon | Güneş ve ay · sun and moon | —
+- 16 | hzphoto | Isola Bella, gün batımı · Taormina (gerçek) | m/d09-taormina-sunset.jpg
+- 16 | hzphoto | İbiza, gün batımı (gerçek) | m/d09-ibiza-sunset.jpg
+- 16 | hzinfo now | Arsin şimdi · live weather | —
+- 16 | hzphoto | Positano, alacakaranlık · Amalfi (gerçek) | m/d09-positano-dusk.jpg
+- 16 | hzphoto | Mikonos, alacakaranlık (gerçek) | m/d09-mykonos-dusk.jpg
+- 16 | hzinfo forecast | Bu gece ve yarın · forecast | —
+- 16 | hzfact | 16:51 | —
+
+### 17:30–19:30 · Gece lounge · Şömine ve çatı terası
+- 17 | hzcard | İyi akşamlar | m/d09-giardino-fire.jpg
+- 17 | hzphoto | Dağ oteli lounge, şömine (gerçek) | m/d09-giardino-fire.jpg
+- 17 | hzphoto | Lizbon, gece · São Pedro de Alcântara (gerçek) | m/d09-lisbon-night.jpg
+- 17 | hzinfo now | Arsin şimdi · live weather | —
+- 17 | hzphoto | Çatı lounge, gece (gerçek) | m/d09-rooftop-lounge.jpg
+- 17 | hzphoto | Mount Washington Hotel lounge, şömine (gerçek) | m/d09-mw-lounge.jpg
+- 17 | hzinfo forecast | Bu gece ve yarın · forecast | —
+- 17 | hzphoto | Karlı sokak, gece · Montreal (gerçek) | m/d09-snow-lamps.jpg
+- 17 | hzinfo sea | Karadeniz · Black Sea | —
+- 17 | hzphoto | Şömine, lounge (gerçek) | m/d09-giardino-fire.jpg
+- 17 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 17 | hzphoto | Lizbon, gece (gerçek) | m/d09-lisbon-night.jpg
+- 17 | hzinfo fx | Döviz · exchange rates | —
+
+### 19:30–22:00 · Penthouse · Seul, Doha, gece silüetleri
+- 19 | hzcard | Penthouse | m/d09-seoul-night.jpg
+- 19 | hzphoto | Seul, gece · Namsan’dan (gerçek) | m/d09-seoul-night.jpg
+- 19 | hzphoto | Doha, gece · Dhow limanı (gerçek) | m/d09-doha-night.jpg
+- 19 | hzinfo now | Arsin şimdi · live weather | —
+- 19 | hzphoto | Yüksek kuleler, gece (gerçek) | m/d09-highrise-night.jpg
+- 19 | hzphoto | Çatı lounge, gece (gerçek) | m/d09-rooftop-lounge.jpg
+- 19 | hzinfo forecast | Bu gece ve yarın · forecast | —
+- 19 | hzphoto | Lizbon, gece (gerçek) | m/d09-lisbon-night.jpg
+- 19 | hzfact | 555 m | —
+- 19 | hzinfo sea | Karadeniz · Black Sea | —
+- 19 | hzphoto | Doha, gece (gerçek) | m/d09-doha-night.jpg
+- 19 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 19 | hzphoto | Seul, gece (gerçek) | m/d09-seoul-night.jpg
+- 19 | hzinfo sunmoon | Güneş ve ay · sun and moon | —
+
+### 22:00–01:00 · Kış gecesi · Kar, ay ışığı ve şömine
+- 22 | hzcard | Kış gecesi | m/d09-matterhorn-night.jpg
+- 22 | hzphoto | Matterhorn, ay ışığında (gerçek) | m/d09-matterhorn-night.jpg
+- 22 | hzphoto | Karlı sokak lambaları, gece (gerçek) | m/d09-snow-lamps.jpg
+- 22 | hzinfo now | Arsin şimdi · live weather | —
+- 22 | hzphoto | Şömine, lounge (gerçek) | m/d09-giardino-fire.jpg
+- 22 | hzphoto | Seul, gece (gerçek) | m/d09-seoul-night.jpg
+- 22 | hzinfo forecast | Bu gece ve yarın · forecast | —
+- 22 | hzphoto | Lounge, şömine (gerçek) | m/d09-mw-lounge.jpg
+- 22 | hzfact | 4.478 m | m/d09-matterhorn-night.jpg
+- 22 | hzinfo sea | Karadeniz · Black Sea | —
+- 22 | hzphoto | Yüksek kuleler, gece (gerçek) | m/d09-highrise-night.jpg
+- 22 | hzinfo clocks | Dünya saatleri · world clocks | —
+- 22 | hzphoto | Matterhorn, gece (gerçek) | m/d09-matterhorn-night.jpg
+- 22 | hzphoto | Karlı gece (gerçek) | m/d09-snow-lamps.jpg
+- 22 | hzinfo fx | Döviz · exchange rates | —
+
 ## 2026-12-08 (rev 120, ilk kar · first-snow evening 17:30–01:00, days/2026-12-08.json) · Tuesday · M alone · penthouse jazz house city nights + snowy nights
 
 At 17:38 M said: “I’ve seen these photos. Show me new things, new ideas please.” Today was his first snow at the villa. All stills are new d08-* photos (none in earlier day files). Visuals follow “Sadece Sen – Evening 8 Dec” (NYC Rooftop, Stockholm, Dubai, San Francisco Skyline, Bangkok, Miami, Los Angeles penthouse, Calabasas, Hollywood After Dark, Groovy Jazz House Mix). New live card: hzinfo kind snow (Arsin snow forecast from hourly snowfall, hourly.js v91). No quizzes, no name cards, no YouTube, no football, night only. No licensed Black Sea winter-night coast photo and no Calabasas night photo were found; the Calabasas block uses LA hills at night, captioned as Los Angeles.

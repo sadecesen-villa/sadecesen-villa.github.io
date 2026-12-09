@@ -1415,3 +1415,28 @@ m/d08-miami-sky.jpg — Miami night skyline by Don Ramey Logan.jpg — Don Ramey
 m/d08-la-hills.jpg — LosAngeles03.jpg — Thomas Pintaric — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:LosAngeles03.jpg
 m/d08-griffith.jpg — Skyline from Griffith Observatory.jpg — Dancorona21 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Skyline_from_Griffith_Observatory.jpg
 m/d08-firelounge.jpg — Fireplace, Lounge, Railway Inn, Spofforth, North Yorkshire (3rd November 2018).jpg — Mtaylor848 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Fireplace,_Lounge,_Railway_Inn,_Spofforth,_North_Yorkshire_(3rd_November_2018).jpg
+
+## Rev 121 · 2026-12-09 afternoon into night (sunny Mediterranean afternoon, golden hour, winter lounge night, 13:15–01:00, days/2026-12-09.json)
+m/d09-capri.jpg — Capri VI - Flickr - hannes-flo.jpg — Hannes Flo — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Capri_VI_-_Flickr_-_hannes-flo.jpg
+m/d09-anacapri.jpg — Capri harbour from Anacapri 2013.jpg — Berthold Werner — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Capri_harbour_from_Anacapri_2013.jpg
+m/d09-kackar-snow.jpg — Kaçkarlarda Kış.jpg — Engin Tavlı — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Ka%C3%A7karlarda_K%C4%B1%C5%9F.jpg
+m/d09-ayder-snow.jpg — 2024-02-25 View of mountains near Ayder 7.jpg — Alexkom000 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2024-02-25_View_of_mountains_near_Ayder_7.jpg
+m/d09-cascais.jpg — Sea coast in Cascais, Portugal, 20250606 1746 0379.jpg — Jakub Hałun — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Sea_coast_in_Cascais,_Portugal,_20250606_1746_0379.jpg
+m/d09-portofino.jpg — Portofino port 1.jpg — Andrzej Otrębski — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Portofino_port_1.jpg
+m/d09-positano.jpg — Positano (Italy) 04.jpg — Bernard Gagnon — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Positano_(Italy)_04.jpg
+m/d09-ibiza.jpg — 2. Es Vedrà i es Vedranell (Eivissa).jpg — Vicenç Salvador Torres Guerola — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:2._Es_Vedr%C3%A0_i_es_Vedranell_(Eivissa).jpg
+m/d09-ravello-terrace.jpg — Ravello - Villa Cimbrone (4786629694).jpg — Greg Willis — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Ravello_-_Villa_Cimbrone_(4786629694).jpg
+m/d09-capri-sunset.jpg — Capri-Faraglioni 2024.jpg — KMatzdorff — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Capri-Faraglioni_2024.jpg
+m/d09-taormina-sunset.jpg — Isola Bella and Mazzaro bay at sunset, Taormina, Sicily, 2018.jpg — VanSky Studio — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Isola_Bella_and_Mazzaro_bay_at_sunset,_Taormina,_Sicily,_2018.jpg
+m/d09-ibiza-sunset.jpg — Ibiza-Sunset.jpg — acediscovery — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Ibiza-Sunset.jpg
+m/d09-positano-dusk.jpg — Positano Sunset.JPG — JeCCo — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Positano_Sunset.JPG
+m/d09-mykonos-dusk.jpg — Mykonos Sunset (53808410595).jpg — Mustang Joe — CC0 — https://commons.wikimedia.org/wiki/File:Mykonos_Sunset_(53808410595).jpg
+m/d09-giardino-fire.jpg — Giardino Mountain fireplace and lounge - panoramio.jpg — Walter Schärer — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Giardino_Mountain_fireplace_and_lounge_-_panoramio.jpg
+m/d09-mw-lounge.jpg — Lounge Fireplace, Mount Washington Hotel, Bretton Woods, NH.jpg — w_lemay — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Lounge_Fireplace,_Mount_Washington_Hotel,_Bretton_Woods,_NH.jpg
+m/d09-lisbon-night.jpg — View of Lisbon at night from São Pedro de Alcântara, 2010.jpg — DimiTalen — CC0 — https://commons.wikimedia.org/wiki/File:View_of_Lisbon_at_night_from_S%C3%A3o_Pedro_de_Alc%C3%A2ntara,_2010.jpg
+m/d09-rooftop-lounge.jpg — DFC 5166 Rooftop lounge glow overlooking Pattayas coastline at night - city lights stretching into the horizon.jpg — PattayaPatrol — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:DFC_5166_Rooftop_lounge_glow_overlooking_Pattayas_coastline_at_night_-_city_lights_stretching_into_the_horizon.jpg
+m/d09-snow-lamps.jpg — Street lamps on a snowy corner of Rue Ontario at night, Montreal.jpg — Wilfredo Rodríguez (Wilfredor) — CC0 — https://commons.wikimedia.org/wiki/File:Street_lamps_on_a_snowy_corner_of_Rue_Ontario_at_night,_Montreal.jpg
+m/d09-seoul-night.jpg — Seoul city skyline at night from Namsan Mountain (49174548523).jpg — Matt Kieffer — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Seoul_city_skyline_at_night_from_Namsan_Mountain_(49174548523).jpg
+m/d09-doha-night.jpg — Doha Dhow Harbour Skyline View at Night 03.jpg — Zairon — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Doha_Dhow_Harbour_Skyline_View_at_Night_03.jpg
+m/d09-highrise-night.jpg — DZ6 1690 Moonlit high-rises tower over a quiet cityscape their windows glowing against the night sky.jpg — PattayaPatrol — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:DZ6_1690_Moonlit_high-rises_tower_over_a_quiet_cityscape_their_windows_glowing_against_the_night_sky.jpg
+m/d09-matterhorn-night.jpg — Matterhorn by Moonlight (26657356427).jpg — Willi Winzig — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Matterhorn_by_Moonlight_(26657356427).jpg
