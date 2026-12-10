@@ -1,3 +1,127 @@
+## 2026-12-10 (rev 121, "Kış Işıkları" winter-lights evening 17:00–01:45, days/2026-12-10.json) · Thursday · M alone · Lounge 777 penthouse jazz house ("Sadece Sen – Afternoon 10 Dec")
+
+M said at ~17:20: “The tv is on now. I want you to rethink and make and do new things in the tv please.” New December angle (not another skyline night): European Christmas-season squares, rivers and bridges at dusk, warm windows in the snow, quiet stone and library nights, the winter night sky in the new-moon week (earthshine, Geminids 13–14 Dec, Orion Nebula, Pleiades/Ülker, Andromeda, Saturn, Jupiter, halo, light pillars, solstice 21 Dec) and auroras. 70 new m/d10-* Commons photos (a few replayed after midnight), none used 3–9 Dec; no skylines, no Manhattan/LA/Dubai/Singapore/Seoul/Doha/Monaco/Venice/Amsterdam/Zurich/Matterhorn/Lofoten repeats; no generators (illustrated scenes), no quizzes, no name cards, no YouTube, no football. Calm content from 21:45. Facts used: Strasbourg market 1570, Tallinn tree 1441 (claim), Chain Bridge 1849, Bryggen UNESCO 1979, Shirakawa-gō UNESCO 1995, Tromsø polar night, Trinity Long Room 200,000 books, earthshine, Geminids/Phaethon, Pleiades 444 ly, winter solstice 21 Dec, aurora ~100 km.
+
+### 17:00–18:45 · Kış Işıkları · Winter Lights — Avrupa’da Noel ışıkları
+- 17 | hzphoto | Helsinki Katedrali, Noel pazarının ışıkları ve upuzun bir kış akşamı. | m/d10-helsinki-0.jpg
+- 17 | hzinfo | now
+- 17 | hzphoto | Strazburg Katedrali, mavi saatte — dar kulesi Noel pazarının üstünde yükselir. | m/d10-strasbourg-2.jpg
+- 17 | hzfact | 1570 Strazburg · Strasbourg
+- 17 | hzphoto | Lyon’da Işık Festivali: her Aralık, şehrin meydanları ve cepheleri ışıkla boyanır. | m/d10-lyon-0.jpg
+- 17 | hzphoto | Bellecour Meydanı’nda XIV. Louis heykeli, ışık festivalinin maviliği içinde. | m/d10-lyon2-1.jpg
+- 17 | hzinfo | forecast
+- 17 | hzphoto | Tallinn’de Noel pazarı — karanlık gökyüzünün altında küçük ahşap evler ve bir ışıklı ağaç. | m/d10-tallinn-0.jpg
+- 17 | hzfact | 1441 Tallinn
+- 17 | hzphoto | Colmar’da kış akşamı: kanalın kıyısında aydınlık bir pazar yeri ve Noel süsleri. | m/d10-colmar-0.jpg
+- 17 | hzphoto | Colmar’ın Küçük Venedik’inde köprü ve kanal — mavi ve mor ışıklar suda yansır. | m/d10-colmar-night-0.jpg
+- 17 | hzphoto | Rothenburg ob der Tauber’de Noel pazarı — yarı ahşap evler ve akşam ışığında bir çam ağacı | m/d10-rothenburg-2.jpg
+- 17 | hzphoto | Brüksel’in Grand-Place meydanı Noel’de: Belediye Sarayı’nın sivri kulesi ve dev bir ışıklı | m/d10-brussels-0.jpg
+- 17 | hzinfo | clocks
+- 17 | hzphoto | Salzburg’da Christkindlmarkt — ışık dizileri, barakalar ve eski şehrin siluet çizgisi. | m/d10-salzburg-2.jpg
+- 17 | hzphoto | Brugge’de Noel pazarı: ortaçağ cepheleri önünde beyaz bir ışık ağacı. | m/d10-bruges-0.jpg
+- 17 | hzinfo | sunmoon
+- 17 | hzphoto | Kopenhag’ın Tivoli Bahçeleri’nde Noel ışıkları — ağaçların arasında ışıklı bir yürüyüş yol | m/d10-tivoli-1.jpg
+- 17 | hzphoto | Viyana Belediye Sarayı’nın önünde Noel pazarı — gotik kule ve geceye yayılan ışık. | m/d10-vienna-belvedere-1.jpg
+- 17 | hzphoto | Münster’de Prinzipalmarkt: sıra sıra üçgen alınlıklı evler, gece vitrin ışıklarıyla. | m/d10-opera-xmas-2.jpg
+
+### 18:45–20:15 · Nehirler ve Köprüler · Rivers & Bridges — kıyıda akşam ışıkları
+- 18 | hzphoto | Tuna’nın üstünde Zincirli Köprü — ışıklar suya iner, nehir yavaşça akar. | m/d10-chainbridge-0.jpg
+- 18 | hzfact | 1849 Budapeşte · Budapest
+- 18 | hzphoto | Tower Bridge, alacakaranlıkta — Thames’in üzerinde mavi bir gökyüzü ve sıcak pencereler. | m/d10-tower-bridge-0.jpg
+- 18 | hzinfo | sea
+- 18 | hzphoto | Seine kıyısında akşam: Notre-Dame’ın siluet çizgisi ve suya düşen ışıklar. | m/d10-paris-night-0.jpg
+- 18 | hzphoto | Brugge’de bir kanal ve taş köprü — gece, su aynası gibi sakin. | m/d10-bruges-canal-0.jpg
+- 18 | hzphoto | Gent’te Graslei rıhtımı: sıra sıra tarihî evler suda yansır. | m/d10-ghent-0.jpg
+- 18 | hzphoto | Hamburg’da Speicherstadt: kırmızı tuğla depolar ve su kanalları, mavi saatte. | m/d10-speicherstadt-1.jpg
+- 18 | hzphoto | Ljubljana’da nehir kıyısı — mavi bir akşam ve suya düşen ışıklar. | m/d10-ljubljana-2.jpg
+- 18 | hzinfo | fx
+- 18 | hzphoto | Lucerne’de ahşap Kapellbrücke ve su kulesi, dolunay doğarken. | m/d10-lucerne-2.jpg
+- 18 | hzphoto | Lucerne’de bir kış ışık festivali: köprü ve kule maviye boyanır. | m/d10-lucerne-0.jpg
+- 18 | hzphoto | Arno Nehri’nin üstünde Ponte Vecchio, akşamın son ışığında. | m/d10-pontevecchio-0.jpg
+- 18 | hzphoto | Salzburg’un eski şehri ve nehir, mavi saatte — tepede kale görünür. | m/d10-salzburg-fort-2.jpg
+- 18 | hzphoto | Lüksemburg’da vadiye kıvrılan yollar ve alt şehrin ışıkları, akşamın mavisinde. | m/d10-luxembourg-0.jpg
+- 18 | hzinfo | now
+- 18 | hzphoto | Bergen’de Bryggen: renkli ahşap evler ve ışıkların ıslak taşta yansıması. | m/d10-bergen-0.jpg
+- 18 | hzfact | 1979 Bergen
+- 18 | hzphoto | Paris’te Concorde Meydanı: Obelisk, sokak lambaları ve uzakta Eyfel Kulesi. | m/d10-eiffel-snow-1.jpg
+- 18 | hzinfo | forecast
+
+### 20:15–21:45 · Karda Sıcak Pencereler · Warm Windows in the Snow
+- 20 | hzphoto | Shirakawa-gō’da karla kaplı dik çatılı evler — pencerelerinde ılık bir ışık. | m/d10-shirakawa-2.jpg
+- 20 | hzfact | 1995 Shirakawa-gō
+- 20 | hzphoto | Gece karlı vadi: evlerin pencerelerinden süzülen ışık. | m/d10-shirakawa-0.jpg
+- 20 | hzinfo | snow
+- 20 | hzphoto | Karlı ormanın içinde tek bir ahşap kulübe — içeride ışık yanıyor. | m/d10-cabin-fin-0.jpg
+- 20 | hzphoto | Işıkla aydınlatılmış köy, karın içinde — sessiz ve düzenli bir gece. | m/d10-shirakawa-1.jpg
+- 20 | hzphoto | Lofoten’de Reine: karlı dağlar, sakin bir fiyort ve kıyıdaki sıcak ışıklar. | m/d10-fjord-winter-0.jpg
+- 20 | hzinfo | clocks
+- 20 | hzphoto | Tromsø kışın yukarıdan: kar, fiyort ve binlerce sakin pencere. | m/d10-tromso-1.jpg
+- 20 | hzfact | 2 ay Tromsø
+- 20 | hzphoto | Himalaya’da Namche Bazaar: dağın dibinde yanan evler ve yıldızlı bir gece. | m/d10-snow-town-night-0.jpg
+- 20 | hzphoto | Dülmen’de kar, taş duvar ve ışıklı pencereler — mavi saatin sessizliği. | m/d10-blue-hour-snow-1.jpg
+- 20 | hzinfo | sea
+- 20 | hzphoto | Dülmen’de karlı bir sokak ve ışıklı vitrinler. | m/d10-glogowski-0.jpg
+- 20 | hzinfo | now
+
+### 21:45–23:00 · Taş ve Sessizlik · Stone & Silence — sakin gece mimarisi
+- 21 | hzphoto | Oxford’da Radcliffe Camera: yuvarlak bir kütüphane, mavi bir gecenin altında. | m/d10-radcliffe-0.jpg
+- 21 | hzphoto | Cambridge’de King’s College Şapeli, projektör ışığında — gotik taş, karanlık gökyüzü. | m/d10-kings-college-2.jpg
+- 21 | hzphoto | Dublin’de Long Room: sessiz bir kütüphane, tavana kadar eski kitaplar. | m/d10-longroom-0.jpg
+- 21 | hzfact | 200.000 Dublin
+- 21 | hzinfo | forecast
+- 21 | hzphoto | Edinburgh Kalesi, geceye karşı beyazca aydınlık — kaya üstünde sessiz bir siluet. | m/d10-edcastle-0.jpg
+- 21 | hzphoto | Heidelberg’de Eski Köprü ve tepedeki şato — nehre yansıyan ışıklar. | m/d10-heidelberg-2.jpg
+- 21 | hzphoto | Bratislava Kalesi mavi gecede — Tuna’nın üstünde beyaz bir yapı. | m/d10-bratislava-0.jpg
+- 21 | hzinfo | clocks
+- 21 | hzphoto | Bir çam dalında bulanık ışıklar — sıcak ve yumuşak bir gece. | m/d10-xmas-bokeh-0.jpg
+- 21 | hzphoto | Bir fenerin üstünde biriken kar — gecenin en küçük ışığı. | m/d10-lantern-snow-1.jpg
+- 21 | hzphoto | Karlı bir dağın üstünde ay yükseliyor — dünyayı mavi bir ışık kaplıyor. | m/d10-moonrise-snow-0.jpg
+- 21 | hzphoto | Hohensalzburg Kalesi alacakaranlıkta — Avrupa’nın en büyük ortaçağ kalelerinden biri. | m/d10-salzburg-fort-0.jpg
+- 21 | hzphoto | Gece Český Krumlov: kıvrılan nehir, çatılar ve tepedeki şato. | m/d10-krumlov-1.jpg
+- 21 | hzphoto | Rothenburg ob der Tauber’de Markus Kulesi, alacakaranlıkta mavi bir gökyüzünün altında. | m/d10-rothenburg-0.jpg
+- 21 | hzphoto | Lübeck’in ortaçağ kapısı Holstentor gece — iki yuvarlak kulesi ve sakin bir meydan. | m/d10-lubeck-2.jpg
+- 21 | hzinfo | sunmoon
+
+### 23:00–00:15 · Gece Gökyüzü · The Night Sky — yeni ay haftasında kış göğü
+- 23 | hzphoto | Ay’ın ince hilali — karanlık kısmı Dünya’dan yansıyan ışıkla belli belirsiz parlar. | m/d10-crescent-1.jpg
+- 23 | hzfact | Küllü ışık Ay · The Moon
+- 23 | hzphoto | Geminid meteor yağmuru bir gözlemevinin üstünde — gökyüzüne çizilen ince çizgiler. | m/d10-geminid-0.jpg
+- 23 | hzfact | 13–14 Aralık Geminidler · Geminids
+- 23 | hzinfo | sunmoon
+- 23 | hzphoto | Orion Bulutsusu, Hubble Uzay Teleskobu’nun gözünden — yıldızların doğduğu gaz bulutu. | m/d10-orionneb-0.jpg
+- 23 | hzphoto | Ülker yıldız kümesi (Pleiades): genç, mavi yıldızlar ve onları saran ince toz. | m/d10-pleiades-0.jpg
+- 23 | hzfact | ~444 ışık yılı Ülker · Pleiades
+- 23 | hzphoto | Andromeda Galaksisi — 2,5 milyon ışık yıl ötede bir yıldız adası. | m/d10-andromeda-0.jpg
+- 23 | hzphoto | Karlı bir tepede Samanyolu ve gözlemevi kubbeleri — ESO’nun La Silla gözlemevi. | m/d10-milkyway-alps-0.jpg
+- 23 | hzinfo | clocks
+- 23 | hzphoto | Satürn ve halkaları, Cassini uzay aracından — bu kış akşamları güney göğünde görülebilir. | m/d10-saturn-2.jpg
+- 23 | hzphoto | Jüpiter’in mavi girdapları, Juno uzay aracının gözünden. | m/d10-jupiter-0.jpg
+- 23 | hzphoto | Ay’ın çevresinde 22 derecelik halka — yüksek bulutlardaki buz kristallerinin ışığı kırması | m/d10-moon-halo-1.jpg
+- 23 | hzphoto | Krakov’da Wawel Kalesi’nin üstünde alacakaranlıkta bir hilal. | m/d10-crescent2-1.jpg
+- 23 | hzfact | 21 Aralık Kış gündönümü · Winter solstice
+- 23 | hzphoto | Dünya’dan yansıyan ışıkla belirginleşen ince hilal. | m/d10-crescent-0.jpg
+- 23 | hzphoto | Soğuk havada buz kristalleri, şehir ışıklarını gökyüzüne doğru sütunlar gibi uzatıyor. | m/d10-pillars-0.jpg
+
+### 00:15–01:45 · Kuzey Işıkları ve Uyku Öncesi Sessizlik · Aurora and a Quiet Night
+- 00 | hzphoto | İzlanda’da karlı ovanın üstünde yeşil kuzey ışıkları. | m/d10-aurora-ice-1.jpg
+- 00 | hzphoto | Karla örtülü bir kulübenin penceresinde ışık, üstünde yeşil kuzey ışıkları. | m/d10-aurora-sky-2.jpg
+- 00 | hzphoto | İsveç’te Abisko üzerinde yeşil bir ışık şeridi — dağın üstünden akıyor. | m/d10-aurora-sweden-1.jpg
+- 00 | hzfact | ~100 km Aurora
+- 00 | hzphoto | Alaska’da bir kulübenin üstünde kuzey ışıkları — kar, sessizlik ve yıldızlar. | m/d10-cabin-aurora-0.jpg
+- 00 | hzphoto | Dağların ve göldeki yansımasının üstünde soluk yeşil bir kuzey ışığı. | m/d10-aurora-sky-3.jpg
+- 00 | hzinfo | now
+- 00 | hzphoto | İzlanda’da küçük bir beyaz kilisenin üstünde kuzey ışıkları. | m/d10-snowy-church-0.jpg
+- 00 | hzphoto | Abisko Milli Parkı’nda kıvrılan yeşil bir aurora — gökyüzünde yavaş bir dans. | m/d10-aurora-sweden-3.jpg
+- 00 | hzphoto | Kar, çıplak bir ağaç ve gökyüzünde dalgalanan yeşil ve mor ışık. | m/d10-aurora-tromso-0.jpg
+- 00 | hzinfo | forecast
+- 00 | hzphoto | Karlı bir tepede Samanyolu ve gözlemevi kubbeleri — ESO’nun La Silla gözlemevi. | m/d10-milkyway-alps-0.jpg
+- 00 | hzinfo | sunmoon
+- 00 | hzphoto | Orion Bulutsusu, Hubble Uzay Teleskobu’nun gözünden — yıldızların doğduğu gaz bulutu. | m/d10-orionneb-0.jpg
+- 00 | hzphoto | Karlı bir dağın üstünde ay yükseliyor — dünyayı mavi bir ışık kaplıyor. | m/d10-moonrise-snow-0.jpg
+- 00 | hzphoto | Ülker yıldız kümesi (Pleiades): genç, mavi yıldızlar ve onları saran ince toz. | m/d10-pleiades-0.jpg
+- 00 | hzphoto | Bir fenerin üstünde biriken kar — gecenin en küçük ışığı. | m/d10-lantern-snow-1.jpg
+- 00 | hzphoto | Andromeda Galaksisi — 2,5 milyon ışık yıl ötede bir yıldız adası. | m/d10-andromeda-0.jpg
+
 ## 2026-12-09 (rev 121, sunny afternoon into a winter lounge night 13:15–01:00, days/2026-12-09.json) · Wednesday · M alone · Lounge 777 sunset sets (Capri, Cascais, Portofino, Ibiza)
 
 M turned the TV on at about 13:05, sitting in the glass winter garden with coffee on a bright sunny day after his first snow. Daylight Mediterranean coasts, a Ravello terrace and sunny snowy mountains 13:15–16:40; golden hour 16:40–17:30 around the 16:51 sunset; night only from 17:30 (lounge fireplaces, rooftop lounge, Lisbon, Seoul and Doha penthouse skylines, Matterhorn by moonlight, snowy street lamps) until 01:00. All 23 stills are new m/d09-* Commons photos, none used in earlier revs. Live info mixed in. No quizzes, no name cards, no YouTube, no football.

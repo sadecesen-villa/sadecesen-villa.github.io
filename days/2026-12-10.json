@@ -1,0 +1,1101 @@
+{
+ "_note": "Thursday 10 Dec 2026 evening, Rev 121. M is alone (no name cards). A new December angle on the Lounge 777 penthouse jazz house: \"Kış Işıkları\" — 56 new d10-* Commons photos (nothing from 3–9 Dec): European Christmas-season squares (Helsinki, Strasbourg, Lyon, Tallinn, Colmar, Brussels, Salzburg, Bruges, Tivoli, Vienna, Münster), rivers and bridges at dusk (Budapest, London, Paris, Ghent, Lucerne, Florence, Bergen), warm windows in the snow (Shirakawa-gō, Tromsø, Reine, Namche Bazaar), stone and silence (Oxford, Cambridge, Dublin, Edinburgh, Heidelberg, Bratislava), the winter night sky in the new-moon week (earthshine, Geminids, Orion Nebula, Pleiades, Andromeda, Saturn) and auroras. Live info cards mixed in; calm generators from 21:45. No quizzes, no YouTube, no football, no name cards.",
+ "rev": 121,
+ "sets": [
+  {
+   "id": "h-12-10-winter-lights",
+   "name": "Kış Işıkları · Winter Lights — Avrupa’da Noel ışıkları",
+   "from": "2026-12-10T17:00",
+   "until": "2026-12-10T18:45",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d10-helsinki-0.jpg",
+     "lb": "Helsinki Katedrali · Finlandiya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Helsinki Katedrali, Noel pazarının ışıkları ve upuzun bir kış akşamı.",
+     "en": "Helsinki Cathedral, the lights of the Christmas market and a long winter evening.",
+     "cr": "Foto · Photo: JIP · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-strasbourg-2.jpg",
+     "lb": "Strazburg Katedrali · Fransa · Gerçek Fotoğraf · Real Photo",
+     "tr": "Strazburg Katedrali, mavi saatte — dar kulesi Noel pazarının üstünde yükselir.",
+     "en": "Strasbourg Cathedral at blue hour — its slender spire rises over the Christmas market.",
+     "cr": "Foto · Photo: kewl · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "1570",
+     "tr": "Strazburg’un Noel pazarı (Christkindelsmärik) 1570’ten beri kuruluyor — Avrupa’nın en eski Noel pazarlarından biri.",
+     "en": "Strasbourg’s Christmas market (Christkindelsmärik) has been held since 1570 — one of the oldest in Europe.",
+     "src": "Strazburg · Strasbourg",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d10-strasbourg-2.jpg"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d10-lyon-0.jpg",
+     "lb": "Terreaux Meydanı, Fête des Lumières · Lyon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lyon’da Işık Festivali: her Aralık, şehrin meydanları ve cepheleri ışıkla boyanır.",
+     "en": "Lyon’s Festival of Lights: every December the city’s squares and façades are painted with light.",
+     "cr": "Foto · Photo: Corentin Eustacchi · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-lyon2-1.jpg",
+     "lb": "Bellecour Meydanı, Fête des Lumières · Lyon · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bellecour Meydanı’nda XIV. Louis heykeli, ışık festivalinin maviliği içinde.",
+     "en": "The statue of Louis XIV on Place Bellecour, bathed in the blue of the festival of lights.",
+     "cr": "Foto · Photo: Romainbehar · CC0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-tallinn-0.jpg",
+     "lb": "Belediye Meydanı · Tallinn · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tallinn’de Noel pazarı — karanlık gökyüzünün altında küçük ahşap evler ve bir ışıklı ağaç.",
+     "en": "Tallinn’s Christmas market — small wooden stalls and a lit tree under a dark sky.",
+     "cr": "Foto · Photo: Maasaak · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "1441",
+     "tr": "Tallinn, 1441’de Belediye Meydanı’na Avrupa’nın ilk herkese açık Noel ağacını diktiğini söyler.",
+     "en": "Tallinn claims to have put up Europe’s first public Christmas tree on its Town Hall Square in 1441.",
+     "src": "Tallinn",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d10-tallinn-0.jpg"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-colmar-0.jpg",
+     "lb": "Colmar · Alsace · Gerçek Fotoğraf · Real Photo",
+     "tr": "Colmar’da kış akşamı: kanalın kıyısında aydınlık bir pazar yeri ve Noel süsleri.",
+     "en": "A winter evening in Colmar: a lit market hall by the canal, dressed for Christmas.",
+     "cr": "Foto · Photo: 0x010C · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-colmar-night-0.jpg",
+     "lb": "Küçük Venedik · Colmar · Gerçek Fotoğraf · Real Photo",
+     "tr": "Colmar’ın Küçük Venedik’inde köprü ve kanal — mavi ve mor ışıklar suda yansır.",
+     "en": "A bridge and canal in Colmar’s Little Venice — blue and violet lights reflected in the water.",
+     "cr": "Foto · Photo: Gzen92 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-rothenburg-2.jpg",
+     "lb": "Rothenburg ob der Tauber · Almanya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Rothenburg ob der Tauber’de Noel pazarı — yarı ahşap evler ve akşam ışığında bir çam ağacı.",
+     "en": "The Christmas market in Rothenburg ob der Tauber — half-timbered houses and a tree in the evening light.",
+     "cr": "Foto · Photo: Mosquitivy · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-brussels-0.jpg",
+     "lb": "Grand-Place · Brüksel · Gerçek Fotoğraf · Real Photo",
+     "tr": "Brüksel’in Grand-Place meydanı Noel’de: Belediye Sarayı’nın sivri kulesi ve dev bir ışıklı ağaç.",
+     "en": "Brussels’ Grand-Place at Christmas: the spire of the Town Hall and a giant lit tree.",
+     "cr": "Foto · Photo: Mark Pegrum · CC BY-SA 2.0 · Wikimedia Commons",
+     "fit": "contain"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "Helsinki",
+       "Europe/Helsinki",
+       2,
+       "Helsinki"
+      ],
+      [
+       "Strazburg",
+       "Europe/Paris",
+       1,
+       "Strasbourg"
+      ],
+      [
+       "Londra",
+       "Europe/London",
+       0,
+       "London"
+      ]
+     ]
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-salzburg-2.jpg",
+     "lb": "Residenzplatz · Salzburg · Gerçek Fotoğraf · Real Photo",
+     "tr": "Salzburg’da Christkindlmarkt — ışık dizileri, barakalar ve eski şehrin siluet çizgisi.",
+     "en": "Salzburg’s Christkindlmarkt — strings of lights, stalls and the old town’s skyline.",
+     "cr": "Foto · Photo: Eweht · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-bruges-0.jpg",
+     "lb": "Brugge · Belçika · Gerçek Fotoğraf · Real Photo",
+     "tr": "Brugge’de Noel pazarı: ortaçağ cepheleri önünde beyaz bir ışık ağacı.",
+     "en": "Bruges Christmas market: a white tree of lights before the medieval façades.",
+     "cr": "Foto · Photo: DimiTalen · CC0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-tivoli-1.jpg",
+     "lb": "Tivoli Bahçeleri · Kopenhag · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kopenhag’ın Tivoli Bahçeleri’nde Noel ışıkları — ağaçların arasında ışıklı bir yürüyüş yolu.",
+     "en": "Christmas lights in Copenhagen’s Tivoli Gardens — a lit path between the trees.",
+     "cr": "Foto · Photo: Susanne Nilsson · CC BY-SA 2.0 · Wikimedia Commons",
+     "fit": "contain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-vienna-belvedere-1.jpg",
+     "lb": "Rathausplatz · Viyana · Gerçek Fotoğraf · Real Photo",
+     "tr": "Viyana Belediye Sarayı’nın önünde Noel pazarı — gotik kule ve geceye yayılan ışık.",
+     "en": "The Christmas market in front of Vienna’s City Hall — a Gothic tower and light spilling into the night.",
+     "cr": "Foto · Photo: Pavel.Shulekin · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-opera-xmas-2.jpg",
+     "lb": "Prinzipalmarkt · Münster · Gerçek Fotoğraf · Real Photo",
+     "tr": "Münster’de Prinzipalmarkt: sıra sıra üçgen alınlıklı evler, gece vitrin ışıklarıyla.",
+     "en": "Münster’s Prinzipalmarkt: rows of gabled houses glowing with shop-window light.",
+     "cr": "Foto · Photo: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "h-12-10-rivers-bridges",
+   "name": "Nehirler ve Köprüler · Rivers & Bridges — kıyıda akşam ışıkları",
+   "from": "2026-12-10T18:45",
+   "until": "2026-12-10T20:15",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d10-chainbridge-0.jpg",
+     "lb": "Zincirli Köprü · Budapeşte · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tuna’nın üstünde Zincirli Köprü — ışıklar suya iner, nehir yavaşça akar.",
+     "en": "The Chain Bridge over the Danube — the lights fall into the water, the river moves slowly.",
+     "cr": "Foto · Photo: Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "1849",
+     "tr": "Budapeşte’nin Zincirli Köprüsü 1849’da açıldı; Buda ile Pest’i birleştiren ilk kalıcı köprüdür.",
+     "en": "Budapest’s Chain Bridge opened in 1849 — the first permanent bridge joining Buda and Pest.",
+     "src": "Budapeşte · Budapest",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d10-chainbridge-0.jpg"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-tower-bridge-0.jpg",
+     "lb": "Tower Bridge · Londra · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tower Bridge, alacakaranlıkta — Thames’in üzerinde mavi bir gökyüzü ve sıcak pencereler.",
+     "en": "Tower Bridge at dusk — a blue sky over the Thames and warm windows.",
+     "cr": "Foto · Photo: Diliff · CC BY-SA 3.0 · Wikimedia Commons",
+     "fit": "contain"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-paris-night-0.jpg",
+     "lb": "Seine ve Notre-Dame · Paris · Gerçek Fotoğraf · Real Photo",
+     "tr": "Seine kıyısında akşam: Notre-Dame’ın siluet çizgisi ve suya düşen ışıklar.",
+     "en": "Evening on the Seine: the outline of Notre-Dame and lights falling onto the water.",
+     "cr": "Foto · Photo: Robin Stumm · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-bruges-canal-0.jpg",
+     "lb": "Brugge kanalı · Belçika · Gerçek Fotoğraf · Real Photo",
+     "tr": "Brugge’de bir kanal ve taş köprü — gece, su aynası gibi sakin.",
+     "en": "A canal and a stone bridge in Bruges — at night, the water as still as a mirror.",
+     "cr": "Foto · Photo: Kristof Zerbe · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-ghent-0.jpg",
+     "lb": "Graslei · Gent · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gent’te Graslei rıhtımı: sıra sıra tarihî evler suda yansır.",
+     "en": "Ghent’s Graslei quay: rows of historic houses reflected in the water.",
+     "cr": "Foto · Photo: Radek Kucharski · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-speicherstadt-1.jpg",
+     "lb": "Speicherstadt · Hamburg · Gerçek Fotoğraf · Real Photo",
+     "tr": "Hamburg’da Speicherstadt: kırmızı tuğla depolar ve su kanalları, mavi saatte.",
+     "en": "Hamburg’s Speicherstadt: red-brick warehouses and canals at blue hour.",
+     "cr": "Foto · Photo: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-ljubljana-2.jpg",
+     "lb": "Ljubljanica kıyısı · Ljubljana · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ljubljana’da nehir kıyısı — mavi bir akşam ve suya düşen ışıklar.",
+     "en": "The riverbank in Ljubljana — a blue evening and lights falling on the water.",
+     "cr": "Foto · Photo: János Korom Dr. from Wien, Austria · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-lucerne-2.jpg",
+     "lb": "Kapellbrücke · Lucerne · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lucerne’de ahşap Kapellbrücke ve su kulesi, dolunay doğarken.",
+     "en": "The wooden Chapel Bridge and Water Tower in Lucerne, as the moon rises.",
+     "cr": "Foto · Photo: 최광모 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-lucerne-0.jpg",
+     "lb": "LiLu Işık Festivali · Lucerne · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lucerne’de bir kış ışık festivali: köprü ve kule maviye boyanır.",
+     "en": "A winter light festival in Lucerne: the bridge and tower painted blue.",
+     "cr": "Foto · Photo: Roy Egloff · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-pontevecchio-0.jpg",
+     "lb": "Ponte Vecchio · Floransa · Gerçek Fotoğraf · Real Photo",
+     "tr": "Arno Nehri’nin üstünde Ponte Vecchio, akşamın son ışığında.",
+     "en": "The Ponte Vecchio over the Arno, in the last light of the evening.",
+     "cr": "Foto · Photo: Martin Falbisoner · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-salzburg-fort-2.jpg",
+     "lb": "Eski şehir ve kale · Salzburg · Gerçek Fotoğraf · Real Photo",
+     "tr": "Salzburg’un eski şehri ve nehir, mavi saatte — tepede kale görünür.",
+     "en": "Salzburg’s old town and river at blue hour — the fortress watches from the hill.",
+     "cr": "Foto · Photo: Uoaei1 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-luxembourg-0.jpg",
+     "lb": "Lüksemburg · Grund · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lüksemburg’da vadiye kıvrılan yollar ve alt şehrin ışıkları, akşamın mavisinde.",
+     "en": "Winding roads and the lights of the lower town in Luxembourg, in the blue of the evening.",
+     "cr": "Foto · Photo: Benh LIEU SONG · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-bergen-0.jpg",
+     "lb": "Bryggen rıhtımı · Bergen · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bergen’de Bryggen: renkli ahşap evler ve ışıkların ıslak taşta yansıması.",
+     "en": "Bryggen in Bergen: colourful wooden houses and their lights reflected on wet stone.",
+     "cr": "Foto · Photo: Svein Magne Tunli · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "1979",
+     "tr": "Bergen’in Bryggen rıhtımı 1979’da UNESCO Dünya Mirası Listesi’ne girdi; Hansa tüccarlarının ahşap evleri bugün de ayakta.",
+     "en": "Bergen’s Bryggen wharf joined UNESCO’s World Heritage List in 1979; the Hanseatic merchants’ wooden houses still stand.",
+     "src": "Bergen",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d10-bergen-0.jpg"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-eiffel-snow-1.jpg",
+     "lb": "Concorde Meydanı · Paris · Gerçek Fotoğraf · Real Photo",
+     "tr": "Paris’te Concorde Meydanı: Obelisk, sokak lambaları ve uzakta Eyfel Kulesi.",
+     "en": "Place de la Concorde in Paris: the obelisk, street lamps and, far away, the Eiffel Tower.",
+     "cr": "Foto · Photo: Pline · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    }
+   ]
+  },
+  {
+   "id": "h-12-10-warm-windows",
+   "name": "Karda Sıcak Pencereler · Warm Windows in the Snow",
+   "from": "2026-12-10T20:15",
+   "until": "2026-12-10T21:45",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d10-shirakawa-2.jpg",
+     "lb": "Shirakawa-gō · Japonya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Shirakawa-gō’da karla kaplı dik çatılı evler — pencerelerinde ılık bir ışık.",
+     "en": "Steep-roofed houses under snow in Shirakawa-gō — a warm light in their windows.",
+     "cr": "Foto · Photo: Yoshiyuki Ito · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "1995",
+     "tr": "Shirakawa-gō’nun dik, saman çatılı “gassho” evleri ağır karı kaydırsın diye böyle yapılmıştır; 1995’ten beri UNESCO Dünya Mirası’dır.",
+     "en": "The steep thatched “gassho” houses of Shirakawa-gō are built to shed heavy snow; they have been a UNESCO World Heritage Site since 1995.",
+     "src": "Shirakawa-gō",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d10-shirakawa-2.jpg"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-shirakawa-0.jpg",
+     "lb": "Shirakawa-gō, gece · Japonya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gece karlı vadi: evlerin pencerelerinden süzülen ışık.",
+     "en": "The snowy valley at night: light drifting from the windows of the houses.",
+     "cr": "Foto · Photo: Yoshiyuki Ito · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "snow"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-cabin-fin-0.jpg",
+     "lb": "Kulübe, gece · Alaska · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karlı ormanın içinde tek bir ahşap kulübe — içeride ışık yanıyor.",
+     "en": "A single wooden cabin in the snowy forest — a light on inside.",
+     "cr": "Foto · Photo: USFWSAlaska · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-shirakawa-1.jpg",
+     "lb": "Shirakawa-gō, ışıklı gece · Japonya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Işıkla aydınlatılmış köy, karın içinde — sessiz ve düzenli bir gece.",
+     "en": "The village lit up in the snow — a quiet, orderly night.",
+     "cr": "Foto · Photo: tsuda · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-fjord-winter-0.jpg",
+     "lb": "Reine · Lofoten, Norveç · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lofoten’de Reine: karlı dağlar, sakin bir fiyort ve kıyıdaki sıcak ışıklar.",
+     "en": "Reine in the Lofoten Islands: snowy mountains, a calm fjord and warm lights on the shore.",
+     "cr": "Foto · Photo: Mike Jensen · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "Oslo",
+       "Europe/Oslo",
+       1,
+       "Oslo"
+      ],
+      [
+       "Reykjavik",
+       "Atlantic/Reykjavik",
+       0,
+       "Reykjavik"
+      ],
+      [
+       "Tokyo",
+       "Asia/Tokyo",
+       9,
+       "Tokyo"
+      ]
+     ]
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-tromso-1.jpg",
+     "lb": "Tromsø · Norveç · Gerçek Fotoğraf · Real Photo",
+     "tr": "Tromsø kışın yukarıdan: kar, fiyort ve binlerce sakin pencere.",
+     "en": "Tromsø in winter from above: snow, the fjord and thousands of quiet windows.",
+     "cr": "Foto · Photo: Smitra0 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "2 ay",
+     "tr": "Tromsø’de güneş, yaklaşık iki ay boyunca ufkun üstüne çıkmaz — buna kutup gecesi denir.",
+     "en": "In Tromsø the sun stays below the horizon for about two months — this is the polar night.",
+     "src": "Tromsø",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d10-tromso-1.jpg"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-snow-town-night-0.jpg",
+     "lb": "Namche Bazaar, gece · Nepal · Gerçek Fotoğraf · Real Photo",
+     "tr": "Himalaya’da Namche Bazaar: dağın dibinde yanan evler ve yıldızlı bir gece.",
+     "en": "Namche Bazaar in the Himalayas: lit houses at the foot of the mountain under a starry night.",
+     "cr": "Foto · Photo: Megaurab09 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-blue-hour-snow-1.jpg",
+     "lb": "Dülmen · Almanya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dülmen’de kar, taş duvar ve ışıklı pencereler — mavi saatin sessizliği.",
+     "en": "Snow, stone walls and lit windows in Dülmen — the hush of the blue hour.",
+     "cr": "Foto · Photo: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-glogowski-0.jpg",
+     "lb": "Dülmen, kış · Almanya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dülmen’de karlı bir sokak ve ışıklı vitrinler.",
+     "en": "A snowy street in Dülmen and lit shop windows.",
+     "cr": "Foto · Photo: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    }
+   ]
+  },
+  {
+   "id": "h-12-10-stone-silence",
+   "name": "Taş ve Sessizlik · Stone & Silence — sakin gece mimarisi",
+   "from": "2026-12-10T21:45",
+   "until": "2026-12-10T23:00",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d10-radcliffe-0.jpg",
+     "lb": "Radcliffe Camera · Oxford · Gerçek Fotoğraf · Real Photo",
+     "tr": "Oxford’da Radcliffe Camera: yuvarlak bir kütüphane, mavi bir gecenin altında.",
+     "en": "The Radcliffe Camera in Oxford: a round library under a deep blue night.",
+     "cr": "Foto · Photo: chensiyuan · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-kings-college-2.jpg",
+     "lb": "King’s College Şapeli · Cambridge · Gerçek Fotoğraf · Real Photo",
+     "tr": "Cambridge’de King’s College Şapeli, projektör ışığında — gotik taş, karanlık gökyüzü.",
+     "en": "King’s College Chapel in Cambridge, floodlit — Gothic stone against a dark sky.",
+     "cr": "Foto · Photo: Mark Williamson · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d10-longroom-0.jpg",
+     "lb": "Long Room, Trinity College · Dublin · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dublin’de Long Room: sessiz bir kütüphane, tavana kadar eski kitaplar.",
+     "en": "The Long Room in Dublin: a hushed library, old books up to the ceiling.",
+     "cr": "Foto · Photo: Diliff · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "200.000",
+     "tr": "Dublin’deki Trinity College Long Room’da yaklaşık 200.000 eski kitap durur.",
+     "en": "About 200,000 of the oldest books stand in the Long Room of Trinity College, Dublin.",
+     "src": "Dublin",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d10-longroom-0.jpg"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-edcastle-0.jpg",
+     "lb": "Edinburgh Kalesi · İskoçya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Edinburgh Kalesi, geceye karşı beyazca aydınlık — kaya üstünde sessiz bir siluet.",
+     "en": "Edinburgh Castle, white against the night — a quiet silhouette on its rock.",
+     "cr": "Foto · Photo: Ad Meskens · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-heidelberg-2.jpg",
+     "lb": "Alte Brücke · Heidelberg · Gerçek Fotoğraf · Real Photo",
+     "tr": "Heidelberg’de Eski Köprü ve tepedeki şato — nehre yansıyan ışıklar.",
+     "en": "Heidelberg’s Old Bridge and the castle above — lights reflected in the river.",
+     "cr": "Foto · Photo: Polansky · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-bratislava-0.jpg",
+     "lb": "Bratislava Kalesi · Slovakya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bratislava Kalesi mavi gecede — Tuna’nın üstünde beyaz bir yapı.",
+     "en": "Bratislava Castle in the blue night — a white building above the Danube.",
+     "cr": "Foto · Photo: Jorge Láscar · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "Dublin",
+       "Europe/Dublin",
+       0,
+       "Dublin"
+      ],
+      [
+       "Heidelberg",
+       "Europe/Berlin",
+       1,
+       "Heidelberg"
+      ],
+      [
+       "Edinburgh",
+       "Europe/London",
+       0,
+       "Edinburgh"
+      ]
+     ]
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-xmas-bokeh-0.jpg",
+     "lb": "Işık bokeh · Noel · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir çam dalında bulanık ışıklar — sıcak ve yumuşak bir gece.",
+     "en": "Blurred lights on a pine branch — a warm, soft night.",
+     "cr": "Foto · Photo: Thomas M Bishop · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-lantern-snow-1.jpg",
+     "lb": "Karla örtülü fener · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir fenerin üstünde biriken kar — gecenin en küçük ışığı.",
+     "en": "Snow piled on a lantern — the smallest light of the night.",
+     "cr": "Foto · Photo: Uldis Osis · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-moonrise-snow-0.jpg",
+     "lb": "Ay doğuyor · karlı dağlar · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karlı bir dağın üstünde ay yükseliyor — dünyayı mavi bir ışık kaplıyor.",
+     "en": "The moon rises over a snowy mountain — a blue light settles over the land.",
+     "cr": "Foto · Photo: David Menke · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-salzburg-fort-0.jpg",
+     "lb": "Hohensalzburg Kalesi · Salzburg · Gerçek Fotoğraf · Real Photo",
+     "tr": "Hohensalzburg Kalesi alacakaranlıkta — Avrupa’nın en büyük ortaçağ kalelerinden biri.",
+     "en": "Hohensalzburg Fortress at dusk — one of Europe’s largest medieval castles.",
+     "cr": "Foto · Photo: Florian Fuchs · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-krumlov-1.jpg",
+     "lb": "Český Krumlov · Çekya · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gece Český Krumlov: kıvrılan nehir, çatılar ve tepedeki şato.",
+     "en": "Český Krumlov at night: the winding river, the rooftops and the castle on the hill.",
+     "cr": "Foto · Photo: Jana Sekyrová · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-rothenburg-0.jpg",
+     "lb": "Markus Kulesi · Rothenburg · Gerçek Fotoğraf · Real Photo",
+     "tr": "Rothenburg ob der Tauber’de Markus Kulesi, alacakaranlıkta mavi bir gökyüzünün altında.",
+     "en": "The Markus Tower in Rothenburg ob der Tauber under a blue twilight sky.",
+     "cr": "Foto · Photo: Pahcal123 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-lubeck-2.jpg",
+     "lb": "Holstentor · Lübeck · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lübeck’in ortaçağ kapısı Holstentor gece — iki yuvarlak kulesi ve sakin bir meydan.",
+     "en": "Lübeck’s medieval Holstentor gate at night — two round towers and a quiet square.",
+     "cr": "Foto · Photo: Nils Prissing · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    }
+   ]
+  },
+  {
+   "id": "h-12-10-night-sky",
+   "name": "Gece Gökyüzü · The Night Sky — yeni ay haftasında kış göğü",
+   "from": "2026-12-10T23:00",
+   "until": "2026-12-11T00:15",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d10-crescent-1.jpg",
+     "lb": "Yeni ay haftası · Ay’ın ince hilali · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ay’ın ince hilali — karanlık kısmı Dünya’dan yansıyan ışıkla belli belirsiz parlar.",
+     "en": "A thin crescent — its dark side glows faintly with light reflected from the Earth.",
+     "cr": "Foto · Photo: Stephen Rahn · CC0 · Wikimedia Commons",
+     "fit": "contain"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "Küllü ışık",
+     "tr": "Hilal ayın karanlık kısmındaki hafif ışık, Dünya’dan yansıyan güneş ışığıdır. Buna “earthshine” denir.",
+     "en": "The faint glow on the dark part of a crescent Moon is sunlight reflected from the Earth — called earthshine.",
+     "src": "Ay · The Moon",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d10-crescent-1.jpg"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-geminid-0.jpg",
+     "lb": "Geminid meteorları · Kitt Peak · Gerçek Fotoğraf · Real Photo",
+     "tr": "Geminid meteor yağmuru bir gözlemevinin üstünde — gökyüzüne çizilen ince çizgiler.",
+     "en": "The Geminid meteor shower over an observatory — fine lines drawn across the sky.",
+     "cr": "Foto · Photo: KPNO/NOIRLab/NSF/AURA/R. Sparks (NSF’s NOIRLab) · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "13–14 Aralık",
+     "tr": "Geminidler yılın en zengin meteor yağmurlarından biridir: iyi koşullarda saatte yaklaşık 120 meteor. Kaynağı bir kuyruklu yıldız değil, 3200 Phaethon adlı bir asteroittir. Bu yıl ay ince bir hilal — gökyüzü karanlık.",
+     "en": "The Geminids are one of the richest meteor showers of the year: about 120 an hour in good conditions. Their source is not a comet but an asteroid, 3200 Phaethon. This year the Moon is a thin crescent — the sky stays dark.",
+     "src": "Geminidler · Geminids",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d10-geminid-0.jpg"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d10-orionneb-0.jpg",
+     "lb": "Orion Bulutsusu · Hubble · Gerçek Fotoğraf · Real Photo",
+     "tr": "Orion Bulutsusu, Hubble Uzay Teleskobu’nun gözünden — yıldızların doğduğu gaz bulutu.",
+     "en": "The Orion Nebula through the Hubble Space Telescope — a cloud of gas where stars are born.",
+     "cr": "Foto · Photo: NASA, ESA, M. Robberto (STScI/ESA), Hubble · kamu malı · public domain · Wikimedia Commons",
+     "fit": "contain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-pleiades-0.jpg",
+     "lb": "Ülker · Pleiades · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ülker yıldız kümesi (Pleiades): genç, mavi yıldızlar ve onları saran ince toz.",
+     "en": "The Pleiades (Ülker) star cluster: young blue stars wrapped in fine dust.",
+     "cr": "Foto · Photo: NASA, ESA, AURA/Caltech, Palomar Observatory · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "~444 ışık yılı",
+     "tr": "Ülker kümesi yaklaşık 444 ışık yılı uzakta ve yalnızca yaklaşık 100 milyon yaşında — yıldızlar için çok genç. Kış akşamlarında çıplak gözle görülür.",
+     "en": "The Pleiades are about 444 light-years away and only about 100 million years old — very young for stars. They are visible to the naked eye on winter evenings.",
+     "src": "Ülker · Pleiades",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d10-pleiades-0.jpg"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-andromeda-0.jpg",
+     "lb": "Andromeda Galaksisi · Gerçek Fotoğraf · Real Photo",
+     "tr": "Andromeda Galaksisi — 2,5 milyon ışık yıl ötede bir yıldız adası.",
+     "en": "The Andromeda Galaxy — an island of stars 2.5 million light-years away.",
+     "cr": "Foto · Photo: Brody Wesner · CC0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-milkyway-alps-0.jpg",
+     "lb": "Samanyolu, La Silla · Şili · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karlı bir tepede Samanyolu ve gözlemevi kubbeleri — ESO’nun La Silla gözlemevi.",
+     "en": "The Milky Way over a snowy ridge and observatory domes — ESO’s La Silla Observatory.",
+     "cr": "Foto · Photo: ESO/José Francisco Salgado · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "Santiago",
+       "America/Santiago",
+       -3,
+       "Santiago"
+      ],
+      [
+       "Tokyo",
+       "Asia/Tokyo",
+       9,
+       "Tokyo"
+      ],
+      [
+       "Reykjavik",
+       "Atlantic/Reykjavik",
+       0,
+       "Reykjavik"
+      ]
+     ]
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-saturn-2.jpg",
+     "lb": "Satürn · Cassini · Gerçek Fotoğraf · Real Photo",
+     "tr": "Satürn ve halkaları, Cassini uzay aracından — bu kış akşamları güney göğünde görülebilir.",
+     "en": "Saturn and its rings, from the Cassini spacecraft — visible this winter in the southern evening sky.",
+     "cr": "Foto · Photo: NASA/JPL-Caltech/Space Science Institute · kamu malı · public domain · Wikimedia Commons",
+     "fit": "contain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-jupiter-0.jpg",
+     "lb": "Jüpiter’in bulutları · Juno · Gerçek Fotoğraf · Real Photo",
+     "tr": "Jüpiter’in mavi girdapları, Juno uzay aracının gözünden.",
+     "en": "Jupiter’s blue swirls, seen by the Juno spacecraft.",
+     "cr": "Foto · Photo: NASA/JPL-Caltech/SwRI/MSSS, Gerald Eichstädt, Seán Doran · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-moon-halo-1.jpg",
+     "lb": "Ay halesi · Manitoba · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ay’ın çevresinde 22 derecelik halka — yüksek bulutlardaki buz kristallerinin ışığı kırması.",
+     "en": "A 22° ring around the Moon — high-cloud ice crystals bending its light.",
+     "cr": "Foto · Photo: Dloewen4 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-crescent2-1.jpg",
+     "lb": "Wawel Kalesi ve ay · Krakov · Gerçek Fotoğraf · Real Photo",
+     "tr": "Krakov’da Wawel Kalesi’nin üstünde alacakaranlıkta bir hilal.",
+     "en": "A crescent moon above Wawel Castle in Kraków at twilight.",
+     "cr": "Foto · Photo: TimiKowalski · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "21 Aralık",
+     "tr": "Kuzey Yarımküre’de yılın en uzun gecesi 21 Aralık’ta — kış gündönümü. Ondan sonra günler yeniden uzamaya başlar.",
+     "en": "The longest night of the year in the Northern Hemisphere is on 21 December — the winter solstice. After it the days begin to lengthen again.",
+     "src": "Kış gündönümü · Winter solstice",
+     "c1": "#1c2a3a",
+     "c2": "#070b12"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-crescent-0.jpg",
+     "lb": "Hilal ve küllü ışık · Ay · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dünya’dan yansıyan ışıkla belirginleşen ince hilal.",
+     "en": "A thin crescent, its dark side revealed by light reflected from the Earth.",
+     "cr": "Foto · Photo: 14xpm14 · CC BY 4.0 · Wikimedia Commons",
+     "fit": "contain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-pillars-0.jpg",
+     "lb": "Işık sütunları · Kış gecesi · Gerçek Fotoğraf · Real Photo",
+     "tr": "Soğuk havada buz kristalleri, şehir ışıklarını gökyüzüne doğru sütunlar gibi uzatıyor.",
+     "en": "In the cold, ice crystals stretch lights into pillars reaching toward the sky.",
+     "cr": "Foto · Photo: Eric Van Lochem · CC BY-SA 2.0 · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "h-12-10-aurora-night",
+   "name": "Kuzey Işıkları ve Uyku Öncesi Sessizlik · Aurora and a Quiet Night",
+   "from": "2026-12-11T00:15",
+   "until": "2026-12-11T01:45",
+   "items": [
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d10-aurora-ice-1.jpg",
+     "lb": "Kuzey ışıkları · İzlanda · Gerçek Fotoğraf · Real Photo",
+     "tr": "İzlanda’da karlı ovanın üstünde yeşil kuzey ışıkları.",
+     "en": "Green northern lights over a snowy plain in Iceland.",
+     "cr": "Foto · Photo: Cameron Pickett · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-aurora-sky-2.jpg",
+     "lb": "Kulübe ve aurora · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karla örtülü bir kulübenin penceresinde ışık, üstünde yeşil kuzey ışıkları.",
+     "en": "A lit window in a snow-covered cabin, green northern lights above.",
+     "cr": "Foto · Photo: Markus Trienke · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-aurora-sweden-1.jpg",
+     "lb": "Abisko · İsveç · Gerçek Fotoğraf · Real Photo",
+     "tr": "İsveç’te Abisko üzerinde yeşil bir ışık şeridi — dağın üstünden akıyor.",
+     "en": "A ribbon of green light over Abisko in Sweden — flowing across the mountain.",
+     "cr": "Foto · Photo: Fabricio Cardenas · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "~100 km",
+     "tr": "Kuzey ışıkları yaklaşık 100 km yükseklikte oluşur: Güneş’ten gelen yüklü parçacıklar atmosferdeki oksijen ve azota çarpar. Yeşil renk oksijenden gelir.",
+     "en": "Auroras form about 100 km up: charged particles from the Sun hit oxygen and nitrogen in the atmosphere. The green comes from oxygen.",
+     "src": "Aurora",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d10-aurora-ice-1.jpg"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-cabin-aurora-0.jpg",
+     "lb": "Kulübe ve aurora · Alaska · Gerçek Fotoğraf · Real Photo",
+     "tr": "Alaska’da bir kulübenin üstünde kuzey ışıkları — kar, sessizlik ve yıldızlar.",
+     "en": "Northern lights over a cabin in Alaska — snow, silence and stars.",
+     "cr": "Foto · Photo: USFWSAlaska · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-aurora-sky-3.jpg",
+     "lb": "Gölde aurora · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dağların ve göldeki yansımasının üstünde soluk yeşil bir kuzey ışığı.",
+     "en": "A pale green aurora above the mountains and their reflection in the lake.",
+     "cr": "Foto · Photo: I'm Priscilla artographybyp · CC0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-snowy-church-0.jpg",
+     "lb": "Işık kilisesi · İzlanda · Gerçek Fotoğraf · Real Photo",
+     "tr": "İzlanda’da küçük bir beyaz kilisenin üstünde kuzey ışıkları.",
+     "en": "Northern lights above a small white church in Iceland.",
+     "cr": "Foto · Photo: AstroAnthony · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-aurora-sweden-3.jpg",
+     "lb": "Abisko Milli Parkı · İsveç · Gerçek Fotoğraf · Real Photo",
+     "tr": "Abisko Milli Parkı’nda kıvrılan yeşil bir aurora — gökyüzünde yavaş bir dans.",
+     "en": "A curling green aurora in Abisko National Park — a slow dance in the sky.",
+     "cr": "Foto · Photo: ClaudiaTen · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-aurora-tromso-0.jpg",
+     "lb": "Kış gecesi · Kuzey ışıkları · Gerçek Fotoğraf · Real Photo",
+     "tr": "Kar, çıplak bir ağaç ve gökyüzünde dalgalanan yeşil ve mor ışık.",
+     "en": "Snow, a bare tree and green and violet light rippling across the sky.",
+     "cr": "Foto · Photo: Moyan Brenn · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-milkyway-alps-0.jpg",
+     "lb": "Samanyolu, La Silla · Şili · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karlı bir tepede Samanyolu ve gözlemevi kubbeleri — ESO’nun La Silla gözlemevi.",
+     "en": "The Milky Way over a snowy ridge and observatory domes — ESO’s La Silla Observatory.",
+     "cr": "Foto · Photo: ESO/José Francisco Salgado · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-orionneb-0.jpg",
+     "lb": "Orion Bulutsusu · Hubble · Gerçek Fotoğraf · Real Photo",
+     "tr": "Orion Bulutsusu, Hubble Uzay Teleskobu’nun gözünden — yıldızların doğduğu gaz bulutu.",
+     "en": "The Orion Nebula through the Hubble Space Telescope — a cloud of gas where stars are born.",
+     "cr": "Foto · Photo: NASA, ESA, M. Robberto (STScI/ESA), Hubble · kamu malı · public domain · Wikimedia Commons",
+     "fit": "contain"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-moonrise-snow-0.jpg",
+     "lb": "Ay doğuyor · karlı dağlar · Gerçek Fotoğraf · Real Photo",
+     "tr": "Karlı bir dağın üstünde ay yükseliyor — dünyayı mavi bir ışık kaplıyor.",
+     "en": "The moon rises over a snowy mountain — a blue light settles over the land.",
+     "cr": "Foto · Photo: David Menke · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-pleiades-0.jpg",
+     "lb": "Ülker · Pleiades · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ülker yıldız kümesi (Pleiades): genç, mavi yıldızlar ve onları saran ince toz.",
+     "en": "The Pleiades (Ülker) star cluster: young blue stars wrapped in fine dust.",
+     "cr": "Foto · Photo: NASA, ESA, AURA/Caltech, Palomar Observatory · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-lantern-snow-1.jpg",
+     "lb": "Karla örtülü fener · Gerçek Fotoğraf · Real Photo",
+     "tr": "Bir fenerin üstünde biriken kar — gecenin en küçük ışığı.",
+     "en": "Snow piled on a lantern — the smallest light of the night.",
+     "cr": "Foto · Photo: Uldis Osis · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d10-andromeda-0.jpg",
+     "lb": "Andromeda Galaksisi · Gerçek Fotoğraf · Real Photo",
+     "tr": "Andromeda Galaksisi — 2,5 milyon ışık yıl ötede bir yıldız adası.",
+     "en": "The Andromeda Galaxy — an island of stars 2.5 million light-years away.",
+     "cr": "Foto · Photo: Brody Wesner · CC0 · Wikimedia Commons"
+    }
+   ]
+  }
+ ]
+}

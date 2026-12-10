@@ -1440,3 +1440,73 @@ m/d09-seoul-night.jpg — Seoul city skyline at night from Namsan Mountain (4917
 m/d09-doha-night.jpg — Doha Dhow Harbour Skyline View at Night 03.jpg — Zairon — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Doha_Dhow_Harbour_Skyline_View_at_Night_03.jpg
 m/d09-highrise-night.jpg — DZ6 1690 Moonlit high-rises tower over a quiet cityscape their windows glowing against the night sky.jpg — PattayaPatrol — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:DZ6_1690_Moonlit_high-rises_tower_over_a_quiet_cityscape_their_windows_glowing_against_the_night_sky.jpg
 m/d09-matterhorn-night.jpg — Matterhorn by Moonlight (26657356427).jpg — Willi Winzig — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Matterhorn_by_Moonlight_(26657356427).jpg
+m/d10-andromeda-0.jpg — Andromeda Galaxy 2025.png — Brody Wesner — CC0 — https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_2025.png
+m/d10-aurora-ice-1.jpg — Northern Lights In Iceland (139789399).jpeg — Cameron Pickett — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Northern_Lights_In_Iceland_(139789399).jpeg
+m/d10-aurora-sky-2.jpg — Northern Lights over Crowberry Cabin (49658011132).jpg — Markus Trienke — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Northern_Lights_over_Crowberry_Cabin_(49658011132).jpg
+m/d10-aurora-sky-3.jpg — Northern lights over a lake (Unsplash).jpg — I'm Priscilla artographybyp — CC0 — https://commons.wikimedia.org/wiki/File:Northern_lights_over_a_lake_(Unsplash).jpg
+m/d10-aurora-sweden-1.jpg — 20221226 - Abisko - Aurore boréale 1.jpg — Fabricio Cardenas — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:20221226_-_Abisko_-_Aurore_bor%C3%A9ale_1.jpg
+m/d10-aurora-sweden-3.jpg — Aurora in Abisko National Park.jpg — ClaudiaTen — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Aurora_in_Abisko_National_Park.jpg
+m/d10-aurora-tromso-0.jpg — Winter (6938288957).jpg — Moyan Brenn from Italy — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Winter_(6938288957).jpg
+m/d10-bergen-0.jpg — Bergen Bryggen night tunliweb.jpg — Svein Magne Tunli — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Bergen_Bryggen_night_tunliweb.jpg
+m/d10-blue-hour-snow-1.jpg — Dülmen, Rathaus -- 2021 -- 4951-5.jpg — Dietmar Rabich — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Rathaus_--_2021_--_4951-5.jpg
+m/d10-bratislava-0.jpg — Bratislava Castle as seen from the Slavín monument (10267513134).jpg — Jorge Láscar from Australia — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Bratislava_Castle_as_seen_from_the_Slav%C3%ADn_monument_(10267513134).jpg
+m/d10-bruges-0.jpg — Bruges Christmas market 2013.jpg — DimiTalen — CC0 — https://commons.wikimedia.org/wiki/File:Bruges_Christmas_market_2013.jpg
+m/d10-bruges-canal-0.jpg — Bruge Canal Ii (85611937).jpeg — Kristof Zerbe — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Bruge_Canal_Ii_(85611937).jpeg
+m/d10-brussels-0.jpg — Christmas on the Grand Place, Brussels, Belgium (December 2017) (24108603587).jpg — Mark Pegrum — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Christmas_on_the_Grand_Place,_Brussels,_Belgium_(December_2017)_(24108603587).jpg
+m/d10-cabin-aurora-0.jpg — Aurora over Paniqsigvik shelter cabin at Selawik National Wildlife Refuge (52828616523).jpg — USFWSAlaska — Public domain — https://commons.wikimedia.org/wiki/File:Aurora_over_Paniqsigvik_shelter_cabin_at_Selawik_National_Wildlife_Refuge_(52828616523).jpg
+m/d10-cabin-fin-0.jpg — Cozy cabin at night (51080375076).jpg — USFWSAlaska — Public domain — https://commons.wikimedia.org/wiki/File:Cozy_cabin_at_night_(51080375076).jpg
+m/d10-chainbridge-0.jpg — Széchenyi Chain Bridge in Budapest at night.jpg — Wilfredo Rodríguez (Wilfredor) — CC0 — https://commons.wikimedia.org/wiki/File:Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg
+m/d10-colmar-0.jpg — Marché couvert Colmar.JPG — 0x010C — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:March%C3%A9_couvert_Colmar.JPG
+m/d10-colmar-night-0.jpg — Pont de la rue Turenne - petite Venise (Colmar).jpg — Gzen92 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pont_de_la_rue_Turenne_-_petite_Venise_(Colmar).jpg
+m/d10-crescent-0.jpg — 2024-06-08 Waxing Crescent Earthshine.jpg — 14xpm14 — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:2024-06-08_Waxing_Crescent_Earthshine.jpg
+m/d10-crescent-1.jpg — 4% Illuminated Crescent Moon with Earthshine (41490002672).jpg — Stephen Rahn from Macon, GA, USA — CC0 — https://commons.wikimedia.org/wiki/File:4%25_Illuminated_Crescent_Moon_with_Earthshine_(41490002672).jpg
+m/d10-crescent2-1.jpg — Wawel Royal Castle in Krakow - Wawel i nocny Księżyc.jpg — TimiKowalski — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Wawel_Royal_Castle_in_Krakow_-_Wawel_i_nocny_Ksi%C4%99%C5%BCyc.jpg
+m/d10-edcastle-0.jpg — Edinburgh Castle 30.jpg — Ad Meskens — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_30.jpg
+m/d10-eiffel-snow-1.jpg — Place-de-la-Concorde-hiver-2013-DSC 0180.jpg — Pline — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Place-de-la-Concorde-hiver-2013-DSC_0180.jpg
+m/d10-fjord-winter-0.jpg — Arctic Reine (143665987).jpeg — Mike Jensen — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Arctic_Reine_(143665987).jpeg
+m/d10-geminid-0.jpg — Geminids Over Kitt Peak National Observatory (iotw2352a).jpg — KPNO/NOIRLab/NSF/AURA/R. Sparks (NSF’s NOIRLab) — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Geminids_Over_Kitt_Peak_National_Observatory_(iotw2352a).jpg
+m/d10-ghent-0.jpg — Graslei reflexion (54370511073).jpg — Radek Kucharski from Warsaw, Poland — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Graslei_reflexion_(54370511073).jpg
+m/d10-glogowski-0.jpg — Dülmen, Alte Sparkasse -- 2021 -- 4978-81.jpg — Dietmar Rabich — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Alte_Sparkasse_--_2021_--_4978-81.jpg
+m/d10-heidelberg-2.jpg — Heidelberg, Germany. Night shot of the Old Bridge (Alte Brücke) and the Heidelberg's Castle.jpg — Polansky — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Heidelberg,_Germany._Night_shot_of_the_Old_Bridge_(Alte_Br%C3%BCcke)_and_the_Heidelberg%27s_Castle.jpg
+m/d10-helsinki-0.jpg — Helsinki Cathedral seen from a closed Christmas market on an evening in November 2024.jpg — JIP — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Helsinki_Cathedral_seen_from_a_closed_Christmas_market_on_an_evening_in_November_2024.jpg
+m/d10-jupiter-0.jpg — PIA21972 Jupiter Blues.jpg — NASA/JPL-Caltech/SwRI/MSSS/Gerald Eichstadt/Sean Doran — Public domain — https://commons.wikimedia.org/wiki/File:PIA21972_Jupiter_Blues.jpg
+m/d10-kings-college-2.jpg — Chapel se view floodlit.jpg — Mark Williamson — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Chapel_se_view_floodlit.jpg
+m/d10-krumlov-1.jpg — Český Krumlov at night (01).jpg — Jana Sekyrová — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:%C4%8Cesk%C3%BD_Krumlov_at_night_(01).jpg
+m/d10-lantern-snow-1.jpg — Beer under lantern - panoramio.jpg — Uldis Osis — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Beer_under_lantern_-_panoramio.jpg
+m/d10-ljubljana-2.jpg — Ljubljana (368) (3896860855).jpg — János Korom Dr. from Wien, Austria — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Ljubljana_(368)_(3896860855).jpg
+m/d10-longroom-0.jpg — Long Room Interior, Trinity College Dublin, Ireland - Diliff.jpg — Diliff — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg
+m/d10-lubeck-2.jpg — Lübeck, HolstenTor Baudenkmal.jpg — Nils Prissing — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:L%C3%BCbeck,_HolstenTor_Baudenkmal.jpg
+m/d10-lucerne-0.jpg — CH.LU.Lucerne 2025-01-19 LILU-Light-Festival-Lucerne 7834a 3x2-R 10K.jpg — Roy Egloff — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:CH.LU.Lucerne_2025-01-19_LILU-Light-Festival-Lucerne_7834a_3x2-R_10K.jpg
+m/d10-lucerne-2.jpg — 141009Chapel Bridge, Lucerne, Switzerland21.jpg — 최광모 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:141009Chapel_Bridge,_Lucerne,_Switzerland21.jpg
+m/d10-luxembourg-0.jpg — Luxembourg City Night Wikimedia Commons.jpg — Benh LIEU SONG — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Luxembourg_City_Night_Wikimedia_Commons.jpg
+m/d10-lyon-0.jpg — Fête des Lumières (Lyon, 2025, place des Terreaux).jpg — Corentin Eustacchi — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:F%C3%AAte_des_Lumi%C3%A8res_(Lyon,_2025,_place_des_Terreaux).jpg
+m/d10-lyon2-1.jpg — Lyon 2e - Place Bellecour, statue de Louis XIV lors de la fête des lumières 2019 (1).jpg — Romainbehar — CC0 — https://commons.wikimedia.org/wiki/File:Lyon_2e_-_Place_Bellecour,_statue_de_Louis_XIV_lors_de_la_f%C3%AAte_des_lumi%C3%A8res_2019_(1).jpg
+m/d10-milkyway-alps-0.jpg — Milky Way Shines over Snowy La Silla.jpg — ESO/José Francisco Salgado — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Milky_Way_Shines_over_Snowy_La_Silla.jpg
+m/d10-moon-halo-1.jpg — Moon-Halo-Manitoba.jpg — Dloewen4 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Moon-Halo-Manitoba.jpg
+m/d10-moonrise-snow-0.jpg — Moonrise over snow covered mountains.jpg — David Menke — Public domain — https://commons.wikimedia.org/wiki/File:Moonrise_over_snow_covered_mountains.jpg
+m/d10-opera-xmas-2.jpg — Münster, Prinzipalmarkt -- 2014 -- 4516-20-2.jpg — Dietmar Rabich — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Prinzipalmarkt_--_2014_--_4516-20-2.jpg
+m/d10-orionneb-0.jpg — Orion Nebula - Hubble 2006 mosaic 18000.jpg — NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team — Public domain — https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg
+m/d10-paris-night-0.jpg — Paris Notre Dame (108298471).jpeg — Robin Stumm — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Paris_Notre_Dame_(108298471).jpeg
+m/d10-pillars-0.jpg — Nocturnal Light Pillars.jpg — Eric Van Lochem — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Nocturnal_Light_Pillars.jpg
+m/d10-pleiades-0.jpg — Pleiades large.jpg — NASA, ESA, AURA/Caltech, Palomar Observatory The science team consists of: D. Soderblom and E. Nelan (STScI), F. Benedict and B. Arthur (U. Texas), and B. Jones (Lick Obs.) — Public domain — https://commons.wikimedia.org/wiki/File:Pleiades_large.jpg
+m/d10-pontevecchio-0.jpg — Ponte Vecchio at dusk 1.JPG — Martin Falbisoner — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_at_dusk_1.JPG
+m/d10-radcliffe-0.jpg — 1 radcliffe camera night 2012.jpg — chensiyuan — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:1_radcliffe_camera_night_2012.jpg
+m/d10-rothenburg-0.jpg — Markus Tower, Rothenburg ob der Tauber.jpg — Pahcal123 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Markus_Tower,_Rothenburg_ob_der_Tauber.jpg
+m/d10-rothenburg-2.jpg — Rothenburg ob der Tauber Christmas market.JPG — Mosquitivy — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Rothenburg_ob_der_Tauber_Christmas_market.JPG
+m/d10-salzburg-2.jpg — Salzburg - Residenzplatz Christkindlmarkt - 2016 11 21 - 3.jpg — Eweht — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Salzburg_-_Residenzplatz_Christkindlmarkt_-_2016_11_21_-_3.jpg
+m/d10-salzburg-fort-0.jpg — Festung Hohensalzburg bei Dämmerung-2.jpg — Florian Fuchs — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Festung_Hohensalzburg_bei_D%C3%A4mmerung-2.jpg
+m/d10-salzburg-fort-2.jpg — Salzburg Altstadt Panorama 20240728 Blau P.jpg — Uoaei1 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Salzburg_Altstadt_Panorama_20240728_Blau_P.jpg
+m/d10-saturn-2.jpg — Saturn global view from Cassini, rings open Better Colour.png — NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic — Public domain — https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png
+m/d10-shirakawa-0.jpg — Shirakawa Go At Night (198621599).jpeg — Yoshiyuki Ito — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Shirakawa_Go_At_Night_(198621599).jpeg
+m/d10-shirakawa-1.jpg — Shirakawa-go 002.jpg — tsuda from Tsushima, Aichi, Japan — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Shirakawa-go_002.jpg
+m/d10-shirakawa-2.jpg — Shirakawa Go (198622037).jpeg — Yoshiyuki Ito — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Shirakawa_Go_(198622037).jpeg
+m/d10-snow-town-night-0.jpg — Night View Of Namche Bazaar And Kongde Peak.jpg — Megaurab09 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Night_View_Of_Namche_Bazaar_And_Kongde_Peak.jpg
+m/d10-snowy-church-0.jpg — Church of light.jpg — AstroAnthony — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Church_of_light.jpg
+m/d10-speicherstadt-1.jpg — Hamburg, Speicherstadt, Wasserschloss -- 2016 -- 3265-71.jpg — Dietmar Rabich — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hamburg,_Speicherstadt,_Wasserschloss_--_2016_--_3265-71.jpg
+m/d10-strasbourg-2.jpg — A cathedral with a knack for snacks.jpg — kewl — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:A_cathedral_with_a_knack_for_snacks.jpg
+m/d10-tallinn-0.jpg — Christmas market in Tallinn.jpg — Maasaak — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Christmas_market_in_Tallinn.jpg
+m/d10-tivoli-1.jpg — Christmas spirit at Tivoli (23723306141).jpg — Susanne Nilsson — CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Christmas_spirit_at_Tivoli_(23723306141).jpg
+m/d10-tower-bridge-0.jpg — Tower Bridge London Dusk Feb 2006.jpg — Diliff — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Tower_Bridge_London_Dusk_Feb_2006.jpg
+m/d10-tromso-1.jpg — Southern part of Tromsø in winter from Fjellheisen.JPG — Smitra0 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Southern_part_of_Troms%C3%B8_in_winter_from_Fjellheisen.JPG
+m/d10-vienna-belvedere-1.jpg — Christmas bazar in Vienna - panoramio.jpg — Pavel.Shulekin — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Christmas_bazar_in_Vienna_-_panoramio.jpg
+m/d10-xmas-bokeh-0.jpg — Christmas Lights and Bokeh.jpg — Thomas M Bishop — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Christmas_Lights_and_Bokeh.jpg
