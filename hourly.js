@@ -2094,4 +2094,7 @@ W.hzinfo=function(L,it){
   return null};
 
 
+
+/* rev 122: pitch-black sleep screen (after midnight) — no text, no clock */
+W.hzblack=function(L,it){L.style.background='#000';L.corner=false;L.tri='fade';L.dur=it.d||600;return L};
 })();

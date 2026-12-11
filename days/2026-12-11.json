@@ -1,6 +1,6 @@
 {
  "_note": "Friday 11 Dec 2026, Rev 121. M with Şerif Uzun at the villa (Şerif loves France/Paris; favourite colour orange — subtle accents only). One welcome card for Şerif at 14:15 (not looped). French Riviera / Mediterranean afternoon (Lounge 777 Afternoon 11 Dec: Monte Carlo, Summer in France, Algarve, Marbella, Athens, Mykonos, Queenstown, Charlotte) into golden hour around the 16:53 sunset, a Paris blue hour and a cozy winter lounge night until 01:00. All photos new d11-* Wikimedia Commons stills. No quizzes, no football, no YouTube.",
- "rev": 121,
+ "rev": 122,
  "sets": [
   {
    "id": "h-12-11-welcome",
@@ -2037,102 +2037,93 @@
   },
   {
    "id": "h-12-11-late-night",
-   "name": "Gece Yarısı Sessizliği · Late Night — sakin ışıklar",
+   "name": "Uyku Öncesi · Bedtime Wind-Down — loş, sıcak gece ışığı",
    "from": "2026-12-11T23:00",
-   "until": "2026-12-12T01:00",
+   "until": "2026-12-12T00:00",
    "items": [
     {
-     "k": "hzember",
-     "d": 35
+     "k": "hzphoto",
+     "d": 50,
+     "f": "m/d11-moonmarina.jpg",
+     "tr": "Ay ışığı altında Dubrovnik.",
+     "en": "Dubrovnik beneath the moon.",
+     "cr": "Foto · Photo: Justin W Flory · CC BY-SA 3.0 · Wikimedia Commons",
+     "quiet": 1,
+     "dim": 0.32,
+     "con": 0.9,
+     "capop": 0.22
     },
     {
      "k": "hzphoto",
-     "d": 35,
-     "f": "m/d11-lobby2.jpg",
-     "lb": "Amantaka · Luang Prabang · Gerçek Fotoğraf · Real Photo",
-     "tr": "Gecenin sakinliğinde bir otel girişi.",
-     "en": "A hotel entrance in the stillness of the night.",
-     "cr": "Foto · Photo: Basile Morin · CC BY-SA 4.0 · Wikimedia Commons",
-     "quiet": 1
-    },
-    {
-     "k": "hzmoonsea",
-     "d": 35
-    },
-    {
-     "k": "hzphoto",
-     "d": 35,
-     "f": "m/d11-piran3.jpg",
-     "lb": "Piran · Slovenya · Gerçek Fotoğraf · Real Photo",
-     "tr": "Piran’da sessiz bir akşamın sonu.",
-     "en": "The end of a quiet evening in Piran.",
-     "cr": "Foto · Photo: Dimitry Anikin from Vienna, Austria · CC BY 2.0 · Wikimedia Commons",
-     "quiet": 1
-    },
-    {
-     "k": "hzsnow",
-     "d": 35
-    },
-    {
-     "k": "hzinfo",
-     "d": 32,
-     "kind": "forecast"
-    },
-    {
-     "k": "hzphoto",
-     "d": 35,
+     "d": 50,
      "f": "m/d11-moonsea.jpg",
-     "lb": "Ay ışığı · Akdeniz · Gerçek Fotoğraf · Real Photo",
      "tr": "Suya vuran ay ışığı.",
      "en": "Moonlight on the water.",
      "cr": "Foto · Photo: James Emery from Douglasville, United States · CC BY 2.0 · Wikimedia Commons",
-     "quiet": 1
-    },
-    {
-     "k": "hzlantern",
-     "d": 35
-    },
-    {
-     "k": "hzphoto",
-     "d": 35,
-     "f": "m/d11-alhambra2.jpg",
-     "lb": "Alhambra · Granada · Gerçek Fotoğraf · Real Photo",
-     "tr": "Alhambra ve uyuyan şehir.",
-     "en": "The Alhambra and the sleeping city.",
-     "cr": "Foto · Photo: Sergey Ashmarin · CC BY-SA 3.0 · Wikimedia Commons",
-     "quiet": 1
-    },
-    {
-     "k": "hzbulut",
-     "d": 35
-    },
-    {
-     "k": "hzinfo",
-     "d": 32,
-     "kind": "sunmoon"
-    },
-    {
-     "k": "hzfener",
-     "d": 35
+     "quiet": 1,
+     "dim": 0.32,
+     "con": 0.9,
+     "capop": 0.22
     },
     {
      "k": "hzphoto",
-     "d": 35,
+     "d": 50,
      "f": "m/d11-charlotte2.jpg",
-     "lb": "Charlotte · Gerçek Fotoğraf · Real Photo",
      "tr": "Gece yarısına doğru şehir ışıkları.",
      "en": "City lights toward midnight.",
      "cr": "Foto · Photo: James Willamor · CC BY-SA 3.0 · Wikimedia Commons",
-     "quiet": 1
+     "quiet": 1,
+     "dim": 0.32,
+     "con": 0.9,
+     "capop": 0.22
     },
     {
-     "k": "hzyakamoz",
-     "d": 35
+     "k": "hzphoto",
+     "d": 50,
+     "f": "m/d11-torredeloro.jpg",
+     "tr": "Guadalquivir’de sessiz bir gece.",
+     "en": "A quiet night on the Guadalquivir.",
+     "cr": "Foto · Photo: Benjamin Smith · CC BY-SA 4.0 · Wikimedia Commons",
+     "quiet": 1,
+     "dim": 0.32,
+     "con": 0.9,
+     "capop": 0.22
     },
     {
-     "k": "hzinfo",
-     "d": 32,
-     "kind": "now"
+     "k": "hzphoto",
+     "d": 50,
+     "f": "m/d11-alhambra2.jpg",
+     "tr": "Alhambra ve uyuyan şehir.",
+     "en": "The Alhambra and the sleeping city.",
+     "cr": "Foto · Photo: Sergey Ashmarin · CC BY-SA 3.0 · Wikimedia Commons",
+     "quiet": 1,
+     "dim": 0.32,
+     "con": 0.9,
+     "capop": 0.22
+    },
+    {
+     "k": "hzphoto",
+     "d": 50,
+     "f": "m/d11-moonmarina.jpg",
+     "tr": "Sessiz bir gece, iyi uykular.",
+     "en": "A quiet night — sleep well.",
+     "cr": "Foto · Photo: Justin W Flory · CC BY-SA 3.0 · Wikimedia Commons",
+     "quiet": 1,
+     "dim": 0.32,
+     "con": 0.9,
+     "capop": 0.22
+    }
+   ]
+  },
+  {
+   "id": "h-12-12-sleep-blackout",
+   "name": "Uyku · Sleep — ekran kapalı gibi, simsiyah (00:00–07:00)",
+   "from": "2026-12-12T00:00",
+   "until": "2026-12-12T07:00",
+   "items": [
+    {
+     "k": "hzblack",
+     "d": 600
     }
    ]
   }
