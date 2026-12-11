@@ -1,3 +1,203 @@
+## 2026-12-11 (rev 121, afternoon-to-night 14:15–01:00, days/2026-12-11.json) · Friday · M with Şerif Uzun (surprise visit) · Lounge 777 “Sadece Sen – Afternoon 11 Dec” (Monte Carlo, Summer in France, Algarve, Marbella, Athens, Mykonos, Queenstown, Charlotte)
+
+M was on his way back to the villa (~14:20) after lunch; Şerif Uzun, who loves France/Paris and the colour orange, arrived first as a surprise. One welcome card for Şerif at 14:15 (hzwelcome “Hoş geldin / Bienvenue”, name in soft orange, 60 s, in its own 11-min set so it does not loop; M as host not named); orange appears only as subtle accents (Marbella’s Orange Square, Vieux-Nice, an orange tree, sunsets). Daylight Riviera/Provence, Algarve, Andalusia, Aegean and Queenstown until 16:35; golden hour 16:35–17:25 around the 16:53 sunset (civil dusk 17:24); Paris at blue hour 17:25–18:25; southern night lights 18:25–19:30; a cozy winter lounge 19:30–21:00; calm night from 21:00 (quiet stills + calm generators hzmoonsea, hzfener, hzbulut, hzlantern, hzsnow, hzyakamoz, hzember) until 01:00. 109 new m/d11-* Wikimedia Commons stills (credits in CREDITS.txt and days/credits-2026-12-11.json; none in CREDITS.txt before). No quizzes, no football/Trabzonspor, no Uzungöl, no gold/brass looks, no YouTube. Live cards (Arsin weather, forecast, sunrise/sunset/moon, Black Sea, world clocks incl. Paris, exchange rates). Facts: Place des Vosges 1612, Ronda’s Puente Nuevo 1793, Lycabettus 277 m, UNESCO Banks of the Seine 1991, Wakatipu ~80 km, Temple of Poseidon ~440 BC, Eiffel Tower 1889, Passage des Panoramas gas lighting 1817.
+
+### 14:15–14:26 · Hoş Geldin Şerif · Welcome — Paris’ten Riviera’ya
+- 14 | hzwelcome | Villada, Paris’ten Riviera’ya bir öğleden sonra. | m/d11-vosges.jpg
+- 14 | hzphoto | Èze, Akdeniz’in üstünde bir kaya köyü; aşağıda Èze-Bord-de-Mer kıyısı uzanır. | m/d11-eze.jpg
+- 14 | hzphoto | Cassis yakınında Port-Miou: kayalar arasında sakin, turkuaz bir koy. | m/d11-cassis.jpg
+- 14 | hzinfo now |  | —
+- 14 | hzphoto | Gordes, Luberon’un taş köyü — evler tepeye tırmanır. | m/d11-gordes.jpg
+- 14 | hzphoto | Beaulieu-sur-Mer’de Baie des Fourmis: plaj, palmiyeler ve masmavi bir deniz. | m/d11-stjean.jpg
+- 14 | hzphoto | Port-Miou’nun dar koyunda yelkenliler, çam ağaçları arasında. | m/d11-cassis2.jpg
+- 14 | hzinfo forecast |  | —
+- 14 | hzphoto | Anthéor’da kızıl Esterel kayaları ve masmavi deniz. | m/d11-esterel.jpg
+- 14 | hzphoto | Èze’in taş evleri ve Akdeniz’e bakan yamaç. | m/d11-eze2.jpg
+- 14 | hzinfo clocks |  | —
+- 14 | hzphoto | Montmartre’dan Paris’in çatıları — uzakta Saint-Vincent-de-Paul Kilisesi. | m/d11-montmartre.jpg
+- 14 | hzphoto | Paris’in Vosges Meydanı: kırmızı tuğlalı cepheler ve çıplak kış ağaçları. | m/d11-vosges2.jpg
+- 14 | hzfact | Paris’teki Vosges Meydanı 1612’de açıldı — şehrin en eski planlı meydanlarından biri. | m/d11-vosges2.jpg
+- 14 | hzinfo sunmoon |  | —
+- 14 | hzphoto | Dallarında portakallar olan bir ağaç — kışın Akdeniz kıyılarının turuncusu. | m/d11-oranges.jpg
+- 14 | hzphoto | Gordes’in taş evleri ve Provence tepelerinin yeşili. | m/d11-gordes2.jpg
+- 14 | hzphoto | Port-Miou’nun limanı yukarıdan — çamlar ve yelkenliler. | m/d11-cassis3.jpg
+- 14 | hzphoto | Vieux-Nice’in turuncu ve sarı cepheleri, kepenkler ve dar sokaklar. | m/d11-niceorange.jpg
+- 14 | hzphoto | Saint-Paul-de-Vence: surlarla çevrili bir tepe köyü. | m/d11-stpaul.jpg
+- 14 | hzphoto | Gordes’in taş evleri ve Provence’ın açık mavi gökyüzü. | m/d11-gordes3.jpg
+- 14 | hzphoto | Gordes’in ortaçağ evleri ve kilise çan kulesi. | m/d11-gordes4.jpg
+
+### 14:26–15:25 · Algarve ve Endülüs · Algarve and Andalusia — güneşli kıyılar
+- 14 | hzphoto | Benagil Mağarası’nın içinde: tavandaki açıklıktan ışık kumsala iner. | m/d11-benagil.jpg
+- 14 | hzphoto | Ponta da Piedade: kayalık burunların arasında zümrüt rengi bir deniz. | m/d11-piedade.jpg
+- 14 | hzinfo sea |  | —
+- 14 | hzphoto | Praia da Marinha’nın kızıl kayalıkları ve masmavi suyu. | m/d11-marinha.jpg
+- 14 | hzphoto | Benagil’in tavanındaki yuvarlak açıklık — mağaranın gökyüzü. | m/d11-benagil2.jpg
+- 14 | hzphoto | Marinha’da yüksekten plaj ve kayalar. | m/d11-marinha3.jpg
+- 14 | hzinfo now |  | —
+- 14 | hzphoto | Avrupa’nın güneybatı ucunda Cabo de São Vicente: fener ve Atlantik’in dalgaları. | m/d11-sagres.jpg
+- 14 | hzphoto | Lagos yakınında kayalar ve küçük tekneler. | m/d11-piedade2.jpg
+- 14 | hzphoto | Marbella’nın Portakal Meydanı: turuncu şemsiyeler ve beyaz evler. | m/d11-marbella.jpg
+- 14 | hzphoto | Puerto Banús’ta sakin su ve beyaz yatlar. | m/d11-banus.jpg
+- 14 | hzinfo fx |  | —
+- 14 | hzphoto | Marbella’nın eski şehrinde çeşme ve portakal ağaçları. | m/d11-marbella2.jpg
+- 14 | hzphoto | Ronda’da Puente Nuevo köprüsünden vadiye bakış. | m/d11-ronda.jpg
+- 14 | hzfact | Ronda’nın Puente Nuevo köprüsü 1793’te tamamlandı; derin El Tajo vadisinin iki yakasını bi | m/d11-ronda3.jpg
+- 14 | hzphoto | Nerja’da Balcón de Europa’dan koy ve dağlar. | m/d11-nerja.jpg
+- 14 | hzinfo forecast |  | —
+- 14 | hzphoto | Marinha’da turkuaz sığ sular ve kızıl kayalar. | m/d11-marinha4.jpg
+- 14 | hzphoto | Cabo de São Vicente’den dalgaların çarptığı kayalıklar. | m/d11-sagres2.jpg
+- 14 | hzphoto | Puerto Banús’un marinası ve arkasında Marbella. | m/d11-banus2.jpg
+- 14 | hzphoto | Nerja’da kayalık bir koyun kıyısı. | m/d11-nerja2.jpg
+- 14 | hzphoto | Ronda’nın kayalık vadisi — köprünün altında beyaz evler. | m/d11-ronda4.jpg
+- 14 | hzinfo clocks |  | —
+- 14 | hzphoto | Marbella’nın Portakal Meydanı’nda kahve saati. | m/d11-marbella3.jpg
+- 14 | hzphoto | Marinha kıyısında bulutlu bir ışık ve sakin dalgalar. | m/d11-marinha5.jpg
+
+### 15:25–16:05 · Atina ve Ege · Athens and the Aegean — Yunan öğleden sonrası
+- 15 | hzphoto | Areopagus’tan Likabettos Tepesi ve Atina’nın beyaz evleri. | m/d11-lycabettus.jpg
+- 15 | hzphoto | Hydra: arabasız, taş evli, kayalara yaslanmış bir ada limanı. | m/d11-hydra.jpg
+- 15 | hzinfo now |  | —
+- 15 | hzphoto | Hydra’da limanda tekneler ve tepeye tırmanan evler. | m/d11-hydra3.jpg
+- 15 | hzphoto | Plaka’dan Akropolis’in kayalık tepesi. | m/d11-acropolis.jpg
+- 15 | hzphoto | Plaka’da bir sokak: restoran masaları ve sarmaşık. | m/d11-plaka2.jpg
+- 15 | hzinfo forecast |  | —
+- 15 | hzphoto | Hydra’nın limanından dağlara bakış. | m/d11-hydra2.jpg
+- 15 | hzphoto | Paros’ta Naoussa’nın Venedik kalesi, sakin limanda. | m/d11-paros.jpg
+- 15 | hzphoto | Atina’da Yunanistan’ın ilk başbakanlarından Ioannis Kolettis’in evi. | m/d11-plaka.jpg
+- 15 | hzphoto | Hydra’nın taş evleri ve Ege’nin ışığı. | m/d11-hydra4.jpg
+- 15 | hzinfo clocks |  | —
+- 15 | hzphoto | Naoussa limanında tekneler ve beyaz evler. | m/d11-paros2.jpg
+- 15 | hzphoto | Likabettos Tepesi’nden Akropolis ve şehir. | m/d11-lycabettus2.jpg
+- 15 | hzfact | Atina’nın Likabettos Tepesi 277 metre yüksekliğinde; şehrin en güzel bakış noktalarından b | m/d11-lycabettus.jpg
+- 15 | hzphoto | Hydra’nın liman duvarı ve akşama doğru yumuşayan ışık. | m/d11-hydra5.jpg
+- 15 | hzinfo sunmoon |  | —
+- 15 | hzphoto | Paris’te Seine kıyısında bouquiniste tezgâhları: eski kitaplar, gravürler, kartpostallar. | m/d11-bouquinistes.jpg
+- 15 | hzphoto | Seine’in kıyısında kartpostal ve gravür tezgâhı. | m/d11-bouquinistes2.jpg
+- 15 | hzfact | Paris’te Seine kıyıları 1991’de UNESCO Dünya Mirası Listesi’ne girdi; bouquiniste tezgâhla | m/d11-bouquinistes3.jpg
+
+### 16:05–16:35 · Queenstown ve Wakatipu Gölü · Lake Wakatipu
+- 16 | hzphoto | Wakatipu Gölü’nün kıyısında The Remarkables dağları — Yeni Zelanda’nın güneyi. | m/d11-remarkables.jpg
+- 16 | hzphoto | Glenorchy yolundan gölün turkuazı ve uzak dağlar. | m/d11-glenorchy.jpg
+- 16 | hzinfo now |  | —
+- 16 | hzphoto | Queenstown’un kuzeyinde gölün kumsalı ve dağlar. | m/d11-wakabeach.jpg
+- 16 | hzphoto | Glenorchy’de gölün içindeki ağaçlar ve karlı dağlar. | m/d11-glenorchy2.jpg
+- 16 | hzphoto | Gölün sakin yüzeyinde bulutlar ve dağların yansıması. | m/d11-glenorchy3.jpg
+- 16 | hzinfo sea |  | —
+- 16 | hzphoto | Queenstown’da bir iskele, göl ve alçak bulutlar. | m/d11-wakajetty.jpg
+- 16 | hzphoto | Glenorchy’de kırmızı bir kayıkhane ve arkasında dağlar. | m/d11-glenorchy4.jpg
+- 16 | hzfact | Wakatipu Gölü yaklaşık 80 kilometre uzunluğunda ve 380 metreden derin; Yeni Zelanda’nın en | m/d11-remarkables.jpg
+- 16 | hzinfo fx |  | —
+- 16 | hzphoto | Queenstown’da akşam: göl kıyısında yalnız bir söğüt ve turuncu dağlar. | m/d11-wakatree.jpg
+
+### 16:35–17:25 · Altın Saat · Golden Hour — Akdeniz’de gün batımı
+- 16 | hzphoto | Naxos’ta Portara kapısı, günbatımının turuncusuna çerçeve oluyor. | m/d11-portara.jpg
+- 16 | hzphoto | Sounion burnunda Poseidon Tapınağı’nın sütunları, batan güneşe karşı. | m/d11-sounion.jpg
+- 16 | hzinfo sunmoon |  | —
+- 16 | hzphoto | Marbella’nın üstünde La Concha Dağı, günbatımı ışığında pembeye dönüyor. | m/d11-concha.jpg
+- 16 | hzphoto | Faro’da eski şehirden bakış: lagünün üstünde güneş batarken bir tren geçiyor. | m/d11-tavira.jpg
+- 16 | hzphoto | Atina’da Akropolis, günbatımında sıcak bir ışıkla. | m/d11-parthenon.jpg
+- 16 | hzinfo now |  | —
+- 16 | hzphoto | Parlayan denizin üstünde turuncu bir gökyüzü. | m/d11-orangesky.jpg
+- 16 | hzphoto | Likabettos Tepesi’nden Akropolis ve şehir, günbatımında. | m/d11-athens.jpg
+- 16 | hzphoto | Queenstown’da günbatımı: gölün üstünde dağlar ve turuncu bulutlar. | m/d11-queenstown.jpg
+- 16 | hzphoto | Wakatipu Gölü kıyısında akşam ışıkları yanmaya başlıyor. | m/d11-wakatipu.jpg
+- 16 | hzinfo forecast |  | —
+- 16 | hzphoto | İstanbul Boğazı’nda köprü, gün batarken gökyüzü turuncuya dönüyor. | m/d11-bosphorus.jpg
+- 16 | hzphoto | Sakin bir denizin üstünde turuncu ve pembe bir gökyüzü. | m/d11-pinksea.jpg
+- 16 | hzphoto | Portara’nın silueti ve batan güneş. | m/d11-portara2.jpg
+- 16 | hzphoto | Sounion’da tapınak ve batan güneşin ışıkları. | m/d11-sounion2.jpg
+- 16 | hzfact | Sounion’daki Poseidon Tapınağı yaklaşık M.Ö. 440 yılında yapıldı; denizcilerin Atina’ya ya | m/d11-sounion.jpg
+- 16 | hzphoto | Marbella limanında akşam ışığı ve La Concha. | m/d11-concha2.jpg
+- 16 | hzphoto | Günün son ışığı sakin suda parlıyor. | m/d11-seaglow.jpg
+- 16 | hzphoto | Akropolis’te alacakaranlık — gökyüzü maviye dönerken taşlar ışıldıyor. | m/d11-acropolis2.jpg
+- 16 | hzphoto | Puerto Banús’ta günün sonu: sakin su ve pembe dağlar. | m/d11-concha3.jpg
+
+### 17:25–18:25 · Paris, Mavi Saat · Paris at Blue Hour
+- 17 | hzphoto | Pont des Invalides ve Eyfel Kulesi: turuncu gökyüzü Seine’e yansıyor. | m/d11-bluehour4.jpg
+- 17 | hzphoto | Eyfel Kulesi ve Pont Alexandre III, gece ışıklarıyla. | m/d11-alex.jpg
+- 17 | hzinfo now |  | —
+- 17 | hzphoto | Pont Alexandre III’ün lambaları, alacakaranlıkta. | m/d11-alex2.jpg
+- 17 | hzphoto | Paris’te mavi saat: şehir ışıkları yanarken Seine kıyısı. | m/d11-bluehour3.jpg
+- 17 | hzphoto | Bir-Hakeim Köprüsü’nün geceleri; altından su, üstünden metro geçer. | m/d11-bir.jpg
+- 17 | hzinfo clocks |  | —
+- 17 | hzphoto | Arc de Triomphe, mavi bir gece gökyüzünün altında. | m/d11-arc.jpg
+- 17 | hzphoto | Köprünün batı ucu ve 16. bölgenin akşam ışıkları. | m/d11-bir2.jpg
+- 17 | hzfact | Eyfel Kulesi 1889’daki Dünya Fuarı için yapıldı; 330 metre yüksekliğiyle uzun yıllar dünya | m/d11-bluehour4.jpg
+- 17 | hzphoto | Alacakaranlıkta Louvre ve cam piramit. | m/d11-louvre.jpg
+- 17 | hzinfo sunmoon |  | —
+- 17 | hzphoto | Pont Neuf’ün altında Seine’de gece tekneleri. | m/d11-seine.jpg
+- 17 | hzphoto | Louvre’un yanında Seine’de gece, ışıklar suya düşüyor. | m/d11-seine2.jpg
+- 17 | hzinfo forecast |  | —
+- 17 | hzphoto | Montmartre’da Place du Tertre: restoranlar ve sıcak lambalar. | m/d11-cafe.jpg
+
+### 18:25–19:30 · Güney Geceleri · Southern Nights — Akdeniz’de akşam ışıkları
+- 18 | hzphoto | Piran’da akşam: Adriyatik kıyısında ışıkları yanan bir yarımada. | m/d11-piran.jpg
+- 18 | hzphoto | Sevilla’da Giralda Kulesi ve katedral, mavi saatte. | m/d11-giralda.jpg
+- 18 | hzinfo now |  | —
+- 18 | hzphoto | Piran’ın limanı ve kırmızı fener, alacakaranlıkta. | m/d11-piran2.jpg
+- 18 | hzphoto | Sevilla’da Guadalquivir kıyısında Torre del Oro, geceleyin suda yansıyor. | m/d11-torredeloro.jpg
+- 18 | hzphoto | Valletta’nın limanı ve geceye açılan mor bir gökyüzü. | m/d11-valletta.jpg
+- 18 | hzinfo clocks |  | —
+- 18 | hzphoto | Alacakaranlıkta Piran’ın sahili ve çan kulesi. | m/d11-piran3.jpg
+- 18 | hzphoto | Sacromonte’den Alhambra ve Granada’nın akşam ışıkları. | m/d11-granada.jpg
+- 18 | hzphoto | Alhambra geceleyin aydınlatılmış; çevresi karanlık. | m/d11-alhambra.jpg
+- 18 | hzinfo fx |  | —
+- 18 | hzphoto | Piran akşam: sakin su ve yanan pencereler. | m/d11-piran4.jpg
+- 18 | hzphoto | Geceleyin Alhambra ve altındaki şehir. | m/d11-alhambra2.jpg
+- 18 | hzphoto | Dubrovnik’te ay ışığı altında bir gece. | m/d11-moonmarina.jpg
+- 18 | hzinfo sunmoon |  | —
+
+### 19:30–21:00 · Kış Salonu · Winter Lounge — Paris ışıkları, sıcak salonlar
+- 19 | hzphoto | Paris’te Passage des Panoramas: camlı bir geçit, sıcak ışıklar. | m/d11-passage.jpg
+- 19 | hzphoto | Amantaka otelinde bir lobi salonu — sıcak ışık, sakin bir akşam. | m/d11-lobby.jpg
+- 19 | hzinfo now |  | —
+- 19 | hzphoto | Madeira’da Funchal Katedrali, Noel ışıklarıyla. | m/d11-funchal.jpg
+- 19 | hzphoto | Passage des Panoramas’ta akşamın cafe masaları. | m/d11-passage2.jpg
+- 19 | hzfact | Paris’teki Passage des Panoramas, 1817’de gaz aydınlatmasına geçen ilk geçitlerden biri ol | m/d11-passage.jpg
+- 19 | hzphoto | Mavi saatte bir otel salonu: ışıklar yanıyor, dışarıda gece başlıyor. | m/d11-lobby3.jpg
+- 19 | hzinfo forecast |  | —
+- 19 | hzphoto | Funchal’de Belediye Bahçesi’nde ışıktan küreler. | m/d11-funchal2.jpg
+- 19 | hzphoto | Charlotte’un silueti geceleyin. | m/d11-charlotte.jpg
+- 19 | hzphoto | Mavi saatte otel girişi — içeride sıcak bir ışık. | m/d11-lobby2.jpg
+- 19 | hzinfo clocks |  | —
+- 19 | hzphoto | Marshall Park’tan Charlotte’un ışıkları. | m/d11-charlotte2.jpg
+- 19 | hzphoto | Montmartre’da gece: sokak lambaları ve restoran terasları. | m/d11-cafe.jpg
+- 19 | hzinfo sunmoon |  | —
+
+### 21:00–23:00 · Sakin Gece · A Calm Night — ay, deniz ve sessizlik
+- 21 | hzphoto | Akdeniz’de sakin suya vuran ay ışığı. | m/d11-moonsea.jpg
+- 21 | hzmoonsea |  | —
+- 21 | hzphoto | Alhambra gecenin içinde. | m/d11-alhambra.jpg
+- 21 | hzinfo sea |  | —
+- 21 | hzfener |  | —
+- 21 | hzphoto | Guadalquivir’de sessiz bir gece. | m/d11-torredeloro.jpg
+- 21 | hzbulut |  | —
+- 21 | hzphoto | Seine kıyısında gece. | m/d11-bir.jpg
+- 21 | hzinfo now |  | —
+- 21 | hzlantern |  | —
+- 21 | hzphoto | Ay ışığı altında Dubrovnik. | m/d11-moonmarina.jpg
+- 21 | hzsnow |  | —
+- 21 | hzinfo sunmoon |  | —
+- 21 | hzphoto | Geceye açılan Valletta. | m/d11-valletta.jpg
+- 21 | hzyakamoz |  | —
+
+### 23:00–01:00 · Gece Yarısı Sessizliği · Late Night — sakin ışıklar
+- 23 | hzember |  | —
+- 23 | hzphoto | Gecenin sakinliğinde bir otel girişi. | m/d11-lobby2.jpg
+- 23 | hzmoonsea |  | —
+- 23 | hzphoto | Piran’da sessiz bir akşamın sonu. | m/d11-piran3.jpg
+- 23 | hzsnow |  | —
+- 23 | hzinfo forecast |  | —
+- 23 | hzphoto | Suya vuran ay ışığı. | m/d11-moonsea.jpg
+- 23 | hzlantern |  | —
+- 23 | hzphoto | Alhambra ve uyuyan şehir. | m/d11-alhambra2.jpg
+- 23 | hzbulut |  | —
+- 23 | hzinfo sunmoon |  | —
+- 23 | hzfener |  | —
+- 23 | hzphoto | Gece yarısına doğru şehir ışıkları. | m/d11-charlotte2.jpg
+- 23 | hzyakamoz |  | —
+- 23 | hzinfo now |  | —
+
 ## 2026-12-10 (rev 121, "Kış Işıkları" winter-lights evening 17:00–01:45, days/2026-12-10.json) · Thursday · M alone · Lounge 777 penthouse jazz house ("Sadece Sen – Afternoon 10 Dec")
 
 M said at ~17:20: “The tv is on now. I want you to rethink and make and do new things in the tv please.” New December angle (not another skyline night): European Christmas-season squares, rivers and bridges at dusk, warm windows in the snow, quiet stone and library nights, the winter night sky in the new-moon week (earthshine, Geminids 13–14 Dec, Orion Nebula, Pleiades/Ülker, Andromeda, Saturn, Jupiter, halo, light pillars, solstice 21 Dec) and auroras. 70 new m/d10-* Commons photos (a few replayed after midnight), none used 3–9 Dec; no skylines, no Manhattan/LA/Dubai/Singapore/Seoul/Doha/Monaco/Venice/Amsterdam/Zurich/Matterhorn/Lofoten repeats; no generators (illustrated scenes), no quizzes, no name cards, no YouTube, no football. Calm content from 21:45. Facts used: Strasbourg market 1570, Tallinn tree 1441 (claim), Chain Bridge 1849, Bryggen UNESCO 1979, Shirakawa-gō UNESCO 1995, Tromsø polar night, Trinity Long Room 200,000 books, earthshine, Geminids/Phaethon, Pleiades 444 ly, winter solstice 21 Dec, aurora ~100 km.
