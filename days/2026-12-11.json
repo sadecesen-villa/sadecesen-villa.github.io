@@ -4,7 +4,7 @@
  "sets": [
   {
    "id": "h-12-11-welcome",
-   "name": "Hoş Geldin Şerif · Welcome — Paris’ten Riviera’ya",
+   "name": "Hoş Geldin Şerif · Welcome — Paris’ten Riviera’ya (missed — site went live 14:30)",
    "from": "2026-12-11T14:15",
    "until": "2026-12-11T14:26",
    "items": [
@@ -238,8 +238,476 @@
    "id": "h-12-11-iberia",
    "name": "Algarve ve Endülüs · Algarve and Andalusia — güneşli kıyılar",
    "from": "2026-12-11T14:26",
-   "until": "2026-12-11T15:25",
+   "until": "2026-12-11T15:18",
    "items": [
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-benagil.jpg",
+     "lb": "Benagil Mağarası · Algarve · Gerçek Fotoğraf · Real Photo",
+     "tr": "Benagil Mağarası’nın içinde: tavandaki açıklıktan ışık kumsala iner.",
+     "en": "Inside the Benagil Cave: light falls through the opening in the roof onto the beach.",
+     "cr": "Foto · Photo: Joseolgon · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-piedade.jpg",
+     "lb": "Ponta da Piedade · Lagos · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ponta da Piedade: kayalık burunların arasında zümrüt rengi bir deniz.",
+     "en": "Ponta da Piedade: an emerald sea among rocky headlands.",
+     "cr": "Foto · Photo: Dronepicr · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sea"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-marinha.jpg",
+     "lb": "Praia da Marinha · Algarve · Gerçek Fotoğraf · Real Photo",
+     "tr": "Praia da Marinha’nın kızıl kayalıkları ve masmavi suyu.",
+     "en": "The red cliffs and deep blue water of Praia da Marinha.",
+     "cr": "Foto · Photo: Tobi 87 · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-benagil2.jpg",
+     "lb": "Benagil Mağarası · Algarve · Gerçek Fotoğraf · Real Photo",
+     "tr": "Benagil’in tavanındaki yuvarlak açıklık — mağaranın gökyüzü.",
+     "en": "The round opening in Benagil’s roof — the cave’s own sky.",
+     "cr": "Foto · Photo: Joseolgon · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-marinha3.jpg",
+     "lb": "Praia da Marinha · Algarve · Gerçek Fotoğraf · Real Photo",
+     "tr": "Marinha’da yüksekten plaj ve kayalar.",
+     "en": "Praia da Marinha, a beach and rocks seen from above.",
+     "cr": "Foto · Photo: Mimihitam · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-sagres.jpg",
+     "lb": "Cabo de São Vicente · Sagres · Gerçek Fotoğraf · Real Photo",
+     "tr": "Avrupa’nın güneybatı ucunda Cabo de São Vicente: fener ve Atlantik’in dalgaları.",
+     "en": "Cabo de São Vicente at Europe’s south-western tip: the lighthouse and the Atlantic waves.",
+     "cr": "Foto · Photo: Rui Glória · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-piedade2.jpg",
+     "lb": "Ponta da Piedade · Lagos · Gerçek Fotoğraf · Real Photo",
+     "tr": "Lagos yakınında kayalar ve küçük tekneler.",
+     "en": "Rock stacks and little boats near Lagos.",
+     "cr": "Foto · Photo: dronepicr · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-marbella.jpg",
+     "lb": "Plaza de los Naranjos · Marbella · Gerçek Fotoğraf · Real Photo",
+     "tr": "Marbella’nın Portakal Meydanı: turuncu şemsiyeler ve beyaz evler.",
+     "en": "Marbella’s Orange Square: orange umbrellas and white houses.",
+     "cr": "Foto · Photo: Mark Gilbert · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-banus.jpg",
+     "lb": "Puerto Banús · Marbella · Gerçek Fotoğraf · Real Photo",
+     "tr": "Puerto Banús’ta sakin su ve beyaz yatlar.",
+     "en": "Calm water and white yachts at Puerto Banús.",
+     "cr": "Foto · Photo: Mark Gilbert · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "fx"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-marbella2.jpg",
+     "lb": "Plaza de los Naranjos · Marbella · Gerçek Fotoğraf · Real Photo",
+     "tr": "Marbella’nın eski şehrinde çeşme ve portakal ağaçları.",
+     "en": "A fountain and orange trees in Marbella’s old town.",
+     "cr": "Foto · Photo: Martin Morris · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-ronda.jpg",
+     "lb": "Puente Nuevo · Ronda · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ronda’da Puente Nuevo köprüsünden vadiye bakış.",
+     "en": "The view from the Puente Nuevo bridge in Ronda.",
+     "cr": "Foto · Photo: Benjamin Smith · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "1793",
+     "tr": "Ronda’nın Puente Nuevo köprüsü 1793’te tamamlandı; derin El Tajo vadisinin iki yakasını birleştirir.",
+     "en": "Ronda’s Puente Nuevo was completed in 1793 — it joins the two sides of the deep El Tajo gorge.",
+     "src": "Ronda",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d11-ronda3.jpg"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-nerja.jpg",
+     "lb": "Balcón de Europa · Nerja · Gerçek Fotoğraf · Real Photo",
+     "tr": "Nerja’da Balcón de Europa’dan koy ve dağlar.",
+     "en": "The bay and mountains from Nerja’s Balcón de Europa.",
+     "cr": "Foto · Photo: Tuxyso · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-marinha4.jpg",
+     "lb": "Praia da Marinha · Algarve · Gerçek Fotoğraf · Real Photo",
+     "tr": "Marinha’da turkuaz sığ sular ve kızıl kayalar.",
+     "en": "Turquoise shallows and red rocks at Marinha.",
+     "cr": "Foto · Photo: Had01 at Czech Wikipedia (Original text: Had01) · kamu malı · public domain · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-sagres2.jpg",
+     "lb": "Cabo de São Vicente · Sagres · Gerçek Fotoğraf · Real Photo",
+     "tr": "Cabo de São Vicente’den dalgaların çarptığı kayalıklar.",
+     "en": "Wave-beaten rocks seen from Cabo de São Vicente.",
+     "cr": "Foto · Photo: Carlos Eduardo Joos · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-banus2.jpg",
+     "lb": "Puerto Banús · Marbella · Gerçek Fotoğraf · Real Photo",
+     "tr": "Puerto Banús’un marinası ve arkasında Marbella.",
+     "en": "The marina of Puerto Banús with Marbella behind it.",
+     "cr": "Foto · Photo: __Lolo__ · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-nerja2.jpg",
+     "lb": "Balcón de Europa · Nerja · Gerçek Fotoğraf · Real Photo",
+     "tr": "Nerja’da kayalık bir koyun kıyısı.",
+     "en": "The shore of a rocky cove in Nerja.",
+     "cr": "Foto · Photo: Hidvégi Balázs · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-ronda4.jpg",
+     "lb": "Ronda · Endülüs · Gerçek Fotoğraf · Real Photo",
+     "tr": "Ronda’nın kayalık vadisi — köprünün altında beyaz evler.",
+     "en": "Ronda’s rocky gorge — white houses beside the bridge.",
+     "cr": "Foto · Photo: CEphoto, Uwe Aranas · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "Lizbon",
+       "Europe/Lisbon",
+       0,
+       "Lisbon"
+      ],
+      [
+       "Madrid",
+       "Europe/Madrid",
+       1,
+       "Madrid"
+      ],
+      [
+       "Paris",
+       "Europe/Paris",
+       1,
+       "Paris"
+      ]
+     ]
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-marbella3.jpg",
+     "lb": "Plaza de los Naranjos · Marbella · Gerçek Fotoğraf · Real Photo",
+     "tr": "Marbella’nın Portakal Meydanı’nda kahve saati.",
+     "en": "Coffee hour on Marbella’s Orange Square.",
+     "cr": "Foto · Photo: Martin Morris · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 34,
+     "f": "m/d11-marinha5.jpg",
+     "lb": "Praia da Marinha · Algarve · Gerçek Fotoğraf · Real Photo",
+     "tr": "Marinha kıyısında bulutlu bir ışık ve sakin dalgalar.",
+     "en": "Soft cloud light and gentle waves on the Marinha shore.",
+     "cr": "Foto · Photo: erikccooper from Chicago, United Stats · CC BY 2.0 · Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "h-12-11-serif-welcome",
+   "name": "Hoş geldin Şerif · Welcome — Riviera ve Paris",
+   "from": "2026-12-11T15:18",
+   "until": "2026-12-11T15:40",
+   "items": [
+    {
+     "k": "hzwelcome",
+     "d": 60,
+     "f": "m/d11-vosges.jpg",
+     "lb": "Sadece Sen · Arsin",
+     "lines": [
+      [
+       "Hoş geldin",
+       7.4
+      ],
+      [
+       "Bienvenue",
+       6.2
+      ]
+     ],
+     "names": "<span style=\"color:#f2a15a\">Şerif</span>",
+     "tr": "Villada, Paris’ten Riviera’ya bir öğleden sonra.",
+     "en": "An afternoon at the villa — from Paris to the Riviera.",
+     "cr": "Foto · Photo: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-eze.jpg",
+     "lb": "Èze ve Èze-Bord-de-Mer · Côte d’Azur · Gerçek Fotoğraf · Real Photo",
+     "tr": "Èze, Akdeniz’in üstünde bir kaya köyü; aşağıda Èze-Bord-de-Mer kıyısı uzanır.",
+     "en": "Èze, a village perched on a rock above the Mediterranean, with Èze-Bord-de-Mer on the shore below.",
+     "cr": "Foto · Photo: Spike · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-cassis.jpg",
+     "lb": "Port-Miou Kalanku · Cassis · Gerçek Fotoğraf · Real Photo",
+     "tr": "Cassis yakınında Port-Miou: kayalar arasında sakin, turkuaz bir koy.",
+     "en": "Port-Miou near Cassis: a calm, turquoise inlet between the rocks.",
+     "cr": "Foto · Photo: Chabe01 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "now"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-gordes.jpg",
+     "lb": "Gordes · Provence · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gordes, Luberon’un taş köyü — evler tepeye tırmanır.",
+     "en": "Gordes, a stone village in the Luberon — the houses climb the hill.",
+     "cr": "Foto · Photo: Einaz80 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-stjean.jpg",
+     "lb": "Baie des Fourmis · Beaulieu-sur-Mer · Gerçek Fotoğraf · Real Photo",
+     "tr": "Beaulieu-sur-Mer’de Baie des Fourmis: plaj, palmiyeler ve masmavi bir deniz.",
+     "en": "Baie des Fourmis in Beaulieu-sur-Mer: a beach, palms and a deep blue sea.",
+     "cr": "Foto · Photo: Ianholton · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-cassis2.jpg",
+     "lb": "Port-Miou · Cassis · Gerçek Fotoğraf · Real Photo",
+     "tr": "Port-Miou’nun dar koyunda yelkenliler, çam ağaçları arasında.",
+     "en": "Sailboats in the narrow inlet of Port-Miou, between pine trees.",
+     "cr": "Foto · Photo: Chabe01 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "forecast"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-esterel.jpg",
+     "lb": "Anthéor Kalanku · Saint-Raphaël · Gerçek Fotoğraf · Real Photo",
+     "tr": "Anthéor’da kızıl Esterel kayaları ve masmavi deniz.",
+     "en": "The red Esterel rocks and the deep blue sea at Anthéor.",
+     "cr": "Foto · Photo: qwesy qwesy · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-eze2.jpg",
+     "lb": "Èze Köyü · Fransa · Gerçek Fotoğraf · Real Photo",
+     "tr": "Èze’in taş evleri ve Akdeniz’e bakan yamaç.",
+     "en": "Èze’s stone houses and the slope facing the Mediterranean.",
+     "cr": "Foto · Photo: jimmyweee · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "clocks",
+     "mark": "Dünya saatleri",
+     "marken": "World clocks",
+     "cities": [
+      [
+       "Trabzon",
+       "Europe/Istanbul",
+       3,
+       "Trabzon"
+      ],
+      [
+       "Paris",
+       "Europe/Paris",
+       1,
+       "Paris"
+      ],
+      [
+       "Atina",
+       "Europe/Athens",
+       2,
+       "Athens"
+      ],
+      [
+       "Londra",
+       "Europe/London",
+       0,
+       "London"
+      ]
+     ]
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-montmartre.jpg",
+     "lb": "Paris çatıları · Montmartre · Gerçek Fotoğraf · Real Photo",
+     "tr": "Montmartre’dan Paris’in çatıları — uzakta Saint-Vincent-de-Paul Kilisesi.",
+     "en": "The rooftops of Paris from Montmartre — the church of Saint-Vincent-de-Paul in the distance.",
+     "cr": "Foto · Photo: iMahesh · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-vosges2.jpg",
+     "lb": "Vosges Meydanı · Paris · Gerçek Fotoğraf · Real Photo",
+     "tr": "Paris’in Vosges Meydanı: kırmızı tuğlalı cepheler ve çıplak kış ağaçları.",
+     "en": "Place des Vosges in Paris: red-brick façades and bare winter trees.",
+     "cr": "Foto · Photo: GFreihalter · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzfact",
+     "d": 30,
+     "lb": "Biliyor muydunuz? · Did you know?",
+     "big": "1612",
+     "tr": "Paris’teki Vosges Meydanı 1612’de açıldı — şehrin en eski planlı meydanlarından biri.",
+     "en": "Paris’s Place des Vosges opened in 1612 — one of the city’s oldest planned squares.",
+     "src": "Vosges Meydanı · Place des Vosges",
+     "c1": "#1c2a3a",
+     "c2": "#070b12",
+     "f": "m/d11-vosges2.jpg"
+    },
+    {
+     "k": "hzinfo",
+     "d": 32,
+     "kind": "sunmoon"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-oranges.jpg",
+     "lb": "Portakal ağacı · Türkiye · Gerçek Fotoğraf · Real Photo",
+     "tr": "Dallarında portakallar olan bir ağaç — kışın Akdeniz kıyılarının turuncusu.",
+     "en": "An orange tree heavy with fruit — the orange of Mediterranean winters.",
+     "cr": "Foto · Photo: Paul VanDerWerf from Brunswick, Maine, USA · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-gordes2.jpg",
+     "lb": "Gordes · Provence · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gordes’in taş evleri ve Provence tepelerinin yeşili.",
+     "en": "Gordes’s stone houses and the green hills of Provence.",
+     "cr": "Foto · Photo: Elliott Brown from Birmingham, United Kingdom · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-cassis3.jpg",
+     "lb": "Port-Miou · Cassis · Gerçek Fotoğraf · Real Photo",
+     "tr": "Port-Miou’nun limanı yukarıdan — çamlar ve yelkenliler.",
+     "en": "The harbour of Port-Miou from above — pines and sailboats.",
+     "cr": "Foto · Photo: Chabe01 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-niceorange.jpg",
+     "lb": "Vieux-Nice · Côte d’Azur · Gerçek Fotoğraf · Real Photo",
+     "tr": "Vieux-Nice’in turuncu ve sarı cepheleri, kepenkler ve dar sokaklar.",
+     "en": "The orange and ochre façades of Vieux-Nice, with shutters and narrow streets.",
+     "cr": "Foto · Photo: Lamiot · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-stpaul.jpg",
+     "lb": "Saint-Paul-de-Vence · Fransa · Gerçek Fotoğraf · Real Photo",
+     "tr": "Saint-Paul-de-Vence: surlarla çevrili bir tepe köyü.",
+     "en": "Saint-Paul-de-Vence: a hilltop village inside its ramparts.",
+     "cr": "Foto · Photo: Berthold Werner · CC BY-SA 3.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-gordes3.jpg",
+     "lb": "Gordes · Provence · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gordes’in taş evleri ve Provence’ın açık mavi gökyüzü.",
+     "en": "The stone houses of Gordes under the pale blue sky of Provence.",
+     "cr": "Foto · Photo: Elliott Brown from Birmingham, United Kingdom · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+     "k": "hzphoto",
+     "d": 32,
+     "f": "m/d11-gordes4.jpg",
+     "lb": "Gordes · Provence · Gerçek Fotoğraf · Real Photo",
+     "tr": "Gordes’in ortaçağ evleri ve kilise çan kulesi.",
+     "en": "The medieval houses and church tower of Gordes.",
+     "cr": "Foto · Photo: Elliott Brown from Birmingham, United Kingdom · CC BY 2.0 · Wikimedia Commons"
+    },
     {
      "k": "hzphoto",
      "d": 34,
@@ -481,7 +949,7 @@
   {
    "id": "h-12-11-aegean",
    "name": "Atina ve Ege · Athens and the Aegean — Yunan öğleden sonrası",
-   "from": "2026-12-11T15:25",
+   "from": "2026-12-11T15:40",
    "until": "2026-12-11T16:05",
    "items": [
     {
