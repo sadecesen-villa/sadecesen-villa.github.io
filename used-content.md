@@ -3617,3 +3617,49 @@ New hz functions in hourly.js v56: hzpwave hzlangton hzchaos hzmaze hzkoch hzaur
 
 ## 2026-12-11 · 15:18 update (Şerif welcome replay)
 The 14:15–14:26 welcome window had passed before the site went live (~14:30), so Şerif had not seen his card. New set `h-12-11-serif-welcome` 15:18–15:40: the 60 s “Hoş geldin / Bienvenue · Şerif” Place des Vosges card first, then the Riviera/Provence/Paris scenes of the missed window (Èze, Cassis, Gordes, Beaulieu, Anthéor, Vieux-Nice, Saint-Paul, Montmartre rooftops, Place des Vosges), then the rest of the Algarve/Andalusia set. Loop is ~26 min, longer than the 22-min window, so the card plays once. Iberia now ends 15:18; Aegean starts 15:40.
+
+## 2026-12-13 · Sunday evening 17:00–01:00 (rev 122, no code change)
+Solo evening, warm amber lights, twilight music (Hermanos Gutiérrez, Glass Beams, Khruangbin). New d13-* photos only; no quizzes, no name cards, no football.
+- **h-12-13-desert** 17:00–18:15 Çöl Alacakaranlığı · Desert Dusk — kum, tuz ve gökyüzü
+  - fact: ~10.000 km² — Salar de Uyuni
+  - generator: hzgalaxy
+  - fact: 3,3 m — Vultur gryphus · Los Ojos del Cóndor
+  - generator: hzaurora
+  - fact: Atacama — Atacama Çölü · Atacama Desert
+- **h-12-13-stone-wood** 18:15–19:30 Taş ve Ahşap · Stone & Wood — sessiz mimari
+  - fact: ~60° — Gassho-zukuri
+  - generator: hzpenrose
+  - fact: ~60.000 — Peter Zumthor · Vals
+  - fact: 28 — Direk kiliseler · Stave churches
+  - fact: 1988 — Meteora
+  - generator: hzvoronoi
+- **h-12-13-candle** 19:30–20:45 Mum Işığı · Candlelight — ışığın ressamları
+  - generator: hzmeta
+  - fact: kurum — Mum alevi · Candle flame
+  - fact: ~35 — Johannes Vermeer
+  - generator: hzflow
+- **h-12-13-blacksea** 20:45–21:45 Karadeniz’de Kış · Black Sea Winter — kıyı, kale ve dağ
+  - fact: 2.212 m — Karadeniz · Black Sea
+  - generator: hzripple
+  - fact: ~2.400 yıl — Black Sea MAP · 2018
+  - generator: hzorrery
+- **h-12-13-cinema-sound** 21:45–22:30 Perde ve Ses · Cinema & Sound — sinema, plak ve ud
+  - fact: 33⅓ — LP · 1948
+  - generator: hzchladni
+  - fact: 1895 — Sinema · Cinema
+  - generator: hzplak
+- **h-12-13-calm-night** 22:30–23:45 Sakin Gece · A Calm Night — ay, yıldız ve sessizlik
+  - generator: hzmoonsea
+  - generator: hzfener
+  - generator: hzbulut
+  - generator: hzlantern
+  - generator: hzstartrail
+  - generator: hzyakamoz
+- **h-12-13-late-night** 23:45–01:00 Gece Yarısı · Late Night — sakin ışıklar
+  - generator: hzember
+  - generator: hzmoonsea
+  - generator: hzsnow
+  - generator: hzlantern
+  - generator: hzburc
+  - generator: hzbulut
+  - generator: hzyakamoz

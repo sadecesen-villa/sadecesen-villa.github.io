@@ -1619,3 +1619,61 @@ m/d11-wakabeach.jpg — "Queenstown-Lakes 24.jpg" by LBM1948, CC BY-SA 4.0, http
 m/d11-wakajetty.jpg — "Lake Wakatipi near sunset, Queenstown, New Zealand - panoramio (1).jpg" by Michelle Maria, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Lake_Wakatipi_near_sunset,_Queenstown,_New_Zealand_-_panoramio_(1).jpg (resized)
 m/d11-wakatipu.jpg — "Lake Wakatipu Queenstown.jpg" by misaochan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lake_Wakatipu_Queenstown.jpg (resized)
 m/d11-wakatree.jpg — "Evening Queenstown Otago. (52216831526).jpg" by Bernard Spragg. NZ from Christchurch, New Zealand, Public domain, https://commons.wikimedia.org/wiki/File:Evening_Queenstown_Otago._(52216831526).jpg (resized)
+
+# 2026-12-13 (d13-*)
+m/d13-amasra3.jpg | File:Amasra Körfez görünümü.jpg | Kesim00 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Amasra_K%C3%B6rfez_g%C3%B6r%C3%BCn%C3%BCm%C3%BC.jpg
+m/d13-atacama1.jpg | File:Duna Mayor, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 173-175 HDR.JPG | Diego Delso | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Duna_Mayor,_Valle_de_la_Luna,_San_Pedro_de_Atacama,_Chile,_2016-02-01,_DD_173-175_HDR.JPG
+m/d13-ayasofya5.jpg | File:Panoramic view of the Hagia Sophia of Trabzon.jpg | User:Balkanique | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Panoramic_view_of_the_Hagia_Sophia_of_Trabzon.jpg
+m/d13-ayder2.jpg | File:MOKM37.jpg | Mustafa Orhon | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:MOKM37.jpg
+m/d13-ayder3.jpg | File:MOKM39.jpg | Mustafa Orhon | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:MOKM39.jpg
+m/d13-bruder1.jpg | File:Havixbeck, Bruder-Klaus-Kapelle -- 2020 -- 6293.jpg | Dietmar Rabich | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Havixbeck,_Bruder-Klaus-Kapelle_--_2020_--_6293.jpg
+m/d13-bruder2.jpg | File:Havixbeck, Bruder-Klaus-Kapelle -- 2020 -- 6282.jpg | Dietmar Rabich | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Havixbeck,_Bruder-Klaus-Kapelle_--_2020_--_6282.jpg
+m/d13-candle0.jpg | File:Flames in the dark.jpg | Upcomingphotographerscorner | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Flames_in_the_dark.jpg
+m/d13-candle1.jpg | File:Alive (61565557).jpeg | Ranit Sanyal | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Alive_(61565557).jpeg
+m/d13-candlechurch1.jpg | File:Interior of a Gothic Church by Candlelight (SM 503).png | Neefs the Younger, Pieter | PDM-owner | https://commons.wikimedia.org/wiki/File:Interior_of_a_Gothic_Church_by_Candlelight_(SM_503).png
+m/d13-cappadocia3.jpg | File:Sunset in Ortahisar.jpg | Endersenkaya | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sunset_in_Ortahisar.jpg
+m/d13-cinema0.jpg | File:Europa Cinema Auditorium, February 2025.jpg | City of Zagreb | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Europa_Cinema_Auditorium,_February_2025.jpg
+m/d13-cinema1.jpg | File:Alhambra Cinema Keswick main auditorium.jpg | Back ache | CC0 | https://commons.wikimedia.org/wiki/File:Alhambra_Cinema_Keswick_main_auditorium.jpg
+m/d13-condor0.jpg | File:Condor des Andes mâle adulte.jpg | Hugo Pedel | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Condor_des_Andes_m%C3%A2le_adulte.jpg
+m/d13-fireplace4.jpg | File:Wood fire in a brick fireplace, Quebec City.jpg | Wilfredo Rodríguez (Wilfredor) | CC0 | https://commons.wikimedia.org/wiki/File:Wood_fire_in_a_brick_fireplace,_Quebec_City.jpg
+m/d13-firtina1.jpg | File:ArchBridgeOverFirtinaDeresi@Rize-Turkey-1.JPG | Dr. Zeynel Cebeci | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:ArchBridgeOverFirtinaDeresi@Rize-Turkey-1.JPG
+m/d13-friedrich0.jpg | File:Caspar David Friedrich - Mann und Frau in Betrachtung des Mondes (ca. 1824).jpg | Caspar David Friedrich | Public domain | https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Mann_und_Frau_in_Betrachtung_des_Mondes_(ca._1824).jpg
+m/d13-giresun1.jpg | File:Giresun, Merkez, Sahilde. 9 Şubat 2020.jpg | Esginmurat | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Giresun,_Merkez,_Sahilde._9_%C5%9Eubat_2020.jpg
+m/d13-giresun2.jpg | File:Giresun sahilde bir gün batımı görünümü.jpg | Esginmurat | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Giresun_sahilde_bir_g%C3%BCn_bat%C4%B1m%C4%B1_g%C3%B6r%C3%BCn%C3%BCm%C3%BC.jpg
+m/d13-hammershoi1.jpg | File:Vilhelm Hammershøi, Interiør fra Strandgade 30, 1900.jpg | Vilhelm Hammershøi | Public domain | https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i,_Interi%C3%B8r_fra_Strandgade_30,_1900.jpg
+m/d13-hammershoi3.jpg | File:Interior (Vilhelm Hammershøi) - Nationalmuseum - 21409.tif | Vilhelm Hammershøi | Public domain | https://commons.wikimedia.org/wiki/File:Interior_(Vilhelm_Hammersh%C3%B8i)_-_Nationalmuseum_-_21409.tif
+m/d13-hammershoi5.jpg | File:Vilhelm Hammershøi Interior Music Room.jpg | Aliaksei Lastouski | CC0 | https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i_Interior_Music_Room.jpg
+m/d13-hamsilos1.jpg | File:Hamsilos fiyordu kuşbakışı.jpg | Erturkercin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hamsilos_fiyordu_ku%C5%9Fbak%C4%B1%C5%9F%C4%B1.jpg
+m/d13-hamsilos5.jpg | File:Hamsilos fiyordu drone görüntüsü.jpg | Erturkercin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hamsilos_fiyordu_drone_g%C3%B6r%C3%BCnt%C3%BCs%C3%BC.jpg
+m/d13-kackar0.jpg | File:Bulutların üstünde yaşam. Kaçkar Dağları.jpg | Nazmgunduz | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bulutlar%C4%B1n_%C3%BCst%C3%BCnde_ya%C5%9Fam._Ka%C3%A7kar_Da%C4%9Flar%C4%B1.jpg
+m/d13-kackar1.jpg | File:Kaçkar Dağları ve Artvin.jpg | Ismailtasgeldi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ka%C3%A7kar_Da%C4%9Flar%C4%B1_ve_Artvin.jpg
+m/d13-lamps1.jpg | File:Markt Istanbul (5781313016).jpg | rob Stoeltje from loenen, netherlands | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Markt_Istanbul_(5781313016).jpg
+m/d13-lamps2.jpg | File:Markt Istanbul (5780778089).jpg | rob Stoeltje from loenen, netherlands | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Markt_Istanbul_(5780778089).jpg
+m/d13-latour0.jpg | File:Georges de La Tour 007.jpg | ? | Public domain | https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_007.jpg
+m/d13-meteora0.jpg | File:Meteora Sunset.jpg | Dimitris9444 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Meteora_Sunset.jpg
+m/d13-meteora1.jpg | File:Meteora, Greece.jpg | Dimitra Papadimitriou | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Meteora,_Greece.jpg
+m/d13-monument5.jpg | File:Oljato-Monument Valley, United States (Unsplash R9S19dOFlcs).jpg | Dawn Armfield darmfield | CC0 | https://commons.wikimedia.org/wiki/File:Oljato-Monument_Valley,_United_States_(Unsplash_R9S19dOFlcs).jpg
+m/d13-namib1.jpg | File:Sossusvlei, Namibia, 2018-08-06, DD 040.jpg | Diego Delso | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Sossusvlei,_Namibia,_2018-08-06,_DD_040.jpg
+m/d13-namib2.jpg | File:006 Dune 45 in Sossusvlei at sunrise Photo by Giles Laurent.jpg | Giles Laurent | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:006_Dune_45_in_Sossusvlei_at_sunrise_Photo_by_Giles_Laurent.jpg
+m/d13-oud1.jpg | File:Iranian Oud.JPG | Iranian Oud Player | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Iranian_Oud.JPG
+m/d13-oud4.jpg | File:Syrian and zenne oud.jpg | Jo Dusepo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Syrian_and_zenne_oud.jpg
+m/d13-petra0.jpg | File:Petra Al-Kaznah by Night.jpg | Mustafa Waad Saeed | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Petra_Al-Kaznah_by_Night.jpg
+m/d13-petra1.jpg | File:Pétra de nuit, Jordanie.jpg | Sylvain L. | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:P%C3%A9tra_de_nuit,_Jordanie.jpg
+m/d13-rembrandt4.jpg | File:Rembrandt Harmensz. van Rijn 038.jpg | Rembrandt | Public domain | https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_038.jpg
+m/d13-sahara0.jpg | File:Utah Dunes Landscape - West Desert District.jpg | Bureau of Land Management - Utah/Bob Wick | Public domain | https://commons.wikimedia.org/wiki/File:Utah_Dunes_Landscape_-_West_Desert_District.jpg
+m/d13-sahara4.jpg | File:Moonlight in the Sahara.jpg | Sergey Pesterev | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Moonlight_in_the_Sahara.jpg
+m/d13-shirakawa1.jpg | File:Shirakawa-go 20170202.jpg | Suicasmo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Shirakawa-go_20170202.jpg
+m/d13-shirakawa3.jpg | File:Shirakawa-go 20170202-2.jpg | Suicasmo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Shirakawa-go_20170202-2.jpg
+m/d13-stave1.jpg | File:Borgund stavkyrkje 2022d.jpg | Tulipasylvestris | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Borgund_stavkyrkje_2022d.jpg
+m/d13-stave4.jpg | File:Borgund stave church altarpiece 20230926-2.jpg | Bjørn Erik Pedersen | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Borgund_stave_church_altarpiece_20230926-2.jpg
+m/d13-stave5.jpg | File:Borgund Stavkyrkje.JPG | Mxjanier | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Borgund_Stavkyrkje.JPG
+m/d13-sumela1.jpg | File:Sümela Manastır.jpg | Rotadefterim | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:S%C3%BCmela_Manast%C4%B1r.jpg
+m/d13-uluru5.jpg | File:Uluru at Sunset in November 2018.jpg | Riley Boughton | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Uluru_at_Sunset_in_November_2018.jpg
+m/d13-uyuni0.jpg | File:Watching Sunset Salar de Uyuni Bolivia Luca Galuzzi 2006.jpg | Luca Galuzzi (Lucag) | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Watching_Sunset_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006.jpg
+m/d13-uyuni2.jpg | File:Sunset at Salar de Uyuni - 23421270294.jpg | SqueakyMarmot | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Sunset_at_Salar_de_Uyuni_-_23421270294.jpg
+m/d13-vals4.jpg | File:2005-08-06-Therme-Vals-Peter-Zumthor 08.jpg | Gunnar Klack | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:2005-08-06-Therme-Vals-Peter-Zumthor_08.jpg
+m/d13-vermeer0.jpg | File:Johannes Vermeer - Het melkmeisje - Google Art Project.jpg | Johannes Vermeer | Public domain | https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg
+m/d13-vinyl3.jpg | File:Playing a new vinyl (Unsplash).jpg | Lee  Campbell leecampbell | CC0 | https://commons.wikimedia.org/wiki/File:Playing_a_new_vinyl_(Unsplash).jpg
+m/d13-vinyl5.jpg | File:Minimal vinyl player (Unsplash).jpg | Lee  Campbell leecampbell | CC0 | https://commons.wikimedia.org/wiki/File:Minimal_vinyl_player_(Unsplash).jpg
+m/d13-wadirum1.jpg | File:Wadi rum desert.jpg | Peter Chisholm | CC0 | https://commons.wikimedia.org/wiki/File:Wadi_rum_desert.jpg
+m/d13-zil3.jpg | File:Zilkale, Çamlıhemşin,Rize 2014-4.jpg | Hamdigumus | CC0 | https://commons.wikimedia.org/wiki/File:Zilkale,_%C3%87aml%C4%B1hem%C5%9Fin,Rize_2014-4.jpg
