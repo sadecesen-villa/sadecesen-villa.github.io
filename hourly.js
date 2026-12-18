@@ -2434,4 +2434,34 @@ W.hzatelier=function(L,it){
   if(bar.children.length)L.appendChild(bar);
 
   L.tri='fade';L.dur=it.d||30;L.corner=false;return L};
+
+/* === REV 124: EVENING DIMMING & DARK MUSEUM MATS === */
+(function(){
+ function eve(){try{var d=tvliveNow();var m=d.getHours()*60+d.getMinutes();return (m>=16*60||m<7*60)?1:0}catch(e){return 0}}
+ var F=W.hzframe;
+ W.hzframe=function(L,it){
+  var e=eve()||it.eve, o=it;
+  if(e){
+   o={};for(var k in it)o[k]=it[k];
+   var DARK={darkmat:1,espresso:1,slate:1};
+   if(!DARK[o.mat])o.mat=(o.mat==='stone'?'espresso':'darkmat');
+   var base=o.dim==null?1:o.dim;
+   o.dim=base>0.8?0.72:Math.min(base,0.7);
+  }
+  var r=F(L,o);
+  if(o.mat==='espresso'){L.style.background='radial-gradient(ellipse 90% 78% at 50% 18%,#1a1410 0%,#120e0b 58%,#0b0806 100%)'}
+  if(o.mat==='slate'){L.style.background='radial-gradient(ellipse 90% 78% at 50% 18%,#14181d 0%,#0d1014 58%,#07090b 100%)'}
+  if(e){
+   var imgs=L.getElementsByTagName('img');
+   for(var j=0;j<imgs.length;j++)imgs[j].style.filter+=' contrast(1.05) sepia(0.07)';
+   L.appendChild(wEl('div','',null,'position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 70% 62% at 50% 44%,rgba(255,190,120,0) 55%,rgba(10,6,3,.42) 100%)'));
+  }
+  return r};
+ var P=W.hzphoto;
+ W.hzphoto=function(L,it){var r=P(L,it);if(eve()){var imgs=L.getElementsByTagName('img');for(var j=0;j<imgs.length;j++){imgs[j].style.filter=(imgs[j].style.filter||'')+' brightness(.66) sepia(.08)'}L.appendChild(wEl('div','',null,'position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 70% 62% at 50% 46%,rgba(0,0,0,0) 50%,rgba(8,5,3,.5) 100%)'))}return r};
+ var TU=W.hzturrell;W.hzturrell=function(L,it){if(eve()&&!it.dark){var o={};for(var k in it)o[k]=it[k];o.dark=1;it=o}return TU(L,it)};
+ var IK=W.hzinksea;W.hzinksea=function(L,it){if(eve()&&!it.dark){var o={};for(var k in it)o[k]=it[k];o.dark=1;it=o}return IK(L,it)};
+ var AT=W.hzatelier;W.hzatelier=function(L,it){var r=AT(L,it);var all=L.getElementsByTagName('*');for(var i=0;i<all.length;i++){var c=all[i].style.color;if(c&&/f5efe4|f3ede2|ebe3d5|e5dccb/i.test(c))all[i].style.color='#d8cfc2'}if(eve())L.style.filter='brightness(.82)';return r};
+ var IN=W.hzinfo;W.hzinfo=function(L,it){var r=IN(L,it);if(r&&eve()){r.style.filter='brightness(.7) sepia(.06)'}return r};
+})();
 })();

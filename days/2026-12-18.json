@@ -1,6 +1,6 @@
 {
  "_note": "Friday 18 Dec 2026, Rev 123. 100% brand-new Gallery Art Piece edition (hzframe museum mats: linen, stone, darkmat), 3 new living generative gallery installations (hzturrell, hzarsinsky, hzinksea), sculptural minimalist atelier board (hzatelier), and 100% new atmospheric photography. Zero repeats from any earlier day, zero quizzes, zero football, no guest name cards.",
- "rev": 123,
+ "rev": 124,
  "sets": [
   {
    "id": "h-12-18-day-gallery",
@@ -108,25 +108,28 @@
    "items": [
     {
      "k": "hzframe",
-     "f": "m/d18-art-klee-castle.jpg",
-     "artist": "Paul Klee",
-     "title": "Burg und Sonne",
-     "year": "1928",
-     "mat": "stone",
+     "f": "m/d18-art-heda-still.jpg",
+     "artist": "Willem Claesz. Heda",
+     "title": "Still Life",
+     "year": "1632",
+     "mat": "espresso",
+     "dim": 0.72,
      "d": 33
     },
     {
      "k": "hzframe",
-     "f": "m/d18-art-hodler-brienz.jpg",
-     "artist": "Ferdinand Hodler",
-     "title": "Der Brienzersee von Breitlauenen",
-     "year": "1906",
-     "mat": "linen",
+     "f": "m/d18-art-pissarro-night.jpg",
+     "artist": "Camille Pissarro",
+     "title": "The Boulevard Montmartre at Night",
+     "year": "1897",
+     "mat": "slate",
+     "dim": 0.72,
      "d": 33
     },
     {
      "k": "hzturrell",
-     "d": 34
+     "d": 34,
+     "dark": 1
     },
     {
      "k": "hzphoto",
@@ -143,20 +146,22 @@
     },
     {
      "k": "hzframe",
-     "f": "m/d18-art-vallotton-sunset.jpg",
-     "artist": "Félix Vallotton",
-     "title": "Coucher de soleil à Grasse",
-     "year": "1918",
-     "mat": "stone",
+     "f": "m/d18-art-kalf-shells.jpg",
+     "artist": "Willem Kalf",
+     "title": "Still Life with Shells and Coral",
+     "year": "",
+     "mat": "darkmat",
+     "dim": 0.72,
      "d": 33
     },
     {
      "k": "hzframe",
-     "f": "m/d18-art-kawase-benten.jpg",
-     "artist": "Kawase Hasui",
-     "title": "Snowy Inokashira Benten",
-     "year": "",
-     "mat": "linen",
+     "f": "m/d18-art-wright-nemi.jpg",
+     "artist": "Joseph Wright of Derby",
+     "title": "Lake Nemi",
+     "year": "c. 1790",
+     "mat": "slate",
+     "dim": 0.72,
      "d": 33
     },
     {
@@ -175,16 +180,18 @@
     },
     {
      "k": "hzframe",
-     "f": "m/d18-art-hoca-istanbul.jpg",
-     "artist": "Hoca Ali Rıza",
-     "title": "İstanbul",
-     "year": "",
-     "mat": "linen",
+     "f": "m/d18-art-sohlberg-winter.jpg",
+     "artist": "Harald Sohlberg",
+     "title": "Vinternatt i fjellene",
+     "year": "1914",
+     "mat": "slate",
+     "dim": 0.72,
      "d": 33
     },
     {
      "k": "hzinksea",
-     "d": 34
+     "d": 34,
+     "dark": 1
     },
     {
      "k": "hzinfo",
@@ -193,11 +200,12 @@
     },
     {
      "k": "hzframe",
-     "f": "m/d18-art-hodler-alps.jpg",
-     "artist": "Ferdinand Hodler",
-     "title": "Landschaft in den Schweizer Alpen",
-     "year": "",
-     "mat": "linen",
+     "f": "m/d18-art-klee-castle.jpg",
+     "artist": "Paul Klee",
+     "title": "Burg und Sonne",
+     "year": "1928",
+     "mat": "espresso",
+     "dim": 0.72,
      "d": 33
     },
     {
@@ -344,11 +352,12 @@
     },
     {
      "k": "hzframe",
-     "f": "m/d18-art-hoca-beykoz.jpg",
-     "artist": "Hoca Ali Rıza",
-     "title": "Beykoz Çayırında",
-     "year": "",
-     "mat": "stone",
+     "f": "m/d18-art-gallen-clouds.jpg",
+     "artist": "Akseli Gallen-Kallela",
+     "title": "Thunderclouds on the Horizon",
+     "year": "1897",
+     "mat": "darkmat",
+     "dim": 0.72,
      "d": 33
     },
     {
@@ -375,20 +384,22 @@
    "items": [
     {
      "k": "hzframe",
-     "f": "m/d18-art-klint-birch.jpg",
-     "artist": "Hilma af Klint",
-     "title": "Birch",
-     "year": "1922",
-     "mat": "stone",
+     "f": "m/d18-art-heda-vanitas.jpg",
+     "artist": "Willem Claesz. Heda",
+     "title": "Vanitas",
+     "year": "",
+     "mat": "darkmat",
+     "dim": 0.72,
      "d": 33
     },
     {
      "k": "hzframe",
-     "f": "m/d18-art-klee-forest.jpg",
-     "artist": "Paul Klee",
-     "title": "Tropischer Wald",
-     "year": "1915",
-     "mat": "linen",
+     "f": "m/d18-art-sohlberg-roros.jpg",
+     "artist": "Harald Sohlberg",
+     "title": "Natt (Røros kirke)",
+     "year": "1904",
+     "mat": "slate",
+     "dim": 0.72,
      "d": 33
     },
     {
@@ -411,11 +422,12 @@
     },
     {
      "k": "hzframe",
-     "f": "m/d18-art-kandinsky-kallmunz.jpg",
-     "artist": "Wassily Kandinsky",
-     "title": "Kallmünz, Montagne Verde Chiaro",
-     "year": "1903",
-     "mat": "linen",
+     "f": "m/d18-art-wright-derwent.jpg",
+     "artist": "Joseph Wright of Derby",
+     "title": "Derwent Valley, Derbyshire",
+     "year": "c. 1790",
+     "mat": "espresso",
+     "dim": 0.72,
      "d": 33
     },
     {
@@ -461,20 +473,22 @@
     },
     {
      "k": "hzframe",
-     "f": "m/d18-art-klint-wheat.jpg",
-     "artist": "Hilma af Klint",
-     "title": "Wheat and Wormwood",
-     "year": "1922",
-     "mat": "stone",
+     "f": "m/d18-art-kalf-shells2.jpg",
+     "artist": "Willem Kalf",
+     "title": "Still Life with Shells",
+     "year": "",
+     "mat": "darkmat",
+     "dim": 0.72,
      "d": 33
     },
     {
      "k": "hzframe",
-     "f": "m/d18-art-vallotton-alps.jpg",
-     "artist": "Félix Vallotton",
-     "title": "Hautes Alpes, glaciers et pics neigeux",
-     "year": "",
-     "mat": "linen",
+     "f": "m/d18-art-pissarro-night.jpg",
+     "artist": "Camille Pissarro",
+     "title": "The Boulevard Montmartre at Night",
+     "year": "1897",
+     "mat": "slate",
+     "dim": 0.72,
      "d": 33
     },
     {
@@ -507,7 +521,7 @@
      "year": "1914",
      "mat": "darkmat",
      "d": 35,
-     "dim": 0.88
+     "dim": 0.68
     },
     {
      "k": "hzarsinsky",
@@ -521,7 +535,7 @@
      "year": "1904",
      "mat": "darkmat",
      "d": 35,
-     "dim": 0.88
+     "dim": 0.68
     },
     {
      "k": "hzphoto",
@@ -543,7 +557,7 @@
      "year": "1897",
      "mat": "darkmat",
      "d": 35,
-     "dim": 0.86
+     "dim": 0.68
     },
     {
      "k": "hzinksea",
@@ -558,7 +572,7 @@
      "year": "c. 1790",
      "mat": "darkmat",
      "d": 35,
-     "dim": 0.86
+     "dim": 0.68
     },
     {
      "k": "hzatelier",
@@ -572,7 +586,7 @@
      "year": "",
      "mat": "darkmat",
      "d": 35,
-     "dim": 0.86
+     "dim": 0.68
     },
     {
      "k": "hzturrell",
@@ -599,7 +613,7 @@
      "year": "",
      "mat": "darkmat",
      "d": 35,
-     "dim": 0.85
+     "dim": 0.68
     },
     {
      "k": "hzinfo",
@@ -614,7 +628,7 @@
      "year": "",
      "mat": "darkmat",
      "d": 35,
-     "dim": 0.86
+     "dim": 0.68
     },
     {
      "k": "hzinfo",

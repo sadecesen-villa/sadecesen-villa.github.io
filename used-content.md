@@ -3756,3 +3756,5 @@ Solo evening, warm amber lights, twilight music (Hermanos Gutiérrez, Glass Beam
   - generator: hzburc
   - generator: hzbulut
   - generator: hzyakamoz
+
+## 2026-12-18 (rev 124) — evening dimming after M said the TV is very bright: dark museum mats only from 16:00, dimmed warm art/photos, dark living installations, evening block re-led by Heda, Pissarro night, Kalf, Wright of Derby, Sohlberg, Klee.
