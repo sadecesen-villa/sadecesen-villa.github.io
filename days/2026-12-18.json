@@ -1,720 +1,242 @@
 {
- "_note": "Friday 18 Dec 2026, Rev 123. 100% brand-new Gallery Art Piece edition (hzframe museum mats: linen, stone, darkmat), 3 new living generative gallery installations (hzturrell, hzarsinsky, hzinksea), sculptural minimalist atelier board (hzatelier), and 100% new atmospheric photography. Zero repeats from any earlier day, zero quizzes, zero football, no guest name cards.",
- "rev": 124,
+ "rev": 125,
+ "_note": "Rev 125: Velvet Lounge · Boutique Hotel Midnight. Full-bleed dark nocturnal photography (14 brand-new Wikimedia Commons photos in assets/rev125), 3 dark living canvas light scenes (vlcaustic, vlrain, vlcandle), smoked-glass lounge board (vllounge) with live Arsin weather, Black Sea, moon, FX and world clocks. No museum frames, no quizzes, no football, no names.",
  "sets": [
   {
-   "id": "h-12-18-day-gallery",
-   "name": "Gündüz Galerisi · Daytime Gallery",
+   "id": "vl-125-lounge",
+   "name": "Kadife Salon · Velvet Lounge",
    "from": "2026-12-18T07:00",
-   "until": "2026-12-18T16:00",
-   "items": [
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-hodler-brienz.jpg",
-     "artist": "Ferdinand Hodler",
-     "title": "Der Brienzersee von Breitlauenen",
-     "year": "1906",
-     "mat": "linen",
-     "d": 33
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-klint-birch.jpg",
-     "artist": "Hilma af Klint",
-     "title": "Birch",
-     "year": "1922",
-     "mat": "stone",
-     "d": 33
-    },
-    {
-     "k": "hzturrell",
-     "d": 34
-    },
-    {
-     "k": "hzphoto",
-     "f": "m/d18-ph-brigels-lake.jpg",
-     "lb": "Breil-Brigels · İsviçre Alpleri · Gerçek Fotoğraf · Real Photo",
-     "tr": "Alplerde sakin bir dağ gölü ve yüksek zirveler.",
-     "en": "A calm alpine lake and high peaks in the Swiss Alps.",
-     "cr": "Foto · Photo: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons",
-     "d": 30
-    },
-    {
-     "k": "hzatelier",
-     "d": 30
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-hoca-istanbul.jpg",
-     "artist": "Hoca Ali Rıza",
-     "title": "İstanbul",
-     "year": "",
-     "mat": "linen",
-     "d": 33
-    },
-    {
-     "k": "hzinfo",
-     "kind": "now",
-     "d": 28
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-vallotton-leman.jpg",
-     "artist": "Félix Vallotton",
-     "title": "Lac Léman",
-     "year": "c. 1892",
-     "mat": "linen",
-     "d": 33
-    },
-    {
-     "k": "hzinksea",
-     "d": 34
-    },
-    {
-     "k": "hzphoto",
-     "f": "m/d18-ph-kyoto-moss.jpg",
-     "lb": "Saiho-ji · Kyoto · Gerçek Fotoğraf · Real Photo",
-     "tr": "Yüzyıllık yosunların sessizliği içinde bir Japon bahçesi.",
-     "en": "A centuries-old moss garden in quiet Kyoto.",
-     "cr": "Foto · Photo: Bryan Ledgard · CC BY 2.0 · Wikimedia Commons",
-     "d": 30
-    },
-    {
-     "k": "hzinfo",
-     "kind": "sea",
-     "d": 28
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-klee-castle.jpg",
-     "artist": "Paul Klee",
-     "title": "Burg und Sonne",
-     "year": "1928",
-     "mat": "stone",
-     "d": 33
-    },
-    {
-     "k": "hzinfo",
-     "kind": "fx",
-     "d": 28
-    }
-   ]
-  },
-  {
-   "id": "h-12-18-evening-gallery",
-   "name": "Özel Sergi: Akşam Işığı · Private Gallery: Evening Light",
-   "from": "2026-12-18T16:00",
-   "until": "2026-12-18T17:45",
-   "items": [
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-heda-still.jpg",
-     "artist": "Willem Claesz. Heda",
-     "title": "Still Life",
-     "year": "1632",
-     "mat": "espresso",
-     "dim": 0.72,
-     "d": 33
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-pissarro-night.jpg",
-     "artist": "Camille Pissarro",
-     "title": "The Boulevard Montmartre at Night",
-     "year": "1897",
-     "mat": "slate",
-     "dim": 0.72,
-     "d": 33
-    },
-    {
-     "k": "hzturrell",
-     "d": 34,
-     "dark": 1
-    },
-    {
-     "k": "hzphoto",
-     "f": "m/d18-ph-innsbruck-dusk.jpg",
-     "lb": "Innsbruck · Alacakaranlık · Gerçek Fotoğraf · Real Photo",
-     "tr": "Akşam ışığında çam ağaçlarının silueti ve serin dağ havası.",
-     "en": "Silhouetted conifers at winter dusk in Innsbruck.",
-     "cr": "Foto · Photo: Wilfredo Rodríguez (Wilfredor) · CC0 · kamu malı · Wikimedia Commons",
-     "d": 30
-    },
-    {
-     "k": "hzatelier",
-     "d": 30
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-kalf-shells.jpg",
-     "artist": "Willem Kalf",
-     "title": "Still Life with Shells and Coral",
-     "year": "",
-     "mat": "darkmat",
-     "dim": 0.72,
-     "d": 33
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-wright-nemi.jpg",
-     "artist": "Joseph Wright of Derby",
-     "title": "Lake Nemi",
-     "year": "c. 1790",
-     "mat": "slate",
-     "dim": 0.72,
-     "d": 33
-    },
-    {
-     "k": "hzinfo",
-     "kind": "now",
-     "d": 28
-    },
-    {
-     "k": "hzphoto",
-     "f": "m/d18-ph-hakone-ashi.jpg",
-     "lb": "Ashi Gölü · Hakone · Gerçek Fotoğraf · Real Photo",
-     "tr": "Sisin içinden görünen kırmızı torii kapısı ve dingin su.",
-     "en": "A quiet torii gate rising from the mist of Lake Ashi.",
-     "cr": "Foto · Photo: Joli Rumi · CC BY-SA 4.0 · Wikimedia Commons",
-     "d": 30
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-sohlberg-winter.jpg",
-     "artist": "Harald Sohlberg",
-     "title": "Vinternatt i fjellene",
-     "year": "1914",
-     "mat": "slate",
-     "dim": 0.72,
-     "d": 33
-    },
-    {
-     "k": "hzinksea",
-     "d": 34,
-     "dark": 1
-    },
-    {
-     "k": "hzinfo",
-     "kind": "sunmoon",
-     "d": 28
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-klee-castle.jpg",
-     "artist": "Paul Klee",
-     "title": "Burg und Sonne",
-     "year": "1928",
-     "mat": "espresso",
-     "dim": 0.72,
-     "d": 33
-    },
-    {
-     "k": "hzphoto",
-     "f": "m/d18-ph-cogne-valley.jpg",
-     "lb": "Cogne Vadisi · Alpler · Gerçek Fotoğraf · Real Photo",
-     "tr": "Kış sessizliğinde yüksek vadi ve çam ormanları.",
-     "en": "High alpine valley and winter pine forests in Cogne.",
-     "cr": "Foto · Photo: Dominicus Johannes Bergsma · CC BY-SA 4.0 · Wikimedia Commons",
-     "d": 30
-    },
-    {
-     "k": "hzinfo",
-     "kind": "fx",
-     "d": 28
-    }
-   ]
-  },
-  {
-   "id": "h-12-18-winter-salons",
-   "name": "Kış Salonları ve Mum Işığı · Winter Salons & Candlelight",
-   "from": "2026-12-18T17:45",
-   "until": "2026-12-18T19:30",
-   "items": [
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-heda-still.jpg",
-     "artist": "Willem Claesz. Heda",
-     "title": "Still Life",
-     "year": "1632",
-     "mat": "darkmat",
-     "d": 34
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-pissarro-night.jpg",
-     "artist": "Camille Pissarro",
-     "title": "The Boulevard Montmartre at Night",
-     "year": "1897",
-     "mat": "darkmat",
-     "d": 34
-    },
-    {
-     "k": "hzturrell",
-     "d": 34,
-     "dark": 1
-    },
-    {
-     "k": "hzphoto",
-     "f": "m/d18-ph-alpine-lake.jpg",
-     "lb": "Alpler · Mavi Saat · Gerçek Fotoğraf · Real Photo",
-     "tr": "Alacakaranlıkta dağların suya düşen sakin yansıması.",
-     "en": "Still mountain reflections across an alpine lake at blue hour.",
-     "cr": "Foto · Photo: Tiomax80 · CC BY 4.0 · Wikimedia Commons",
-     "d": 30
-    },
-    {
-     "k": "hzatelier",
-     "d": 30
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-kalf-shells.jpg",
-     "artist": "Willem Kalf",
-     "title": "Still Life with Shells and Coral",
-     "year": "",
-     "mat": "darkmat",
-     "d": 34
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-wright-nemi.jpg",
-     "artist": "Joseph Wright of Derby",
-     "title": "Lake Nemi",
-     "year": "c. 1790",
-     "mat": "darkmat",
-     "d": 33
-    },
-    {
-     "k": "hzinfo",
-     "kind": "sea",
-     "d": 28
-    },
-    {
-     "k": "hzphoto",
-     "f": "m/d18-ph-ivenack-lake.jpg",
-     "lb": "Ivenack · Akşam Suyu · Gerçek Fotoğraf · Real Photo",
-     "tr": "Durgun göl kıyısında tarihi şato ve kış ağaçları.",
-     "en": "Historic lakeside castle and winter trees in quiet evening light.",
-     "cr": "Foto · Photo: Radomianin · CC BY-SA 4.0 · Wikimedia Commons",
-     "d": 30
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-heda-vanitas.jpg",
-     "artist": "Willem Claesz. Heda",
-     "title": "Vanitas",
-     "year": "",
-     "mat": "darkmat",
-     "d": 34
-    },
-    {
-     "k": "hzarsinsky",
-     "d": 35
-    },
-    {
-     "k": "hzinfo",
-     "kind": "clocks",
-     "d": 28,
-     "mark": "Dünya saatleri",
-     "marken": "World clocks",
-     "cities": [
-      [
-       "Trabzon",
-       "Europe/Istanbul",
-       3,
-       "Trabzon"
-      ],
-      [
-       "Paris",
-       "Europe/Paris",
-       1,
-       "Paris"
-      ],
-      [
-       "Londra",
-       "Europe/London",
-       0,
-       "London"
-      ],
-      [
-       "Kuveyt",
-       "Asia/Kuwait",
-       3,
-       "Kuwait"
-      ],
-      [
-       "Tokyo",
-       "Asia/Tokyo",
-       9,
-       "Tokyo"
-      ]
-     ]
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-gallen-clouds.jpg",
-     "artist": "Akseli Gallen-Kallela",
-     "title": "Thunderclouds on the Horizon",
-     "year": "1897",
-     "mat": "darkmat",
-     "dim": 0.72,
-     "d": 33
-    },
-    {
-     "k": "hzphoto",
-     "f": "m/d18-ph-dulmen-forest.jpg",
-     "lb": "Börnste Ormanı · Kış Yolu · Gerçek Fotoğraf · Real Photo",
-     "tr": "Ağaçların arasında uzanan sessiz bir orman yolu.",
-     "en": "A quiet forest lane winding beneath tall winter trees.",
-     "cr": "Foto · Photo: Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
-     "d": 30
-    },
-    {
-     "k": "hzinfo",
-     "kind": "forecast",
-     "d": 28
-    }
-   ]
-  },
-  {
-   "id": "h-12-18-modern-night",
-   "name": "Modern Galeri ve Gece Denizi · Modern Gallery & Night Sea",
-   "from": "2026-12-18T19:30",
-   "until": "2026-12-18T21:30",
-   "items": [
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-heda-vanitas.jpg",
-     "artist": "Willem Claesz. Heda",
-     "title": "Vanitas",
-     "year": "",
-     "mat": "darkmat",
-     "dim": 0.72,
-     "d": 33
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-sohlberg-roros.jpg",
-     "artist": "Harald Sohlberg",
-     "title": "Natt (Røros kirke)",
-     "year": "1904",
-     "mat": "slate",
-     "dim": 0.72,
-     "d": 33
-    },
-    {
-     "k": "hzinksea",
-     "d": 34,
-     "dark": 1
-    },
-    {
-     "k": "hzphoto",
-     "f": "m/d18-ph-kyoto-moss.jpg",
-     "lb": "Saiho-ji · Kyoto · Gerçek Fotoğraf · Real Photo",
-     "tr": "Taş, yosun ve dinginlik: zamanın yavaşladığı bir bahçe.",
-     "en": "Stone, moss, and stillness: a garden where time slows down.",
-     "cr": "Foto · Photo: Bryan Ledgard · CC BY 2.0 · Wikimedia Commons",
-     "d": 30
-    },
-    {
-     "k": "hzatelier",
-     "d": 30
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-wright-derwent.jpg",
-     "artist": "Joseph Wright of Derby",
-     "title": "Derwent Valley, Derbyshire",
-     "year": "c. 1790",
-     "mat": "espresso",
-     "dim": 0.72,
-     "d": 33
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-courbet-coast.jpg",
-     "artist": "Gustave Courbet",
-     "title": "Coast Scene",
-     "year": "1854",
-     "mat": "darkmat",
-     "d": 34
-    },
-    {
-     "k": "hzinfo",
-     "kind": "now",
-     "d": 28
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-gallen-clouds.jpg",
-     "artist": "Akseli Gallen-Kallela",
-     "title": "Thunderclouds on the Horizon",
-     "year": "1897",
-     "mat": "darkmat",
-     "d": 34
-    },
-    {
-     "k": "hzarsinsky",
-     "d": 35
-    },
-    {
-     "k": "hzphoto",
-     "f": "m/d18-ph-paczkow-pond.jpg",
-     "lb": "Durgun Su · Akşam · Gerçek Fotoğraf · Real Photo",
-     "tr": "Suyun üzerinde son ışıklar ve derin bir sessizlik.",
-     "en": "Last light resting on still water at dusk.",
-     "cr": "Foto · Photo: Jacek Halicki · CC BY-SA 3.0 · Wikimedia Commons",
-     "d": 30
-    },
-    {
-     "k": "hzinfo",
-     "kind": "fx",
-     "d": 28
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-kalf-shells2.jpg",
-     "artist": "Willem Kalf",
-     "title": "Still Life with Shells",
-     "year": "",
-     "mat": "darkmat",
-     "dim": 0.72,
-     "d": 33
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-pissarro-night.jpg",
-     "artist": "Camille Pissarro",
-     "title": "The Boulevard Montmartre at Night",
-     "year": "1897",
-     "mat": "slate",
-     "dim": 0.72,
-     "d": 33
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-courbet-wave.jpg",
-     "artist": "Gustave Courbet",
-     "title": "The Wave",
-     "year": "",
-     "mat": "darkmat",
-     "d": 34
-    },
-    {
-     "k": "hzinfo",
-     "kind": "sea",
-     "d": 28
-    }
-   ]
-  },
-  {
-   "id": "h-12-18-nocturne-gallery",
-   "name": "Gece Koleksiyonu · Nocturne Collection",
-   "from": "2026-12-18T21:30",
    "until": "2026-12-18T23:30",
    "items": [
     {
-     "k": "hzframe",
-     "f": "m/d18-art-sohlberg-winter.jpg",
-     "artist": "Harald Sohlberg",
-     "title": "Vinternatt i fjellene",
-     "year": "1914",
-     "mat": "darkmat",
-     "d": 35,
-     "dim": 0.68
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-bosphorus-bridge-night.jpg",
+     "pos": "50% 55%",
+     "d": 30,
+     "tr": "Boğaz · Gece",
+     "en": "Bosphorus at night"
     },
     {
-     "k": "hzarsinsky",
-     "d": 35
+     "k": "vlcaustic",
+     "d": 32
     },
     {
-     "k": "hzframe",
-     "f": "m/d18-art-sohlberg-roros.jpg",
-     "artist": "Harald Sohlberg",
-     "title": "Natt (Røros kirke)",
-     "year": "1904",
-     "mat": "darkmat",
-     "d": 35,
-     "dim": 0.68
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-cure-cocktail-bar.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "tr": "Kokteyl Bar",
+     "en": "Cocktail bar"
     },
     {
-     "k": "hzphoto",
-     "f": "m/d18-ph-lasilla-stars.jpg",
-     "quiet": 1,
-     "dim": 0.72,
-     "con": 0.92,
-     "capop": 0.3,
-     "tr": "Karlı zirvelerin üstünde Samanyolu",
-     "en": "The Milky Way above snow-covered peaks",
-     "cr": "Foto · Photo: ESO/José Francisco Salgado · CC BY 4.0 · Wikimedia Commons",
-     "d": 34
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-fire-embers.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "tr": "Kor Ateşi",
+     "en": "Glowing embers"
     },
     {
-     "k": "hzframe",
-     "f": "m/d18-art-pissarro-night.jpg",
-     "artist": "Camille Pissarro",
-     "title": "The Boulevard Montmartre at Night",
-     "year": "1897",
-     "mat": "darkmat",
-     "d": 35,
-     "dim": 0.68
+     "k": "vllounge",
+     "bg": "assets/rev125/r125-cure-cocktail-bar.jpg",
+     "d": 28
     },
     {
-     "k": "hzinksea",
-     "d": 35,
-     "dark": 1
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-rain-wet-window.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "tr": "Yağmurlu Cam",
+     "en": "Rain on the glass"
     },
     {
-     "k": "hzframe",
-     "f": "m/d18-art-wright-derwent.jpg",
-     "artist": "Joseph Wright of Derby",
-     "title": "Derwent Valley, Derbyshire",
-     "year": "c. 1790",
-     "mat": "darkmat",
-     "d": 35,
-     "dim": 0.68
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-moon-over-sea.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "tr": "Ay ve Deniz",
+     "en": "Moon over the sea"
     },
     {
-     "k": "hzatelier",
+     "k": "vlrain",
+     "d": 32
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-kleines-phi-bar.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "tr": "Gece Barı",
+     "en": "Late bar"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-red-candle-flame.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "tr": "Mum Işığı",
+     "en": "Candlelight"
+    },
+    {
+     "k": "vllounge",
+     "bg": "assets/rev125/r125-bosphorus-night-lights.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-forest-by-sea-moon.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "tr": "Deniz Kıyısında Orman",
+     "en": "Forest by the sea"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-haydarpasa-night.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "tr": "Haydarpaşa · Gece",
+     "en": "Haydarpaşa at night"
+    },
+    {
+     "k": "vlcandle",
+     "d": 32
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-inn-at-night.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "tr": "Han · Gece",
+     "en": "The inn at night"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-candle-days-end.jpg",
+     "pos": "45% 50%",
+     "d": 30,
+     "tr": "Günün Sonu",
+     "en": "Day’s end"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-bosphorus-night-lights.jpg",
+     "pos": "50% 50%",
      "d": 30
     },
     {
-     "k": "hzframe",
-     "f": "m/d18-art-kalf-shells2.jpg",
-     "artist": "Willem Kalf",
-     "title": "Still Life with Shells",
-     "year": "",
-     "mat": "darkmat",
-     "d": 35,
-     "dim": 0.68
-    },
-    {
-     "k": "hzturrell",
-     "d": 35,
-     "dark": 1
-    },
-    {
-     "k": "hzphoto",
-     "f": "m/d18-ph-mountain-stars.jpg",
-     "quiet": 1,
-     "dim": 0.7,
-     "con": 0.92,
-     "capop": 0.3,
-     "tr": "Dağların üstünde kış yıldızları",
-     "en": "Winter stars over dark mountains",
-     "cr": "Foto · Photo: Vian · CC BY-SA 4.0 · Wikimedia Commons",
-     "d": 34
-    },
-    {
-     "k": "hzframe",
-     "f": "m/d18-art-kawase-benten.jpg",
-     "artist": "Kawase Hasui",
-     "title": "Snowy Inokashira Benten",
-     "year": "",
-     "mat": "darkmat",
-     "d": 35,
-     "dim": 0.68
-    },
-    {
-     "k": "hzinfo",
-     "kind": "forecast",
+     "k": "vllounge",
+     "bg": "assets/rev125/r125-kleines-phi-bar.jpg",
      "d": 28
     },
     {
-     "k": "hzframe",
-     "f": "m/d18-art-gallen-mountain.jpg",
-     "artist": "Akseli Gallen-Kallela",
-     "title": "Donia Sabuk",
-     "year": "",
-     "mat": "darkmat",
-     "d": 35,
-     "dim": 0.68
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-wood-stove-fire.jpg",
+     "pos": "50% 55%",
+     "d": 30,
+     "tr": "Şömine",
+     "en": "Fireside"
     },
     {
-     "k": "hzinfo",
-     "kind": "sunmoon",
-     "d": 28
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-moonlight-bay.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "tr": "Mehtaplı Koy",
+     "en": "Moonlit bay"
+    },
+    {
+     "k": "vlcaustic",
+     "d": 32
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-bosphorus-bridge-night.jpg",
+     "pos": "50% 55%",
+     "d": 30
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-cure-cocktail-bar.jpg",
+     "pos": "50% 50%",
+     "d": 30
+    },
+    {
+     "k": "vlrain",
+     "d": 32
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-moon-over-sea.jpg",
+     "pos": "50% 50%",
+     "d": 30
     }
    ]
   },
   {
-   "id": "h-12-18-midnight-stillness",
-   "name": "Gece Yarısı Sessizliği · Midnight Stillness",
+   "id": "vl-125-late",
+   "name": "Gece Yarısı · Midnight",
    "from": "2026-12-18T23:30",
    "until": "2026-12-19T01:00",
    "items": [
     {
-     "k": "hzframe",
-     "f": "m/d18-art-sohlberg-winter.jpg",
-     "artist": "Harald Sohlberg",
-     "title": "Vinternatt i fjellene",
-     "year": "1914",
-     "mat": "darkmat",
-     "d": 35,
-     "dim": 0.68
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-moon-over-sea.jpg",
+     "pos": "50% 50%",
+     "d": 34
     },
     {
-     "k": "hzarsinsky",
-     "d": 35
+     "k": "vlcandle",
+     "d": 34
     },
     {
-     "k": "hzphoto",
-     "f": "m/d18-ph-lasilla-stars.jpg",
-     "quiet": 1,
-     "dim": 0.58,
-     "con": 0.92,
-     "capop": 0.3,
-     "tr": "Gece göğü ve karlı dağlar",
-     "en": "Night sky and snowy peaks",
-     "cr": "Foto · Photo: ESO/José Francisco Salgado · CC BY 4.0 · Wikimedia Commons",
-     "d": 35
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-red-candle-flame.jpg",
+     "pos": "50% 50%",
+     "d": 34
     },
     {
-     "k": "hzframe",
-     "f": "m/d18-art-sohlberg-roros.jpg",
-     "artist": "Harald Sohlberg",
-     "title": "Natt (Røros kirke)",
-     "year": "1904",
-     "mat": "darkmat",
-     "d": 35,
-     "dim": 0.66
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-moonlight-bay.jpg",
+     "pos": "50% 50%",
+     "d": 34
     },
     {
-     "k": "hzinksea",
-     "d": 35,
-     "dark": 1
+     "k": "vlcaustic",
+     "d": 34
     },
     {
-     "k": "hzphoto",
-     "f": "m/d18-ph-mountain-stars.jpg",
-     "quiet": 1,
-     "dim": 0.56,
-     "con": 0.92,
-     "capop": 0.3,
-     "tr": "Sessiz bir kış gecesi",
-     "en": "A quiet winter night",
-     "cr": "Foto · Photo: Vian · CC BY-SA 4.0 · Wikimedia Commons",
-     "d": 35
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-candle-days-end.jpg",
+     "pos": "45% 50%",
+     "d": 34
     },
     {
-     "k": "hzframe",
-     "f": "m/d18-art-heda-still.jpg",
-     "artist": "Willem Claesz. Heda",
-     "title": "Still Life",
-     "year": "1632",
-     "mat": "darkmat",
-     "d": 35,
-     "dim": 0.64
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-forest-by-sea-moon.jpg",
+     "pos": "50% 50%",
+     "d": 34
     },
     {
-     "k": "hzturrell",
-     "d": 35,
-     "dark": 1
+     "k": "vlrain",
+     "d": 34
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-fire-embers.jpg",
+     "pos": "50% 50%",
+     "d": 34
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-bosphorus-bridge-night.jpg",
+     "pos": "50% 55%",
+     "d": 34
     }
    ]
   },
   {
-   "id": "h-12-18-sleep",
+   "id": "vl-125-sleep",
    "name": "Uyku · Sleep",
    "from": "2026-12-19T01:00",
    "until": "2026-12-19T07:00",
