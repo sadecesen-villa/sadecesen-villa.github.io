@@ -2097,4 +2097,341 @@ W.hzinfo=function(L,it){
 
 /* rev 122: pitch-black sleep screen (after midnight) — no text, no clock */
 W.hzblack=function(L,it){L.style.background='#000';L.corner=false;L.tri='fade';L.dur=it.d||600;return L};
+
+/* === REV 123: GALLERY ART PIECE MODE & LIVING INSTALLATIONS === */
+
+/* Museum-grade Framed Art Piece (Samsung The Frame / boutique gallery style).
+   it: f (img), title, artist, year, mat ('linen'|'darkmat'|'stone'), dim (brightness), d (dur), plaque (0 to hide) */
+W.hzframe=function(L,it){
+  var mat=it.mat||'linen';
+  var isDark=(mat==='darkmat');
+  var isStone=(mat==='stone');
+  var dim=it.dim!=null?it.dim:(isDark?0.94:0.96);
+
+  // Full-bleed museum passe-partout mat (so the TV's own thin black bezel becomes the outer frame)
+  var bgGrad=isDark
+    ? 'radial-gradient(ellipse 90% 78% at 50% 18%,#24201c 0%,#161412 58%,#0e0d0c 100%)'
+    : isStone
+      ? 'radial-gradient(ellipse 92% 80% at 50% 16%,#d9d0c0 0%,#cabfa9 62%,#b9ad97 100%)'
+      : 'radial-gradient(ellipse 92% 80% at 50% 16%,#f2ece0 0%,#e7dfd0 60%,#d8cebc 100%)';
+  L.style.background=bgGrad;
+
+  // Subtle archival cotton-rag texture over the mat
+  var tex=wEl('div','',null,'position:absolute;inset:0;pointer-events:none;opacity:'+(isDark?'.06':'.045')+';background-image:repeating-linear-gradient(0deg,rgba(80,68,52,.22) 0,rgba(80,68,52,.22) 1px,transparent 1px,transparent 3px),repeating-linear-gradient(90deg,rgba(80,68,52,.16) 0,rgba(80,68,52,.16) 1px,transparent 1px,transparent 4px)');
+  L.appendChild(tex);
+
+  // Outer museum frame wrap with generous gallery mat proportions
+  var wrap=wEl('div','',null,'position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:6.4vh 7.8vw 7.2vh 7.8vw;box-sizing:border-box');
+
+  // Beveled passe-partout aperture (crisp white-core bevel on light mats, antique-brass hairline on dark mat)
+  var ap=wEl('div','',null,'position:relative;display:inline-flex;align-items:center;justify-content:center;max-width:100%;max-height:100%;line-height:0;box-sizing:border-box;'+
+    (isDark
+      ? 'padding:3px;background:#110f0d;border:1px solid rgba(196,168,120,.26);box-shadow:0 18px 54px rgba(0,0,0,.72),0 2px 10px rgba(0,0,0,.55)'
+      : 'padding:3px;background:#f7f2e8;border:1px solid rgba(126,112,92,.26);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 1px 2px rgba(70,56,38,.18),0 14px 36px rgba(45,35,22,.16)'));
+
+  var inner=wEl('div','',null,'position:relative;overflow:hidden;line-height:0;background:#111;display:flex;align-items:center;justify-content:center');
+  var img=wEl('img','');
+  img.src=it.f;
+  img.style.cssText='display:block;max-width:84vw;max-height:86vh;width:auto;height:auto;object-fit:contain;filter:brightness('+dim+') contrast(1.01) saturate(.97)';
+  inner.appendChild(img);
+
+  // Realistic inner mat-depth shadow cast onto the artwork edges + subtle warm museum picture-light vignette
+  var bevel=wEl('div','',null,'position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 5px 16px rgba(18,14,10,.38),inset 0 1px 4px rgba(18,14,10,.46),inset 0 -2px 8px rgba(18,14,10,.16);background:radial-gradient(ellipse 85% 78% at 50% 36%,rgba(255,248,236,.03) 0%,rgba(0,0,0,0) 64%,rgba(16,12,8,.16) 100%)');
+  inner.appendChild(bevel);
+  ap.appendChild(inner);
+  wrap.appendChild(ap);
+  L.appendChild(wrap);
+
+  // Whisper-subtle museum plaque in the bottom mat margin — fades in gently, then fades away leaving 100% pure art
+  if(it.plaque!==0&&(it.artist||it.title)){
+    var pCol=isDark?'rgba(222,212,196,.85)':'rgba(66,57,46,.82)';
+    var subCol=isDark?'rgba(182,168,148,.7)':'rgba(98,86,72,.74)';
+    var line=(it.artist?'<span style="letter-spacing:.12em;text-transform:uppercase;font-size:.66vw">'+it.artist+'</span>':'')+
+      (it.title?'<span style="margin:0 .65vw;opacity:.45">—</span><span style="font-style:italic;font-size:.78vw">'+it.title+'</span>':'')+
+      (it.year?'<span style="margin-left:.5vw;font-size:.68vw;color:'+subCol+'">'+it.year+'</span>':'');
+    var pl=wEl('div','',line,'position:absolute;left:0;right:0;bottom:2.1vh;text-align:center;font-family:HzSerif,Georgia,serif;color:'+pCol+';pointer-events:none;opacity:0;animation:hzplaque 11s ease-in-out 1.4s 1 forwards');
+    L.appendChild(pl);
+  }
+
+  L.tri='fade';
+  L.dur=it.d||33;
+  L.corner=false;
+  return L};
+
+/* Living Gallery Installation 1: Slow Architectural Light & Shadow (James Turrell / Tadao Ando travertine light chamber) */
+W.hzturrell=function(L,it){
+  L.style.background='#1a1612';
+  var c=wCv(L),x=c.getContext('2d');
+  var dark=!!it.dark;
+  var motes=[],i;
+  for(i=0;i<36;i++)motes.push([Math.random()*1920,Math.random()*1080,Math.random()*1.6+.5,Math.random()*6.28,.12+Math.random()*.22]);
+  wLoop(L,function(t){
+    var u=Math.sin(t*.075)*.5+.5; // slow breathing drift
+    // Warm honey-limestone / travertine architectural wall
+    var bg=x.createLinearGradient(0,0,1920,1080);
+    if(dark){
+      bg.addColorStop(0,'#1b1613');bg.addColorStop(.5,'#14110f');bg.addColorStop(1,'#0c0a09');
+    }else{
+      bg.addColorStop(0,'#3b2e23');bg.addColorStop(.55,'#282019');bg.addColorStop(1,'#18130f');
+    }
+    x.fillStyle=bg;x.fillRect(0,0,1920,1080);
+
+    // Outer recessed architectural bevel frame
+    x.strokeStyle=dark?'rgba(196,166,126,.12)':'rgba(232,202,160,.16)';
+    x.lineWidth=2;x.strokeRect(160,115,1600,850);
+
+    // Recessed Turrell light aperture (center chamber)
+    var ax=240,ay=165,aw=1440,ah=750;
+    var r1=dark?Math.round(86+28*u):Math.round(198+36*u);
+    var g1=dark?Math.round(52+22*u):Math.round(126+36*u);
+    var b1=dark?Math.round(38+16*u):Math.round(78+26*u);
+    var r2=dark?Math.round(34+14*(1-u)):Math.round(112+28*(1-u));
+    var g2=dark?Math.round(38+18*(1-u)):Math.round(76+20*(1-u));
+    var b2=dark?Math.round(56+20*(1-u)):Math.round(74+24*(1-u));
+
+    var ch=x.createLinearGradient(ax+aw*(.15+.25*u),ay,ax+aw*(.85-.2*u),ay+ah);
+    ch.addColorStop(0,'rgb('+r1+','+g1+','+b1+')');
+    ch.addColorStop(.58,'rgb('+Math.round((r1+r2)*.5)+','+Math.round((g1+g2)*.5)+','+Math.round((b1+b2)*.5)+')');
+    ch.addColorStop(1,'rgb('+r2+','+g2+','+b2+')');
+    x.fillStyle=ch;x.fillRect(ax,ay,aw,ah);
+
+    // Moving diagonal late-afternoon sunlight beam across the stone aperture
+    x.save();
+    x.beginPath();x.rect(ax,ay,aw,ah);x.clip();
+    var shift=t*11;
+    var bx=ax+160+(shift%900)-200;
+    var beam=x.createLinearGradient(bx,ay,bx+520,ay+ah);
+    beam.addColorStop(0,'rgba(255,232,192,0)');
+    beam.addColorStop(.35,dark?'rgba(255,204,148,.13)':'rgba(255,232,190,.24)');
+    beam.addColorStop(.65,dark?'rgba(255,186,126,.09)':'rgba(255,214,162,.16)');
+    beam.addColorStop(1,'rgba(255,200,140,0)');
+    x.fillStyle=beam;
+    x.beginPath();
+    x.moveTo(bx,ay);x.lineTo(bx+460,ay);x.lineTo(bx+780,ay+ah);x.lineTo(bx+260,ay+ah);x.closePath();
+    x.fill();
+
+    // Soft architectural mullion shadow drifting slowly
+    var sx=ax+520+Math.sin(t*.06)*120;
+    var sh=x.createLinearGradient(sx-90,ay,sx+90,ay);
+    sh.addColorStop(0,'rgba(14,10,8,0)');
+    sh.addColorStop(.5,dark?'rgba(10,8,7,.36)':'rgba(22,16,11,.24)');
+    sh.addColorStop(1,'rgba(14,10,8,0)');
+    x.fillStyle=sh;x.fillRect(sx-90,ay,180,ah);
+
+    // Subtle warm dust motes drifting in the beam
+    for(i=0;i<motes.length;i++){
+      var m=motes[i],mx=(m[0]+t*4.5)%1920,my=(m[1]-t*3.2+1080)%1080;
+      x.globalAlpha=m[4]*(.5+.5*Math.sin(t*.9+m[3]));
+      x.fillStyle='#fff2dc';
+      x.beginPath();x.arc(mx,my,m[2],0,6.283);x.fill();
+    }
+    x.globalAlpha=1;
+    x.restore();
+
+    // Soft inner shadow around aperture so it feels deeply carved into stone
+    var ins=x.createLinearGradient(ax,ay,ax,ay+70);
+    ins.addColorStop(0,'rgba(10,8,6,.55)');ins.addColorStop(1,'rgba(10,8,6,0)');
+    x.fillStyle=ins;x.fillRect(ax,ay,aw,70);
+    var insL=x.createLinearGradient(ax,ay,ax+70,ay);
+    insL.addColorStop(0,'rgba(10,8,6,.42)');insL.addColorStop(1,'rgba(10,8,6,0)');
+    x.fillStyle=insL;x.fillRect(ax,ay,70,ah);
+
+    // Subtle museum vignette
+    var vg=x.createRadialGradient(960,540,420,960,540,1150);
+    vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,.48)');
+    x.fillStyle=vg;x.fillRect(0,0,1920,1080);
+  });
+  var pl=wEl('div','','<span style="letter-spacing:.14em;text-transform:uppercase;font-size:.66vw">Sadece Sen · Işık Çalışması</span><span style="margin:0 .6vw;opacity:.45">—</span><span style="font-style:italic;font-size:.76vw">Living Architectural Light</span>','position:absolute;left:0;right:0;bottom:2.8vh;text-align:center;font-family:HzSerif,Georgia,serif;color:rgba(232,216,192,.78);pointer-events:none;opacity:0;animation:hzplaque 10s ease-in-out 1.5s 1 forwards');
+  L.appendChild(pl);
+  L.tri='fade';L.dur=it.d||34;L.corner=false;return L};
+
+/* Living Gallery Installation 2: Live December Night Sky & Constellation Chart over Arsin (40.95°N, 39.93°E) */
+W.hzarsinsky=function(L,it){
+  L.style.background='#070a10';
+  var c=wCv(L),x=c.getContext('2d');
+  var bgStars=[],i;
+  for(i=0;i<320;i++)bgStars.push([Math.random()*1920,Math.random()*1080,Math.random()*1.4+.35,Math.random()*6.28,.22+Math.random()*.55]);
+
+  // Real December evening constellations over Arsin (curated celestial plate positions)
+  var CONS=[
+    {name:'ORION',lx:960,ly:770,
+     pts:[[880,470,3.2,'#ffbe86'],[1042,492,2.4,'#dce8ff'],[930,582,2.3,'#dce8ff'],[962,576,2.4,'#e4eeff'],[994,568,2.3,'#dce8ff'],[894,704,2.2,'#d4e4ff'],[1036,688,3.4,'#cfe4ff']],
+     edges:[[0,1],[0,2],[1,4],[2,3],[3,4],[2,5],[4,6],[5,6]]},
+    {name:'TAURUS',lx:670,ly:430,
+     pts:[[695,388,3.1,'#ffc68a'],[658,364,1.9,'#eae4d8'],[644,394,1.9,'#eae4d8'],[616,338,1.8,'#dce6f8'],[586,312,1.8,'#dce6f8'],[762,334,2.2,'#dce8ff'],[748,402,1.9,'#dce8ff']],
+     edges:[[0,1],[1,2],[2,0],[1,3],[3,4],[0,5],[2,6]]},
+    {name:'PLEIADES',lx:490,ly:368,
+     pts:[[478,314,2.0,'#c6e0ff'],[492,306,2.3,'#d4eaff'],[504,316,1.9,'#c6e0ff'],[488,326,1.8,'#b8d8ff'],[512,304,1.7,'#c6e0ff'],[472,324,1.6,'#b8d8ff']],
+     edges:[[0,1],[1,2],[2,3],[3,0]]},
+    {name:'SIRIUS · CANIS MAJOR',lx:1250,ly:835,
+     pts:[[1225,718,4.0,'#e8f4ff'],[1168,754,2.0,'#d4e4ff'],[1262,786,2.2,'#d4e4ff'],[1318,772,2.1,'#d4e4ff'],[1296,842,2.2,'#d4e4ff']],
+     edges:[[0,1],[0,2],[2,3],[2,4]]},
+    {name:'AURIGA',lx:960,ly:210,
+     pts:[[925,248,3.3,'#fff0cc'],[1028,266,2.2,'#e6eeff'],[1044,344,2.0,'#dce8ff'],[956,374,2.1,'#dce8ff'],[894,322,2.0,'#e6eeff']],
+     edges:[[0,1],[1,2],[2,3],[3,4],[4,0]]},
+    {name:'GEMINI',lx:1325,ly:390,
+     pts:[[1288,284,2.6,'#e8f0ff'],[1336,318,2.9,'#ffdca8'],[1246,386,2.0,'#dce8ff'],[1298,426,2.0,'#dce8ff'],[1198,468,1.9,'#dce8ff'],[1258,504,2.1,'#dce8ff']],
+     edges:[[0,1],[0,2],[2,4],[1,3],[3,5]]},
+    {name:'CASSIOPEIA',lx:545,ly:185,
+     pts:[[465,196,2.2,'#f2e8d8'],[510,236,2.4,'#ffdca8'],[556,204,2.3,'#e8f0ff'],[604,242,2.1,'#e8f0ff'],[648,194,2.0,'#e8f0ff']],
+     edges:[[0,1],[1,2],[2,3],[3,4]]}
+  ];
+
+  wLoop(L,function(t){
+    var g=x.createRadialGradient(960,460,120,960,540,1200);
+    g.addColorStop(0,'#111827');g.addColorStop(.55,'#0a0e18');g.addColorStop(1,'#05070c');
+    x.fillStyle=g;x.fillRect(0,0,1920,1080);
+
+    // Subtle brass celestial coordinate arcs
+    x.save();
+    x.translate(960,540);
+    x.rotate(t*.0022);
+    x.translate(-960,-540);
+
+    x.strokeStyle='rgba(198,170,122,.10)';x.lineWidth=1;
+    var radii=[260,480,720,980],k;
+    for(k=0;k<radii.length;k++){x.beginPath();x.arc(960,540,radii[k],0,6.283);x.stroke()}
+    for(k=0;k<12;k++){
+      var a=k*Math.PI/6;
+      x.beginPath();x.moveTo(960+Math.cos(a)*260,540+Math.sin(a)*260);
+      x.lineTo(960+Math.cos(a)*980,540+Math.sin(a)*980);x.stroke();
+    }
+
+    // Background twinkling field stars
+    for(i=0;i<bgStars.length;i++){
+      var s=bgStars[i];
+      x.globalAlpha=s[4]*(.55+.45*Math.sin(t*.85+s[3]));
+      x.fillStyle='#eef2f8';
+      x.beginPath();x.arc(s[0],s[1],s[2],0,6.283);x.fill();
+    }
+
+    // Constellations: hairline gold edges + luminous stars + museum small-caps labels
+    for(k=0;k<CONS.length;k++){
+      var co=CONS[k],e,p;
+      x.globalAlpha=.34;x.strokeStyle='#c9ad7c';x.lineWidth=1.1;
+      for(e=0;e<co.edges.length;e++){
+        var p1=co.pts[co.edges[e][0]],p2=co.pts[co.edges[e][1]];
+        x.beginPath();x.moveTo(p1[0],p1[1]);x.lineTo(p2[0],p2[1]);x.stroke();
+      }
+      for(p=0;p<co.pts.length;p++){
+        var st=co.pts[p],tw=.82+.18*Math.sin(t*1.2+p*1.7+k);
+        var halo=x.createRadialGradient(st[0],st[1],0,st[0],st[1],st[2]*5.5);
+        halo.addColorStop(0,st[3]);halo.addColorStop(.35,'rgba(220,232,255,.22)');halo.addColorStop(1,'rgba(0,0,0,0)');
+        x.globalAlpha=.85*tw;x.fillStyle=halo;
+        x.beginPath();x.arc(st[0],st[1],st[2]*5.5,0,6.283);x.fill();
+        x.globalAlpha=1;x.fillStyle=st[3];
+        x.beginPath();x.arc(st[0],st[1],st[2],0,6.283);x.fill();
+      }
+      x.globalAlpha=.52;x.fillStyle='#d9c39b';
+      x.font='400 13px Helvetica,Arial,sans-serif';x.textAlign='center';
+      x.fillText(co.name,co.lx,co.ly);
+    }
+    x.restore();
+    x.globalAlpha=1;
+
+    // Fine antique-brass astronomical chart frame
+    x.strokeStyle='rgba(198,170,122,.28)';x.lineWidth=1.2;x.strokeRect(64,56,1792,968);
+    x.strokeStyle='rgba(198,170,122,.12)';x.lineWidth=1;x.strokeRect(76,68,1768,944);
+  });
+
+  var cap=wEl('div','','<span style="letter-spacing:.26em">ARSİN · 40°57′N 39°56′E</span><span style="margin:0 1.2vw;opacity:.4">·</span><span style="font-style:italic;letter-spacing:.08em">Aralık Gökyüzü · December Night Sky</span>','position:absolute;left:0;right:0;bottom:8.2vh;text-align:center;font-family:HzSerif,Georgia,serif;font-size:.86vw;color:rgba(218,198,162,.68);pointer-events:none');
+  L.appendChild(cap);
+  L.tri='fade';L.dur=it.d||34;L.corner=false;return L};
+
+/* Living Gallery Installation 3: Slow Ink-Wash Horizon & Tidal Study */
+W.hzinksea=function(L,it){
+  var dark=!!it.dark;
+  L.style.background=dark?'#0f1114':'#e6dfd3';
+  var c=wCv(L),x=c.getContext('2d');
+  wLoop(L,function(t){
+    // Archival rice-paper or nocturnal slate sky
+    var sky=x.createLinearGradient(0,0,0,1080);
+    if(dark){
+      sky.addColorStop(0,'#13161b');sky.addColorStop(.52,'#191d23');sky.addColorStop(1,'#0c0e11');
+    }else{
+      sky.addColorStop(0,'#ebe4d8');sky.addColorStop(.50,'#dfd6c7');sky.addColorStop(1,'#cbc0ae');
+    }
+    x.fillStyle=sky;x.fillRect(0,0,1920,1080);
+
+    // Soft distant moon / pale winter sun disc behind mist
+    var mx=1280+Math.sin(t*.04)*24,my=310;
+    var mg=x.createRadialGradient(mx,my,18,mx,my,210);
+    if(dark){
+      mg.addColorStop(0,'rgba(232,224,208,.28)');mg.addColorStop(.35,'rgba(196,188,174,.09)');mg.addColorStop(1,'rgba(0,0,0,0)');
+    }else{
+      mg.addColorStop(0,'rgba(255,250,240,.65)');mg.addColorStop(.4,'rgba(246,236,220,.22)');mg.addColorStop(1,'rgba(235,226,210,0)');
+    }
+    x.fillStyle=mg;x.beginPath();x.arc(mx,my,210,0,6.283);x.fill();
+
+    // 5 slow ink-wash horizon & tidal bands
+    var bands=[
+      {y:470,amp:28,freq:.0021,spd:.08,col:dark?'rgba(42,48,58,.48)':'rgba(92,84,74,.18)'},
+      {y:535,amp:22,freq:.0029,spd:-.11,col:dark?'rgba(32,37,46,.58)':'rgba(74,68,60,.25)'},
+      {y:610,amp:18,freq:.0036,spd:.14,col:dark?'rgba(24,28,35,.68)':'rgba(58,54,48,.34)'},
+      {y:700,amp:14,freq:.0044,spd:-.17,col:dark?'rgba(18,21,26,.80)':'rgba(44,41,37,.46)'},
+      {y:810,amp:10,freq:.0052,spd:.20,col:dark?'rgba(12,14,18,.92)':'rgba(32,30,28,.62)'}
+    ],b,px;
+    for(b=0;b<bands.length;b++){
+      var bd=bands[b];
+      x.fillStyle=bd.col;
+      x.beginPath();x.moveTo(0,1080);
+      for(px=0;px<=1920;px+=24){
+        var wy=bd.y+Math.sin(px*bd.freq+t*bd.spd+b*1.3)*bd.amp+Math.cos(px*bd.freq*.48-t*bd.spd*.7)*bd.amp*.55;
+        x.lineTo(px,wy);
+      }
+      x.lineTo(1920,1080);x.closePath();x.fill();
+    }
+
+    // Subtle museum mat border so it reads as a framed ink-wash work
+    x.strokeStyle=dark?'rgba(216,204,186,.16)':'rgba(66,58,48,.20)';
+    x.lineWidth=1.5;x.strokeRect(72,62,1776,956);
+  });
+  var pl=wEl('div','','<span style="letter-spacing:.14em;text-transform:uppercase;font-size:.66vw">Sadece Sen · Mürekkep Ufku</span><span style="margin:0 .6vw;opacity:.45">—</span><span style="font-style:italic;font-size:.76vw">Ink-Wash Tidal Study</span>','position:absolute;left:0;right:0;bottom:2.3vh;text-align:center;font-family:HzSerif,Georgia,serif;color:'+(dark?'rgba(218,208,192,.72)':'rgba(68,60,50,.72)')+';pointer-events:none;opacity:0;animation:hzplaque 10s ease-in-out 1.5s 1 forwards');
+  L.appendChild(pl);
+  L.tri='fade';L.dur=it.d||34;L.corner=false;return L};
+
+/* Sculptural Minimalist Gallery Clock & Live Arsin Atelier Board (matte obsidian-stone, zero blurry background) */
+W.hzatelier=function(L,it){
+  L.style.background='radial-gradient(ellipse 80% 70% at 50% 30%,#1b1815 0%,#110f0d 65%,#0a0908 100%)';
+  var live=window.TVLIVE||{}, wx=live.wx, sea=live.sea, fx=live.fx;
+  var d=tvliveNow();
+  var DAYS_TR=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'];
+  var DAYS_EN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var MONS_TR=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+  var MONS_EN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var hh=tvlivePad(d.getHours()), mm=tvlivePad(d.getMinutes());
+
+  // Architectural hairline brass border
+  L.appendChild(wEl('div','',null,'position:absolute;inset:3.8vh 3.2vw;border:1px solid rgba(198,172,126,.22);pointer-events:none'));
+  L.appendChild(wEl('div','',null,'position:absolute;inset:4.8vh 3.8vw;border:1px solid rgba(198,172,126,.09);pointer-events:none'));
+
+  // Top quiet atelier mark
+  L.appendChild(wEl('div','','SADECE SEN · ARSİN · TRABZON','position:absolute;top:8.2vh;left:0;right:0;text-align:center;font-family:Helvetica,Arial,sans-serif;font-size:.88vw;letter-spacing:.38em;color:rgba(206,184,146,.72)'));
+
+  // Center sculptural clock & bilingual date
+  var mid=wEl('div','',null,'position:absolute;top:24vh;left:8vw;right:8vw;text-align:center;color:#f3ede2');
+  mid.appendChild(wEl('div','',hh+'<span style="opacity:.55;margin:0 .4vw">:</span>'+mm,'font-family:HzSerif,Georgia,serif;font-weight:400;font-size:13.5vw;line-height:.92;letter-spacing:.03em;color:#f5efe4'));
+  mid.appendChild(wEl('div','',DAYS_TR[d.getDay()]+', '+d.getDate()+' '+MONS_TR[d.getMonth()],'font-family:HzSerif,Georgia,serif;font-size:2.1vw;margin-top:2.8vh;letter-spacing:.04em;color:#e5dccb'));
+  mid.appendChild(wEl('div','',DAYS_EN[d.getDay()]+', '+MONS_EN[d.getMonth()]+' '+d.getDate(),'font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:1.3vw;margin-top:.5vh;color:rgba(198,186,166,.78)'));
+  L.appendChild(mid);
+
+  // Bottom live editorial strip: Arsin weather · Black Sea · Live TRY rates
+  var bar=wEl('div','',null,'position:absolute;bottom:10.5vh;left:8vw;right:8vw;display:flex;justify-content:center;align-items:flex-start;gap:4.5vw;border-top:1px solid rgba(198,172,126,.18);padding-top:3.2vh;color:#ebe3d5');
+  function col(k,v,s){
+    var el=wEl('div','',null,'text-align:center;min-width:14vw');
+    el.innerHTML='<div style="font-family:Helvetica,Arial,sans-serif;font-size:.72vw;letter-spacing:.26em;text-transform:uppercase;color:rgba(202,180,144,.7)">'+k+'</div>'+
+      '<div style="font-family:HzSerif,Georgia,serif;font-size:1.9vw;margin-top:.8vh;color:#f3ede2">'+v+'</div>'+
+      (s?'<div style="font-family:HzSerifIt,Georgia,serif;font-style:italic;font-size:.98vw;margin-top:.35vh;color:rgba(194,182,164,.72)">'+s+'</div>':'');
+    bar.appendChild(el);
+  }
+  if(wx) col('Arsin',tvliveNum(wx.t,0)+'°C · '+wx.tr,wx.en);
+  if(sea&&typeof sea.t==='number') col('Karadeniz · Sea',tvliveNum(sea.t,0)+'°C · '+tvliveNum(sea.h,1)+' m','deniz suyu · dalga');
+  if(fx&&fx.USD&&fx.EUR){
+    var fxStr='$ '+tvliveNum(fx.USD,2)+' · € '+tvliveNum(fx.EUR,2);
+    var fxSub=fx.KWD?('KWD '+tvliveNum(fx.KWD,2)+' ₺'):'TRY kurları';
+    col('Döviz · Rates',fxStr,fxSub);
+  }
+  if(bar.children.length)L.appendChild(bar);
+
+  L.tri='fade';L.dur=it.d||30;L.corner=false;return L};
 })();

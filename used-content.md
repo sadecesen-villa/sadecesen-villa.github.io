@@ -1,3 +1,96 @@
+## 2026-12-18 (rev 123, Gallery Art Piece Edition, days/2026-12-18.json) · Friday · M solo at the villa
+New builders in hourly.js v93: hzframe (museum passe-partout linen/stone/darkmat frames, zero UI clutter, fading museum plaque), hzturrell (living architectural light & shadow), hzarsinsky (live December constellation chart over Arsin), hzinksea (slow ink-wash tidal study), hzatelier (sculptural dark stone clock & live info board). Archived d13-*.
+### 07:00–16:00 · Gündüz Galerisi · Daytime Gallery
+- 07 | hzframe | Ferdinand Hodler — Der Brienzersee von Breitlauenen | m/d18-art-hodler-brienz.jpg
+- 07 | hzframe | Hilma af Klint — Birch | m/d18-art-klint-birch.jpg
+- 07 | hzturrell | hzturrell | —
+- 07 | hzphoto | Alplerde sakin bir dağ gölü ve yüksek zirveler. | m/d18-ph-brigels-lake.jpg
+- 07 | hzatelier | hzatelier | —
+- 07 | hzframe | Hoca Ali Rıza — İstanbul | m/d18-art-hoca-istanbul.jpg
+- 07 | hzinfo | now | —
+- 07 | hzframe | Félix Vallotton — Lac Léman | m/d18-art-vallotton-leman.jpg
+- 07 | hzinksea | hzinksea | —
+- 07 | hzphoto | Yüzyıllık yosunların sessizliği içinde bir Japon bahçesi. | m/d18-ph-kyoto-moss.jpg
+- 07 | hzinfo | sea | —
+- 07 | hzframe | Paul Klee — Burg und Sonne | m/d18-art-klee-castle.jpg
+- 07 | hzinfo | fx | —
+### 16:00–17:45 · Özel Sergi: Akşam Işığı · Private Gallery: Evening Light
+- 16 | hzframe | Paul Klee — Burg und Sonne | m/d18-art-klee-castle.jpg
+- 16 | hzframe | Ferdinand Hodler — Der Brienzersee von Breitlauenen | m/d18-art-hodler-brienz.jpg
+- 16 | hzturrell | hzturrell | —
+- 16 | hzphoto | Akşam ışığında çam ağaçlarının silueti ve serin dağ havası. | m/d18-ph-innsbruck-dusk.jpg
+- 16 | hzatelier | hzatelier | —
+- 16 | hzframe | Félix Vallotton — Coucher de soleil à Grasse | m/d18-art-vallotton-sunset.jpg
+- 16 | hzframe | Kawase Hasui — Snowy Inokashira Benten | m/d18-art-kawase-benten.jpg
+- 16 | hzinfo | now | —
+- 16 | hzphoto | Sisin içinden görünen kırmızı torii kapısı ve dingin su. | m/d18-ph-hakone-ashi.jpg
+- 16 | hzframe | Hoca Ali Rıza — İstanbul | m/d18-art-hoca-istanbul.jpg
+- 16 | hzinksea | hzinksea | —
+- 16 | hzinfo | sunmoon | —
+- 16 | hzframe | Ferdinand Hodler — Landschaft in den Schweizer Alpen | m/d18-art-hodler-alps.jpg
+- 16 | hzphoto | Kış sessizliğinde yüksek vadi ve çam ormanları. | m/d18-ph-cogne-valley.jpg
+- 16 | hzinfo | fx | —
+### 17:45–19:30 · Kış Salonları ve Mum Işığı · Winter Salons & Candlelight
+- 17 | hzframe | Willem Claesz. Heda — Still Life | m/d18-art-heda-still.jpg
+- 17 | hzframe | Camille Pissarro — The Boulevard Montmartre at Night | m/d18-art-pissarro-night.jpg
+- 17 | hzturrell | hzturrell | —
+- 17 | hzphoto | Alacakaranlıkta dağların suya düşen sakin yansıması. | m/d18-ph-alpine-lake.jpg
+- 17 | hzatelier | hzatelier | —
+- 17 | hzframe | Willem Kalf — Still Life with Shells and Coral | m/d18-art-kalf-shells.jpg
+- 17 | hzframe | Joseph Wright of Derby — Lake Nemi | m/d18-art-wright-nemi.jpg
+- 17 | hzinfo | sea | —
+- 17 | hzphoto | Durgun göl kıyısında tarihi şato ve kış ağaçları. | m/d18-ph-ivenack-lake.jpg
+- 17 | hzframe | Willem Claesz. Heda — Vanitas | m/d18-art-heda-vanitas.jpg
+- 17 | hzarsinsky | hzarsinsky | —
+- 17 | hzinfo | clocks | —
+- 17 | hzframe | Hoca Ali Rıza — Beykoz Çayırında | m/d18-art-hoca-beykoz.jpg
+- 17 | hzphoto | Ağaçların arasında uzanan sessiz bir orman yolu. | m/d18-ph-dulmen-forest.jpg
+- 17 | hzinfo | forecast | —
+### 19:30–21:30 · Modern Galeri ve Gece Denizi · Modern Gallery & Night Sea
+- 19 | hzframe | Hilma af Klint — Birch | m/d18-art-klint-birch.jpg
+- 19 | hzframe | Paul Klee — Tropischer Wald | m/d18-art-klee-forest.jpg
+- 19 | hzinksea | hzinksea | —
+- 19 | hzphoto | Taş, yosun ve dinginlik: zamanın yavaşladığı bir bahçe. | m/d18-ph-kyoto-moss.jpg
+- 19 | hzatelier | hzatelier | —
+- 19 | hzframe | Wassily Kandinsky — Kallmünz, Montagne Verde Chiaro | m/d18-art-kandinsky-kallmunz.jpg
+- 19 | hzframe | Gustave Courbet — Coast Scene | m/d18-art-courbet-coast.jpg
+- 19 | hzinfo | now | —
+- 19 | hzframe | Akseli Gallen-Kallela — Thunderclouds on the Horizon | m/d18-art-gallen-clouds.jpg
+- 19 | hzarsinsky | hzarsinsky | —
+- 19 | hzphoto | Suyun üzerinde son ışıklar ve derin bir sessizlik. | m/d18-ph-paczkow-pond.jpg
+- 19 | hzinfo | fx | —
+- 19 | hzframe | Hilma af Klint — Wheat and Wormwood | m/d18-art-klint-wheat.jpg
+- 19 | hzframe | Félix Vallotton — Hautes Alpes, glaciers et pics neigeux | m/d18-art-vallotton-alps.jpg
+- 19 | hzframe | Gustave Courbet — The Wave | m/d18-art-courbet-wave.jpg
+- 19 | hzinfo | sea | —
+### 21:30–23:30 · Gece Koleksiyonu · Nocturne Collection
+- 21 | hzframe | Harald Sohlberg — Vinternatt i fjellene | m/d18-art-sohlberg-winter.jpg
+- 21 | hzarsinsky | hzarsinsky | —
+- 21 | hzframe | Harald Sohlberg — Natt (Røros kirke) | m/d18-art-sohlberg-roros.jpg
+- 21 | hzphoto | Karlı zirvelerin üstünde Samanyolu | m/d18-ph-lasilla-stars.jpg
+- 21 | hzframe | Camille Pissarro — The Boulevard Montmartre at Night | m/d18-art-pissarro-night.jpg
+- 21 | hzinksea | hzinksea | —
+- 21 | hzframe | Joseph Wright of Derby — Derwent Valley, Derbyshire | m/d18-art-wright-derwent.jpg
+- 21 | hzatelier | hzatelier | —
+- 21 | hzframe | Willem Kalf — Still Life with Shells | m/d18-art-kalf-shells2.jpg
+- 21 | hzturrell | hzturrell | —
+- 21 | hzphoto | Dağların üstünde kış yıldızları | m/d18-ph-mountain-stars.jpg
+- 21 | hzframe | Kawase Hasui — Snowy Inokashira Benten | m/d18-art-kawase-benten.jpg
+- 21 | hzinfo | forecast | —
+- 21 | hzframe | Akseli Gallen-Kallela — Donia Sabuk | m/d18-art-gallen-mountain.jpg
+- 21 | hzinfo | sunmoon | —
+### 23:30–01:00 · Gece Yarısı Sessizliği · Midnight Stillness
+- 23 | hzframe | Harald Sohlberg — Vinternatt i fjellene | m/d18-art-sohlberg-winter.jpg
+- 23 | hzarsinsky | hzarsinsky | —
+- 23 | hzphoto | Gece göğü ve karlı dağlar | m/d18-ph-lasilla-stars.jpg
+- 23 | hzframe | Harald Sohlberg — Natt (Røros kirke) | m/d18-art-sohlberg-roros.jpg
+- 23 | hzinksea | hzinksea | —
+- 23 | hzphoto | Sessiz bir kış gecesi | m/d18-ph-mountain-stars.jpg
+- 23 | hzframe | Willem Claesz. Heda — Still Life | m/d18-art-heda-still.jpg
+- 23 | hzturrell | hzturrell | —
+### 01:00–07:00 · Uyku · Sleep
+- 01 | hzblack | hzblack | —
+
 ## 2026-12-11 (rev 121, afternoon-to-night 14:15–01:00, days/2026-12-11.json) · Friday · M with Şerif Uzun (surprise visit) · Lounge 777 “Sadece Sen – Afternoon 11 Dec” (Monte Carlo, Summer in France, Algarve, Marbella, Athens, Mykonos, Queenstown, Charlotte)
 
 M was on his way back to the villa (~14:20) after lunch; Şerif Uzun, who loves France/Paris and the colour orange, arrived first as a surprise. One welcome card for Şerif at 14:15 (hzwelcome “Hoş geldin / Bienvenue”, name in soft orange, 60 s, in its own 11-min set so it does not loop; M as host not named); orange appears only as subtle accents (Marbella’s Orange Square, Vieux-Nice, an orange tree, sunsets). Daylight Riviera/Provence, Algarve, Andalusia, Aegean and Queenstown until 16:35; golden hour 16:35–17:25 around the 16:53 sunset (civil dusk 17:24); Paris at blue hour 17:25–18:25; southern night lights 18:25–19:30; a cozy winter lounge 19:30–21:00; calm night from 21:00 (quiet stills + calm generators hzmoonsea, hzfener, hzbulut, hzlantern, hzsnow, hzyakamoz, hzember) until 01:00. 109 new m/d11-* Wikimedia Commons stills (credits in CREDITS.txt and days/credits-2026-12-11.json; none in CREDITS.txt before). No quizzes, no football/Trabzonspor, no Uzungöl, no gold/brass looks, no YouTube. Live cards (Arsin weather, forecast, sunrise/sunset/moon, Black Sea, world clocks incl. Paris, exchange rates). Facts: Place des Vosges 1612, Ronda’s Puente Nuevo 1793, Lycabettus 277 m, UNESCO Banks of the Seine 1991, Wakatipu ~80 km, Temple of Poseidon ~440 BC, Eiffel Tower 1889, Passage des Panoramas gas lighting 1817.
