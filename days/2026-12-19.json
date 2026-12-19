@@ -1,6 +1,6 @@
 {
- "rev": 126,
- "_note": "Rev 126: Saturday 19 Dec — warm cinematic coastal boutique-hotel sanctuary. Full-bleed warm golden-hour, dusk and nocturnal scenes (33 brand-new visuals in m/d19: 17 Wikimedia Commons coastal sunset/dusk photos + 16 original warm architectural/interior sanctuary images), smoked-glass Sadece Sen lounge board (vllounge) with live Arsin weather. Steps away from Rev 125 Velvet Lounge night bars and Rev 123/124 gallery mats. No museum frames, no football, no names, no guest welcome.",
+ "rev": 127,
+ "_note": "Rev 127: Rev 126 warm coastal boutique-hotel day + warm evening welcome for Şerif, İbo & Osman at the front of the 17:00–20:00 dusk set and near the start of the 20:00–23:20 night set.",
  "sets": [
   {
    "id": "ss-126-golden",
@@ -138,6 +138,15 @@
    "from": "2026-12-19T17:00",
    "until": "2026-12-19T20:00",
    "items": [
+    {
+     "k": "photo",
+     "kb": 1,
+     "or": 1,
+     "tag": "Hoş Geldiniz · Sadece Sen",
+     "tr": "Hoş geldiniz Şerif, İbo & Osman — keyifli, sıcak bir akşam",
+     "en": "Welcome Şerif, İbo & Osman — a warm, unhurried evening",
+     "f": "m/d19/d19-lounge-fireplace.jpg"
+    },
     {
      "k": "vlphoto",
      "f": "m/d19/d19-terrace-dusk.jpg",
@@ -322,6 +331,15 @@
      "dim": 1.0,
      "tr": "Gece · Penthouse",
      "en": "Penthouse at night"
+    },
+    {
+     "k": "photo",
+     "kb": 1,
+     "or": 1,
+     "tag": "Hoş Geldiniz · Sadece Sen",
+     "tr": "Hoş geldiniz Şerif, İbo & Osman — keyifli, sıcak bir akşam",
+     "en": "Welcome Şerif, İbo & Osman — a warm, unhurried evening",
+     "f": "m/d19/d19-blacksea-dusk-terrace.jpg"
     },
     {
      "k": "vlphoto",
