@@ -1,6 +1,6 @@
 {
- "rev": 128,
- "_note": "Rev 128: Warm post-dinner welcome back for Şerif & İbo at the front of the 20:00–23:20 velvet night set.",
+ "rev": 129,
+ "_note": "Rev 129: Warm post-dinner welcome back for Şerif & İbo + nocturnal Bosphorus & Turkish hospitality proverb woven into the velvet night set.",
  "sets": [
   {
    "id": "ss-126-golden",
@@ -334,6 +334,12 @@
     },
     {
      "k": "vlphoto",
+     "f": "assets/rev125/r125-bosphorus-night-lights.jpg",
+     "tr": "Boğaz · Gece Işıkları",
+     "en": "Bosphorus · Night lights"
+    },
+    {
+     "k": "vlphoto",
      "f": "m/d19/d19-penthouse-night.jpg",
      "pos": "50% 50%",
      "d": 34,
@@ -351,6 +357,14 @@
      "en": "Amber bar"
     },
     {
+     "k": "prov",
+     "lb": "Sadece Sen · Gece",
+     "tr": "Gönül ne kahve ister ne kahvehane, gönül sohbet ister kahve bahane",
+     "en": "The heart wants neither coffee nor coffeehouse — it wants good company, coffee is just the excuse",
+     "st": "Türk atasözü · Turkish proverb",
+     "bg": "m/d19/d19-candlelit-table.jpg"
+    },
+    {
      "k": "vlphoto",
      "f": "m/d19/d19-candlelit-table.jpg",
      "pos": "50% 50%",
@@ -363,6 +377,12 @@
      "k": "vllounge",
      "bg": "m/d19/d19-penthouse-night.jpg",
      "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-bosphorus-bridge-night.jpg",
+     "tr": "Boğaziçi · Gece",
+     "en": "Bosphorus Bridge at night"
     },
     {
      "k": "vlphoto",
@@ -390,6 +410,12 @@
      "dim": 0.9,
      "tr": "Gece Havuzu",
      "en": "Pool at night"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-haydarpasa-night.jpg",
+     "tr": "Haydarpaşa · Gece",
+     "en": "Haydarpaşa at night"
     },
     {
      "k": "vlphoto",
