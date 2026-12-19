@@ -1,0 +1,459 @@
+{
+ "rev": 126,
+ "_note": "Rev 126: Saturday 19 Dec — warm cinematic coastal boutique-hotel sanctuary. Full-bleed warm golden-hour, dusk and nocturnal scenes (33 brand-new visuals in m/d19: 17 Wikimedia Commons coastal sunset/dusk photos + 16 original warm architectural/interior sanctuary images), smoked-glass Sadece Sen lounge board (vllounge) with live Arsin weather. Steps away from Rev 125 Velvet Lounge night bars and Rev 123/124 gallery mats. No museum frames, no football, no names, no guest welcome.",
+ "sets": [
+  {
+   "id": "ss-126-golden",
+   "name": "Altın Saat · Golden Calm",
+   "from": "2026-12-19T07:00",
+   "until": "2026-12-19T17:00",
+   "items": [
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-travertine-golden.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.86,
+     "tr": "Traverten · Altın Saat",
+     "en": "Travertine in the golden hour"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-golden-terrace-sea.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.92,
+     "tr": "Sahil Terası · Altın Saat",
+     "en": "Coastal terrace, golden hour"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-olive-shadow-wall.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.9,
+     "tr": "Zeytin Gölgeleri",
+     "en": "Olive shadows on warm plaster"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-mediterranean-golden-sunset.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.9,
+     "tr": "Akdeniz · Altın Işık",
+     "en": "Mediterranean, golden light"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-stairs-light.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.9,
+     "tr": "Işık ve Gölge",
+     "en": "Light and shadow on stone"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-golden-kasumi-coast.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.9,
+     "tr": "Altın Kıyı",
+     "en": "Golden coast"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-honeymoon-bay-sunset.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.92,
+     "tr": "Sakin Koy",
+     "en": "A quiet bay"
+    },
+    {
+     "k": "vllounge",
+     "bg": "m/d19/d19-golden-terrace-sea.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-golden-coastal-rocks.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.9,
+     "tr": "Kıyı Kayaları",
+     "en": "Coastal rocks in warm light"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-mykonos-cliffside-sunset.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.92,
+     "tr": "Yamaç Evleri · Gün Batımı",
+     "en": "Cliffside houses at sunset"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-phang-nga-golden-islands.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.88,
+     "tr": "Altın Adalar",
+     "en": "Golden islands"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-granite-rock-sunset.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.92,
+     "tr": "Gün Batımında Kaya",
+     "en": "Rock at sunset"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-juan-griego-sunset.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.84,
+     "tr": "Akşam Güneşi",
+     "en": "Evening sun"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-terrace-dusk.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.95,
+     "tr": "Teras · Alacakaranlık",
+     "en": "Terrace at dusk"
+    }
+   ]
+  },
+  {
+   "id": "ss-126-dusk",
+   "name": "Alacakaranlık · Dusk Sanctuary",
+   "from": "2026-12-19T17:00",
+   "until": "2026-12-19T20:00",
+   "items": [
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-terrace-dusk.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.95,
+     "tr": "Teras · Alacakaranlık",
+     "en": "Terrace at dusk"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-rosy-sunset-boats.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.9,
+     "tr": "Pembe Akşam",
+     "en": "Rosy evening on the water"
+    },
+    {
+     "k": "vllounge",
+     "bg": "m/d19/d19-terrace-dusk.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-blacksea-dusk-terrace.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.95,
+     "tr": "Karadeniz Terası · Akşam",
+     "en": "Black Sea terrace in the evening"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-lounge-fireplace.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 1.0,
+     "tr": "Şömine Salonu",
+     "en": "Fireside lounge"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-mediterranean-dusk.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.95,
+     "tr": "Akdeniz · Alacakaranlık",
+     "en": "Mediterranean at dusk"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-infinity-pool-dusk.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 1.0,
+     "tr": "Havuz · Alacakaranlık",
+     "en": "Pool at dusk"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-lobby-evening.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 1.0,
+     "tr": "Otel Lobisi · Akşam",
+     "en": "Boutique lobby in the evening"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-sea-horizon-twilight.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.95,
+     "tr": "Ufuk · Alacakaranlık",
+     "en": "Horizon at twilight"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-pavilion-sunset.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 1.0,
+     "tr": "Sahil Köşkü · Gün Batımı",
+     "en": "Seaside pavilion at sunset"
+    },
+    {
+     "k": "vllounge",
+     "bg": "m/d19/d19-lounge-fireplace.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-stone-corridor.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 1.0,
+     "tr": "Taş Koridor",
+     "en": "Stone corridor"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-malta-december-dusk.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.95,
+     "tr": "Aralık Akşamı · Akdeniz",
+     "en": "December evening, Mediterranean"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-dusk-cloudscape-sea.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.95,
+     "tr": "Akşam Bulutları",
+     "en": "Evening clouds over the sea"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-aegean-izmir-dusk.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 1.0,
+     "tr": "Ege · Alacakaranlık",
+     "en": "Aegean at dusk"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-candlelit-table.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 1.0,
+     "tr": "Mum Işığında Sofra",
+     "en": "Candlelit table"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-turkish-sunset-hills.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 1.0,
+     "tr": "Tepeler · Gün Batımı",
+     "en": "Hills at sunset"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-iznik-lake-sunset.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.95,
+     "tr": "Göl · Gün Batımı",
+     "en": "Lake at sunset"
+    },
+    {
+     "k": "vllounge",
+     "bg": "m/d19/d19-blacksea-dusk-terrace.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-orange-sunset-sea.jpg",
+     "pos": "50% 50%",
+     "d": 30,
+     "dim": 0.92,
+     "tr": "Turuncu Ufuk",
+     "en": "Orange horizon"
+    }
+   ]
+  },
+  {
+   "id": "ss-126-night",
+   "name": "Kadife Gece · Velvet Night Lounge",
+   "from": "2026-12-19T20:00",
+   "until": "2026-12-19T23:20",
+   "items": [
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-penthouse-night.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 1.0,
+     "tr": "Gece · Penthouse",
+     "en": "Penthouse at night"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-bar-amber.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 1.0,
+     "tr": "Kehribar Bar",
+     "en": "Amber bar"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-candlelit-table.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 1.0,
+     "tr": "Mum Işığı",
+     "en": "Candlelight"
+    },
+    {
+     "k": "vllounge",
+     "bg": "m/d19/d19-penthouse-night.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-lounge-fireplace.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.95,
+     "tr": "Şömine",
+     "en": "Fireside"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-window-rain-candle.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 1.0,
+     "tr": "Pencere Kenarında Mum",
+     "en": "Candle by the window"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-infinity-pool-dusk.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.9,
+     "tr": "Gece Havuzu",
+     "en": "Pool at night"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-bedroom-night.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 1.0,
+     "tr": "Sakin Gece",
+     "en": "Quiet night"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-stone-corridor.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.9,
+     "tr": "Taş Koridor · Gece",
+     "en": "Stone corridor at night"
+    },
+    {
+     "k": "vllounge",
+     "bg": "m/d19/d19-bar-amber.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-lobby-evening.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.9,
+     "tr": "Lobi · Gece",
+     "en": "Lobby at night"
+    }
+   ]
+  },
+  {
+   "id": "ss-126-bed",
+   "name": "İyi Geceler · Wind-Down",
+   "from": "2026-12-19T23:20",
+   "until": "2026-12-20T00:00",
+   "items": [
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-bedroom-night.jpg",
+     "pos": "50% 50%",
+     "d": 40,
+     "dim": 0.85
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-window-rain-candle.jpg",
+     "pos": "50% 50%",
+     "d": 40,
+     "dim": 0.85
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-candlelit-table.jpg",
+     "pos": "50% 50%",
+     "d": 40,
+     "dim": 0.8
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-penthouse-night.jpg",
+     "pos": "50% 50%",
+     "d": 40,
+     "dim": 0.85
+    }
+   ]
+  },
+  {
+   "id": "ss-126-sleep",
+   "name": "Uyku · Sleep",
+   "from": "2026-12-20T00:00",
+   "until": "2026-12-20T07:00",
+   "items": [
+    {
+     "k": "hzblack",
+     "d": 600
+    }
+   ]
+  }
+ ]
+}
