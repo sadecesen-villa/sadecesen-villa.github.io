@@ -1,6 +1,6 @@
 {
- "rev": 127,
- "_note": "Rev 127: Rev 126 warm coastal boutique-hotel day + warm evening welcome for Şerif, İbo & Osman at the front of the 17:00–20:00 dusk set and near the start of the 20:00–23:20 night set.",
+ "rev": 128,
+ "_note": "Rev 128: Warm post-dinner welcome back for Şerif & İbo at the front of the 20:00–23:20 velvet night set.",
  "sets": [
   {
    "id": "ss-126-golden",
@@ -324,6 +324,15 @@
    "until": "2026-12-19T23:20",
    "items": [
     {
+     "k": "photo",
+     "kb": 1,
+     "or": 1,
+     "tag": "İyi Akşamlar · Sadece Sen",
+     "tr": "Hoş geldiniz Şerif & İbo — afiyet olsun, keyifli bir gece",
+     "en": "Welcome back Şerif & İbo — a warm, relaxed night at home",
+     "f": "m/d19/d19-lounge-fireplace.jpg"
+    },
+    {
      "k": "vlphoto",
      "f": "m/d19/d19-penthouse-night.jpg",
      "pos": "50% 50%",
@@ -331,15 +340,6 @@
      "dim": 1.0,
      "tr": "Gece · Penthouse",
      "en": "Penthouse at night"
-    },
-    {
-     "k": "photo",
-     "kb": 1,
-     "or": 1,
-     "tag": "Hoş Geldiniz · Sadece Sen",
-     "tr": "Hoş geldiniz Şerif, İbo & Osman — keyifli, sıcak bir akşam",
-     "en": "Welcome Şerif, İbo & Osman — a warm, unhurried evening",
-     "f": "m/d19/d19-blacksea-dusk-terrace.jpg"
     },
     {
      "k": "vlphoto",
