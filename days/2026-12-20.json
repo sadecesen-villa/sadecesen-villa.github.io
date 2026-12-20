@@ -1,0 +1,388 @@
+{
+ "rev": 130,
+ "_note": "Rev 130: Sunday 20 Dec — serene solo Sunday evening for M. 3 brand-new generated scenes in assets/rev130 (candlelit stone lounge, midnight balcony, pine & candle travertine). No guest names.",
+ "sets": [
+  {
+   "id": "ss-130-day",
+   "name": "Sakin Pazar · Quiet Sunday",
+   "from": "2026-12-20T07:00",
+   "until": "2026-12-20T17:00",
+   "items": [
+    {
+     "k": "photo",
+     "kb": 1,
+     "or": 1,
+     "tag": "Sadece Sen · Pazar Günü",
+     "tr": "Sakin bir Pazar — ev senin",
+     "en": "A quiet Sunday — the house is yours",
+     "f": "assets/rev130/r130-candlelit-stone-lounge.jpg"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-pine-candle-travertine.jpg",
+     "pos": "50% 50%",
+     "d": 32,
+     "dim": 0.92,
+     "tr": "Çam Dalları ve Mum Işığı",
+     "en": "Winter pine and candlelight"
+    },
+    {
+     "k": "vllounge",
+     "bg": "assets/rev130/r130-candlelit-stone-lounge.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-midnight-balcony.jpg",
+     "pos": "50% 50%",
+     "d": 32,
+     "dim": 0.92,
+     "tr": "Gece Yarısı Balkon",
+     "en": "Midnight balcony after the rain"
+    }
+   ]
+  },
+  {
+   "id": "ss-130-evening",
+   "name": "Pazar Akşamı · Solo Sunday Evening",
+   "from": "2026-12-20T17:00",
+   "until": "2026-12-20T20:30",
+   "items": [
+    {
+     "k": "photo",
+     "kb": 1,
+     "or": 1,
+     "tag": "Sadece Sen · Pazar Akşamı",
+     "tr": "Sakin bir Pazar akşamı — ev senin",
+     "en": "A quiet Sunday evening — slow down, the house is yours",
+     "f": "assets/rev130/r130-candlelit-stone-lounge.jpg"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-candlelit-stone-lounge.jpg",
+     "pos": "50% 50%",
+     "d": 32,
+     "dim": 0.92,
+     "tr": "Mum Işığında Taş Salon",
+     "en": "Candlelit stone lounge by the misty sea"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-midnight-balcony.jpg",
+     "pos": "50% 50%",
+     "d": 32,
+     "dim": 0.92,
+     "tr": "Gece Yarısı Balkon",
+     "en": "Paris midnight balcony, rain-kissed and still"
+    },
+    {
+     "k": "vllounge",
+     "bg": "assets/rev130/r130-midnight-balcony.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-pine-candle-travertine.jpg",
+     "pos": "50% 50%",
+     "d": 32,
+     "dim": 0.92,
+     "tr": "Çam Dalları ve Mum Işığı",
+     "en": "Winter pine and amber candlelight on travertine"
+    },
+    {
+     "k": "vlcandle",
+     "d": 30
+    },
+    {
+     "k": "prov",
+     "lb": "Pazar Akşamı · Sunday Evening",
+     "tr": "Günün telaşı geride kaldı; şimdi sadece sıcak ışık, güzel müzik ve sessizlik",
+     "en": "The rush of the day is behind you; now only warm light, beautiful music and quiet",
+     "st": "Sadece Sen · Yalnız bir akşam",
+     "bg": "assets/rev130/r130-pine-candle-travertine.jpg"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-candlelit-stone-lounge.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.95,
+     "tr": "Şöminenin Korları",
+     "en": "Soft embers and a glass of red wine"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-moon-over-sea.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.85,
+     "tr": "Deniz Üstünde Ay",
+     "en": "Moon over the sea"
+    },
+    {
+     "k": "photo",
+     "kb": 1,
+     "or": 1,
+     "tag": "Sadece Sen · Pazar Akşamı",
+     "tr": "Yavaşla, dinlen, keyfini çıkar",
+     "en": "Slow down, rest, enjoy the quiet",
+     "f": "assets/rev130/r130-midnight-balcony.jpg"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-midnight-balcony.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.92,
+     "tr": "Yağmurdan Sonra Teras",
+     "en": "Terrace after the rain, golden lights below"
+    },
+    {
+     "k": "vllounge",
+     "bg": "assets/rev130/r130-candlelit-stone-lounge.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-pine-candle-travertine.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.92,
+     "tr": "Kehribar Mumlar",
+     "en": "Amber candles against warm travertine"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-candle-days-end.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.9,
+     "tr": "Günün Sonu · Mum",
+     "en": "A candle at day's end"
+    },
+    {
+     "k": "vlcaustic",
+     "d": 30
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-candlelit-stone-lounge.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.95,
+     "tr": "Karadeniz’e Bakan Salon",
+     "en": "Stone lounge facing the dark Black Sea"
+    },
+    {
+     "k": "vlphoto",
+     "f": "m/d19/d19-window-rain-candle.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.95,
+     "tr": "Pencere Kenarında Mum",
+     "en": "Candle by the window"
+    },
+    {
+     "k": "vllounge",
+     "bg": "assets/rev130/r130-pine-candle-travertine.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-midnight-balcony.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.92,
+     "tr": "Gece Işıkları",
+     "en": "Distant golden lights at midnight"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-pine-candle-travertine.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.92,
+     "tr": "Kış Akşamı · Bordo ve Bronz",
+     "en": "Winter evening in burgundy and bronze"
+    }
+   ]
+  },
+  {
+   "id": "ss-130-night",
+   "name": "Pazar Gecesi · Quiet Sunday Night",
+   "from": "2026-12-20T20:30",
+   "until": "2026-12-20T23:30",
+   "items": [
+    {
+     "k": "photo",
+     "kb": 1,
+     "or": 1,
+     "tag": "Sadece Sen · Pazar Gecesi",
+     "tr": "Sessiz bir Pazar gecesi — iyi geceler, ev senin",
+     "en": "A quiet Sunday night — good night, the house is yours",
+     "f": "assets/rev130/r130-midnight-balcony.jpg"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-midnight-balcony.jpg",
+     "pos": "50% 50%",
+     "d": 32,
+     "dim": 0.92,
+     "tr": "Gece Yarısı Balkon",
+     "en": "Midnight balcony"
+    },
+    {
+     "k": "vlrain",
+     "d": 30
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-candlelit-stone-lounge.jpg",
+     "pos": "50% 50%",
+     "d": 32,
+     "dim": 0.92,
+     "tr": "Mum Işığında Taş Salon",
+     "en": "Candlelit stone lounge"
+    },
+    {
+     "k": "vllounge",
+     "bg": "assets/rev130/r130-midnight-balcony.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-pine-candle-travertine.jpg",
+     "pos": "50% 50%",
+     "d": 32,
+     "dim": 0.92,
+     "tr": "Mum Işığı ve Çam",
+     "en": "Candlelight and winter pine"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-moonlight-bay.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.85,
+     "tr": "Ay Işığında Koy",
+     "en": "Moonlit bay"
+    },
+    {
+     "k": "prov",
+     "lb": "İyi Geceler · Good Night",
+     "tr": "Gece usulca iner; ev sıcak, müzik yumuşak, her şey yerli yerinde",
+     "en": "Night settles softly; the house is warm, the music gentle, everything in its place",
+     "st": "Sadece Sen · Pazar Gecesi",
+     "bg": "assets/rev130/r130-candlelit-stone-lounge.jpg"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-fire-embers.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.85,
+     "tr": "Korların Sıcaklığı",
+     "en": "Warmth of the embers"
+    },
+    {
+     "k": "vllounge",
+     "bg": "assets/rev130/r130-candlelit-stone-lounge.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-midnight-balcony.jpg",
+     "pos": "50% 50%",
+     "d": 32,
+     "dim": 0.92,
+     "tr": "Yağmurdan Sonra Teras",
+     "en": "Terrace after the rain"
+    },
+    {
+     "k": "vlcandle",
+     "d": 30
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-pine-candle-travertine.jpg",
+     "pos": "50% 50%",
+     "d": 32,
+     "dim": 0.92,
+     "tr": "Kehribar Mumlar",
+     "en": "Amber candles"
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-candlelit-stone-lounge.jpg",
+     "pos": "50% 50%",
+     "d": 32,
+     "dim": 0.92,
+     "tr": "Şöminenin Korları",
+     "en": "Soft embers"
+    },
+    {
+     "k": "vllounge",
+     "bg": "assets/rev130/r130-pine-candle-travertine.jpg",
+     "d": 28
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-forest-by-sea-moon.jpg",
+     "pos": "50% 50%",
+     "d": 34,
+     "dim": 0.85,
+     "tr": "Ay Altında Orman",
+     "en": "Forest under the moon by the sea"
+    }
+   ]
+  },
+  {
+   "id": "ss-130-bed",
+   "name": "İyi Geceler · Wind-Down",
+   "from": "2026-12-20T23:30",
+   "until": "2026-12-21T00:00",
+   "items": [
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-pine-candle-travertine.jpg",
+     "pos": "50% 50%",
+     "d": 40,
+     "dim": 0.8
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-candlelit-stone-lounge.jpg",
+     "pos": "50% 50%",
+     "d": 40,
+     "dim": 0.8
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev130/r130-midnight-balcony.jpg",
+     "pos": "50% 50%",
+     "d": 40,
+     "dim": 0.8
+    },
+    {
+     "k": "vlphoto",
+     "f": "assets/rev125/r125-candle-days-end.jpg",
+     "pos": "50% 50%",
+     "d": 40,
+     "dim": 0.75
+    }
+   ]
+  },
+  {
+   "id": "ss-130-sleep",
+   "name": "Uyku · Sleep",
+   "from": "2026-12-21T00:00",
+   "until": "2026-12-21T07:00",
+   "items": [
+    {
+     "k": "hzblack",
+     "d": 600
+    }
+   ]
+  }
+ ]
+}
