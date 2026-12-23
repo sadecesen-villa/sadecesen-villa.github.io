@@ -1,0 +1,60 @@
+{
+ "sets": [
+  {
+   "id": "car-test-23dec",
+   "from": "2026-12-23T00:00",
+   "until": "2026-12-24T04:00",
+   "items": [
+    {
+     "k": "prov",
+     "d": 18,
+     "lb": "Sadece Sen · Canlı Ekran",
+     "tr": "Hoş geldiniz Mami & Şerif — bugün villayı süsleme günü!",
+     "en": "Welcome aboard, Mami & Şerif — live in the car on the way to decorate Sadece Sen Villa!",
+     "st": "23 Aralık 2026 · Arsin, Trabzon",
+     "bg": "m/ev-trabzon-night.jpg"
+    },
+    {
+     "k": "photo",
+     "d": 22,
+     "kb": 0,
+     "f": "assets/rev131-nye-invite.jpg",
+     "tag": "Yeni Yıl Daveti · Mami & Şerif",
+     "tr": "31 Aralık 2026 · Sadece Sen Villa · Kırmızı veya Beyaz",
+     "en": "New Year’s Eve Celebration · Sadece Sen Villa · Red or White",
+     "cp": "bottom"
+    },
+    {
+     "k": "photo",
+     "d": 18,
+     "kb": 1,
+     "f": "m/ev-trabzon-night.jpg",
+     "tag": "Sadece Sen · Akşam Havası",
+     "tr": "Taş duvarlar, sıcak mum ışığı ve çam kokusu — yılbaşına hazırız",
+     "en": "Warm stone, candlelight, and fresh pine — getting Sadece Sen ready for New Year’s",
+     "cp": "top"
+    },
+    {
+     "k": "photo",
+     "d": 18,
+     "kb": 1,
+     "f": "m/so-sea.jpg",
+     "tag": "Yılbaşı Ruhu · Holiday Mood",
+     "tr": "Güzel sofralar, müzik ve samimi sohbetler bizi bekliyor",
+     "en": "Good food, great music, and warm company ahead",
+     "cp": "top"
+    },
+    {
+     "k": "photo",
+     "d": 18,
+     "kb": 1,
+     "f": "m/mo-sea.jpg",
+     "tag": "Arsin · Karadeniz",
+     "tr": "Mami & Şerif — bu ekran canlı, ne görmek isterseniz hemen değiştirebilirim",
+     "en": "Mami & Şerif — this display is live, tell me anything you want to see next",
+     "cp": "top"
+    }
+   ]
+  }
+ ]
+}
