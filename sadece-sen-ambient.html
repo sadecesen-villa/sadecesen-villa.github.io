@@ -48,4 +48,16 @@ html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#
     <div class="date" style="margin-top:3.2vh;opacity:.68;">Arsin, Trabzon · 27 Aralık 2026</div>
   </div>
 </div>
+<script>
+(function(){
+  var myRev = "20261227-ambient-1";
+  setInterval(function(){
+    fetch("index.html?t=" + Date.now(), {cache: "no-store"}).then(function(r){ return r.text(); }).then(function(txt){
+      if (txt && txt.indexOf(myRev) === -1) {
+        location.replace(location.pathname + "?v=" + Date.now());
+      }
+    }).catch(function(){});
+  }, 30000);
+})();
+</script>
 </body></html>
