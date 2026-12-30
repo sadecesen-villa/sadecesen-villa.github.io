@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache">
+<title>Sadece Sen · Yeni Yıl</title>
+<style>
+@font-face{font-family:"CG";src:url("assets/welcome/cormorant.ttf") format("truetype");font-weight:300 700}
+@font-face{font-family:"CG";src:url("assets/welcome/cormorant-italic.ttf") format("truetype");font-style:italic;font-weight:300 700}
+@font-face{font-family:"CGSC";src:url("assets/welcome/cormorant-sc.ttf") format("truetype")}
+@font-face{font-family:"PD";src:url("assets/welcome/countdown-digits.ttf") format("truetype");font-weight:400}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070b16;color:#f6efe3;font-family:"CG",Georgia,serif}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;margin-left:-960px;margin-top:-540px;overflow:hidden;transform-origin:center center;text-align:center}
+.art{position:absolute;top:-30px;left:-40px;right:-40px;bottom:-30px;background:url("assets/welcome/nye-countdown.jpg") center/cover no-repeat;animation:drift 50s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.035)}}
+.shade{position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at 50% 43%,rgba(4,8,22,.80) 0%,rgba(4,8,22,.57) 48%,rgba(4,8,22,0) 80%)}
+.bottom{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(to top,rgba(6,8,16,.88) 0%,rgba(6,8,16,.58) 45%,rgba(6,8,16,0) 100%)}
+.warm{position:absolute;top:0;left:0;right:0;bottom:0;opacity:0;background:radial-gradient(ellipse at 50% 45%,rgba(255,190,120,.10),rgba(120,30,48,.04) 50%,rgba(0,0,0,0) 75%);transition:opacity 2.5s ease}
+body.celebrate .warm{opacity:1;animation:candle 7s ease-in-out infinite alternate}
+@keyframes candle{from{opacity:.6}to{opacity:1}}
+canvas{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-events:none}
+.top{position:absolute;top:42px;left:0;right:0;font-family:"CGSC",serif;font-size:27px;letter-spacing:.40em;text-indent:.40em;color:#eee0c9;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.scene{position:absolute;top:0;left:0;right:0;bottom:0;transition:opacity .8s ease}
+.hidden{display:none}
+.label{position:absolute;top:151px;left:0;right:0}
+.label h1{margin:0;font-size:108px;line-height:1;font-style:italic;font-weight:400;letter-spacing:.015em;text-shadow:0 3px 24px rgba(0,0,0,.85)}
+.en{margin-top:12px;font-size:45px;line-height:1.1;font-style:italic;color:#eadbc4;letter-spacing:.035em;text-shadow:0 2px 16px rgba(0,0,0,.9)}
+.clock{position:absolute;top:320px;left:180px;right:180px;height:395px;display:flex;align-items:flex-start;justify-content:center}
+.unit{width:370px;text-align:center}
+.digits{font-family:"PD",Georgia,serif;font-size:230px;line-height:300px;height:290px;font-weight:400;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1;color:#fff6e8;text-shadow:0 0 35px rgba(255,204,145,.28),0 4px 28px rgba(0,0,0,.8);white-space:nowrap}
+.digits span{display:inline-block;text-align:center;letter-spacing:2px}
+.unit:last-child .digits{color:#f8e5cf}
+.rule{width:210px;height:1px;margin:0 auto 14px;background:linear-gradient(to right,rgba(244,230,208,0),rgba(244,230,208,.7),rgba(244,230,208,0))}
+.unit-tr{text-shadow:0 2px 10px #000,0 0 20px #000;font-size:42px;line-height:1;font-family:"CGSC",serif;letter-spacing:.16em;text-indent:.16em;color:#f5ebdc}
+.unit-en{text-shadow:0 2px 10px #000,0 0 20px #000;margin-top:6px;font-size:35px;line-height:1;font-style:italic;color:#dfd0ba}
+.colon{width:90px;height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.colon i{display:block;width:15px;height:15px;border-radius:50%;background:#f0dcc0;margin:34px 0;opacity:.8;box-shadow:0 0 15px rgba(255,210,155,.4)}
+.wish{position:absolute;top:875px;left:0;right:0;text-shadow:0 2px 14px rgba(0,0,0,.95)}
+.wish .tr{font-size:49px;font-style:italic;line-height:1.15;color:#fbf3e6}
+.wish .en2{font-size:34px;font-style:italic;line-height:1.2;margin-top:7px;color:#e8d9c3}
+#final{text-align:center}
+.finalLabel{position:absolute;top:125px;left:0;right:0}
+.finalLabel .tr{font-size:83px;font-style:italic;line-height:1.1;text-shadow:0 3px 24px #000}
+.ring{position:absolute;left:680px;top:290px;width:560px;height:560px;border:1px solid rgba(245,230,207,.32);border-radius:50%}
+.ring:after{content:"";position:absolute;top:17px;left:17px;right:17px;bottom:17px;border:1px solid rgba(245,230,207,.13);border-radius:50%}
+.finalNumber{font-family:"PD",Georgia,serif;position:absolute;top:76px;left:0;right:0;font-size:330px;line-height:405px;font-weight:400;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1;color:#fff7e9;text-shadow:0 0 45px rgba(255,202,140,.5),0 4px 30px rgba(0,0,0,.9)}
+.pulse{animation:pulse .9s ease-out}
+@keyframes pulse{0%{opacity:.85;transform:scale(1.12)}100%{opacity:1;transform:scale(1)}}
+.ripple{position:absolute;top:0;left:0;right:0;bottom:0;border:2px solid rgba(255,226,188,.7);border-radius:50%;opacity:0}
+.ripple.go{animation:ripple 1s ease-out}
+@keyframes ripple{0%{opacity:.85;transform:scale(.94)}100%{opacity:0;transform:scale(1.22)}}
+#celebration h1{position:absolute;top:205px;left:0;right:0;margin:0;font-size:178px;line-height:1.25;font-style:italic;font-weight:400;color:#fff7ea;text-shadow:0 0 45px rgba(255,205,145,.35),0 4px 30px rgba(0,0,0,.95)}
+#celebration .english{position:absolute;top:455px;left:0;right:0;font-size:83px;line-height:1.1;font-style:italic;color:#f4e5ce;text-shadow:0 3px 20px rgba(0,0,0,.95)}
+.ornament{position:absolute;top:598px;left:660px;width:600px;height:24px}
+.ornament:before,.ornament:after{content:"";position:absolute;top:11px;width:265px;height:1px;background:linear-gradient(to right,rgba(244,230,208,0),rgba(244,230,208,.75))}
+.ornament:before{left:0}.ornament:after{right:0;transform:scaleX(-1)}
+.ornament i{position:absolute;left:294px;top:5px;width:12px;height:12px;border:1px solid #f4e6d0;transform:rotate(45deg)}
+.together{position:absolute;top:650px;left:0;right:0;text-shadow:0 2px 16px #000,0 0 30px #000}
+.together .tr{font-size:49px;line-height:1.15;font-style:italic}
+.together .en2{font-size:34px;line-height:1.2;margin-top:6px;font-style:italic;color:#eadbc4}
+.names{position:absolute;top:800px;left:190px;right:190px}
+.row{text-align:center;white-space:nowrap;line-height:1.25}
+.row+.row{margin-top:8px}
+.name{display:inline-block;margin:0 32px;font-size:57px;font-style:italic;font-weight:500;color:#fff4e3;text-shadow:0 2px 12px rgba(0,0,0,1),0 0 30px rgba(0,0,0,.8);}
+
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.foot{position:absolute;bottom:29px;left:0;right:0;font-family:"CGSC",serif;font-size:23px;letter-spacing:.42em;color:#d9ccb8;text-shadow:0 2px 10px #000}
+.foot b{font-family:"CG",serif;font-style:italic;font-weight:500;font-size:38px;letter-spacing:.02em;color:#f6efe3;margin-left:.3em}
+</style></head><body>
+<div id="stage">
+ <div class="art"></div><div class="shade"></div><div class="bottom"></div><div class="warm"></div>
+ <canvas id="fx" width="1920" height="1080"></canvas>
+ <div class="top">Villa Sadece Sen</div>
+
+ <div class="scene" id="normal">
+  <div class="label"><h1>Yeni Yıla</h1><div class="en">Until the New Year</div></div>
+  <div class="clock">
+   <div class="unit"><div class="digits" id="hh"></div><div class="rule"></div><div class="unit-tr">Saat</div><div class="unit-en">Hours</div></div>
+   <div class="colon"><i></i><i></i></div>
+   <div class="unit"><div class="digits" id="mm"></div><div class="rule"></div><div class="unit-tr">Dakika</div><div class="unit-en">Minutes</div></div>
+   <div class="colon"><i></i><i></i></div>
+   <div class="unit"><div class="digits" id="ss"></div><div class="rule"></div><div class="unit-tr">Saniye</div><div class="unit-en">Seconds</div></div>
+  </div>
+  <div class="wish"><div class="tr">Yeni yıla birlikte, sevgiyle</div><div class="en2">Together, into a new year full of love</div></div>
+ </div>
+
+ <div class="scene hidden" id="final">
+  <div class="finalLabel"><div class="tr">Yeni Yıla</div><div class="en">Until the New Year</div></div>
+  <div class="ring"><div class="ripple" id="ripple"></div><div class="finalNumber" id="finalNumber"></div></div>
+  <div class="wish"><div class="tr">Birlikte sayıyoruz</div><div class="en2">Counting down together</div></div>
+ </div>
+
+ <div class="scene hidden" id="celebration">
+  <h1 class="greeting">Mutlu Yıllar!</h1>
+  <div class="english greeting">Happy New Year 2027</div>
+  <div class="ornament"><i></i></div>
+  <div class="together greeting"><div class="tr">Bu güzel gece sizinle daha da güzel</div><div class="en2">You make this night even more beautiful</div></div>
+  <div class="names" id="names"></div>
+ </div>
+ <div class="foot">sadece<b>Sen</b></div>
+</div>
+<script>
+(function(){
+  var myRev = "20261231-countdown-1";
+
+  // Add or reorder names here.
+  var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmed Halim", "Hilal", "Şerif", "Ahmet", "Sibel"];
+
+  // 1 January 2027, 00:00 in Istanbul (UTC+3), independent of the TV time zone.
+  var TARGET = Date.UTC(2027, 0, 1, 0, 0, 0) - 3 * 60 * 60 * 1000;
+  var search = location.search;
+  function hasParam(name, value) {
+    return new RegExp("[?&]" + name + "=" + value + "(?:&|$)").test(search);
+  }
+  var demo = hasParam("demo", "1");
+  var forceMidnight = hasParam("at", "midnight");
+  var start = Date.now();
+  function $(id) { return document.getElementById(id); }
+  function pad(n) { return n < 10 ? "0" + n : String(n); }
+
+  var stage = $("stage");
+  function fit() {
+    var s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    stage.style.transform = "scale(" + s + ")";
+  }
+  fit();
+  window.addEventListener("resize", fit);
+
+  function setDigits(id, n) {
+    var el = $(id), value = pad(n);
+    if (el.getAttribute("data-value") === value) return;
+    el.setAttribute("data-value", value);
+    el.innerHTML = "";
+    for (var k = 0; k < value.length; k++) {
+      var d = document.createElement("span");
+      d.appendChild(document.createTextNode(value.charAt(k)));
+      if (value.length > 2) d.style.width = Math.floor(330 / value.length) + "px";
+      el.appendChild(d);
+    }
+  }
+
+  var mode = "", lastFinal = -1;
+  function show(next) {
+    if (mode === next) return;
+    mode = next;
+    $("normal").className = "scene" + (next === "normal" ? "" : " hidden");
+    $("final").className = "scene" + (next === "final" ? "" : " hidden");
+    $("celebration").className = "scene" + (next === "celebration" ? "" : " hidden");
+    document.body.className = next === "celebration" ? "celebrate" : "";
+  }
+
+  function buildNames() {
+    var box = $("names");
+    var per = Math.ceil(GUESTS.length / 2);
+    for (var r = 0; r < 2; r++) {
+      var row = document.createElement("div");
+      row.className = "row";
+      for (var j = r * per; j < Math.min(GUESTS.length, (r + 1) * per); j++) {
+        var n = document.createElement("span");
+        n.className = "name";
+        n.appendChild(document.createTextNode(GUESTS[j]));
+        if (!forceMidnight) {
+          n.style.opacity = "0";
+          n.style.transform = "translateY(16px)";
+          n.style.transition = "opacity 1.6s ease, transform 1.6s ease";
+          (function(el, delay){
+            setTimeout(function(){ el.style.opacity = "1"; el.style.transform = "translateY(0)"; }, delay);
+          })(n, 700 + j * 320);
+        }
+        row.appendChild(n);
+      }
+      box.appendChild(row);
+    }
+  }
+
+  function tick() {
+    var now = Date.now();
+    var remaining = demo ? 20000 - (now - start) : TARGET - now;
+    if (forceMidnight) remaining = 0;
+    if (remaining <= 0) {
+      if (mode !== "celebration") {
+        buildNames();
+        show("celebration");
+        if (forceMidnight) prepareFireworks();
+      }
+      return;
+    }
+    var total = Math.ceil(remaining / 1000);
+    if (total <= 10) {
+      show("final");
+      if (total !== lastFinal) {
+        lastFinal = total;
+        var el = $("finalNumber"), ring = $("ripple");
+        el.innerHTML = String(total);
+        el.className = "finalNumber";
+        ring.className = "ripple";
+        void el.offsetWidth;
+        el.className = "finalNumber pulse";
+        ring.className = "ripple go";
+      }
+    } else {
+      show("normal");
+      setDigits("hh", Math.floor(total / 3600));
+      setDigits("mm", Math.floor((total % 3600) / 60));
+      setDigits("ss", total % 60);
+    }
+  }
+
+  var canvas = $("fx"), ctx = canvas.getContext("2d");
+  var particles = [], stars = [];
+  var colors = ["235,240,255", "255,244,223", "244,218,190", "218,225,245", "238,183,184"];
+  for (var k = 0; k < 48; k++) {
+    stars.push({x:280 + Math.random()*1360, y:90 + Math.random()*530, r:.7 + Math.random()*1.4, p:Math.random()*6.28, s:.4 + Math.random()*.8});
+  }
+
+  function burst(x, y, radius, alpha) {
+    var color = colors[Math.floor(Math.random() * colors.length)];
+    var count = 64;
+    if (x === undefined) {
+      var side = Math.random();
+      if (side < .43) x = 365 + Math.random()*245;
+      else if (side < .86) x = 1310 + Math.random()*245;
+      else x = 760 + Math.random()*400;
+      y = 140 + Math.random()*270;
+    }
+    radius = radius || (120 + Math.random()*100);
+    var secondary = Math.random();
+    for (var j = 0; j < count; j++) {
+      var a = j / count * Math.PI * 2 + Math.random()*.06;
+      var speed = radius * (j % 3 === 0 ? .62 : (.88 + Math.random()*.16));
+      particles.push({
+        ox:x, oy:y, dx:Math.cos(a)*speed, dy:Math.sin(a)*speed,
+        age:0, life:4.5 + Math.random()*1.5,
+        color: j % 5 === 0 ? colors[1] : color,
+        size:2.0 + Math.random()*1.8,
+        alpha: alpha || 1, phase:Math.random()*6
+      });
+    }
+    
+  }
+
+  function step(dt) {
+    for (var j = particles.length - 1; j >= 0; j--) {
+      particles[j].age += dt;
+      if (particles[j].age >= particles[j].life) particles.splice(j, 1);
+    }
+  }
+
+  function position(p, age) {
+    var e = 1 - Math.exp(-age * 2.0);
+    return {x:p.ox + p.dx*e, y:p.oy + p.dy*e + 9*age*age};
+  }
+
+  function render(t) {
+    ctx.clearRect(0,0,1920,1080);
+    ctx.globalCompositeOperation = "lighter";
+    for (var j = 0; j < stars.length; j++) {
+      var s = stars[j];
+      var a = .15 + .4*(.5 + .5*Math.sin(t/1000*s.s+s.p));
+      ctx.fillStyle = "rgba(255,244,225," + a + ")";
+      ctx.beginPath(); ctx.arc(s.x,s.y,s.r,0,6.2832); ctx.fill();
+    }
+    for (var i = 0; i < particles.length; i++) {
+      var p = particles[i], progress = p.age/p.life;
+      var fade = Math.pow(1-progress,1.25)*p.alpha*Math.min(1,p.age/.55);
+      // Keep fireworks behind the central greeting soft so the text stays readable.
+      var pos = position(p,p.age);
+      if (p.flash) {
+        var g = ctx.createRadialGradient(p.ox,p.oy,0,p.ox,p.oy,90);
+        g.addColorStop(0,"rgba(255,242,220," + (.10*fade) + ")");
+        g.addColorStop(1,"rgba(255,242,220,0)");
+        ctx.fillStyle=g; ctx.fillRect(p.ox-90,p.oy-90,180,180);
+        continue;
+      }
+      var tail = position(p,Math.max(0,p.age-.22));
+      ctx.strokeStyle="rgba("+p.color+","+(fade*.48)+")";
+      ctx.lineWidth=p.size*.8;
+      ctx.lineCap="round";
+      ctx.beginPath(); ctx.moveTo(tail.x,tail.y); ctx.lineTo(pos.x,pos.y); ctx.stroke();
+            ctx.fillStyle="rgba("+p.color+","+fade+")";
+      ctx.beginPath(); ctx.arc(pos.x,pos.y,p.size,0,6.2832); ctx.fill();
+    }
+    ctx.globalCompositeOperation="source-over";
+  }
+
+  function ageAll(seconds) {
+    for (var i=0;i<particles.length;i++) particles[i].age += seconds;
+    step(0);
+  }
+  function prepareFireworks() {
+    burst(355,180,175,.95); ageAll(.8);
+    burst(1565,180,175,.95); ageAll(.45);
+    burst(960,135,90,.55); ageAll(.35);
+    burst(320,455,150,1); ageAll(.65);
+    burst(1600,440,150,1); ageAll(.85);
+  }
+
+  var previous = 0, nextBurst = 0, launched = false;
+  function frame(t) {
+    var dt = previous ? Math.min(.1,(t-previous)/1000) : 0;
+    previous=t;
+    step(dt);
+    if (mode === "celebration") {
+      var now=Date.now();
+      if (!launched) {
+        launched=true;
+        if (!forceMidnight) {
+          burst(350,200,175);
+          burst(1570,200,175);
+        }
+        nextBurst=now+1100;
+      } else if (now>=nextBurst) {
+        // Bursts near the center are softer to preserve legibility.
+        var choice=Math.random();
+        if(choice<.43) burst(290+Math.random()*130,140+Math.random()*480,140+Math.random()*45);
+        else if(choice<.86) burst(1500+Math.random()*130,140+Math.random()*480,140+Math.random()*45);
+        else burst(700+Math.random()*520,125+Math.random()*45,85,.6);
+        nextBurst=now+850+Math.random()*900;
+      }
+    }
+    render(t);
+    window.requestAnimationFrame(frame);
+  }
+
+  tick();
+  setInterval(tick,200);
+  render(0);
+  window.requestAnimationFrame(frame);
+
+  setInterval(function(){
+    fetch("countdown.html?t=" + Date.now(), {cache:"no-store"}).then(function(r){return r.text();}).then(function(t){
+      if(t && t.indexOf(myRev)===-1){
+        var keep="";
+        if(demo) keep="demo=1&";
+        else if(forceMidnight) keep="at=midnight&";
+        location.replace(location.pathname+"?"+keep+"v="+Date.now());
+      }
+    }).catch(function(){});
+  },30000);
+})();
+</script>
+</body></html>
