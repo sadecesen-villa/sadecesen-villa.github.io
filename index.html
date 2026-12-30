@@ -4,45 +4,102 @@
 <meta http-equiv="Cache-Control" content="no-cache">
 <title>Sadece Sen · Hoş Geldiniz</title>
 <style>
-html,body{margin:0;height:100%;overflow:hidden;background:#140d10;color:#f4ece4;font-family:Georgia,'Times New Roman',serif}
-.bg{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,#3a1620 0%,#1c0f14 55%,#0e090b 100%)}
-.frame{position:absolute;inset:3.2vh 2.2vw;border:1px solid rgba(244,236,228,.22)}
-.top{position:absolute;top:7vh;width:100%;text-align:center;letter-spacing:.5em;font-size:1vw;text-transform:uppercase;color:#d9c7c0;opacity:.8}
-.head{position:absolute;top:12vh;width:100%;text-align:center}
-.head h1{margin:0;font-weight:normal;font-style:italic;font-size:4.2vw;letter-spacing:.04em}
-.head p{margin:1vh 0 0;font-size:1.7vw;color:#bfaaa5;font-style:italic}
-.grid{position:absolute;top:33vh;left:0;right:0;display:grid;grid-template-columns:repeat(4,1fr);row-gap:6vh;padding:0 10vw}
-.g{display:flex;flex-direction:column;align-items:center}
-.av{width:15vh;height:15vh;border-radius:50%;background:#f4ece4;display:flex;align-items:center;justify-content:center;position:relative;box-shadow:0 0 30px rgba(160,40,60,.25);transition:box-shadow 1.5s,transform 1.5s}
-.g.on .av{box-shadow:0 0 70px rgba(200,60,85,.75);transform:scale(1.08)}
-.av svg{width:72%;height:72%}
-.q{position:absolute;right:-.8vh;top:-.8vh;width:5vh;height:5vh;border-radius:50%;background:#8c1d33;color:#fff;font-size:3.2vh;line-height:5vh;text-align:center;font-weight:bold;border:.4vh solid #140d10}
-.name{margin-top:2vh;font-size:2.3vw;font-style:italic;letter-spacing:.04em}
-.foot{position:absolute;bottom:6.5vh;width:100%;text-align:center;font-size:1.1vw;letter-spacing:.4em;color:#bfaaa5}
-.foot b{font-size:2.2vw;letter-spacing:.1em;color:#f4ece4;font-weight:normal}
+@font-face{font-family:"CG";src:url("assets/welcome/cormorant.ttf") format("truetype");font-weight:300 700}
+@font-face{font-family:"CG";src:url("assets/welcome/cormorant-italic.ttf") format("truetype");font-style:italic;font-weight:300 700}
+@font-face{font-family:"CGSC";src:url("assets/welcome/cormorant-sc.ttf") format("truetype")}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070b16;color:#f6efe3;font-family:"CG",Georgia,serif}
+.stage{position:absolute;inset:0}
+.art{position:absolute;inset:-2%;background:url("assets/welcome/nye-terrace.jpg") center/cover no-repeat;animation:kb 48s ease-in-out infinite alternate;transform-origin:50% 60%}
+@keyframes kb{from{transform:scale(1.0)}to{transform:scale(1.07)}}
+.shadeTop{position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(to bottom,rgba(5,8,18,.82) 0%,rgba(5,8,18,.55) 45%,rgba(5,8,18,0) 100%)}
+.shadeBot{position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(to top,rgba(6,7,12,.92) 0%,rgba(6,7,12,.7) 45%,rgba(6,7,12,0) 100%)}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.top{position:absolute;top:3.6vh;width:100%;text-align:center;font-family:"CGSC",serif;letter-spacing:.55em;font-size:1.15vw;color:#e9dcc6;opacity:.9;text-indent:.55em}
+.top .ln{display:inline-block;width:5vw;height:1px;background:linear-gradient(to right,rgba(233,220,198,0),rgba(233,220,198,.7));vertical-align:middle;margin:0 1.2vw .35em}
+.top .ln.r{background:linear-gradient(to left,rgba(233,220,198,0),rgba(233,220,198,.7))}
+.head{position:absolute;top:8.2vh;width:100%;text-align:center}
+.q{font-family:"CG",serif;font-style:italic;font-weight:400;font-size:4.6vw;line-height:1;color:#f3e3c4;text-shadow:0 0 18px rgba(255,196,120,.55),0 0 50px rgba(255,170,90,.25);animation:breath 6s ease-in-out infinite}
+@keyframes breath{0%,100%{opacity:.8;text-shadow:0 0 14px rgba(255,196,120,.4),0 0 40px rgba(255,170,90,.18)}50%{opacity:1;text-shadow:0 0 26px rgba(255,206,140,.8),0 0 70px rgba(255,170,90,.35)}}
+.head h1{margin:.2vh 0 0;font-weight:400;font-style:italic;font-size:4.6vw;letter-spacing:.015em;color:#fbf5ea;text-shadow:0 2px 18px rgba(0,0,0,.75)}
+.head p{margin:.6vh 0 0;font-style:italic;font-weight:400;font-size:1.9vw;color:#efe2cf;letter-spacing:.04em;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.names{position:absolute;bottom:7.2vh;left:0;right:0;display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:0 0}
+.n{font-style:italic;font-weight:500;font-size:2.35vw;color:#efe3d0;padding:0 1.25vw;position:relative;transition:color 1.8s ease,text-shadow 1.8s ease,transform 1.8s ease;text-shadow:0 2px 10px rgba(0,0,0,.9)}
+.n+.n:before{content:"";position:absolute;left:-.18vw;top:50%;width:.36vw;height:.36vw;border-radius:50%;background:rgba(236,214,180,.55);transform:translateY(-50%)}
+.n.on{color:#fff6e6;text-shadow:0 0 14px rgba(255,200,130,.95),0 0 40px rgba(255,170,90,.55),0 2px 10px rgba(0,0,0,.9);transform:translateY(-.3vh)}
+.foot{position:absolute;bottom:2.4vh;width:100%;text-align:center;font-family:"CGSC",serif;font-size:1.05vw;letter-spacing:.45em;color:#cdbfa9;opacity:.85}
+.foot b{font-family:"CG",serif;font-style:italic;font-weight:500;font-size:1.9vw;letter-spacing:.02em;color:#f6efe3;text-transform:none;margin-left:.3em}
 </style></head><body>
-<div class="bg"></div><div class="frame"></div>
-<div class="top">Villa Sadece Sen · Hoş Geldiniz · Welcome</div>
-<div class="head"><h1>Bize kendinizden bir şey anlatın</h1><p>Tell us one thing about you</p></div>
-<div class="grid" id="grid"></div>
-<div class="foot">sadece <b>Sen</b></div>
+<div class="stage">
+  <div class="art"></div>
+  <div class="shadeTop"></div><div class="shadeBot"></div><div class="vig"></div>
+  <canvas id="fx"></canvas>
+</div>
+<div class="top"><span class="ln"></span>Villa Sadece Sen · Hoş Geldiniz · Welcome<span class="ln r"></span></div>
+<div class="head">
+  <div class="q">?</div>
+  <h1>Bize kendinizden bir şey anlatın</h1>
+  <p>Tell us one thing about you</p>
+</div>
+<div class="names" id="names"></div>
+<div class="foot">sadece<b>Sen</b></div>
 <script>
 (function(){
-  var myRev = "20261230-welcome-group-1";
-  var F='<svg viewBox="0 0 100 100"><circle cx="50" cy="38" r="18" fill="#3a1620"/><path d="M28 40c0-20 44-20 44 0v20c-6-4-8-10-8-16H36c0 6-2 12-8 16z" fill="#3a1620"/><path d="M18 96c2-22 16-32 32-32s30 10 32 32z" fill="#3a1620"/></svg>';
-  var M='<svg viewBox="0 0 100 100"><circle cx="50" cy="38" r="18" fill="#3a1620"/><path d="M32 34c0-14 36-14 36 0-6-6-30-6-36 0z" fill="#3a1620"/><path d="M18 96c2-22 16-32 32-32s30 10 32 32z" fill="#3a1620"/></svg>';
-  var G=[["Heja",F],["Serkan",M],["Samim",M],["Hande",F],["Ahmed Halim",M],["Hilal",F],["Ahmet",M],["Sibel",F]];
-  var box=document.getElementById("grid"), els=[];
-  G.forEach(function(g){var d=document.createElement("div");d.className="g";
-    d.innerHTML='<div class="av">'+g[1]+'<div class="q">?</div></div><div class="name">'+g[0]+'</div>';
-    box.appendChild(d);els.push(d);});
-  var i=0; els[0].classList.add("on");
-  setInterval(function(){els[i].classList.remove("on");i=(i+1)%els.length;els[i].classList.add("on");},6000);
+  var myRev = "20261231-welcome-art-1";
+
+  // Guests: add or remove names here. "f" = woman, "m" = man.
+  var GUESTS = [
+    ["Heja", "f"],
+    ["Serkan", "m"],
+    ["Samim", "m"],
+    ["Hande", "f"],
+    ["Ahmed Halim", "m"],
+    ["Hilal", "f"],
+    ["Ahmet", "m"],
+    ["Sibel", "f"]
+  ];
+
+  var box = document.getElementById("names"), els = [];
+  GUESTS.forEach(function(g){
+    var s = document.createElement("span");
+    s.className = "n"; s.textContent = g[0]; s.setAttribute("data-g", g[1]);
+    box.appendChild(s); els.push(s);
+  });
+  if (els.length) {
+    var i = 0; els[0].classList.add("on");
+    setInterval(function(){ els[i].classList.remove("on"); i = (i + 1) % els.length; els[i].classList.add("on"); }, 4500);
+  }
+
+  // delicate sparkles + a few slow rising embers
+  var c = document.getElementById("fx"), x = c.getContext("2d");
+  var W, H, P = [];
+  function size(){ W = c.width = window.innerWidth; H = c.height = window.innerHeight; }
+  size(); window.addEventListener("resize", size);
+  for (var k = 0; k < 40; k++) P.push({
+    x: Math.random(), y: Math.random() * 0.55, r: 0.5 + Math.random() * 0.9,
+    p: Math.random() * 6.28, s: 0.4 + Math.random() * 0.9, vy: 0.00004 + Math.random() * 0.00008
+  });
+  function draw(t){
+    x.clearRect(0, 0, W, H);
+    for (var j = 0; j < P.length; j++) {
+      var p = P[j];
+      var a = 0.15 + 0.55 * (0.5 + 0.5 * Math.sin(t / 1000 * p.s + p.p));
+      p.y -= p.vy; if (p.y < -0.02) p.y = 0.55;
+      var px = p.x * W, py = p.y * H, rr = p.r * (W / 1280);
+      var g = x.createRadialGradient(px, py, 0, px, py, rr * 4);
+      g.addColorStop(0, "rgba(255,244,222," + a + ")");
+      g.addColorStop(1, "rgba(255,220,170,0)");
+      x.fillStyle = g; x.beginPath(); x.arc(px, py, rr * 4, 0, 6.2832); x.fill();
+    }
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+
   setInterval(function(){
-    fetch("index.html?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.text();}).then(function(t){
-      if(t&&t.indexOf(myRev)===-1){location.replace(location.pathname+"?v="+Date.now());}
+    fetch("index.html?t=" + Date.now(), {cache: "no-store"}).then(function(r){ return r.text(); }).then(function(t){
+      if (t && t.indexOf(myRev) === -1) { location.replace(location.pathname + "?v=" + Date.now()); }
     }).catch(function(){});
-  },30000);
+  }, 30000);
 })();
 </script>
 </body></html>
