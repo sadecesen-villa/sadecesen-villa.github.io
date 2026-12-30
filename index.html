@@ -9,7 +9,7 @@
 @font-face{font-family:"CGSC";src:url("assets/welcome/cormorant-sc.ttf") format("truetype")}
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070b16;color:#f6efe3;font-family:"CG",Georgia,serif}
 .stage{position:absolute;inset:0}
-.art{position:absolute;inset:-2%;background:url("assets/welcome/nye-terrace.jpg") center/cover no-repeat;animation:kb 48s ease-in-out infinite alternate;transform-origin:50% 60%}
+.art{position:absolute;inset:-2%;background:url("assets/welcome/nye-terrace-10.jpg") center/cover no-repeat;animation:kb 48s ease-in-out infinite alternate;transform-origin:50% 60%}
 @keyframes kb{from{transform:scale(1.0)}to{transform:scale(1.07)}}
 .shadeTop{position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(to bottom,rgba(5,8,18,.82) 0%,rgba(5,8,18,.55) 45%,rgba(5,8,18,0) 100%)}
 .shadeBot{position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(to top,rgba(6,7,12,.92) 0%,rgba(6,7,12,.7) 45%,rgba(6,7,12,0) 100%)}
@@ -18,13 +18,11 @@ canvas{position:absolute;inset:0;width:100%;height:100%}
 .top{position:absolute;top:3.6vh;width:100%;text-align:center;font-family:"CGSC",serif;letter-spacing:.55em;font-size:1.15vw;color:#e9dcc6;opacity:.9;text-indent:.55em}
 .top .ln{display:inline-block;width:5vw;height:1px;background:linear-gradient(to right,rgba(233,220,198,0),rgba(233,220,198,.7));vertical-align:middle;margin:0 1.2vw .35em}
 .top .ln.r{background:linear-gradient(to left,rgba(233,220,198,0),rgba(233,220,198,.7))}
-.head{position:absolute;top:8.2vh;width:100%;text-align:center}
-.q{font-family:"CG",serif;font-style:italic;font-weight:400;font-size:4.6vw;line-height:1;color:#f3e3c4;text-shadow:0 0 18px rgba(255,196,120,.55),0 0 50px rgba(255,170,90,.25);animation:breath 6s ease-in-out infinite}
-@keyframes breath{0%,100%{opacity:.8;text-shadow:0 0 14px rgba(255,196,120,.4),0 0 40px rgba(255,170,90,.18)}50%{opacity:1;text-shadow:0 0 26px rgba(255,206,140,.8),0 0 70px rgba(255,170,90,.35)}}
+.head{position:absolute;top:9.2vh;width:100%;text-align:center}
 .head h1{margin:.2vh 0 0;font-weight:400;font-style:italic;font-size:4.6vw;letter-spacing:.015em;color:#fbf5ea;text-shadow:0 2px 18px rgba(0,0,0,.75)}
 .head p{margin:.6vh 0 0;font-style:italic;font-weight:400;font-size:1.9vw;color:#efe2cf;letter-spacing:.04em;text-shadow:0 2px 12px rgba(0,0,0,.8)}
-.names{position:absolute;bottom:7.2vh;left:0;right:0;display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:0 0}
-.n{font-style:italic;font-weight:500;font-size:2.35vw;color:#efe3d0;padding:0 1.25vw;position:relative;transition:color 1.8s ease,text-shadow 1.8s ease,transform 1.8s ease;text-shadow:0 2px 10px rgba(0,0,0,.9)}
+.names{position:absolute;bottom:7.2vh;left:3vw;right:3vw;display:flex;justify-content:center;align-items:baseline;flex-wrap:nowrap;white-space:nowrap}
+.n{font-style:italic;font-weight:500;font-size:2.35vw;color:#efe3d0;padding:0 .85vw;position:relative;transition:color 1.8s ease,text-shadow 1.8s ease,transform 1.8s ease;text-shadow:0 2px 10px rgba(0,0,0,.9)}
 .n+.n:before{content:"";position:absolute;left:-.18vw;top:50%;width:.36vw;height:.36vw;border-radius:50%;background:rgba(236,214,180,.55);transform:translateY(-50%)}
 .n.on{color:#fff6e6;text-shadow:0 0 14px rgba(255,200,130,.95),0 0 40px rgba(255,170,90,.55),0 2px 10px rgba(0,0,0,.9);transform:translateY(-.3vh)}
 .foot{position:absolute;bottom:2.4vh;width:100%;text-align:center;font-family:"CGSC",serif;font-size:1.05vw;letter-spacing:.45em;color:#cdbfa9;opacity:.85}
@@ -37,7 +35,6 @@ canvas{position:absolute;inset:0;width:100%;height:100%}
 </div>
 <div class="top"><span class="ln"></span>Villa Sadece Sen · Hoş Geldiniz · Welcome<span class="ln r"></span></div>
 <div class="head">
-  <div class="q">?</div>
   <h1>Bize kendinizden bir şey anlatın</h1>
   <p>Tell us one thing about you</p>
 </div>
@@ -45,10 +42,12 @@ canvas{position:absolute;inset:0;width:100%;height:100%}
 <div class="foot">sadece<b>Sen</b></div>
 <script>
 (function(){
-  var myRev = "20261231-welcome-art-1";
+  var myRev = "20261231-welcome-art-2";
 
   // Guests: add or remove names here. "f" = woman, "m" = man.
   var GUESTS = [
+    ["Aman", "m"],
+    ["Şerif", "m"],
     ["Heja", "f"],
     ["Serkan", "m"],
     ["Samim", "m"],
@@ -65,6 +64,21 @@ canvas{position:absolute;inset:0;width:100%;height:100%}
     s.className = "n"; s.textContent = g[0]; s.setAttribute("data-g", g[1]);
     box.appendChild(s); els.push(s);
   });
+  function fitNames(){
+    var size = 2.35;
+    var pad = .85;
+    function apply(){
+      els.forEach(function(e){ e.style.fontSize = size + "vw"; e.style.paddingLeft = pad + "vw"; e.style.paddingRight = pad + "vw"; });
+    }
+    apply();
+    while (box.scrollWidth > box.clientWidth + 1 && size > 1.2) {
+      size -= .05; pad = Math.max(.3, pad - .015); apply();
+    }
+  }
+  fitNames();
+  window.addEventListener("resize", fitNames);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitNames);
+
   if (els.length) {
     var i = 0; els[0].classList.add("on");
     setInterval(function(){ els[i].classList.remove("on"); i = (i + 1) % els.length; els[i].classList.add("on"); }, 4500);
