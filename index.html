@@ -9,12 +9,12 @@
 @font-face{font-family:"CGSC";src:url("assets/welcome/cormorant-sc.ttf") format("truetype")}
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070b16;color:#f6efe3;font-family:"CG",Georgia,serif}
 .stage{position:absolute;inset:0}
-.art{position:absolute;inset:-2%;background:url("assets/welcome/nye-terrace-10.jpg") center/cover no-repeat;animation:kb 48s ease-in-out infinite alternate;transform-origin:50% 60%}
+.art{position:absolute;top:-2%;left:-2%;right:-2%;bottom:-2%;background:url("assets/welcome/nye-terrace-10.jpg") center/cover no-repeat;animation:kb 48s ease-in-out infinite alternate;transform-origin:50% 60%}
 @keyframes kb{from{transform:scale(1.0)}to{transform:scale(1.07)}}
 .shadeTop{position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(to bottom,rgba(5,8,18,.82) 0%,rgba(5,8,18,.55) 45%,rgba(5,8,18,0) 100%)}
 .shadeBot{position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(to top,rgba(6,7,12,.92) 0%,rgba(6,7,12,.7) 45%,rgba(6,7,12,0) 100%)}
-.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
-canvas{position:absolute;inset:0;width:100%;height:100%}
+.vig{position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at 50% 55%,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
+canvas{position:absolute;top:0;left:0;right:0;bottom:0;width:100%;height:100%}
 .top{position:absolute;top:3.6vh;width:100%;text-align:center;font-family:"CGSC",serif;letter-spacing:.55em;font-size:1.15vw;color:#e9dcc6;opacity:.9;text-indent:.55em}
 .top .ln{display:inline-block;width:5vw;height:1px;background:linear-gradient(to right,rgba(233,220,198,0),rgba(233,220,198,.7));vertical-align:middle;margin:0 1.2vw .35em}
 .top .ln.r{background:linear-gradient(to left,rgba(233,220,198,0),rgba(233,220,198,.7))}
@@ -42,7 +42,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%}
 <div class="foot">sadece<b>Sen</b></div>
 <script>
 (function(){
-  var myRev = "20261231-welcome-art-2";
+  var myRev = "20261231-welcome-art-3";
 
   // Guests: add or remove names here. "f" = woman, "m" = man.
   var GUESTS = [
