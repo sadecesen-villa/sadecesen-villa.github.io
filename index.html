@@ -8,7 +8,7 @@
 @font-face{font-family:"CG";src:url("assets/welcome/cormorant-italic.ttf") format("truetype");font-style:italic;font-weight:300 700}
 @font-face{font-family:"CGSC";src:url("assets/welcome/cormorant-sc.ttf") format("truetype")}
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070b16;color:#f6efe3;font-family:"CG",Georgia,serif}
-.stage{position:absolute;inset:0}
+.stage{position:absolute;top:0;left:0;right:0;bottom:0}
 .art{position:absolute;top:-2%;left:-2%;right:-2%;bottom:-2%;background:url("assets/welcome/nye-terrace-10.jpg") center/cover no-repeat;animation:kb 48s ease-in-out infinite alternate;transform-origin:50% 60%}
 @keyframes kb{from{transform:scale(1.0)}to{transform:scale(1.07)}}
 .shadeTop{position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(to bottom,rgba(5,8,18,.82) 0%,rgba(5,8,18,.55) 45%,rgba(5,8,18,0) 100%)}
@@ -42,7 +42,7 @@ canvas{position:absolute;top:0;left:0;right:0;bottom:0;width:100%;height:100%}
 <div class="foot">sadece<b>Sen</b></div>
 <script>
 (function(){
-  var myRev = "20261231-welcome-art-3";
+  var myRev = "20261231-welcome-art-4";
 
   // Guests: add or remove names here. "f" = woman, "m" = man.
   var GUESTS = [
