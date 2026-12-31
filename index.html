@@ -436,7 +436,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 </div>
 <script>
 (function(){
-  var myRev = "20270101-pajama-18";
+  var myRev = "20270101-latenight-19";
 
   // Names appear only in the celebration scene. Order as agreed; İbo added.
   var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmet Halim", "Özge", "Hilal", "Nisa", "Şerif", "Ahmet", "Sibel", "Metehan", "Buse", "Filiz", "Uğur", "İbo"];
@@ -449,7 +449,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   var T_COUNT = ist(2026, 12, 31, 23, 0);
   var T_MIDNIGHT = ist(2027, 1, 1, 0, 0);
   var T_AFTER = ist(2027, 1, 1, 0, 20);
-  var T_NIGHT = ist(2027, 1, 1, 2, 0);
+  var T_NIGHT = ist(2027, 1, 1, 4, 30);
 
   // Party rotation: one scene per 30 minutes, none repeated.
   var PARTY = ["welcome", "thanks", "wish", "toast", "fire", "door", "moon"];
@@ -461,7 +461,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   var AFTERS = ["after", "hello", "laugh", "peace", "villa", "glad", "after", "hello", "laugh", "peace"];
   // From 01:16: names glow every other scene (guests loved the personal TV), 7 min each until 02:00.
   var T_LATE = ist(2027, 1, 1, 1, 16);
-  var LATE = ["glow", "hello", "glow", "laugh", "glow", "villa", "glow"];
+  var LATE = ["glow", "hello", "laugh", "glow", "villa", "peace", "glow", "glad", "after"];
   var AFTER_NEW = ["hello", "laugh", "dance", "peace", "villa", "glad"];
 
   var search = location.search;
@@ -511,8 +511,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
     }
     if (t >= T_LATE && t < T_NIGHT) {
       var ls = Math.floor((t - T_LATE) / (7 * MIN));
-      if (ls > LATE.length - 1) ls = LATE.length - 1;
-      return LATE[ls];
+      return LATE[ls % LATE.length];
     }
     if (t >= T_AFTER && t < T_NIGHT) {
       var as = Math.floor((t - T_AFTER) / (10 * MIN));
