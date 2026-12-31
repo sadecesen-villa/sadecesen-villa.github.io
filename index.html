@@ -313,10 +313,10 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 </div>
 <script>
 (function(){
-  var myRev = "20261231-nye-program-6";
+  var myRev = "20261231-nye-program-7";
 
   // Names appear only in the celebration scene. Order as agreed; İbo added.
-  var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmed Halim", "Hilal", "Şerif", "Ahmet", "Sibel", "İbo"];
+  var GUESTS = ["Bu geceyi bizimle paylaşan herkese", "To everyone who shared this night with us"];
 
   var H = 3600000, MIN = 60000;
   // Istanbul = UTC+3, independent of the TV clock settings.
@@ -458,7 +458,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
     if (namesBuilt) return;
     namesBuilt = true;
     var box = $("names");
-    var rows = [GUESTS.slice(0, 6), GUESTS.slice(6)];
+    var rows = [[GUESTS[0]], [GUESTS[1]]];
     for (var r = 0; r < rows.length; r++) {
       var row = document.createElement("div");
       row.className = "row";
