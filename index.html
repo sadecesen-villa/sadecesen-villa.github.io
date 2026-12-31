@@ -2,116 +2,613 @@
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Cache-Control" content="no-cache">
-<title>Sadece Sen · Hoş Geldiniz</title>
+<title>Sadece Sen · Yılbaşı Gecesi</title>
 <style>
 @font-face{font-family:"CG";src:url("assets/welcome/cormorant.ttf") format("truetype");font-weight:300 700}
 @font-face{font-family:"CG";src:url("assets/welcome/cormorant-italic.ttf") format("truetype");font-style:italic;font-weight:300 700}
 @font-face{font-family:"CGSC";src:url("assets/welcome/cormorant-sc.ttf") format("truetype")}
-html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070b16;color:#f6efe3;font-family:"CG",Georgia,serif}
-.stage{position:absolute;top:0;left:0;right:0;bottom:0}
-.art{position:absolute;top:-2%;left:-2%;right:-2%;bottom:-2%;background:url("assets/welcome/nye-terrace-10.jpg") center/cover no-repeat;animation:kb 48s ease-in-out infinite alternate;transform-origin:50% 60%}
-@keyframes kb{from{transform:scale(1.0)}to{transform:scale(1.07)}}
-.shadeTop{position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(to bottom,rgba(5,8,18,.82) 0%,rgba(5,8,18,.55) 45%,rgba(5,8,18,0) 100%)}
-.shadeBot{position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(to top,rgba(6,7,12,.92) 0%,rgba(6,7,12,.7) 45%,rgba(6,7,12,0) 100%)}
-.vig{position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at 50% 55%,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
-canvas{position:absolute;top:0;left:0;right:0;bottom:0;width:100%;height:100%}
-.top{position:absolute;top:3.6vh;width:100%;text-align:center;font-family:"CGSC",serif;letter-spacing:.55em;font-size:1.15vw;color:#e9dcc6;opacity:.9;text-indent:.55em}
-.top .ln{display:inline-block;width:5vw;height:1px;background:linear-gradient(to right,rgba(233,220,198,0),rgba(233,220,198,.7));vertical-align:middle;margin:0 1.2vw .35em}
-.top .ln.r{background:linear-gradient(to left,rgba(233,220,198,0),rgba(233,220,198,.7))}
-.head{position:absolute;top:9.2vh;width:100%;text-align:center}
-.head h1{margin:.2vh 0 0;font-weight:400;font-style:italic;font-size:4.6vw;letter-spacing:.015em;color:#fbf5ea;text-shadow:0 2px 18px rgba(0,0,0,.75)}
-.head p{margin:.6vh 0 0;font-style:italic;font-weight:400;font-size:1.9vw;color:#efe2cf;letter-spacing:.04em;text-shadow:0 2px 12px rgba(0,0,0,.8)}
-.names{position:absolute;bottom:7.2vh;left:3vw;right:3vw;display:flex;justify-content:center;align-items:baseline;flex-wrap:nowrap;white-space:nowrap}
-.n{font-style:italic;font-weight:500;font-size:2.35vw;color:#efe3d0;padding:0 .85vw;position:relative;transition:color 1.8s ease,text-shadow 1.8s ease,transform 1.8s ease;text-shadow:0 2px 10px rgba(0,0,0,.9)}
-.n+.n:before{content:"";position:absolute;left:-.18vw;top:50%;width:.36vw;height:.36vw;border-radius:50%;background:rgba(236,214,180,.55);transform:translateY(-50%)}
-.n.on{color:#fff6e6;text-shadow:0 0 14px rgba(255,200,130,.95),0 0 40px rgba(255,170,90,.55),0 2px 10px rgba(0,0,0,.9);transform:translateY(-.3vh)}
-.foot{position:absolute;bottom:2.4vh;width:100%;text-align:center;font-family:"CGSC",serif;font-size:1.05vw;letter-spacing:.45em;color:#cdbfa9;opacity:.85}
-.foot b{font-family:"CG",serif;font-style:italic;font-weight:500;font-size:1.9vw;letter-spacing:.02em;color:#f6efe3;text-transform:none;margin-left:.3em}
+@font-face{font-family:"PD";src:url("assets/welcome/countdown-digits.ttf") format("truetype");font-weight:400}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#060a14;color:#f6efe3;font-family:"CG",Georgia,serif}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;margin-left:-960px;margin-top:-540px;overflow:hidden;transform-origin:center center;text-align:center}
+.scene{position:absolute;top:0;left:0;width:1920px;height:1080px;opacity:0;visibility:hidden;transition:opacity 2.2s ease,visibility 0s linear 2.2s}
+.scene.on{opacity:1;visibility:visible;transition:opacity 2.2s ease,visibility 0s linear 0s}
+.art{position:absolute;top:-30px;left:-40px;right:-40px;bottom:-30px;background-position:center;background-size:cover;background-repeat:no-repeat}
+.scene.on .art{animation:drift 60s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.04)}}
+.art.posTop{background-position:center 30%}
+.shadeAll{position:absolute;top:0;left:0;right:0;bottom:0}
+.topShade{position:absolute;left:0;right:0;top:0;height:560px;background:linear-gradient(to bottom,rgba(4,8,20,.78) 0%,rgba(4,8,20,.55) 50%,rgba(4,8,20,0) 100%)}
+.botShade{position:absolute;left:0;right:0;bottom:0;height:260px;background:linear-gradient(to top,rgba(5,7,14,.85) 0%,rgba(5,7,14,.45) 50%,rgba(5,7,14,0) 100%)}
+.vig{position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 55%,rgba(0,0,0,.42) 100%)}
+canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-events:none}
+.top{position:absolute;top:44px;left:0;right:0;font-family:"CGSC",serif;font-size:27px;letter-spacing:.40em;text-indent:.40em;color:#eee0c9;text-shadow:0 2px 12px rgba(0,0,0,.85)}
+.foot{position:absolute;bottom:30px;left:0;right:0;font-family:"CGSC",serif;font-size:23px;letter-spacing:.42em;color:#d9ccb8;text-shadow:0 2px 10px #000}
+.foot b{font-family:"CG",serif;font-style:italic;font-weight:500;font-size:38px;letter-spacing:.02em;color:#f6efe3;margin-left:.3em}
+.h1{margin:0;font-weight:400;font-style:italic;line-height:1.08;color:#fbf5ea;text-shadow:0 3px 24px rgba(0,0,0,.85),0 0 40px rgba(0,0,0,.5)}
+.en{font-style:italic;line-height:1.15;color:#eadbc4;letter-spacing:.03em;text-shadow:0 2px 16px rgba(0,0,0,.9),0 0 30px rgba(0,0,0,.5)}
+.orn{position:relative;width:600px;height:24px;margin:0 auto}
+.orn:before,.orn:after{content:"";position:absolute;top:11px;width:265px;height:1px;background:linear-gradient(to right,rgba(244,230,208,0),rgba(244,230,208,.75))}
+.orn:before{left:0}.orn:after{right:0;background:linear-gradient(to left,rgba(244,230,208,0),rgba(244,230,208,.75))}
+.orn i{position:absolute;left:294px;top:5px;width:12px;height:12px;border:1px solid #f4e6d0;transform:rotate(45deg)}
+
+/* generic centered text block */
+.block{position:absolute;left:120px;right:120px;text-align:center}
+.block .h1{font-size:112px}
+.block .en{margin-top:14px;font-size:50px}
+.block .orn{margin-top:34px}
+.block .sub .tr{margin-top:30px;font-size:50px;font-style:italic;line-height:1.15;color:#fbf3e6;text-shadow:0 2px 14px rgba(0,0,0,.95)}
+.block .sub .en{margin-top:8px;font-size:36px}
+
+/* pre-party */
+#pre .block{top:150px}
+#pre .kicker{font-family:"CGSC",serif;font-size:30px;letter-spacing:.34em;text-indent:.34em;color:#efe2cc;text-shadow:0 2px 12px #000}
+#pre .h1{font-size:124px;margin-top:18px}
+#pre .en{font-size:54px}
+#pre .cdLabel{margin-top:44px}
+#pre .cdLabel .tr{font-family:"CGSC",serif;font-size:36px;letter-spacing:.2em;text-indent:.2em;color:#f5ebdc;text-shadow:0 2px 12px #000}
+#pre .cdLabel .en{font-size:32px;margin-top:4px}
+.softclock{margin-top:14px;font-family:"PD",Georgia,serif;font-size:150px;line-height:1;color:#fff6e8;text-shadow:0 0 35px rgba(255,204,145,.28),0 4px 28px rgba(0,0,0,.8);letter-spacing:4px}
+.softclock small{font-family:"CG",serif;font-style:italic;font-size:44px;letter-spacing:.02em;color:#eadbc4;margin:0 22px 0 10px}
+#pre .units{margin-top:6px;font-size:0}
+#pre .units span{display:inline-block;width:330px;font-family:"CGSC",serif;font-size:28px;letter-spacing:.18em;color:#e9dcc6;text-shadow:0 2px 10px #000}
+#pre .units em{display:block;font-family:"CG",serif;font-style:italic;font-size:27px;letter-spacing:.02em;color:#d9cbb5;margin-top:2px}
+
+/* welcome (terrace) */
+#welcome .wt{position:absolute;top:40px;left:0;right:0}
+#welcome .wt .top{position:static}
+#welcome h1{margin:34px 0 0;font-weight:400;font-style:italic;font-size:90px;color:#fbf5ea;text-shadow:0 2px 18px rgba(0,0,0,.75)}
+#welcome .en{margin-top:10px;font-size:38px}
+
+/* right-side text for door scene */
+.rightBlock{position:absolute;left:960px;right:70px;top:250px;text-align:center}
+.rightBlock .h1{font-size:104px}
+.rightBlock .en{margin-top:16px;font-size:48px}
+.rightBlock .orn{margin-top:36px}
+.rightBlock .sub .tr{margin-top:32px;font-size:48px;font-style:italic;color:#fbf3e6;text-shadow:0 2px 14px rgba(0,0,0,.95)}
+.rightBlock .sub .en{margin-top:8px;font-size:35px}
+
+/* countdown (from countdown.html) */
+.shadeC{position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at 50% 43%,rgba(4,8,22,.80) 0%,rgba(4,8,22,.57) 48%,rgba(4,8,22,0) 80%)}
+.bottomC{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(to top,rgba(6,8,16,.88) 0%,rgba(6,8,16,.58) 45%,rgba(6,8,16,0) 100%)}
+.warm{position:absolute;top:0;left:0;right:0;bottom:0;opacity:0;background:radial-gradient(ellipse at 50% 45%,rgba(255,190,120,.10),rgba(120,30,48,.04) 50%,rgba(0,0,0,0) 75%);transition:opacity 2.5s ease}
+#celebrate.on .warm{opacity:1;animation:candle 7s ease-in-out infinite alternate}
+@keyframes candle{from{opacity:.6}to{opacity:1}}
+.label{position:absolute;top:151px;left:0;right:0}
+.label h1{margin:0;font-size:108px;line-height:1;font-style:italic;font-weight:400;letter-spacing:.015em;text-shadow:0 3px 24px rgba(0,0,0,.85)}
+.label .en{margin-top:12px;font-size:45px}
+.clock{position:absolute;top:320px;left:180px;right:180px;height:395px;display:flex;align-items:flex-start;justify-content:center}
+.unit{width:370px;text-align:center}
+.digits{font-family:"PD",Georgia,serif;font-size:230px;line-height:300px;height:290px;font-weight:400;color:#fff6e8;text-shadow:0 0 35px rgba(255,204,145,.28),0 4px 28px rgba(0,0,0,.8);white-space:nowrap}
+.digits span{display:inline-block;text-align:center;letter-spacing:2px}
+.rule{width:210px;height:1px;margin:0 auto 14px;background:linear-gradient(to right,rgba(244,230,208,0),rgba(244,230,208,.7),rgba(244,230,208,0))}
+.unit-tr{text-shadow:0 2px 10px #000,0 0 20px #000;font-size:42px;line-height:1;font-family:"CGSC",serif;letter-spacing:.16em;text-indent:.16em;color:#f5ebdc}
+.unit-en{text-shadow:0 2px 10px #000,0 0 20px #000;margin-top:6px;font-size:35px;line-height:1;font-style:italic;color:#dfd0ba}
+.colon{width:90px;height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.colon i{display:block;width:15px;height:15px;border-radius:50%;background:#f0dcc0;margin:34px 0;opacity:.8;box-shadow:0 0 15px rgba(255,210,155,.4)}
+.wish{position:absolute;top:875px;left:0;right:0;text-shadow:0 2px 14px rgba(0,0,0,.95)}
+.wish .tr{font-size:49px;font-style:italic;line-height:1.15;color:#fbf3e6}
+.wish .en2{font-size:34px;font-style:italic;line-height:1.2;margin-top:7px;color:#e8d9c3}
+.cdpart{position:absolute;top:0;left:0;right:0;bottom:0;transition:opacity .8s ease}
+.finalLabel{position:absolute;top:125px;left:0;right:0}
+.finalLabel .tr{font-size:83px;font-style:italic;line-height:1.1;text-shadow:0 3px 24px #000}
+.finalLabel .en{font-size:45px;margin-top:10px}
+.ring{position:absolute;left:680px;top:290px;width:560px;height:560px;border:1px solid rgba(245,230,207,.32);border-radius:50%}
+.ring:after{content:"";position:absolute;top:17px;left:17px;right:17px;bottom:17px;border:1px solid rgba(245,230,207,.13);border-radius:50%}
+.finalNumber{font-family:"PD",Georgia,serif;position:absolute;top:76px;left:0;right:0;font-size:330px;line-height:405px;font-weight:400;color:#fff7e9;text-shadow:0 0 45px rgba(255,202,140,.5),0 4px 30px rgba(0,0,0,.9)}
+.pulse{animation:pulse .9s ease-out}
+@keyframes pulse{0%{opacity:.85;transform:scale(1.12)}100%{opacity:1;transform:scale(1)}}
+.ripple{position:absolute;top:0;left:0;right:0;bottom:0;border:2px solid rgba(255,226,188,.7);border-radius:50%;opacity:0}
+.ripple.go{animation:ripple 1s ease-out}
+@keyframes ripple{0%{opacity:.85;transform:scale(.94)}100%{opacity:0;transform:scale(1.22)}}
+#celebrate h1{position:absolute;top:150px;left:0;right:0;margin:0;font-size:170px;line-height:1.2;font-style:italic;font-weight:400;color:#fff7ea;text-shadow:0 0 45px rgba(255,205,145,.35),0 4px 30px rgba(0,0,0,.95)}
+#celebrate .english{position:absolute;top:385px;left:0;right:0;font-size:80px;line-height:1.1;font-style:italic;color:#f4e5ce;text-shadow:0 3px 20px rgba(0,0,0,.95)}
+#celebrate .orn{position:absolute;top:525px;left:660px}
+.together{position:absolute;top:575px;left:0;right:0;text-shadow:0 2px 16px #000,0 0 30px #000}
+.together .tr{font-size:49px;line-height:1.15;font-style:italic}
+.together .en2{font-size:34px;line-height:1.2;margin-top:6px;font-style:italic;color:#eadbc4}
+.names{position:absolute;top:720px;left:120px;right:120px}
+.row{text-align:center;white-space:nowrap;line-height:1.25}
+.row+.row{margin-top:10px}
+.name{display:inline-block;margin:0 30px;font-size:56px;font-style:italic;font-weight:500;color:#fff4e3;text-shadow:0 2px 12px rgba(0,0,0,1),0 0 30px rgba(0,0,0,.8)}
+.hidden{opacity:0;visibility:hidden}
 </style></head><body>
-<div class="stage">
-  <div class="art"></div>
-  <div class="shadeTop"></div><div class="shadeBot"></div><div class="vig"></div>
-  <canvas id="fx"></canvas>
+<div id="stage">
+
+ <!-- 1. PRE-PARTY: until 19:30 -->
+ <div class="scene" id="pre">
+  <div class="art" style="background-image:url('assets/welcome/nye-wintergarden.jpg')"></div>
+  <div class="shadeAll" style="background:radial-gradient(ellipse at 50% 42%,rgba(3,7,18,.62) 0%,rgba(3,7,18,.42) 45%,rgba(3,7,18,0) 78%)"></div>
+  <div class="botShade"></div><div class="vig"></div>
+  <canvas class="fx" id="fxPre" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · Yılbaşı Gecesi · New Year's Eve</div>
+  <div class="block">
+   <div class="kicker">31 Aralık · December 31</div>
+   <h1 class="h1">Bu gece Sadece Sen'de</h1>
+   <div class="en">Tonight at Sadece Sen</div>
+   <div class="orn"><i></i></div>
+   <div class="cdLabel"><div class="tr">Misafirlere</div><div class="en">Until guests arrive</div></div>
+   <div class="softclock" id="preClock"></div>
+   <div class="units" id="preUnits"><span>Saat<em>Hours</em></span><span>Dakika<em>Minutes</em></span><span>Saniye<em>Seconds</em></span></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- 2a. PARTY: welcome terrace -->
+ <div class="scene" id="welcome">
+  <div class="art" style="background-image:url('assets/welcome/nye-terrace-10.jpg')"></div>
+  <div class="topShade"></div><div class="vig"></div>
+  <canvas class="fx" id="fxWelcome" width="1920" height="1080"></canvas>
+  <div class="wt">
+   <div class="top">Villa Sadece Sen · Hoş Geldiniz · Welcome</div>
+   <h1>Bize kendinizden bir şey anlatın</h1>
+   <div class="en">Tell us one thing about you</div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- 2b. thank you 2026 -->
+ <div class="scene" id="thanks">
+  <div class="art" style="background-image:url('assets/welcome/nye-table-set.jpg')"></div>
+  <div class="shadeAll" style="background:radial-gradient(ellipse at 50% 38%,rgba(3,7,18,.66) 0%,rgba(3,7,18,.42) 45%,rgba(3,7,18,0) 78%)"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxThanks" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · Yılbaşı Gecesi · New Year's Eve</div>
+  <div class="block" style="top:170px">
+   <h1 class="h1">2026'ya teşekkürler</h1>
+   <div class="en">Thank you, 2026</div>
+   <div class="orn"><i></i></div>
+   <div class="sub"><div class="tr">Bize getirdiğin her güzel an için</div><div class="en">For every beautiful moment you brought us</div></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- 2c. wish -->
+ <div class="scene" id="wish">
+  <div class="art" style="background-image:url('assets/welcome/nye-seaside-stars.jpg')"></div>
+  <div class="shadeAll" style="background:radial-gradient(ellipse at 50% 40%,rgba(3,7,18,.45) 0%,rgba(3,7,18,.25) 50%,rgba(3,7,18,0) 80%)"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxWish" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · Yılbaşı Gecesi · New Year's Eve</div>
+  <div class="block" style="top:230px">
+   <h1 class="h1">Yeni yıl dileğin ne?</h1>
+   <div class="en">What's your wish for the new year?</div>
+   <div class="orn"><i></i></div>
+   <div class="sub"><div class="tr">Bir yıldız seç ve içinden geçir</div><div class="en">Pick a star and make your wish</div></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- 2d. toast -->
+ <div class="scene" id="toast">
+  <div class="art" style="background-image:url('assets/welcome/nye-toast-table.jpg')"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxToast" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · Yılbaşı Gecesi · New Year's Eve</div>
+  <div class="block" style="top:120px">
+   <h1 class="h1">Şerefe!</h1>
+   <div class="en">Cheers, to us</div>
+   <div class="orn"><i></i></div>
+   <div class="sub"><div class="tr">Bu geceye ve sevdiklerimize</div><div class="en">To tonight and to the ones we love</div></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- 2e. fireplace -->
+ <div class="scene" id="fire">
+  <div class="art" style="background-image:url('assets/welcome/nye-fireplace.jpg')"></div>
+  <div class="shadeAll" style="background:linear-gradient(to bottom,rgba(3,7,18,.55) 0%,rgba(3,7,18,.25) 30%,rgba(3,7,18,0) 50%)"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxFire" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · Yılbaşı Gecesi · New Year's Eve</div>
+  <div class="block" style="top:105px">
+   <h1 class="h1" style="font-size:100px">Birlikte olmak ne güzel</h1>
+   <div class="en">How lovely to be together</div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- 2f. door -->
+ <div class="scene" id="door">
+  <div class="art" style="background-image:url('assets/welcome/nye-door-lights.jpg')"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxDoor" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · Yılbaşı Gecesi · New Year's Eve</div>
+  <div class="rightBlock">
+   <h1 class="h1">Hoş geldiniz</h1>
+   <div class="en">Welcome, dear friends</div>
+   <div class="orn"><i></i></div>
+   <div class="sub"><div class="tr">Bu ev bu gece sizinle güzel</div><div class="en">This home is beautiful with you tonight</div></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- 2g. moon -->
+ <div class="scene" id="moon">
+  <div class="art" style="background-image:url('assets/welcome/nye-moon-sea.jpg')"></div>
+  <div class="shadeAll" style="background:radial-gradient(ellipse at 62% 42%,rgba(3,7,18,.42) 0%,rgba(3,7,18,.22) 45%,rgba(3,7,18,0) 75%)"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxMoon" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · Yılbaşı Gecesi · New Year's Eve</div>
+  <div class="block" style="top:300px;left:760px;right:60px">
+   <h1 class="h1" style="font-size:104px">Yeni bir yıl yaklaşıyor</h1>
+   <div class="en">A new year is coming</div>
+   <div class="orn"><i></i></div>
+   <div class="sub"><div class="tr">Sevgiyle, sağlıkla, birlikte</div><div class="en">With love, with health, together</div></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- 3. COUNTDOWN 23:00-00:00 -->
+ <div class="scene" id="countdown">
+  <div class="art" style="background-image:url('assets/welcome/nye-countdown.jpg')"></div>
+  <div class="shadeC"></div><div class="bottomC"></div>
+  <canvas class="fx" id="fxCount" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen</div>
+  <div class="cdpart" id="cdNormal">
+   <div class="label"><h1>Yeni Yıla</h1><div class="en">Until the New Year</div></div>
+   <div class="clock">
+    <div class="unit"><div class="digits" id="hh"></div><div class="rule"></div><div class="unit-tr">Saat</div><div class="unit-en">Hours</div></div>
+    <div class="colon"><i></i><i></i></div>
+    <div class="unit"><div class="digits" id="mm"></div><div class="rule"></div><div class="unit-tr">Dakika</div><div class="unit-en">Minutes</div></div>
+    <div class="colon"><i></i><i></i></div>
+    <div class="unit"><div class="digits" id="ss"></div><div class="rule"></div><div class="unit-tr">Saniye</div><div class="unit-en">Seconds</div></div>
+   </div>
+   <div class="wish"><div class="tr">Yeni yıla birlikte, sevgiyle</div><div class="en2">Together, into a new year full of love</div></div>
+  </div>
+  <div class="cdpart hidden" id="cdFinal">
+   <div class="finalLabel"><div class="tr">Yeni Yıla</div><div class="en">Until the New Year</div></div>
+   <div class="ring"><div class="ripple" id="ripple"></div><div class="finalNumber" id="finalNumber"></div></div>
+   <div class="wish"><div class="tr">Birlikte sayıyoruz</div><div class="en2">Counting down together</div></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- 4. CELEBRATION 00:00-00:20 -->
+ <div class="scene" id="celebrate">
+  <div class="art" style="background-image:url('assets/welcome/nye-countdown.jpg')"></div>
+  <div class="shadeC"></div><div class="bottomC"></div><div class="warm"></div>
+  <canvas class="fx" id="fxCele" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen</div>
+  <h1>Mutlu Yıllar!</h1>
+  <div class="english">Happy New Year 2027</div>
+  <div class="orn"><i></i></div>
+  <div class="together"><div class="tr">Bu güzel gece sizinle daha da güzel</div><div class="en2">You make this night even more beautiful</div></div>
+  <div class="names" id="names"></div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- 5. AFTER-PARTY 00:20-02:00 -->
+ <div class="scene" id="after">
+  <div class="art" style="background-image:url('assets/welcome/nye-seaside-stars.jpg')"></div>
+  <div class="shadeAll" style="background:radial-gradient(ellipse at 50% 42%,rgba(3,7,18,.5) 0%,rgba(3,7,18,.28) 50%,rgba(3,7,18,0) 80%)"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxAfter" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · 2027</div>
+  <div class="block" style="top:250px">
+   <h1 class="h1">2027 sizinle başladı</h1>
+   <div class="en">2027 began with you</div>
+   <div class="orn"><i></i></div>
+   <div class="sub"><div class="tr">Gecenin devamı da birlikte güzel</div><div class="en">The rest of the night is lovely together</div></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- 6. GOOD NIGHT after 02:00 -->
+ <div class="scene" id="night">
+  <div class="art" style="background-image:url('assets/welcome/nye-moon-sea.jpg')"></div>
+  <div class="shadeAll" style="background:rgba(2,5,14,.38)"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxNight" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen</div>
+  <div class="block" style="top:330px;left:760px;right:60px">
+   <h1 class="h1">İyi geceler</h1>
+   <div class="en">Good night</div>
+   <div class="orn"><i></i></div>
+   <div class="sub"><div class="tr">Bu güzel gece için teşekkürler</div><div class="en">Thank you for this beautiful night</div></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
 </div>
-<div class="top"><span class="ln"></span>Villa Sadece Sen · Hoş Geldiniz · Welcome<span class="ln r"></span></div>
-<div class="head">
-  <h1>Bize kendinizden bir şey anlatın</h1>
-  <p>Tell us one thing about you</p>
-</div>
-<div class="names" id="names"></div>
-<div class="foot">sadece<b>Sen</b></div>
 <script>
 (function(){
-  var myRev = "20261231-welcome-art-5";
+  var myRev = "20261231-nye-program-1";
 
-  // Guests: add or remove names here. "f" = woman, "m" = man.
-  var GUESTS = [
-    ["Heja", "f"],
-    ["Serkan", "m"],
-    ["Samim", "m"],
-    ["Hande", "f"],
-    ["Mami", "m"],
-    ["Ahmed Halim", "m"],
-    ["Hilal", "f"],
-    ["Şerif", "m"],
-    ["Ahmet", "m"],
-    ["Sibel", "f"]
-  ];
+  // Names appear only in the celebration scene. Order as agreed; İbo added.
+  var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmed Halim", "Hilal", "Şerif", "Ahmet", "Sibel", "İbo"];
 
-  var box = document.getElementById("names"), els = [];
-  GUESTS.forEach(function(g){
-    var s = document.createElement("span");
-    s.className = "n"; s.textContent = g[0]; s.setAttribute("data-g", g[1]);
-    box.appendChild(s); els.push(s);
-  });
-  function fitNames(){
-    var size = 2.35;
-    var pad = .85;
-    function apply(){
-      els.forEach(function(e){ e.style.fontSize = size + "vw"; e.style.paddingLeft = pad + "vw"; e.style.paddingRight = pad + "vw"; });
+  var H = 3600000, MIN = 60000;
+  // Istanbul = UTC+3, independent of the TV clock settings.
+  function ist(y, mo, d, h, mi) { return Date.UTC(y, mo - 1, d, h, mi, 0) - 3 * H; }
+  var T_GUESTS = ist(2026, 12, 31, 20, 0);
+  var T_PARTY = ist(2026, 12, 31, 19, 30);
+  var T_COUNT = ist(2026, 12, 31, 23, 0);
+  var T_MIDNIGHT = ist(2027, 1, 1, 0, 0);
+  var T_AFTER = ist(2027, 1, 1, 0, 20);
+  var T_NIGHT = ist(2027, 1, 1, 2, 0);
+
+  // Party rotation: one scene per 30 minutes, none repeated.
+  var PARTY = ["welcome", "thanks", "wish", "toast", "fire", "door", "moon"];
+
+  var search = location.search;
+  function param(name) {
+    var m = new RegExp("[?&]" + name + "=([^&]*)").exec(search);
+    return m ? decodeURIComponent(m[1]) : null;
+  }
+  var demo = param("demo") === "1";
+  var tParam = param("t");
+  var sceneParam = param("scene");
+  var offset = 0; // ms added to real time by ?t=
+  if (tParam && /^\d{1,2}:\d{2}$/.test(tParam)) {
+    var p = tParam.split(":"), hh = parseInt(p[0], 10), mm = parseInt(p[1], 10);
+    // 12:00-23:59 = 31 Dec evening; 00:00-11:59 = 1 Jan after midnight.
+    var target = hh >= 12 ? ist(2026, 12, 31, hh, mm) : ist(2027, 1, 1, hh, mm);
+    offset = target - Date.now();
+  }
+  var demoStart = Date.now();
+  var DEMO = ["pre", "welcome", "thanks", "wish", "toast", "fire", "door", "moon", "countdown", "final", "celebrate", "after", "night"];
+
+  function now() { return Date.now() + offset; }
+  function $(id) { return document.getElementById(id); }
+  function pad(n) { return n < 10 ? "0" + n : String(n); }
+
+  var stage = $("stage");
+  function fit() {
+    var s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    stage.style.transform = "scale(" + s + ")";
+  }
+  fit();
+  window.addEventListener("resize", fit);
+
+  function current() {
+    if (sceneParam) return sceneParam;
+    var t = now();
+    if (demo) {
+      var i = Math.floor((Date.now() - demoStart) / 12000) % DEMO.length;
+      return DEMO[i];
     }
-    apply();
-    while (box.scrollWidth > box.clientWidth + 1 && size > 1.2) {
-      size -= .05; pad = Math.max(.3, pad - .015); apply();
+    if (t < T_PARTY) return "pre";
+    if (t < T_COUNT) {
+      var slot = Math.floor((t - T_PARTY) / (30 * MIN));
+      if (slot > PARTY.length - 1) slot = PARTY.length - 1;
+      return PARTY[slot];
+    }
+    if (t < T_MIDNIGHT) return (T_MIDNIGHT - t) <= 10000 ? "final" : "countdown";
+    if (t < T_AFTER) return "celebrate";
+    if (t < T_NIGHT) return "after";
+    return "night";
+  }
+
+  var shown = "";
+  function showScene(name) {
+    if (name === shown) return;
+    var sceneId = (name === "final") ? "countdown" : name;
+    var all = document.getElementsByClassName("scene");
+    for (var i = 0; i < all.length; i++) all[i].className = "scene";
+    var el = $(sceneId);
+    if (el) el.className = "scene on";
+    shown = name;
+    fxMode = name;
+    if (name === "celebrate") buildNames();
+  }
+
+  function setDigits(id, n) {
+    var el = $(id), value = pad(n);
+    if (el.getAttribute("data-value") === value) return;
+    el.setAttribute("data-value", value);
+    el.innerHTML = "";
+    for (var k = 0; k < value.length; k++) {
+      var d = document.createElement("span");
+      d.appendChild(document.createTextNode(value.charAt(k)));
+      el.appendChild(d);
     }
   }
-  fitNames();
-  window.addEventListener("resize", fitNames);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitNames);
 
-  if (els.length) {
-    var i = 0; els[0].classList.add("on");
-    setInterval(function(){ els[i].classList.remove("on"); i = (i + 1) % els.length; els[i].classList.add("on"); }, 4500);
-  }
-
-  // delicate sparkles + a few slow rising embers
-  var c = document.getElementById("fx"), x = c.getContext("2d");
-  var W, H, P = [];
-  function size(){ W = c.width = window.innerWidth; H = c.height = window.innerHeight; }
-  size(); window.addEventListener("resize", size);
-  for (var k = 0; k < 40; k++) P.push({
-    x: Math.random(), y: Math.random() * 0.55, r: 0.5 + Math.random() * 0.9,
-    p: Math.random() * 6.28, s: 0.4 + Math.random() * 0.9, vy: 0.00004 + Math.random() * 0.00008
-  });
-  function draw(t){
-    x.clearRect(0, 0, W, H);
-    for (var j = 0; j < P.length; j++) {
-      var p = P[j];
-      var a = 0.15 + 0.55 * (0.5 + 0.5 * Math.sin(t / 1000 * p.s + p.p));
-      p.y -= p.vy; if (p.y < -0.02) p.y = 0.55;
-      var px = p.x * W, py = p.y * H, rr = p.r * (W / 1280);
-      var g = x.createRadialGradient(px, py, 0, px, py, rr * 4);
-      g.addColorStop(0, "rgba(255,244,222," + a + ")");
-      g.addColorStop(1, "rgba(255,220,170,0)");
-      x.fillStyle = g; x.beginPath(); x.arc(px, py, rr * 4, 0, 6.2832); x.fill();
+  var lastFinal = -1;
+  function tick() {
+    var name = current();
+    showScene(name);
+    var t = now();
+    if (demo && name === "pre") t = T_GUESTS - (2 * H + 14 * MIN + 5 * 1000) + ((Date.now() - demoStart) % 12000);
+    if (name === "pre") {
+      var rem = Math.max(0, T_GUESTS - t);
+      if (demo && !tParam) rem = Math.max(0, rem);
+      var total = Math.ceil(rem / 1000);
+      var h = Math.floor(total / 3600), m = Math.floor((total % 3600) / 60), s = total % 60;
+      $("preClock").innerHTML = pad(h) + "<small></small>" + "<span style=\"opacity:.6\">:</span>" + pad(m) + "<span style=\"opacity:.6\">:</span>" + pad(s);
+      if (rem <= 0) {
+        $("preClock").innerHTML = "<span style=\"font-family:'CG',serif;font-style:italic;font-size:84px\">Hoş geldiniz · Welcome</span>";
+      }
     }
-    requestAnimationFrame(draw);
+    if (name === "countdown" || name === "final") {
+      var remaining = T_MIDNIGHT - t;
+      if (sceneParam === "final" && remaining > 10000) remaining = 10000 - ((Date.now() - demoStart) % 10000);
+      if (demo && !tParam) {
+        var into = (Date.now() - demoStart) % 12000;
+        remaining = name === "final" ? (10000 - into) : (45 * MIN + 12000 - into);
+      }
+      if (name === "final") {
+        $("cdNormal").className = "cdpart hidden";
+        $("cdFinal").className = "cdpart";
+        var tot = Math.max(1, Math.ceil(remaining / 1000));
+        if (tot !== lastFinal) {
+          lastFinal = tot;
+          var el = $("finalNumber"), ring = $("ripple");
+          el.innerHTML = String(tot);
+          el.className = "finalNumber";
+          ring.className = "ripple";
+          void el.offsetWidth;
+          el.className = "finalNumber pulse";
+          ring.className = "ripple go";
+        }
+      } else {
+        $("cdNormal").className = "cdpart";
+        $("cdFinal").className = "cdpart hidden";
+        var tt = Math.max(0, Math.ceil(remaining / 1000));
+        setDigits("hh", Math.floor(tt / 3600));
+        setDigits("mm", Math.floor((tt % 3600) / 60));
+        setDigits("ss", tt % 60);
+      }
+    }
   }
-  requestAnimationFrame(draw);
+
+  var namesBuilt = false;
+  function buildNames() {
+    if (namesBuilt) return;
+    namesBuilt = true;
+    var box = $("names");
+    var rows = [GUESTS.slice(0, 6), GUESTS.slice(6)];
+    for (var r = 0; r < rows.length; r++) {
+      var row = document.createElement("div");
+      row.className = "row";
+      for (var j = 0; j < rows[r].length; j++) {
+        var n = document.createElement("span");
+        n.className = "name";
+        n.appendChild(document.createTextNode(rows[r][j]));
+        n.style.opacity = "0";
+        n.style.transition = "opacity 1.6s ease";
+        (function(elm, delay){ setTimeout(function(){ elm.style.opacity = "1"; }, delay); })(n, 600 + (r * 6 + j) * 260);
+        row.appendChild(n);
+      }
+      box.appendChild(row);
+    }
+  }
+
+  /* ---------- canvas effects ---------- */
+  var fxMode = "";
+  function makeFx(id) {
+    var c = $(id);
+    return { c: c, x: c.getContext("2d"), parts: [], init: false };
+  }
+  var FX = {
+    pre: makeFx("fxPre"), welcome: makeFx("fxWelcome"), thanks: makeFx("fxThanks"), wish: makeFx("fxWish"),
+    toast: makeFx("fxToast"), fire: makeFx("fxFire"), door: makeFx("fxDoor"), moon: makeFx("fxMoon"),
+    countdown: makeFx("fxCount"), celebrate: makeFx("fxCele"), after: makeFx("fxAfter"), night: makeFx("fxNight")
+  };
+  FX.final = FX.countdown;
+
+  function seedSnow(f, n) {
+    for (var k = 0; k < n; k++) f.parts.push({ type: "snow", x: Math.random(), y: Math.random(), r: 1.2 + Math.random() * 2.6, v: 0.00035 + Math.random() * 0.0006, p: Math.random() * 6.28, s: 0.3 + Math.random() * 0.6 });
+  }
+  function seedTwinkle(f, n, yMax) {
+    for (var k = 0; k < n; k++) f.parts.push({ type: "tw", x: Math.random(), y: Math.random() * yMax, r: 0.8 + Math.random() * 1.6, p: Math.random() * 6.28, s: 0.4 + Math.random() * 1.1 });
+  }
+  function seedStars(f, n, yMax) {
+    for (var k = 0; k < n; k++) f.parts.push({ type: "star", x: Math.random(), y: Math.random() * yMax, r: 0.7 + Math.random() * 1.5, p: Math.random() * 6.28, s: 0.3 + Math.random() * 0.8 });
+  }
+  function initFx(name) {
+    var f = FX[name];
+    if (!f || f.init) return;
+    f.init = true;
+    if (name === "pre") { seedSnow(f, 90); seedTwinkle(f, 46, 0.42); }
+    else if (name === "welcome") { seedTwinkle(f, 40, 0.5); }
+    else if (name === "thanks") { seedTwinkle(f, 50, 0.5); }
+    else if (name === "wish") { seedStars(f, 70, 0.62); }
+    else if (name === "toast") { seedTwinkle(f, 40, 0.55); }
+    else if (name === "fire") { seedSnow(f, 40); }
+    else if (name === "door") { seedSnow(f, 80); seedTwinkle(f, 30, 0.3); }
+    else if (name === "moon") { seedStars(f, 50, 0.45); }
+    else if (name === "countdown" || name === "final") { seedStars(f, 48, 0.6); }
+    else if (name === "celebrate") { seedStars(f, 48, 0.6); }
+    else if (name === "after") { seedStars(f, 80, 0.62); }
+    else if (name === "night") { seedStars(f, 60, 0.45); }
+  }
+
+  // fireworks
+  var fw = [], fwNext = 0;
+  var fwColors = ["235,240,255", "255,244,223", "244,218,190", "218,225,245", "238,183,184", "206,232,214"];
+  function burst(x, y, radius, alpha) {
+    var color = fwColors[Math.floor(Math.random() * fwColors.length)];
+    var count = 64;
+    radius = radius || (120 + Math.random() * 100);
+    for (var j = 0; j < count; j++) {
+      var a = j / count * Math.PI * 2 + Math.random() * .06;
+      var speed = radius * (j % 3 === 0 ? .62 : (.88 + Math.random() * .16));
+      fw.push({ ox: x, oy: y, dx: Math.cos(a) * speed, dy: Math.sin(a) * speed, age: 0, life: 4.5 + Math.random() * 1.5, color: j % 5 === 0 ? fwColors[1] : color, size: 2.0 + Math.random() * 1.8, alpha: alpha || 1 });
+    }
+  }
+  function fwPos(p, age) {
+    var e = 1 - Math.exp(-age * 2.0);
+    return { x: p.ox + p.dx * e, y: p.oy + p.dy * e + 9 * age * age };
+  }
+  function drawFireworks(x, dt, soft) {
+    for (var j = fw.length - 1; j >= 0; j--) { fw[j].age += dt; if (fw[j].age >= fw[j].life) fw.splice(j, 1); }
+    var t = Date.now();
+    if (t >= fwNext) {
+      if (soft) {
+        var side = Math.random() < .5;
+        burst(side ? 200 + Math.random() * 260 : 1460 + Math.random() * 260, 120 + Math.random() * 260, 90 + Math.random() * 50, .45);
+        fwNext = t + 3800 + Math.random() * 3000;
+      } else {
+        var choice = Math.random();
+        if (choice < .43) burst(290 + Math.random() * 130, 140 + Math.random() * 480, 140 + Math.random() * 45);
+        else if (choice < .86) burst(1500 + Math.random() * 130, 140 + Math.random() * 480, 140 + Math.random() * 45);
+        else burst(700 + Math.random() * 520, 125 + Math.random() * 45, 85, .6);
+        fwNext = t + 850 + Math.random() * 900;
+      }
+    }
+    for (var i = 0; i < fw.length; i++) {
+      var p = fw[i], progress = p.age / p.life;
+      var fade = Math.pow(1 - progress, 1.25) * p.alpha * Math.min(1, p.age / .55);
+      var pos = fwPos(p, p.age), tail = fwPos(p, Math.max(0, p.age - .22));
+      x.strokeStyle = "rgba(" + p.color + "," + (fade * .48) + ")";
+      x.lineWidth = p.size * .8; x.lineCap = "round";
+      x.beginPath(); x.moveTo(tail.x, tail.y); x.lineTo(pos.x, pos.y); x.stroke();
+      x.fillStyle = "rgba(" + p.color + "," + fade + ")";
+      x.beginPath(); x.arc(pos.x, pos.y, p.size, 0, 6.2832); x.fill();
+    }
+  }
+
+  var prevT = 0;
+  function frame(t) {
+    var dt = prevT ? Math.min(.1, (t - prevT) / 1000) : 0;
+    prevT = t;
+    var name = fxMode;
+    var f = FX[name];
+    if (f) {
+      initFx(name);
+      var x = f.x, W = 1920, Hh = 1080;
+      x.clearRect(0, 0, W, Hh);
+      x.globalCompositeOperation = "lighter";
+      for (var j = 0; j < f.parts.length; j++) {
+        var p = f.parts[j];
+        if (p.type === "snow") {
+          p.y += p.v * dt * 60; p.x += Math.sin(t / 1000 * p.s + p.p) * 0.00025 * dt * 60;
+          if (p.y > 1.02) { p.y = -0.02; p.x = Math.random(); }
+          var a = 0.35 + 0.35 * (0.5 + 0.5 * Math.sin(t / 900 * p.s + p.p));
+          x.fillStyle = "rgba(240,246,255," + a + ")";
+          x.beginPath(); x.arc(p.x * W, p.y * Hh, p.r, 0, 6.2832); x.fill();
+        } else if (p.type === "tw") {
+          var a2 = 0.08 + 0.75 * Math.pow(0.5 + 0.5 * Math.sin(t / 1000 * p.s + p.p), 3);
+          var px = p.x * W, py = p.y * Hh, rr = p.r * 5;
+          var g = x.createRadialGradient(px, py, 0, px, py, rr);
+          g.addColorStop(0, "rgba(255,240,210," + a2 + ")");
+          g.addColorStop(1, "rgba(255,214,160,0)");
+          x.fillStyle = g; x.beginPath(); x.arc(px, py, rr, 0, 6.2832); x.fill();
+        } else {
+          var a3 = 0.15 + 0.5 * (0.5 + 0.5 * Math.sin(t / 1000 * p.s + p.p));
+          x.fillStyle = "rgba(255,244,225," + a3 + ")";
+          x.beginPath(); x.arc(p.x * W, p.y * Hh, p.r, 0, 6.2832); x.fill();
+        }
+      }
+      if (name === "celebrate") drawFireworks(x, dt, false);
+      if (name === "after") drawFireworks(x, dt, true);
+      x.globalCompositeOperation = "source-over";
+    }
+    window.requestAnimationFrame(frame);
+  }
+
+  tick();
+  setInterval(tick, 250);
+  window.requestAnimationFrame(frame);
 
   setInterval(function(){
-    fetch("index.html?t=" + Date.now(), {cache: "no-store"}).then(function(r){ return r.text(); }).then(function(t){
-      if (t && t.indexOf(myRev) === -1) { location.replace(location.pathname + "?v=" + Date.now()); }
+    fetch("index.html?nc=" + Date.now(), {cache: "no-store"}).then(function(r){ return r.text(); }).then(function(t){
+      if (t && t.indexOf(myRev) === -1) {
+        var keep = location.search ? location.search + "&" : "?";
+        location.replace(location.pathname + keep + "v=" + Date.now());
+      }
     }).catch(function(){});
   }, 30000);
 })();

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache">
+<title>Sadece Sen · Hoş Geldiniz</title>
+<style>
+@font-face{font-family:"CG";src:url("assets/welcome/cormorant.ttf") format("truetype");font-weight:300 700}
+@font-face{font-family:"CG";src:url("assets/welcome/cormorant-italic.ttf") format("truetype");font-style:italic;font-weight:300 700}
+@font-face{font-family:"CGSC";src:url("assets/welcome/cormorant-sc.ttf") format("truetype")}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#070b16;color:#f6efe3;font-family:"CG",Georgia,serif}
+.stage{position:absolute;top:0;left:0;right:0;bottom:0}
+.art{position:absolute;top:-2%;left:-2%;right:-2%;bottom:-2%;background:url("assets/welcome/nye-terrace-10.jpg") center/cover no-repeat;animation:kb 48s ease-in-out infinite alternate;transform-origin:50% 60%}
+@keyframes kb{from{transform:scale(1.0)}to{transform:scale(1.07)}}
+.shadeTop{position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(to bottom,rgba(5,8,18,.82) 0%,rgba(5,8,18,.55) 45%,rgba(5,8,18,0) 100%)}
+.shadeBot{position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(to top,rgba(6,7,12,.92) 0%,rgba(6,7,12,.7) 45%,rgba(6,7,12,0) 100%)}
+.vig{position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at 50% 55%,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
+canvas{position:absolute;top:0;left:0;right:0;bottom:0;width:100%;height:100%}
+.top{position:absolute;top:3.6vh;width:100%;text-align:center;font-family:"CGSC",serif;letter-spacing:.55em;font-size:1.15vw;color:#e9dcc6;opacity:.9;text-indent:.55em}
+.top .ln{display:inline-block;width:5vw;height:1px;background:linear-gradient(to right,rgba(233,220,198,0),rgba(233,220,198,.7));vertical-align:middle;margin:0 1.2vw .35em}
+.top .ln.r{background:linear-gradient(to left,rgba(233,220,198,0),rgba(233,220,198,.7))}
+.head{position:absolute;top:9.2vh;width:100%;text-align:center}
+.head h1{margin:.2vh 0 0;font-weight:400;font-style:italic;font-size:4.6vw;letter-spacing:.015em;color:#fbf5ea;text-shadow:0 2px 18px rgba(0,0,0,.75)}
+.head p{margin:.6vh 0 0;font-style:italic;font-weight:400;font-size:1.9vw;color:#efe2cf;letter-spacing:.04em;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.names{position:absolute;bottom:7.2vh;left:3vw;right:3vw;display:flex;justify-content:center;align-items:baseline;flex-wrap:nowrap;white-space:nowrap}
+.n{font-style:italic;font-weight:500;font-size:2.35vw;color:#efe3d0;padding:0 .85vw;position:relative;transition:color 1.8s ease,text-shadow 1.8s ease,transform 1.8s ease;text-shadow:0 2px 10px rgba(0,0,0,.9)}
+.n+.n:before{content:"";position:absolute;left:-.18vw;top:50%;width:.36vw;height:.36vw;border-radius:50%;background:rgba(236,214,180,.55);transform:translateY(-50%)}
+.n.on{color:#fff6e6;text-shadow:0 0 14px rgba(255,200,130,.95),0 0 40px rgba(255,170,90,.55),0 2px 10px rgba(0,0,0,.9);transform:translateY(-.3vh)}
+.foot{position:absolute;bottom:2.4vh;width:100%;text-align:center;font-family:"CGSC",serif;font-size:1.05vw;letter-spacing:.45em;color:#cdbfa9;opacity:.85}
+.foot b{font-family:"CG",serif;font-style:italic;font-weight:500;font-size:1.9vw;letter-spacing:.02em;color:#f6efe3;text-transform:none;margin-left:.3em}
+</style></head><body>
+<div class="stage">
+  <div class="art"></div>
+  <div class="shadeTop"></div><div class="shadeBot"></div><div class="vig"></div>
+  <canvas id="fx"></canvas>
+</div>
+<div class="top"><span class="ln"></span>Villa Sadece Sen · Hoş Geldiniz · Welcome<span class="ln r"></span></div>
+<div class="head">
+  <h1>Bize kendinizden bir şey anlatın</h1>
+  <p>Tell us one thing about you</p>
+</div>
+<div class="names" id="names"></div>
+<div class="foot">sadece<b>Sen</b></div>
+<script>
+(function(){
+  var myRev = "20261231-welcome-art-5";
+
+  // Guests: add or remove names here. "f" = woman, "m" = man.
+  var GUESTS = [
+    ["Heja", "f"],
+    ["Serkan", "m"],
+    ["Samim", "m"],
+    ["Hande", "f"],
+    ["Mami", "m"],
+    ["Ahmed Halim", "m"],
+    ["Hilal", "f"],
+    ["Şerif", "m"],
+    ["Ahmet", "m"],
+    ["Sibel", "f"]
+  ];
+
+  var box = document.getElementById("names"), els = [];
+  GUESTS.forEach(function(g){
+    var s = document.createElement("span");
+    s.className = "n"; s.textContent = g[0]; s.setAttribute("data-g", g[1]);
+    box.appendChild(s); els.push(s);
+  });
+  function fitNames(){
+    var size = 2.35;
+    var pad = .85;
+    function apply(){
+      els.forEach(function(e){ e.style.fontSize = size + "vw"; e.style.paddingLeft = pad + "vw"; e.style.paddingRight = pad + "vw"; });
+    }
+    apply();
+    while (box.scrollWidth > box.clientWidth + 1 && size > 1.2) {
+      size -= .05; pad = Math.max(.3, pad - .015); apply();
+    }
+  }
+  fitNames();
+  window.addEventListener("resize", fitNames);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitNames);
+
+  if (els.length) {
+    var i = 0; els[0].classList.add("on");
+    setInterval(function(){ els[i].classList.remove("on"); i = (i + 1) % els.length; els[i].classList.add("on"); }, 4500);
+  }
+
+  // delicate sparkles + a few slow rising embers
+  var c = document.getElementById("fx"), x = c.getContext("2d");
+  var W, H, P = [];
+  function size(){ W = c.width = window.innerWidth; H = c.height = window.innerHeight; }
+  size(); window.addEventListener("resize", size);
+  for (var k = 0; k < 40; k++) P.push({
+    x: Math.random(), y: Math.random() * 0.55, r: 0.5 + Math.random() * 0.9,
+    p: Math.random() * 6.28, s: 0.4 + Math.random() * 0.9, vy: 0.00004 + Math.random() * 0.00008
+  });
+  function draw(t){
+    x.clearRect(0, 0, W, H);
+    for (var j = 0; j < P.length; j++) {
+      var p = P[j];
+      var a = 0.15 + 0.55 * (0.5 + 0.5 * Math.sin(t / 1000 * p.s + p.p));
+      p.y -= p.vy; if (p.y < -0.02) p.y = 0.55;
+      var px = p.x * W, py = p.y * H, rr = p.r * (W / 1280);
+      var g = x.createRadialGradient(px, py, 0, px, py, rr * 4);
+      g.addColorStop(0, "rgba(255,244,222," + a + ")");
+      g.addColorStop(1, "rgba(255,220,170,0)");
+      x.fillStyle = g; x.beginPath(); x.arc(px, py, rr * 4, 0, 6.2832); x.fill();
+    }
+    requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+
+  setInterval(function(){
+    fetch("welcome.html?t=" + Date.now(), {cache: "no-store"}).then(function(r){ return r.text(); }).then(function(t){
+      if (t && t.indexOf(myRev) === -1) { location.replace(location.pathname + "?v=" + Date.now()); }
+    }).catch(function(){});
+  }, 30000);
+})();
+</script>
+</body></html>
