@@ -112,8 +112,15 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 .row+.row{margin-top:10px}
 .name{display:inline-block;margin:0 30px;font-size:56px;font-style:italic;font-weight:500;color:#fff4e3;text-shadow:0 2px 12px rgba(0,0,0,1),0 0 30px rgba(0,0,0,.8)}
 .hidden{opacity:0;visibility:hidden}
+/* small live Istanbul clock on after-midnight scenes */
+#amclock{display:none;position:absolute;right:64px;bottom:52px;z-index:50;padding:12px 28px 10px;border-radius:20px;background:rgba(3,7,18,.5);border:1px solid rgba(255,246,230,.22);text-align:center}
+#amclock .lbl{font-family:"CGSC",serif;font-size:21px;letter-spacing:.22em;text-indent:.22em;color:#e6d8c2;text-shadow:0 2px 8px #000}
+#amclock .tm{font-family:"PD",Georgia,serif;font-size:58px;line-height:1.1;letter-spacing:3px;color:#fff6e8;text-shadow:0 0 24px rgba(255,204,145,.25),0 3px 16px rgba(0,0,0,.8)}
+.amscene .block .h1{font-size:118px}
+.amscene .block .en{font-size:52px}
 </style></head><body>
 <div id="stage">
+ <div id="amclock"><div class="lbl">SAAT · TIME</div><div class="tm" id="amclockT"></div></div>
  <div id="badge" style="display:none;position:absolute;right:64px;bottom:56px;z-index:50;padding:16px 30px 14px;border-radius:22px;background:rgba(3,7,18,.55);border:1px solid rgba(255,246,230,.25);color:rgba(255,246,230,.95);text-align:center;font-family:'CG',serif">
   <div style="font-size:26px;letter-spacing:4px;opacity:.85">YENİ YILA · UNTIL 2027</div>
   <div id="badgeT" style="font-size:64px;line-height:1.1;letter-spacing:3px"></div>
@@ -299,6 +306,96 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   <div class="foot">sadece<b>Sen</b></div>
  </div>
 
+ <!-- after midnight: hello -->
+ <div class="scene amscene" id="hello">
+  <div class="art" style="background-image:url('assets/welcome/am-hello.jpg')"></div>
+  <div class="shadeAll" style="background:radial-gradient(ellipse at 50% 36%,rgba(3,7,18,.5) 0%,rgba(3,7,18,.3) 45%,rgba(3,7,18,0) 78%)"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxHello" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · 2027</div>
+  <div class="block" style="top:170px">
+   <h1 class="h1">2027'ye merhaba</h1>
+   <div class="en">Hello 2027</div>
+   <div class="orn"><i></i></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- after midnight: laugh -->
+ <div class="scene amscene" id="laugh">
+  <div class="art" style="background-image:url('assets/welcome/am-laugh.jpg')"></div>
+  <div class="shadeAll" style="background:radial-gradient(ellipse at 50% 36%,rgba(3,7,18,.62) 0%,rgba(3,7,18,.38) 45%,rgba(3,7,18,0) 78%)"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxLaugh" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · 2027</div>
+  <div class="block" style="top:150px">
+   <h1 class="h1">Bu yıl daha çok gülelim</h1>
+   <div class="en">Let's laugh more this year</div>
+   <div class="orn"><i></i></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- after midnight: dance -->
+ <div class="scene amscene" id="dance">
+  <div class="art" style="background-image:url('assets/welcome/am-dance.jpg')"></div>
+  <div class="shadeAll" style="background:radial-gradient(ellipse at 50% 36%,rgba(3,7,18,.62) 0%,rgba(3,7,18,.38) 45%,rgba(3,7,18,0) 78%)"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxDance" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · 2027</div>
+  <div class="block" style="top:130px">
+   <h1 class="h1">Dans zamanı</h1>
+   <div class="en">Time to dance</div>
+   <div class="orn"><i></i></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- after midnight: peace -->
+ <div class="scene amscene" id="peace">
+  <div class="art" style="background-image:url('assets/welcome/am-peace.jpg')"></div>
+  <div class="shadeAll" style="background:radial-gradient(ellipse at 50% 36%,rgba(3,7,18,.5) 0%,rgba(3,7,18,.3) 45%,rgba(3,7,18,0) 78%)"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxPeace" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · 2027</div>
+  <div class="block" style="top:150px">
+   <h1 class="h1">Sağlık, huzur, sevgi</h1>
+   <div class="en">Health, peace, love</div>
+   <div class="orn"><i></i></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- after midnight: villa -->
+ <div class="scene amscene" id="villa">
+  <div class="art" style="background-image:url('assets/welcome/am-night.jpg')"></div>
+  <div class="shadeAll" style="background:linear-gradient(to bottom,rgba(3,7,18,.7) 0%,rgba(3,7,18,.45) 30%,rgba(3,7,18,0) 55%)"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxVilla" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · 2027</div>
+  <div class="block" style="top:70px">
+   <h1 class="h1">Sadece Sen'de bir gece</h1>
+   <div class="en">A night at Sadece Sen</div>
+   <div class="orn"><i></i></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- after midnight: glad -->
+ <div class="scene amscene" id="glad">
+  <div class="art" style="background-image:url('assets/welcome/am-glad.jpg')"></div>
+  <div class="shadeAll" style="background:radial-gradient(ellipse at 50% 40%,rgba(3,7,18,.62) 0%,rgba(3,7,18,.4) 45%,rgba(3,7,18,0) 78%)"></div>
+  <div class="vig"></div>
+  <canvas class="fx" id="fxGlad" width="1920" height="1080"></canvas>
+  <div class="top">Villa Sadece Sen · 2027</div>
+  <div class="block" style="top:230px">
+   <h1 class="h1">İyi ki varsınız</h1>
+   <div class="en">So glad you're here</div>
+   <div class="orn"><i></i></div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
  <!-- 6. GOOD NIGHT after 02:00 -->
  <div class="scene" id="night">
   <div class="art" style="background-image:url('assets/welcome/nye-moon-sea.jpg')"></div>
@@ -318,7 +415,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 </div>
 <script>
 (function(){
-  var myRev = "20261231-nye-program-13";
+  var myRev = "20261231-nye-program-14";
 
   // Names appear only in the celebration scene. Order as agreed; İbo added.
   var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmet Halim", "Özge", "Hilal", "Nisa", "Şerif", "Ahmet", "Sibel", "Metehan", "Buse", "Filiz", "Uğur", "İbo"];
@@ -338,7 +435,9 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   // From 22:40: a new scene every 10 minutes (user asked for a livelier TV).
   var T_FAST = ist(2026, 12, 31, 22, 40);
   var FAST = ["moon", "toast", "countdown", "wish", "countdown", "door", "countdown", "countdown"];
-  var AFTERS = ["after", "welcome", "thanks", "fire", "after", "toast", "moon", "wish", "after", "door"];
+  // After midnight 00:20-02:00: fresh scenes, 10 minutes each; "after" first, then 6 new ones, then it cycles with no back-to-back repeat.
+  var AFTERS = ["after", "hello", "laugh", "dance", "peace", "villa", "glad", "after", "hello", "laugh"];
+  var AFTER_NEW = ["hello", "laugh", "dance", "peace", "villa", "glad"];
 
   var search = location.search;
   function param(name) {
@@ -438,6 +537,16 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
         bd.style.display = "block";
       } else { bd.style.display = "none"; }
     }
+    var ac = $("amclock");
+    if (ac) {
+      var isAfter = (name === "after");
+      for (var ai = 0; ai < AFTER_NEW.length; ai++) if (AFTER_NEW[ai] === name) isAfter = true;
+      if (isAfter) {
+        var ad = new Date(t + 3 * H);
+        $("amclockT").innerHTML = pad(ad.getUTCHours()) + ":" + pad(ad.getUTCMinutes());
+        ac.style.display = "block";
+      } else { ac.style.display = "none"; }
+    }
     if (demo && name === "pre") t = T_GUESTS - (2 * H + 14 * MIN + 5 * 1000) + ((Date.now() - demoStart) % 12000);
     if (name === "pre") {
       var rem = Math.max(0, T_GUESTS - t);
@@ -512,7 +621,8 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   var FX = {
     pre: makeFx("fxPre"), welcome: makeFx("fxWelcome"), thanks: makeFx("fxThanks"), wish: makeFx("fxWish"),
     toast: makeFx("fxToast"), fire: makeFx("fxFire"), door: makeFx("fxDoor"), moon: makeFx("fxMoon"),
-    countdown: makeFx("fxCount"), celebrate: makeFx("fxCele"), after: makeFx("fxAfter"), night: makeFx("fxNight")
+    countdown: makeFx("fxCount"), celebrate: makeFx("fxCele"), after: makeFx("fxAfter"), night: makeFx("fxNight"),
+    hello: makeFx("fxHello"), laugh: makeFx("fxLaugh"), dance: makeFx("fxDance"), peace: makeFx("fxPeace"), villa: makeFx("fxVilla"), glad: makeFx("fxGlad")
   };
   FX.final = FX.countdown;
 
@@ -541,6 +651,12 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
     else if (name === "celebrate") { seedStars(f, 48, 0.6); }
     else if (name === "after") { seedStars(f, 80, 0.62); }
     else if (name === "night") { seedStars(f, 60, 0.45); }
+    else if (name === "hello") { seedStars(f, 70, 0.55); }
+    else if (name === "laugh") { seedTwinkle(f, 46, 0.5); }
+    else if (name === "dance") { seedTwinkle(f, 50, 0.45); seedStars(f, 30, 0.4); }
+    else if (name === "peace") { seedSnow(f, 70); seedStars(f, 50, 0.4); }
+    else if (name === "villa") { seedTwinkle(f, 44, 0.55); }
+    else if (name === "glad") { seedTwinkle(f, 60, 0.7); }
   }
 
   // fireworks
@@ -621,7 +737,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
         }
       }
       if (name === "celebrate") drawFireworks(x, dt, false);
-      if (name === "after") drawFireworks(x, dt, true);
+      if (name === "after" || name === "hello" || name === "villa") drawFireworks(x, dt, true);
       x.globalCompositeOperation = "source-over";
     }
     window.requestAnimationFrame(frame);
