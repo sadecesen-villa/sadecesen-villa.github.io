@@ -436,7 +436,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 </div>
 <script>
 (function(){
-  var myRev = "20261231-nye-program-17";
+  var myRev = "20270101-pajama-18";
 
   // Names appear only in the celebration scene. Order as agreed; İbo added.
   var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmet Halim", "Özge", "Hilal", "Nisa", "Şerif", "Ahmet", "Sibel", "Metehan", "Buse", "Filiz", "Uğur", "İbo"];
@@ -459,6 +459,9 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   var FAST = ["moon", "toast", "countdown", "wish", "countdown", "door", "countdown", "countdown"];
   // After midnight 00:20-02:00: fresh scenes, 10 minutes each; "after" first, then 6 new ones, then it cycles with no back-to-back repeat.
   var AFTERS = ["after", "hello", "laugh", "peace", "villa", "glad", "after", "hello", "laugh", "peace"];
+  // From 01:16: names glow every other scene (guests loved the personal TV), 7 min each until 02:00.
+  var T_LATE = ist(2027, 1, 1, 1, 16);
+  var LATE = ["glow", "hello", "glow", "laugh", "glow", "villa", "glow"];
   var AFTER_NEW = ["hello", "laugh", "dance", "peace", "villa", "glad"];
 
   var search = location.search;
@@ -505,6 +508,11 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
       var fs = Math.floor((t - T_FAST) / (10 * MIN));
       if (fs > FAST.length - 1) fs = FAST.length - 1;
       return FAST[fs];
+    }
+    if (t >= T_LATE && t < T_NIGHT) {
+      var ls = Math.floor((t - T_LATE) / (7 * MIN));
+      if (ls > LATE.length - 1) ls = LATE.length - 1;
+      return LATE[ls];
     }
     if (t >= T_AFTER && t < T_NIGHT) {
       var as = Math.floor((t - T_AFTER) / (10 * MIN));
