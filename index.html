@@ -118,6 +118,18 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 #amclock .tm{font-family:"PD",Georgia,serif;font-size:58px;line-height:1.1;letter-spacing:3px;color:#fff6e8;text-shadow:0 0 24px rgba(255,204,145,.25),0 3px 16px rgba(0,0,0,.8)}
 .amscene .block .h1{font-size:118px}
 .amscene .block .en{font-size:52px}
+
+/* glowing names scene */
+#glow .gwrap{position:absolute;top:0;left:0;width:1920px;height:1080px;-webkit-perspective:1100px;perspective:1100px;-webkit-perspective-origin:50% 45%;perspective-origin:50% 45%}
+#glow .gspace{position:absolute;top:0;left:0;width:1920px;height:1080px;-webkit-transform-style:preserve-3d;transform-style:preserve-3d;-webkit-animation:gsway 18s ease-in-out infinite alternate;animation:gsway 18s ease-in-out infinite alternate}
+#glow .gn{position:absolute;white-space:nowrap;font-family:"CG",serif;font-style:italic;color:#fff8ec;-webkit-animation:gglow 4s ease-in-out infinite;animation:gglow 4s ease-in-out infinite}
+@-webkit-keyframes gglow{0%,100%{opacity:.75;text-shadow:0 0 10px rgba(255,240,220,.55),0 0 26px rgba(170,215,255,.35)}50%{opacity:1;text-shadow:0 0 18px rgba(255,248,236,.95),0 0 46px rgba(170,215,255,.75),0 0 90px rgba(120,180,255,.45)}}
+@keyframes gglow{0%,100%{opacity:.75;text-shadow:0 0 10px rgba(255,240,220,.55),0 0 26px rgba(170,215,255,.35)}50%{opacity:1;text-shadow:0 0 18px rgba(255,248,236,.95),0 0 46px rgba(170,215,255,.75),0 0 90px rgba(120,180,255,.45)}}
+@-webkit-keyframes gsway{0%{-webkit-transform:rotateY(-7deg) rotateX(3deg) translateZ(0)}100%{-webkit-transform:rotateY(7deg) rotateX(-2deg) translateZ(60px)}}
+@keyframes gsway{0%{transform:rotateY(-7deg) rotateX(3deg) translateZ(0)}100%{transform:rotateY(7deg) rotateX(-2deg) translateZ(60px)}}
+#glow .gtitle{position:absolute;top:120px;left:0;width:1920px;text-align:center;font-family:"CG",serif;color:#fff8ec}
+#glow .gtitle .tr{font-size:76px;font-style:italic;text-shadow:0 0 24px rgba(170,215,255,.6)}
+#glow .gtitle .en{font-size:38px;font-style:italic;opacity:.8;margin-top:6px}
 </style></head><body>
 <div id="stage">
  <div id="amclock"><div class="lbl">SAAT · TIME</div><div class="tm" id="amclockT"></div></div>
@@ -145,6 +157,15 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   <div class="foot">sadece<b>Sen</b></div>
  </div>
 
+
+ <!-- glowing names, shown once at the user's request -->
+ <div class="scene" id="glow">
+  <div class="art" style="background-image:url('assets/welcome/nye-seaside-stars.jpg')"></div>
+  <div class="shadeAll" style="background:rgba(2,6,18,.62)"></div><div class="vig"></div>
+  <div class="gtitle"><div class="tr">Bu gece hepimiz birlikte parlıyoruz</div><div class="en">Tonight we all shine together</div></div>
+  <div class="gwrap"><div class="gspace"><span class="gn" style="left:327px;top:430px;font-size:64px;-webkit-transform:translate(-50%,-50%) translateZ(60px);transform:translate(-50%,-50%) translateZ(60px);-webkit-animation-delay:-0.0s;animation-delay:-0.0s">Heja</span><span class="gn" style="left:574px;top:430px;font-size:58px;-webkit-transform:translate(-50%,-50%) translateZ(140px);transform:translate(-50%,-50%) translateZ(140px);-webkit-animation-delay:-0.37s;animation-delay:-0.37s">Serkan</span><span class="gn" style="left:821px;top:430px;font-size:70px;-webkit-transform:translate(-50%,-50%) translateZ(100px);transform:translate(-50%,-50%) translateZ(100px);-webkit-animation-delay:-0.74s;animation-delay:-0.74s">Samim</span><span class="gn" style="left:1067px;top:430px;font-size:60px;-webkit-transform:translate(-50%,-50%) translateZ(60px);transform:translate(-50%,-50%) translateZ(60px);-webkit-animation-delay:-1.11s;animation-delay:-1.11s">Hande</span><span class="gn" style="left:1314px;top:430px;font-size:66px;-webkit-transform:translate(-50%,-50%) translateZ(140px);transform:translate(-50%,-50%) translateZ(140px);-webkit-animation-delay:-1.48s;animation-delay:-1.48s">Mami</span><span class="gn" style="left:1561px;top:430px;font-size:56px;-webkit-transform:translate(-50%,-50%) translateZ(100px);transform:translate(-50%,-50%) translateZ(100px);-webkit-animation-delay:-1.85s;animation-delay:-1.85s">Ahmet Halim</span><span class="gn" style="left:358px;top:610px;font-size:58px;-webkit-transform:translate(-50%,-50%) translateZ(-120px);transform:translate(-50%,-50%) translateZ(-120px);-webkit-animation-delay:-2.22s;animation-delay:-2.22s">Özge</span><span class="gn" style="left:605px;top:610px;font-size:70px;-webkit-transform:translate(-50%,-50%) translateZ(-60px);transform:translate(-50%,-50%) translateZ(-60px);-webkit-animation-delay:-2.59s;animation-delay:-2.59s">Hilal</span><span class="gn" style="left:852px;top:610px;font-size:60px;-webkit-transform:translate(-50%,-50%) translateZ(-150px);transform:translate(-50%,-50%) translateZ(-150px);-webkit-animation-delay:-2.96s;animation-delay:-2.96s">Nisa</span><span class="gn" style="left:1098px;top:610px;font-size:66px;-webkit-transform:translate(-50%,-50%) translateZ(-120px);transform:translate(-50%,-50%) translateZ(-120px);-webkit-animation-delay:-3.33s;animation-delay:-3.33s">Şerif</span><span class="gn" style="left:1345px;top:610px;font-size:56px;-webkit-transform:translate(-50%,-50%) translateZ(-60px);transform:translate(-50%,-50%) translateZ(-60px);-webkit-animation-delay:-3.7s;animation-delay:-3.7s">Ahmet</span><span class="gn" style="left:1592px;top:610px;font-size:64px;-webkit-transform:translate(-50%,-50%) translateZ(-150px);transform:translate(-50%,-50%) translateZ(-150px);-webkit-animation-delay:-0.07s;animation-delay:-0.07s">Sibel</span><span class="gn" style="left:352px;top:790px;font-size:70px;-webkit-transform:translate(-50%,-50%) translateZ(140px);transform:translate(-50%,-50%) translateZ(140px);-webkit-animation-delay:-0.44s;animation-delay:-0.44s">Metehan</span><span class="gn" style="left:648px;top:790px;font-size:60px;-webkit-transform:translate(-50%,-50%) translateZ(100px);transform:translate(-50%,-50%) translateZ(100px);-webkit-animation-delay:-0.81s;animation-delay:-0.81s">Buse</span><span class="gn" style="left:944px;top:790px;font-size:66px;-webkit-transform:translate(-50%,-50%) translateZ(60px);transform:translate(-50%,-50%) translateZ(60px);-webkit-animation-delay:-1.18s;animation-delay:-1.18s">Filiz</span><span class="gn" style="left:1240px;top:790px;font-size:56px;-webkit-transform:translate(-50%,-50%) translateZ(140px);transform:translate(-50%,-50%) translateZ(140px);-webkit-animation-delay:-1.55s;animation-delay:-1.55s">Uğur</span><span class="gn" style="left:1536px;top:790px;font-size:64px;-webkit-transform:translate(-50%,-50%) translateZ(100px);transform:translate(-50%,-50%) translateZ(100px);-webkit-animation-delay:-1.92s;animation-delay:-1.92s">İbo</span></div></div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
  <!-- 2a. PARTY: welcome terrace -->
  <div class="scene" id="welcome">
   <div class="art" style="background-image:url('assets/welcome/nye-terrace-10.jpg')"></div>
@@ -415,7 +436,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 </div>
 <script>
 (function(){
-  var myRev = "20261231-nye-program-15";
+  var myRev = "20261231-nye-program-16";
 
   // Names appear only in the celebration scene. Order as agreed; İbo added.
   var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmet Halim", "Özge", "Hilal", "Nisa", "Şerif", "Ahmet", "Sibel", "Metehan", "Buse", "Filiz", "Uğur", "İbo"];
@@ -434,6 +455,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   var PARTY = ["welcome", "thanks", "wish", "toast", "fire", "door", "moon"];
   // From 22:40: a new scene every 10 minutes (user asked for a livelier TV).
   var T_FAST = ist(2026, 12, 31, 22, 40);
+  var T_GLOW_S = ist(2026, 12, 31, 23, 36), T_GLOW_E = ist(2026, 12, 31, 23, 44);
   var FAST = ["moon", "toast", "countdown", "wish", "countdown", "door", "countdown", "countdown"];
   // After midnight 00:20-02:00: fresh scenes, 10 minutes each; "after" first, then 6 new ones, then it cycles with no back-to-back repeat.
   var AFTERS = ["after", "hello", "laugh", "peace", "villa", "glad", "after", "hello", "laugh", "peace"];
@@ -477,6 +499,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
       return DEMO[i];
     }
     if (t < T_PARTY) return "pre";
+    if (t >= T_GLOW_S && t < T_GLOW_E) return "glow";
     if (t >= T_FAST && t < T_MIDNIGHT) {
       if ((T_MIDNIGHT - t) <= 10000) return "final";
       var fs = Math.floor((t - T_FAST) / (10 * MIN));
@@ -531,7 +554,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
     var t = now();
     var bd = $("badge");
     if (bd) {
-      if (t >= T_FAST && t < T_MIDNIGHT && name !== "countdown" && name !== "final") {
+      if (t >= T_FAST && t < T_MIDNIGHT && name !== "countdown" && name !== "final" && name !== "glow") {
         var br = Math.max(0, Math.ceil((T_MIDNIGHT - t) / 1000));
         $("badgeT").innerHTML = pad(Math.floor(br / 3600)) + ":" + pad(Math.floor((br % 3600) / 60)) + ":" + pad(br % 60);
         bd.style.display = "block";
