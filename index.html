@@ -235,6 +235,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
    <div class="en">A new year is coming</div>
    <div class="orn"><i></i></div>
    <div class="sub"><div class="tr">Sevgiyle, sağlıkla, birlikte</div><div class="en">With love, with health, together</div></div>
+   <div class="sub" style="margin-top:34px"><div class="tr" style="font-size:46px;line-height:1.35">Heja · Serkan · Samim · Hande · Mami · Ahmed Halim · Özge<br>Hilal · Şerif · Ahmet · Sibel · Metehan · Buse · İbo</div></div>
   </div>
   <div class="foot">sadece<b>Sen</b></div>
  </div>
@@ -313,10 +314,10 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 </div>
 <script>
 (function(){
-  var myRev = "20261231-nye-program-7";
+  var myRev = "20261231-nye-program-9";
 
   // Names appear only in the celebration scene. Order as agreed; İbo added.
-  var GUESTS = ["Bu geceyi bizimle paylaşan herkese", "To everyone who shared this night with us"];
+  var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmed Halim", "Özge", "Hilal", "Şerif", "Ahmet", "Sibel", "Metehan", "Buse", "İbo"];
 
   var H = 3600000, MIN = 60000;
   // Istanbul = UTC+3, independent of the TV clock settings.
@@ -458,7 +459,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
     if (namesBuilt) return;
     namesBuilt = true;
     var box = $("names");
-    var rows = [[GUESTS[0]], [GUESTS[1]]];
+    var rows = [GUESTS.slice(0, 7), GUESTS.slice(7)];
     for (var r = 0; r < rows.length; r++) {
       var row = document.createElement("div");
       row.className = "row";
