@@ -114,6 +114,10 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 .hidden{opacity:0;visibility:hidden}
 </style></head><body>
 <div id="stage">
+ <div id="badge" style="display:none;position:absolute;right:64px;bottom:56px;z-index:50;padding:16px 30px 14px;border-radius:22px;background:rgba(3,7,18,.55);border:1px solid rgba(255,246,230,.25);color:rgba(255,246,230,.95);text-align:center;font-family:'CG',serif">
+  <div style="font-size:26px;letter-spacing:4px;opacity:.85">YENİ YILA · UNTIL 2027</div>
+  <div id="badgeT" style="font-size:64px;line-height:1.1;letter-spacing:3px"></div>
+ </div>
 
  <!-- 1. PRE-PARTY: until 19:30 -->
  <div class="scene" id="pre">
@@ -314,7 +318,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 </div>
 <script>
 (function(){
-  var myRev = "20261231-nye-program-11";
+  var myRev = "20261231-nye-program-12";
 
   // Names appear only in the celebration scene. Order as agreed; İbo added.
   var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmet Halim", "Özge", "Hilal", "Nisa", "Şerif", "Ahmet", "Sibel", "Metehan", "Buse", "İbo"];
@@ -331,6 +335,10 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 
   // Party rotation: one scene per 30 minutes, none repeated.
   var PARTY = ["welcome", "thanks", "wish", "toast", "fire", "door", "moon"];
+  // From 22:40: a new scene every 10 minutes (user asked for a livelier TV).
+  var T_FAST = ist(2026, 12, 31, 22, 40);
+  var FAST = ["moon", "toast", "countdown", "wish", "countdown", "door", "countdown", "countdown"];
+  var AFTERS = ["after", "welcome", "thanks", "fire", "after", "toast", "moon", "wish", "after", "door"];
 
   var search = location.search;
   function param(name) {
@@ -370,6 +378,17 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
       return DEMO[i];
     }
     if (t < T_PARTY) return "pre";
+    if (t >= T_FAST && t < T_MIDNIGHT) {
+      if ((T_MIDNIGHT - t) <= 10000) return "final";
+      var fs = Math.floor((t - T_FAST) / (10 * MIN));
+      if (fs > FAST.length - 1) fs = FAST.length - 1;
+      return FAST[fs];
+    }
+    if (t >= T_AFTER && t < T_NIGHT) {
+      var as = Math.floor((t - T_AFTER) / (10 * MIN));
+      if (as > AFTERS.length - 1) as = AFTERS.length - 1;
+      return AFTERS[as];
+    }
     if (t < T_COUNT) {
       var slot = Math.floor((t - T_PARTY) / (30 * MIN));
       if (slot > PARTY.length - 1) slot = PARTY.length - 1;
@@ -411,6 +430,14 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
     var name = current();
     showScene(name);
     var t = now();
+    var bd = $("badge");
+    if (bd) {
+      if (t >= T_FAST && t < T_MIDNIGHT && name !== "countdown" && name !== "final") {
+        var br = Math.max(0, Math.ceil((T_MIDNIGHT - t) / 1000));
+        $("badgeT").innerHTML = pad(Math.floor(br / 3600)) + ":" + pad(Math.floor((br % 3600) / 60)) + ":" + pad(br % 60);
+        bd.style.display = "block";
+      } else { bd.style.display = "none"; }
+    }
     if (demo && name === "pre") t = T_GUESTS - (2 * H + 14 * MIN + 5 * 1000) + ((Date.now() - demoStart) % 12000);
     if (name === "pre") {
       var rem = Math.max(0, T_GUESTS - t);
