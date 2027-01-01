@@ -217,6 +217,20 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   </div>
   <div class="foot">sadece<b>Sen</b></div>
  </div>
+
+ <!-- thank-you card for everyone, no names -->
+ <div class="scene" id="allthanks">
+  <div class="art" style="background-image:url('assets/welcome/nye-seaside-stars.jpg')"></div>
+  <div class="shadeAll" style="background:rgba(8,14,30,.5)"></div><div class="vig"></div>
+  <div style="position:absolute;top:250px;left:0;width:1920px;text-align:center;font-family:'CG',serif;color:#fff8ec">
+   <div style="font-size:104px;font-style:italic;text-shadow:0 0 30px rgba(170,215,255,.75),0 0 80px rgba(120,180,255,.45)">Hepinize teşekkürler</div>
+   <div style="font-size:56px;font-style:italic;margin-top:30px">Bu yılbaşını birlikte unutulmaz kıldınız</div>
+   <div style="font-size:44px;font-style:italic;margin-top:12px;opacity:.9">2027 hepimize sağlık, huzur ve sevgi getirsin</div>
+   <div style="font-size:40px;font-style:italic;margin-top:44px;opacity:.82">Thank you all &#183; together you made this New Year unforgettable</div>
+   <div style="font-size:36px;font-style:italic;margin-top:8px;opacity:.75">May 2027 bring us all health, peace and love</div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
  <!-- 2a. PARTY: welcome terrace -->
  <div class="scene" id="welcome">
   <div class="art" style="background-image:url('assets/welcome/nye-terrace-10.jpg')"></div>
@@ -487,7 +501,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 </div>
 <script>
 (function(){
-  var myRev = "20270101-ascard-29";
+  var myRev = "20270101-allcard-30";
 
   // Names appear only in the celebration scene. Order as agreed; İbo added.
   var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmet Halim", "Özge", "Hilal", "Nisa", "Şerif", "Ahmet", "Sibel", "Metehan", "Buse", "Filiz", "Uğur", "İbo"];
@@ -516,7 +530,8 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   // First morning of 2027: everyone stayed over. From 10:20, calm morning rotation, 10 min each.
   var T_MORN = ist(2027, 1, 1, 10, 20);
   // Thank-you cards, shown on request (windows set when Mami asks).
-  var T_AH_S = ist(2027, 1, 1, 14, 17), T_AH_E = ist(2027, 1, 1, 14, 25), T_AS_S = ist(2027, 1, 1, 14, 25), T_AS_E = ist(2027, 1, 1, 15, 0);
+  var T_AH_S = ist(2027, 1, 1, 14, 17), T_AH_E = ist(2027, 1, 1, 14, 25), T_AS_S = ist(2027, 1, 1, 14, 25), T_AS_E = ist(2027, 1, 1, 14, 28);
+  var T_ALL_S = ist(2027, 1, 1, 14, 28), T_ALL_E = ist(2027, 1, 1, 15, 30);
   var T_MB_S = ist(2027, 1, 1, 12, 30), T_MB_E = ist(2027, 1, 1, 12, 33);
   var MORN = ["morning", "glad"];
   var AFTER_NEW = ["hello", "laugh", "dance", "peace", "villa", "glad"];
@@ -569,6 +584,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
     if (t >= T_MB_S && t < T_MB_E) return "mbthanks";
     if (t >= T_AH_S && t < T_AH_E) return "ahthanks";
     if (t >= T_AS_S && t < T_AS_E) return "asthanks";
+    if (t >= T_ALL_S && t < T_ALL_E) return "allthanks";
     if (t >= T_MORN) {
       var ms = Math.floor((t - T_MORN) / (10 * MIN));
       return MORN[ms % MORN.length];
