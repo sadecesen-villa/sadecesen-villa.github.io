@@ -120,16 +120,16 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 .amscene .block .en{font-size:52px}
 
 /* glowing names scene */
-#glow .gwrap{position:absolute;top:0;left:0;width:1920px;height:1080px;-webkit-perspective:1100px;perspective:1100px;-webkit-perspective-origin:50% 45%;perspective-origin:50% 45%}
-#glow .gspace{position:absolute;top:0;left:0;width:1920px;height:1080px;-webkit-transform-style:preserve-3d;transform-style:preserve-3d;-webkit-animation:gsway 18s ease-in-out infinite alternate;animation:gsway 18s ease-in-out infinite alternate}
-#glow .gn{position:absolute;white-space:nowrap;font-family:"CG",serif;font-style:italic;color:#fff8ec;-webkit-animation:gglow 4s ease-in-out infinite;animation:gglow 4s ease-in-out infinite}
+#glow .gwrap,#morning .gwrap{position:absolute;top:0;left:0;width:1920px;height:1080px;-webkit-perspective:1100px;perspective:1100px;-webkit-perspective-origin:50% 45%;perspective-origin:50% 45%}
+#glow .gspace,#morning .gspace{position:absolute;top:0;left:0;width:1920px;height:1080px;-webkit-transform-style:preserve-3d;transform-style:preserve-3d;-webkit-animation:gsway 18s ease-in-out infinite alternate;animation:gsway 18s ease-in-out infinite alternate}
+#glow .gn,#morning .gn{position:absolute;white-space:nowrap;font-family:"CG",serif;font-style:italic;color:#fff8ec;-webkit-animation:gglow 4s ease-in-out infinite;animation:gglow 4s ease-in-out infinite}
 @-webkit-keyframes gglow{0%,100%{opacity:.75;text-shadow:0 0 10px rgba(255,240,220,.55),0 0 26px rgba(170,215,255,.35)}50%{opacity:1;text-shadow:0 0 18px rgba(255,248,236,.95),0 0 46px rgba(170,215,255,.75),0 0 90px rgba(120,180,255,.45)}}
 @keyframes gglow{0%,100%{opacity:.75;text-shadow:0 0 10px rgba(255,240,220,.55),0 0 26px rgba(170,215,255,.35)}50%{opacity:1;text-shadow:0 0 18px rgba(255,248,236,.95),0 0 46px rgba(170,215,255,.75),0 0 90px rgba(120,180,255,.45)}}
 @-webkit-keyframes gsway{0%{-webkit-transform:rotateY(-7deg) rotateX(3deg) translateZ(0)}100%{-webkit-transform:rotateY(7deg) rotateX(-2deg) translateZ(60px)}}
 @keyframes gsway{0%{transform:rotateY(-7deg) rotateX(3deg) translateZ(0)}100%{transform:rotateY(7deg) rotateX(-2deg) translateZ(60px)}}
-#glow .gtitle{position:absolute;top:120px;left:0;width:1920px;text-align:center;font-family:"CG",serif;color:#fff8ec}
-#glow .gtitle .tr{font-size:76px;font-style:italic;text-shadow:0 0 24px rgba(170,215,255,.6)}
-#glow .gtitle .en{font-size:38px;font-style:italic;opacity:.8;margin-top:6px}
+#glow .gtitle,#morning .gtitle{position:absolute;top:120px;left:0;width:1920px;text-align:center;font-family:"CG",serif;color:#fff8ec}
+#glow .gtitle .tr,#morning .gtitle .tr{font-size:76px;font-style:italic;text-shadow:0 0 24px rgba(170,215,255,.6)}
+#glow .gtitle .en,#morning .gtitle .en{font-size:38px;font-style:italic;opacity:.8;margin-top:6px}
 </style></head><body>
 <div id="stage">
  <div id="amclock"><div class="lbl">SAAT · TIME</div><div class="tm" id="amclockT"></div></div>
@@ -164,6 +164,15 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   <div class="shadeAll" style="background:rgba(2,6,18,.62)"></div><div class="vig"></div>
   <div class="gtitle"><div class="tr">Gecenin en güzel kısmı: sadece biz</div><div class="en">The best part of the night: just us</div></div>
   <div class="gwrap"><div class="gspace"><span class="gn" style="left:470px;top:500px;font-size:96px;-webkit-transform:translate(-50%,-50%) translateZ(140px);transform:translate(-50%,-50%) translateZ(140px);-webkit-animation-delay:-0.00s;animation-delay:-0.00s">Mami</span><span class="gn" style="left:820px;top:500px;font-size:88px;-webkit-transform:translate(-50%,-50%) translateZ(60px);transform:translate(-50%,-50%) translateZ(60px);-webkit-animation-delay:-0.55s;animation-delay:-0.55s">Metehan</span><span class="gn" style="left:1150px;top:500px;font-size:100px;-webkit-transform:translate(-50%,-50%) translateZ(120px);transform:translate(-50%,-50%) translateZ(120px);-webkit-animation-delay:-1.10s;animation-delay:-1.10s">Buse</span><span class="gn" style="left:1460px;top:500px;font-size:92px;-webkit-transform:translate(-50%,-50%) translateZ(40px);transform:translate(-50%,-50%) translateZ(40px);-webkit-animation-delay:-1.65s;animation-delay:-1.65s">Şerif</span><span class="gn" style="left:620px;top:740px;font-size:98px;-webkit-transform:translate(-50%,-50%) translateZ(-80px);transform:translate(-50%,-50%) translateZ(-80px);-webkit-animation-delay:-2.20s;animation-delay:-2.20s">Sibel</span><span class="gn" style="left:960px;top:740px;font-size:90px;-webkit-transform:translate(-50%,-50%) translateZ(-140px);transform:translate(-50%,-50%) translateZ(-140px);-webkit-animation-delay:-2.75s;animation-delay:-2.75s">Ahmet</span><span class="gn" style="left:1300px;top:740px;font-size:100px;-webkit-transform:translate(-50%,-50%) translateZ(-60px);transform:translate(-50%,-50%) translateZ(-60px);-webkit-animation-delay:-3.30s;animation-delay:-3.30s">İbo</span></div></div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
+
+ <!-- first morning of 2027 -->
+ <div class="scene glowlike" id="morning">
+  <div class="art" style="background-image:url('assets/welcome/ny-morning.jpg')"></div>
+  <div class="shadeAll" style="background:rgba(12,22,40,.42)"></div><div class="vig"></div>
+  <div class="gtitle"><div class="tr">Günaydın · 2027'nin ilk sabahı</div><div class="en">Good morning · the first morning of 2027</div></div>
+  <div class="gwrap"><div class="gspace"><span class="gn" style="left:293px;top:520px;font-size:70px;-webkit-transform:translate(-50%,-50%) translateZ(60px);transform:translate(-50%,-50%) translateZ(60px);-webkit-animation-delay:-0.00s;animation-delay:-0.00s">Mami</span><span class="gn" style="left:560px;top:520px;font-size:62px;-webkit-transform:translate(-50%,-50%) translateZ(140px);transform:translate(-50%,-50%) translateZ(140px);-webkit-animation-delay:-0.37s;animation-delay:-0.37s">Şerif</span><span class="gn" style="left:826px;top:520px;font-size:74px;-webkit-transform:translate(-50%,-50%) translateZ(100px);transform:translate(-50%,-50%) translateZ(100px);-webkit-animation-delay:-0.74s;animation-delay:-0.74s">Metehan</span><span class="gn" style="left:1093px;top:520px;font-size:64px;-webkit-transform:translate(-50%,-50%) translateZ(40px);transform:translate(-50%,-50%) translateZ(40px);-webkit-animation-delay:-1.11s;animation-delay:-1.11s">Buse</span><span class="gn" style="left:1360px;top:520px;font-size:68px;-webkit-transform:translate(-50%,-50%) translateZ(120px);transform:translate(-50%,-50%) translateZ(120px);-webkit-animation-delay:-1.48s;animation-delay:-1.48s">Ahmet</span><span class="gn" style="left:1626px;top:520px;font-size:60px;-webkit-transform:translate(-50%,-50%) translateZ(80px);transform:translate(-50%,-50%) translateZ(80px);-webkit-animation-delay:-1.85s;animation-delay:-1.85s">Sibel</span><span class="gn" style="left:320px;top:740px;font-size:70px;-webkit-transform:translate(-50%,-50%) translateZ(-60px);transform:translate(-50%,-50%) translateZ(-60px);-webkit-animation-delay:-2.22s;animation-delay:-2.22s">Serkan</span><span class="gn" style="left:640px;top:740px;font-size:62px;-webkit-transform:translate(-50%,-50%) translateZ(-140px);transform:translate(-50%,-50%) translateZ(-140px);-webkit-animation-delay:-2.59s;animation-delay:-2.59s">Heja</span><span class="gn" style="left:960px;top:740px;font-size:74px;-webkit-transform:translate(-50%,-50%) translateZ(-100px);transform:translate(-50%,-50%) translateZ(-100px);-webkit-animation-delay:-2.96s;animation-delay:-2.96s">Samim</span><span class="gn" style="left:1280px;top:740px;font-size:64px;-webkit-transform:translate(-50%,-50%) translateZ(-40px);transform:translate(-50%,-50%) translateZ(-40px);-webkit-animation-delay:-3.33s;animation-delay:-3.33s">Hande</span><span class="gn" style="left:1600px;top:740px;font-size:68px;-webkit-transform:translate(-50%,-50%) translateZ(-120px);transform:translate(-50%,-50%) translateZ(-120px);-webkit-animation-delay:-3.70s;animation-delay:-3.70s">İbo</span></div></div>
   <div class="foot">sadece<b>Sen</b></div>
  </div>
  <!-- 2a. PARTY: welcome terrace -->
@@ -436,7 +445,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 </div>
 <script>
 (function(){
-  var myRev = "20270101-latenight-20";
+  var myRev = "20270101-morning-21";
 
   // Names appear only in the celebration scene. Order as agreed; İbo added.
   var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmet Halim", "Özge", "Hilal", "Nisa", "Şerif", "Ahmet", "Sibel", "Metehan", "Buse", "Filiz", "Uğur", "İbo"];
@@ -462,6 +471,9 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   // From 01:16: names glow every other scene (guests loved the personal TV), 7 min each until 02:00.
   var T_LATE = ist(2027, 1, 1, 1, 16);
   var LATE = ["glow", "hello", "laugh", "glow", "villa", "peace", "glow", "glad", "after"];
+  // First morning of 2027: everyone stayed over. From 10:20, calm morning rotation, 10 min each.
+  var T_MORN = ist(2027, 1, 1, 10, 20);
+  var MORN = ["morning", "peace", "morning", "glad", "morning", "hello"];
   var AFTER_NEW = ["hello", "laugh", "dance", "peace", "villa", "glad"];
 
   var search = location.search;
@@ -508,6 +520,10 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
       var fs = Math.floor((t - T_FAST) / (10 * MIN));
       if (fs > FAST.length - 1) fs = FAST.length - 1;
       return FAST[fs];
+    }
+    if (t >= T_MORN) {
+      var ms = Math.floor((t - T_MORN) / (10 * MIN));
+      return MORN[ms % MORN.length];
     }
     if (t >= T_LATE && t < T_NIGHT) {
       var ls = Math.floor((t - T_LATE) / (7 * MIN));
