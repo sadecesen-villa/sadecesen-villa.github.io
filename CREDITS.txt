@@ -1716,3 +1716,14 @@ m/d18-ph-kyoto-moss.jpg | File:Saihoji Temple moss gardens, Kyoto (6289621641).j
 m/d18-ph-lasilla-stars.jpg | File:Milky Way Shines over Snowy La Silla.jpg | ESO/José Francisco Salgado | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Milky_Way_Shines_over_Snowy_La_Silla.jpg
 m/d18-ph-mountain-stars.jpg | File:Milky way above the mountains.jpg | Vian | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Milky_way_above_the_mountains.jpg
 m/d18-ph-paczkow-pond.jpg | File:2014 Paczków, staw.jpg | Jacek Halicki | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:2014_Paczk%C3%B3w,_staw.jpg
+
+# New Year around the world — real photos (myRev 20270101-day1-41), cropped/scaled to 1920x1080
+assets/welcome/nyw-sydney.jpg | File:Sydney habour bridge & opera house fireworks new year eve 2008.jpg | Linh_rOm | CC BY 2.0 | 2008 | https://commons.wikimedia.org/wiki/File:Sydney_habour_bridge_%26_opera_house_fireworks_new_year_eve_2008.jpg
+assets/welcome/nyw-edinburgh.jpg | File:EdinburghNYE.jpg | Robbie Shade | CC BY 2.0 | 2009-01-01 | https://commons.wikimedia.org/wiki/File:EdinburghNYE.jpg
+assets/welcome/nyw-hongkong.jpg | File:New Year New World Hong Kong Countdown Celebrations.jpg | RecofHD | CC BY-SA 3.0 | 2013-01-01 | https://commons.wikimedia.org/wiki/File:New_Year_New_World_Hong_Kong_Countdown_Celebrations.jpg
+assets/welcome/nyw-dubai.jpg | File:Dubai 2015 (15971984728).jpg | Bengin Ahmad | CC BY 2.0 | 2015-01-01 | https://commons.wikimedia.org/wiki/File:Dubai_2015_(15971984728).jpg
+assets/welcome/nyw-paris.jpg | File:2020 New Year celebration in Paris.jpg | DDupard | CC BY-SA 4.0 | 2020-01-01 | https://commons.wikimedia.org/wiki/File:2020_New_Year_celebration_in_Paris.jpg
+assets/welcome/nyw-london.jpg | File:London Eye - New Year 2020 Fireworks.jpg | sergejf | CC BY 2.0 | 2019-12-31 | https://commons.wikimedia.org/wiki/File:London_Eye_-_New_Year_2020_Fireworks.jpg
+assets/welcome/nyw-reykjavik.jpg | File:NewYearFireworks-Reykjavik.jpg | Börkur Sigurbjörnsson | CC BY 2.0 | 2008-01-01 | https://commons.wikimedia.org/wiki/File:NewYearFireworks-Reykjavik.jpg
+assets/welcome/nyw-rio.jpg | File:Feliz 2013 (8332275903).jpg | Leandro Neumann Ciuffo | CC BY 2.0 | 2013-01-01 | https://commons.wikimedia.org/wiki/File:Feliz_2013_(8332275903).jpg
+assets/welcome/nyw-newyork.jpg | File:New Years Eve 1999-2000 - Times Square.jpg | Rob Boudon | CC BY 2.0 | 2000-01-01 | https://commons.wikimedia.org/wiki/File:New_Years_Eve_1999-2000_-_Times_Square.jpg
