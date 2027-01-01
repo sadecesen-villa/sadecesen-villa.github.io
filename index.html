@@ -175,6 +175,21 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   <div class="gwrap"><div class="gspace"><span class="gn" style="left:360px;top:520px;font-size:74px;-webkit-transform:translate(-50%,-50%) translateZ(60px);transform:translate(-50%,-50%) translateZ(60px);-webkit-animation-delay:-0.00s;animation-delay:-0.00s">Mami</span><span class="gn" style="left:660px;top:520px;font-size:66px;-webkit-transform:translate(-50%,-50%) translateZ(140px);transform:translate(-50%,-50%) translateZ(140px);-webkit-animation-delay:-0.41s;animation-delay:-0.41s">Şerif</span><span class="gn" style="left:960px;top:520px;font-size:78px;-webkit-transform:translate(-50%,-50%) translateZ(100px);transform:translate(-50%,-50%) translateZ(100px);-webkit-animation-delay:-0.82s;animation-delay:-0.82s">Ahmet</span><span class="gn" style="left:1260px;top:520px;font-size:68px;-webkit-transform:translate(-50%,-50%) translateZ(40px);transform:translate(-50%,-50%) translateZ(40px);-webkit-animation-delay:-1.23s;animation-delay:-1.23s">Sibel</span><span class="gn" style="left:1560px;top:520px;font-size:72px;-webkit-transform:translate(-50%,-50%) translateZ(120px);transform:translate(-50%,-50%) translateZ(120px);-webkit-animation-delay:-1.64s;animation-delay:-1.64s">Serkan</span><span class="gn" style="left:397px;top:740px;font-size:64px;-webkit-transform:translate(-50%,-50%) translateZ(-80px);transform:translate(-50%,-50%) translateZ(-80px);-webkit-animation-delay:-2.05s;animation-delay:-2.05s">Heja</span><span class="gn" style="left:772px;top:740px;font-size:74px;-webkit-transform:translate(-50%,-50%) translateZ(-60px);transform:translate(-50%,-50%) translateZ(-60px);-webkit-animation-delay:-2.46s;animation-delay:-2.46s">Samim</span><span class="gn" style="left:1147px;top:740px;font-size:66px;-webkit-transform:translate(-50%,-50%) translateZ(-140px);transform:translate(-50%,-50%) translateZ(-140px);-webkit-animation-delay:-2.87s;animation-delay:-2.87s">Hande</span><span class="gn" style="left:1522px;top:740px;font-size:78px;-webkit-transform:translate(-50%,-50%) translateZ(-100px);transform:translate(-50%,-50%) translateZ(-100px);-webkit-animation-delay:-3.28s;animation-delay:-3.28s">İbo</span></div></div>
   <div class="foot">sadece<b>Sen</b></div>
  </div>
+
+ <!-- thank-you card for Metehan & Buse (for a photo) -->
+ <div class="scene" id="mbthanks">
+  <div class="art" style="background-image:url('assets/welcome/ny-morning.jpg')"></div>
+  <div class="shadeAll" style="background:rgba(12,22,40,.5)"></div><div class="vig"></div>
+  <div style="position:absolute;top:110px;left:0;width:1920px;text-align:center;font-family:'CG',serif;color:#fff8ec">
+   <div style="font-size:150px;line-height:1">&#127873;</div>
+   <div style="font-size:124px;font-style:italic;margin-top:30px;text-shadow:0 0 30px rgba(170,215,255,.75),0 0 80px rgba(120,180,255,.45)">Metehan &amp; Buse</div>
+   <div style="font-size:60px;font-style:italic;margin-top:36px">Geldiğiniz için çok teşekkürler</div>
+   <div style="font-size:46px;font-style:italic;margin-top:10px;opacity:.9">Bu yılbaşını bizim için unutulmaz kıldınız</div>
+   <div style="font-size:40px;font-style:italic;margin-top:40px;opacity:.82">Thank you so much for coming &#183; you made this New Year unforgettable</div>
+   <div style="font-size:36px;margin-top:46px;letter-spacing:6px;opacity:.75">SEVGİYLE &#183; WITH LOVE &#8212; MAMİ &amp; SADECE SEN</div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
  <!-- 2a. PARTY: welcome terrace -->
  <div class="scene" id="welcome">
   <div class="art" style="background-image:url('assets/welcome/nye-terrace-10.jpg')"></div>
@@ -445,7 +460,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 </div>
 <script>
 (function(){
-  var myRev = "20270101-farewell-23";
+  var myRev = "20270101-mbthanks-24";
 
   // Names appear only in the celebration scene. Order as agreed; İbo added.
   var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmet Halim", "Özge", "Hilal", "Nisa", "Şerif", "Ahmet", "Sibel", "Metehan", "Buse", "Filiz", "Uğur", "İbo"];
@@ -473,6 +488,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   var LATE = ["glow", "hello", "laugh", "glow", "villa", "peace", "glow", "glad", "after"];
   // First morning of 2027: everyone stayed over. From 10:20, calm morning rotation, 10 min each.
   var T_MORN = ist(2027, 1, 1, 10, 20);
+  var T_MB_S = ist(2027, 1, 1, 12, 30), T_MB_E = ist(2027, 1, 1, 12, 36);
   var MORN = ["morning", "glad"];
   var AFTER_NEW = ["hello", "laugh", "dance", "peace", "villa", "glad"];
 
@@ -521,6 +537,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
       if (fs > FAST.length - 1) fs = FAST.length - 1;
       return FAST[fs];
     }
+    if (t >= T_MB_S && t < T_MB_E) return "mbthanks";
     if (t >= T_MORN) {
       var ms = Math.floor((t - T_MORN) / (10 * MIN));
       return MORN[ms % MORN.length];
