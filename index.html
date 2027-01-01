@@ -245,6 +245,20 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   </div>
   <div class="foot">sadece<b>Sen</b></div>
  </div>
+
+ <!-- thank-you card for Şerif (decorations) -->
+ <div class="scene" id="serifthanks">
+  <div class="art" style="background-image:url('assets/welcome/nye-door-lights.jpg')"></div>
+  <div class="shadeAll" style="background:rgba(8,14,30,.55)"></div><div class="vig"></div>
+  <div style="position:absolute;top:220px;left:0;width:1920px;text-align:center;font-family:'CG',serif;color:#fff8ec">
+   <div style="font-size:140px;font-style:italic;text-shadow:0 0 30px rgba(170,215,255,.75),0 0 80px rgba(120,180,255,.45)">Şerif</div>
+   <div style="font-size:60px;font-style:italic;margin-top:30px">Emeğin için çok teşekkürler</div>
+   <div style="font-size:46px;font-style:italic;margin-top:10px;opacity:.9">Villanın her köşesi senin süslemelerinle parladı</div>
+   <div style="font-size:40px;font-style:italic;margin-top:40px;opacity:.82">Thank you for all your hard work &#183; every corner shone with your decorations</div>
+   <div style="font-size:36px;margin-top:46px;letter-spacing:6px;opacity:.75">SEVGİYLE &#183; WITH LOVE &#8212; MAMİ</div>
+  </div>
+  <div class="foot">sadece<b>Sen</b></div>
+ </div>
  <!-- 2a. PARTY: welcome terrace -->
  <div class="scene" id="welcome">
   <div class="art" style="background-image:url('assets/welcome/nye-terrace-10.jpg')"></div>
@@ -515,7 +529,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
 </div>
 <script>
 (function(){
-  var myRev = "20270101-allback-32";
+  var myRev = "20270101-serif-33";
 
   // Names appear only in the celebration scene. Order as agreed; İbo added.
   var GUESTS = ["Heja", "Serkan", "Samim", "Hande", "Mami", "Ahmet Halim", "Özge", "Hilal", "Nisa", "Şerif", "Ahmet", "Sibel", "Metehan", "Buse", "Filiz", "Uğur", "İbo"];
@@ -546,6 +560,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
   // Thank-you cards, shown on request (windows set when Mami asks).
   var T_AH_S = ist(2027, 1, 1, 14, 17), T_AH_E = ist(2027, 1, 1, 14, 25), T_AS_S = ist(2027, 1, 1, 14, 25), T_AS_E = ist(2027, 1, 1, 14, 28);
   var T_HN_S = ist(2027, 1, 1, 14, 29), T_HN_E = ist(2027, 1, 1, 14, 32);
+  var T_SF_S = ist(2027, 1, 1, 14, 42), T_SF_E = ist(2027, 1, 1, 15, 30);
   var T_ALL_S = ist(2027, 1, 1, 14, 28), T_ALL_E = ist(2027, 1, 1, 15, 30);
   var T_MB_S = ist(2027, 1, 1, 12, 30), T_MB_E = ist(2027, 1, 1, 12, 33);
   var MORN = ["morning", "glad"];
@@ -600,6 +615,7 @@ canvas.fx{position:absolute;top:0;left:0;width:1920px;height:1080px;pointer-even
     if (t >= T_AH_S && t < T_AH_E) return "ahthanks";
     if (t >= T_AS_S && t < T_AS_E) return "asthanks";
     if (t >= T_HN_S && t < T_HN_E) return "hnthanks";
+    if (t >= T_SF_S && t < T_SF_E) return "serifthanks";
     if (t >= T_ALL_S && t < T_ALL_E) return "allthanks";
     if (t >= T_MORN) {
       var ms = Math.floor((t - T_MORN) / (10 * MIN));
